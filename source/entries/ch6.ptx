@@ -1802,6 +1802,7 @@
         <md>
             <mrow>[x_H] \simeq A(K) \quad \text{für} \quad x_H \equiv a_H \ (\omega_\xi).</mrow>
         </md>
+        <!-- The congruence sign in this display (PDF 183) shows only two bars, like "=", in the print; read as the worn ≡ of the condition three lines above, which the sense requires. -->
         Die zunächst stillschweigend gemachte Voraussetzung <m>K \supset 0</m> ist nach der obigen
         Verabredung entbehrlich, da für <m>K = 0</m> (<m>H = J</m>) <m>x_H = x</m> ein voller zu
         <m>A</m> gehöriger Komplex wird, also beide Seiten der Formel sich auf Mengen mit einem Element
@@ -2517,7 +2518,7 @@
             <mrow>\mathfrak{y}_{\xi + 1} \geqq 2^{\aleph_\xi}.</mrow>
         </md>
         Andererseits ist, für jedes <m>h \lt \omega_{\xi + 1}</m>,
-        <m>\mathfrak{h} \lt \aleph_{\xi + 1}</m>, also <m>\mathfrak{h} \leqq \aleph_\xi</m>, demnach
+        <m>\mathfrak{h} \lt \aleph_{\xi + 1}</m>, also <m>\mathfrak{h} \leqq \aleph_\xi</m>, demnach<fn xml:id="ch6-reading-1">In the two displays that follow, the last exponent is printed as a bare <m>\aleph</m> with an empty space where its subscript belongs. We read <m>2^{\aleph_\xi}</m>, which the preceding terms and formula (10) require. <url href="https://github.com/Porism-library/hausdorff-grundzuge-mengenlehre-1914/issues/11" visual="the question on GitHub">See the question on GitHub</url></fn>
         <md>
             <mrow>\mathfrak{y}_{\xi + 1} \leqq \sum_h 2^{\aleph_\xi} = \aleph_{\xi + 1} \cdot 2^{\aleph_\xi}.</mrow>
         </md>
@@ -2704,8 +2705,8 @@
         Wir ordnen jeder Ordnungszahl <m>\gamma \lt \omega_\xi</m> ein Paar <m>a^\gamma, b^\gamma</m>
         zu, das wir induktiv durch die Mengen
         <md>
-            <!-- The condition (λ < γ) stands to the right, between the two lines (PDF 197); the separator after a^0 in the first line is printed as a point, read as a comma. -->
-            <mrow>A^\gamma = \{a^0, a^1, \ldots, a^\lambda, \ldots\} \qquad (\lambda \lt \gamma)</mrow>
+            <!-- The condition (λ < γ) stands to the right, between the two lines (PDF 197); the separator after a^0 in the first line is printed as a point, kept as printed (misprint for a comma). -->
+            <mrow>A^\gamma = \{a^0.\ a^1, \ldots, a^\lambda, \ldots\} \qquad (\lambda \lt \gamma)</mrow>
             <mrow>B^\gamma = \{b^0, b^1, \ldots, b^\lambda, \ldots\}</mrow>
         </md>
         der bereits gepaarten Elemente so definieren: <m>a^{2\gamma}</m> sei in der Menge
@@ -2714,7 +2715,7 @@
         hat wie <m>a^{2\gamma}</m> zu den Elementen von <m>A^{2\gamma}</m>; umgekehrt sei
         <m>b^{2\gamma + 1}</m> in der Menge <m>B - B^{2\gamma + 1}</m> das Element <m>b_\beta</m> mit
         niedrigstem Index und <m>a^{2\gamma + 1}</m> ein wie soeben definiertes passendes Bild.
-        (Den Anfang macht <m>a^0 = a_0</m> und ein beliebiges Element <m>b^0</m>.)
+        (Den Anfang macht <m>a^0 = a_0</m> und ein beliebiges Element <m>b^0</m>).
         Die Existenz solcher Bilder ist gesichert, weil <m>A</m> und <m>B</m>
         <m>\eta_\xi</m>-Mengen sind, und die Definition von <m>a^{2\gamma}</m> und
         <m>b^{2\gamma + 1}</m> schließt das Übergehen eines Elementes aus; man kann beiläufig leicht
@@ -2937,8 +2938,8 @@
         <m>\xi</m> und <m>\eta</m> auftretenden Ordnungszahlen <em>nachfolgt</em>, so ergänzen wir
         zunächst
         <md>
-            <!-- The separator after ξ_1 on the left of the first line is printed as a point (PDF 201), read as a comma. -->
-            <mrow>\xi = (\xi_1, \xi_2, \ldots, \xi_m) = (\xi_1, \xi_2, \ldots, \xi_m, \infty, \infty, \infty, \ldots)</mrow>
+            <!-- The separator after ξ_1 on the left of the first line is printed as a point (PDF 201), kept as printed (misprint for a comma). -->
+            <mrow>\xi = (\xi_1.\ \xi_2, \ldots, \xi_m) = (\xi_1, \xi_2, \ldots, \xi_m, \infty, \infty, \infty, \ldots)</mrow>
             <mrow>\eta = (\eta_1, \eta_2, \ldots, \eta_n) = (\eta_1, \eta_2, \ldots, \eta_n, \infty, \infty, \infty, \ldots)</mrow>
         </md>
         zu Komplexen mit der Menge aller natürlichen Zahlen als Argument und definieren dann
@@ -4040,7 +4041,7 @@
         <m>f(\alpha - \beta) = h</m>; dann gibt es sicher auch eine Größe <m>\beta'</m> mit
         <m>f(\alpha - \beta') \gt h</m>.
         Hiernach ist <m>\alpha - \beta'</m> unendlich klein gegen <m>\alpha - \beta</m>, und die
-        Differenz
+        Differenz<fn xml:id="ch6-reading-2">In the next display the scan shows an empty space where the prime on the second <m>\beta</m> belongs. We read <m>(\alpha - \beta) - (\alpha - \beta') = \beta' - \beta</m>, which the right-hand side requires. <url href="https://github.com/Porism-library/hausdorff-grundzuge-mengenlehre-1914/issues/11" visual="the question on GitHub">See the question on GitHub</url></fn>
         <md>
             <mrow>(\alpha - \beta) - (\alpha - \beta') = \beta' - \beta</mrow>
         </md>
@@ -4149,9 +4150,9 @@
         Auch hier also, wie bei der Multiplikation gewöhnlicher Zahlen, verschwindet ein Produkt dann
         und nur dann, wenn ein Faktor verschwindet.
         Daher zieht, unter Beachtung des distributiven Gesetzes, die Gleichung <m>ab = ab'</m> für
-        <m>a \neq 0</m> die Gleichung <m>b = b'</m> nach sich, und die Gleichung <m>ab = c</m> kann bei
-        gegebenem <m>a \neq 0</m> und <m>c</m>, höchstens eine Auflösung <m>b = \frac{c}{a}</m> haben.
-        <!-- After "kann" (PDF 221) a stray point stands in the print; not transcribed. -->
+        <m>a \neq 0</m> die Gleichung <m>b = b'</m> nach sich, und die Gleichung <m>ab = c</m> kann,
+        <!-- After "kann" (PDF 221) the mark prints as a small point with no visible tail, the same shape as the comma after "c" on this line; read as the comma that pairs with it. -->
+        bei gegebenem <m>a \neq 0</m> und <m>c</m>, höchstens eine Auflösung <m>b = \frac{c}{a}</m> haben.
     </p>
 
     <p>
