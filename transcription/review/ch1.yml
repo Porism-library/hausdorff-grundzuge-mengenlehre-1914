@@ -1,0 +1,38 @@
+entry: ch1
+decisions:
+  - pdf_page: 17
+    pdf_pages: [17]
+    where: "every double-barred set-inclusion sign (A ≦ B between sets), e.g. § 2 display 'A ≦ B oder B ≧ A'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "new rule. At 300 dpi the set sign on PDF 17 has the rounded vertex of ⊂ over two bars, while the numeric ≧ on PDF 26 has a sharp vertex. Hausdorff also says on PDF 17 that the set signs are distinct from < >. The transcription's \\subseteq/\\supseteq between sets and \\leqq/\\geqq between numbers is right. conventions.md now marks the rule settled."
+  - pdf_page: 23
+    where: "§ 5, distributive law for difference chains, second line of the display after 'oder', third term"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 𝔇(A_3 C) with no comma. The transcription had supplied one, and it is now kept as printed with a comment. new rule: misprinted punctuation is kept as printed (conventions.md)."
+  - pdf_page: 32
+    where: "§ 8, tableau of a sequence of sequences, first row"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 'a_1, a_2 a_3, a_4, …' with no comma after a_2. It is now kept as printed with a comment."
+  - pdf_page: 34
+    where: "§ 9, last display (symmetric basic sets of the complements)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 'B̄_1, B̄_2 …, B̄_∞' with no comma before the dots. It is now kept as printed with a comment."
+  - pdf_page: 44
+    where: "§ 11, 'Dann ist −x(t) von der Klasse (T − 𝔐, T − M) = (M, 𝔐)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "At 300 dpi there is a faint broken mark after 𝔐, at the cut right margin, where ')' belongs. The parenthesis is needed for sense, so the reading ')' is kept, and a comment now records what the page shows."
+summary: "Of the reviewer's five findings, four were real. Three commas that the transcription had supplied are now kept as printed, missing as on the page (PDF 23, 32, 34), and the doubtful closing parenthesis on PDF 44 now has a comment. The ⊆/≦ rule is settled from the scan and Hausdorff's own remark, and recorded in conventions.md together with a new rule on misprinted punctuation."
