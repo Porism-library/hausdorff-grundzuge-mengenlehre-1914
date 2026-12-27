@@ -1,0 +1,38 @@
+entry: ch10
+decisions:
+  - pdf_page: 435
+    where: "§ 4, display after \"folglich auch die Menge\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed at full size, the index under the first 𝔖 is a solid ink blot, not a legible n. The sum runs over ε = 1, 1/2, 1/3, … (M(n, ε) already uses n for something else), so ε stays. Added a comment saying what the page shows."
+  - pdf_page: 453
+    where: "§ 5, sentence after the display ∫ f(x) = Φ = Ψ"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "Printed in ordinary type, not letter-spaced (compare the letter-spaced 'gleichmäßig beschränkt' lower on the page), so the <em> was removed."
+  - pdf_page: 453
+    where: "§ 5, sentence after the display ∫(f(x) + g(x)) = ∫ f(x) + ∫ g(x)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "Printed in ordinary type, not letter-spaced, so the <em> was removed."
+  - pdf_page: 459
+    where: "§ 6, display after \"daß für alle x\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The opening bar has faded away; only a faint closing bar shows. The interval (−μ, μ) that follows needs |g(x)| < μ, so the bars stay. Added a comment saying what the page shows."
+  - pdf_page: 460
+    where: "§ 6, second display line after \"Nach Konstruktion ist nun\""
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "Zoomed: both relations in the line are plain <, not ≦; the transcription matches the page."
+summary: "Fixed two sentences on PDF 453 that were wrongly marked as letter-spaced emphasis. Rejected three codex findings: the blotted index on PDF 435 (ε, as the sum needs), the faded opening bar on PDF 459 (kept, with a comment) and the supposed ≦ on PDF 460 (the page prints <)."
