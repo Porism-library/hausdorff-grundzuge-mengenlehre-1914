@@ -632,7 +632,7 @@
         <m>a</m> jetzt in einem Paare <m>p</m>, aber auch in mehreren oder keinem vorkommen; es kann, wie
         wir uns ausdrückten, mit einem oder mehreren oder keinem Element <m>b</m> verbunden sein.
         Bezeichnet <m>b = f(a)</m> ein mit <m>a</m> verbundenes Element oder <em>ein Bild</em> von
-        <m>a</m> (<em>nicht das Bild</em>), so kann <m>a</m> ein oder mehrere oder kein Bild <m>f(a)</m>
+        <m>a</m> (nicht <em>das</em> Bild), so kann <m>a</m> ein oder mehrere oder kein Bild <m>f(a)</m>
         haben; diese Funktion ist also im allgemeinen nicht eindeutig, sie ist für gewisse Elemente
         <m>a</m> nulldeutig (d. h. überhaupt nicht definiert) und für die übrigen ein- oder mehrdeutig.
         Das gleiche ist über die inverse Funktion <m>a = \varphi(b)</m> zu sagen, die eins der mit
@@ -738,7 +738,7 @@
         wenn die Funktion <m>f(a)</m> in <m>A_0</m> <em>eindeutig</em> oder in <m>A</m> <em>nicht
         mehrdeutig</em> ist.
         In diesem Fall ist für <m>\mathfrak{D}\, Y_i = 0</m> also auch
-        <m>\mathfrak{D}\, \Phi(Y_i) = 0</m>; sind insbesondere die <m>Y_i</m> paarweise fremd, so sind es
+        <m>\mathfrak{D}\, \Phi(Y_i) = 0</m>: sind insbesondere die <m>Y_i</m> paarweise fremd, so sind es
         auch die <m>\Phi(Y_i)</m> und die Summenformel lautet dann
         <md>
             <mrow>\Phi(Y_1 + Y_2 + \ldots) = \Phi(Y_1) + \Phi(Y_2) + \ldots</mrow>
