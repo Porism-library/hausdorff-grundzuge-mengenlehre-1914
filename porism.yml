@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: hausdorff-grundzuge-mengenlehre-1914
+scan: {provider: internet-archive, provider_id: "grundzgedermen00hausuoft", sha256: edcb3e81c2cf044e2fe20961769d472e61df170b539421cff94b9570a694ffe1}
