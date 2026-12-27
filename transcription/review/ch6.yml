@@ -1,0 +1,75 @@
+entry: ch6
+decisions:
+  - pdf_page: 154
+    pdf_pages: [154, 162, 163, 166, 175, 205, 207, 211, 212, 214, 215, 216, 218]
+    where: "every ⋚ / ⋛ in the entry (§ 1, § 3, § 5, § 10, § 11)"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Each sign is the three-line < over = over > (⋛ = inverted on PDF 212, 216), written \\lesseqgtr / \\gtreqless exactly as conventions.md prescribes; both reviewers confirm the readings and only flag them because the rule is marked unsettled. Nothing to change in the entry; a maintainer may now mark the ⋚ rule settled in conventions.md."
+  - pdf_page: 183
+    where: "§ 6, (α), display [x_H] ≃ A(K) für x_H ≡ a_H (ω_ξ)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "At 300 dpi the sign shows two bars like =; the condition three lines above prints a clear ≡ and the sense needs congruence. Kept ≡ and added a comment saying what the page shows, as for the other worn signs."
+  - pdf_page: 194
+    where: "§ 7, the displays 𝔶_{ξ+1} ≦ Σ 2^{ℵ_ξ} = ℵ_{ξ+1}·2^{ℵ_ξ} and 𝔶_{ξ+1} ≦ 2^{ℵ_ξ}·2^{ℵ_ξ} = 2^{ℵ_ξ}"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: question
+    note: "The 400-dpi photograph (zooms p194-first-sub-close, p194-second-sub-close2, p194-second-sub-max) does not settle it. In both displays the last exponent is a bare ℵ, and where the subscript should be there are only two or three tiny specks. They have nothing of the three-stroke ξ printed clearly in the same displays (p194-sum-exp-example, p194-second-display-examples, p194-second-xi-max). In the second display the lower curl is the broken comma. So the photograph shows no ξ and cannot tell a sort that failed to ink from a misprint. The supplied ξ rests on the mathematics alone (the sum before it, the product 2^ℵ_ξ·2^ℵ_ξ and formula (10)), not on anything printed. Decide whether supplying it is acceptable or the bare ℵ should be kept as printed (it would read as the power of the continuum)."
+    reading: 1
+    reader_note: 'In the two displays that follow, the last exponent is printed as a bare $\aleph$ with an empty space where its subscript belongs. We read $2^{\aleph_\xi}$, which the preceding terms and formula (10) require.'
+  - pdf_page: 194
+    where: "§ 7, end of the display 𝔶_{ξ+1} ≦ 2^{ℵ_ξ}·2^{ℵ_ξ} = 2^{ℵ_ξ},"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "At 300 dpi the mark is a point with a faint tail below it, a broken comma; the sentence goes on with lower-case 'also'. The comma is right."
+  - pdf_page: 197
+    where: "§ 8, proof of II, \"(Den Anfang macht a^0 = a_0 und ein beliebiges Element b^0).\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page sets the full stop after the closing parenthesis; moved it outside."
+  - pdf_page: 197
+    where: "§ 8, display A^γ = {a^0. a^1, …}"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The page plainly prints a point after a^0; under Misprinted punctuation it is kept as printed (a^0.\\ a^1) with a comment, not silently read as a comma."
+  - pdf_page: 201
+    where: "§ 9, display ξ = (ξ_1. ξ_2, …, ξ_m) = …"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "A plain raised point after ξ_1 on the left; kept as printed with a comment, per Misprinted punctuation."
+  - pdf_page: 203
+    where: "§ 9, the pairs α | α_1, α | β, α | α = 1 | 1"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The bars are faint or missing in the print while the same notation is clear elsewhere on the page (3|2, ω|1, ω+1|ω); writing them, with the existing comment, follows the rule for faint marks. The reviewer did not count it as an error."
+  - pdf_page: 219
+    where: "§ 11, case II, display (α − β) − (α − β') = β' − β"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: question
+    note: "The 400-dpi photograph (zooms p219-display-photo, p219-blank-close, p219-display-left) shows the second β with clean paper and no ink at all where the prime belongs. There is still a gap before the closing parenthesis, which sits tight against the unprimed β on the left. Elsewhere on the page the prime is a clear short stroke at the upper right of β: β' − β on the right of this display, and f(α − β') in 'In der Tat seien' (p219-prime-ex-line4). So the photograph confirms the prime did not print, and the spacing points to a sort that failed to ink rather than a dropped one, though it cannot prove that. The supplied prime rests on the mathematics (the right side β' − β requires it), not on anything printed. Decide whether supplying it is acceptable or the unprimed β should be kept as printed."
+    reading: 2
+    reader_note: 'In the next display the scan shows an empty space where the prime on the second $\beta$ belongs. We read $(\alpha - \beta) - (\alpha - \beta'') = \beta'' - \beta$, which the right-hand side requires.'
+  - pdf_page: 221
+    where: "§ 11, \"die Gleichung ab = c kann, bei gegebenem a ≠ 0 und c, höchstens …\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "The transcription dropped the mark after 'kann'. At 300 dpi it is the same small point as the comma after 'c' on that line and opens the pair of commas around 'bei gegebenem a ≠ 0 und c', so it is read as a broken comma, with a comment."
+summary: "Fixed five things: a full stop moved outside a parenthesis (PDF 197), two printed points kept as printed under the punctuation convention (PDF 197, 201), a dropped comma restored (PDF 221) and a comment added at a worn ≡ (PDF 183). The ⋚/⋛ flags and the PDF 203 bars needed no change. Two questions, with reader notes, remain: the supplied ℵ subscripts (PDF 194) and the supplied prime (PDF 219), which the page leaves blank."
