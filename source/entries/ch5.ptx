@@ -2062,7 +2062,7 @@
         <m>a_\xi \lesseqgtr a_\eta</m> sein.
         Ist speziell <m>a_\xi \lt a_\eta</m>, und ist dies, bei einem bestimmten <m>\eta</m>, für alle
         <m>\xi \lt \eta</m> der Fall, so nennen wir für den Augenblick <m>a_\eta</m> ein
-        <em>ausgezeichnetes</em> Element; ein ausgezeichnetes Element ist also ein solches, das in
+        ausgezeichnetes Element; ein ausgezeichnetes Element ist also ein solches, das in
         <m>A</m> nach allen Elementen mit kleinerem Index steht.
         Das Element <m>a_0</m> rechnen wir ebenfalls zu den ausgezeichneten Elementen.
         Sei nun <m>B</m> die Menge der ausgezeichneten Elemente.
@@ -2498,8 +2498,8 @@
     <p>
         Sonst müßte nämlich <m>U' \subset A</m> sein (da <m>U'</m> Element von <m>\mathfrak{K}</m>,
         also
-        <!-- A set sign: ⊃ over = over ⊂ (zoomed at 600 dpi, PDF 150); written \gtreqless, as there is no single glyph for the set form. -->
-        <m>\gtreqless A</m> ist), und aus <m>U \supset A \supset U'</m> würde folgen, daß
+        <!-- A set sign: ⊃ over = over ⊂ (zoomed at 600 dpi, PDF 150); there is no single glyph for the set form, so it is stacked from \supset, =, \subset to keep it apart from the order sign \gtreqless. -->
+        <m>\mathrel{\substack{\supset\\=\\\subset}} A</m> ist), und aus <m>U \supset A \supset U'</m> würde folgen, daß
         <m>U - U'</m> aus mindestens zwei Elementen bestünde, während diese Menge doch nur aus dem
         einen Element <m>f(U)</m> besteht.
     </p>
@@ -2536,8 +2536,8 @@
     <p xml:id="ch5-zermelo-VI">
         VI. Ist <m>A</m> ein normales Element <m>\supset 0</m>, so sind alle Elemente von
         <m>\mathfrak{K}</m> entweder <m>\supseteq A</m> oder <m>\subseteq A'</m>, also
-        <!-- The same stacked set sign, ⊃ over = over ⊂ (PDF 151): \gtreqless. -->
-        <m>\gtreqless A'</m>.
+        <!-- The same stacked set sign, ⊃ over = over ⊂ (PDF 151), stacked as on PDF 150. -->
+        <m>\mathrel{\substack{\supset\\=\\\subset}} A'</m>.
         Der Nachfolger eines normalen Elements ist wieder normal.
     </p>
 
@@ -2549,8 +2549,8 @@
         Es sei <m>D = \mathfrak{D}(A_1, A_2, \ldots) = \FD_i A_i</m> der Durchschnitt einer beliebigen
         Menge von normalen Elementen, <m>B</m> ein beliebiges Element von <m>\mathfrak{K}</m>.
         Für jedes <m>i</m> ist
-        <!-- The stacked set sign, ⊃ over = over ⊂ (PDF 151): \gtreqless. -->
-        <m>B \gtreqless A_i</m>.
+        <!-- The stacked set sign, ⊃ over = over ⊂ (PDF 151), stacked as on PDF 150. -->
+        <m>B \mathrel{\substack{\supset\\=\\\subset}} A_i</m>.
         Entweder ist, für mindestens ein <m>i</m>, <m>B \supseteq A_i</m>, dann ist auch
         <m>B \supseteq D</m>.
         Oder es ist, für jedes <m>i</m>, <m>B \subset A_i</m>, dann ist auch <m>B \subseteq D</m>.
@@ -2568,15 +2568,15 @@
     <p xml:id="ch5-zermelo-VIII">
         VIII. Alle Elemente von <m>\mathfrak{K}</m> sind normal; für zwei Elemente <m>A, B</m> von
         <m>\mathfrak{K}</m> ist also stets eine der Relationen
-        <!-- A set sign: ⊂ over = over ⊃ (zoomed at 600 dpi, PDF 151): \lesseqgtr. -->
-        <m>A \lesseqgtr B</m> erfüllt.
+        <!-- A set sign: ⊂ over = over ⊃ (zoomed at 600 dpi, PDF 151), stacked from \subset, =, \supset. -->
+        <m>A \mathrel{\substack{\subset\\=\\\supset}} B</m> erfüllt.
     </p>
 
     <p>
         Hierdurch wird <m>\mathfrak{K}</m> geordnet; wir wollen von zwei verschiedenen Elementen
         dasjenige als das spätere definieren, das als Teilmenge im andern enthalten ist, also
         <!-- The first sign is the slanted order sign < over = over >, the second the set sign ⊃ over = over ⊂ (zoomed at 600 dpi, PDF 151). -->
-        <m>A \lesseqgtr B</m> für <m>A \gtreqless B</m>.
+        <m>A \lesseqgtr B</m> für <m>A \mathrel{\substack{\supset\\=\\\subset}} B</m>.
         Die umfassendste Menge <m>M</m> ist also das erste Element von <m>\mathfrak{K}</m>.
     </p>
 
