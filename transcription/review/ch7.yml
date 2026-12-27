@@ -1,0 +1,17 @@
+entry: ch7
+decisions:
+  - pdf_page: 223
+    where: "§ 1, second paragraph, 'eine der drei Beziehungen a ⋚ b'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed at 300 dpi: the sign is a slanted < over = over > with sharp vertices, the order sign between elements, exactly the glyph conventions.md describes for ⋚ and tells us to write \\lesseqgtr. ch5 and ch6 write it the same way. The reading is not in doubt. Only the book-wide flagging rule is still open, and that is not a fault in this entry."
+  - pdf_page: 235
+    where: "§ 3, 'wo eine der drei Relationen A ⊂=⊃ A_β besteht'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed at 300 dpi: the sign is three lines, a rounded set sign ⊂ over = over ⊃, between the sets A and A_β. The book macro \\subeqsup in main.ptx stacks exactly that, and the source comment records it. The reviewer did not claim an error, and nothing needs changing."
+summary: "The single reviewer made two findings, both about the three-line relation signs. Both signs were zoomed on the page and the transcription matches each of them (\\lesseqgtr on PDF 223, the \\subeqsup macro on PDF 235), so both are rejected and the entry is unchanged."
