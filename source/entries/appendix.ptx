@@ -1,7 +1,1780 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: Anhang. Nachträge und Anmerkungen. (The word "Anhang." is printed above the title.) -->
 <appendix xml:id="appendix" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Nachträge und Anmerkungen</title>
+
+<!-- page 449 (PDF 463) -->
+<introduction>
     <p>
-        Not yet transcribed (printed pages 449-473).
+        Zusammenfassende Darstellungen der Mengenlehre sind:
     </p>
+
+    <p>
+        A. <em>Schoenflies</em>, <pubtitle>Die Entwickelung der Lehre von den Punktmannigfaltigkeiten</pubtitle>.
+        Erster Teil (Leipzig 1900), zweiter Teil (Leipzig 1908); <pubtitle>Jahresbericht der Deutschen
+        Mathematiker-Vereinigung</pubtitle>, 8. Bd. und 2.
+        Ergänzungsband.<!-- Original: footnote 1 --><fn xml:id="appendix-fn-bericht">Als <em>Bericht</em> I, II zitiert. Mit Rücksicht auf den gedachten Leserkreis des vorliegenden Buches ist darauf hinzuweisen, daß der <em>Schoenfliessche</em> Bericht für Anfänger nicht geeignet ist, während der kritische Leser aus ihm reiche Anregung schöpfen und die erstaunlich umfassende Darstellung eines so ausgedehnten Gebietes nach Verdienst beurteilen wird.</fn>
+    </p>
+
+    <p>
+        A. <em>Schoenflies</em>, <pubtitle>Entwickelung der Mengenlehre und ihrer Anwendungen</pubtitle>,
+        erste Hälfte (Leipzig u. Berlin 1913).<!-- Original: footnote 2 --><fn xml:id="appendix-fn-mengenlehre">Diese Umarbeitung der entsprechenden Kapitel von Bericht I ist kurz vor beendigtem Satze des vorliegenden Buches erschienen und konnte nur noch in diesem Anhang berücksichtigt werden; sie ist als <em>Mengenlehre</em> zitiert.</fn>
+    </p>
+
+    <p>
+        W. H. <em>Young</em> und <em>Grace Chisholm Young</em>, <pubtitle>The theory of sets of
+        points</pubtitle> (Cambridge 1906).
+    </p>
+
+    <p>
+        Wir verweisen den Leser auf diese Werke insbesondere zur Ergänzung unserer Quellenangaben.
+    </p>
+</introduction>
+
+<!-- Original: Erstes Kapitel. -->
+<section xml:id="appendix-sec-kap1">
+    <title>Erstes Kapitel</title>
+
+    <!-- Original: § 1. -->
+    <paragraphs xml:id="appendix-kap1-par1">
+        <title>§ 1</title>
+
+        <p xml:id="appendix-note-s1">
+            <xref ref="ch1-sec-mengenbegriff" text="custom">S. 1</xref>.
+            G. <em>Cantor</em> hat seine Forschungen in zahlreichen kleineren Abhandlungen niedergelegt,
+            von denen ein Teil (in französischer Übersetzung) in <pubtitle>Acta math.</pubtitle> 2 (1883)
+            gesammelt ist.
+            Häufiger zu nennen sind die folgenden, als <em>Punktmengen</em> und <em>Beiträge</em>
+            zitierten:
+        </p>
+
+        <p>
+            <articletitle>Über unendliche lineare Punktmannigfaltigkeiten</articletitle>:
+            <ol marker="I.">
+                <li><pubtitle>Math. Ann.</pubtitle> 15 (1879).</li>
+                <li><pubtitle>Math. Ann.</pubtitle> 17 (1880).</li>
+                <li><pubtitle>Math. Ann.</pubtitle> 20 (1882).</li>
+                <li><pubtitle>Math. Ann.</pubtitle> 21 (1883).</li>
+                <li><pubtitle>Math. Ann.</pubtitle> 21 (1883).</li>
+                <li><pubtitle>Math. Ann.</pubtitle> 23 (1884).</li>
+            </ol>
+            <!-- page 450 (PDF 464) -->V ist auch separat erschienen: <pubtitle>Grundlagen einer
+            allgemeinen Mannigfaltigkeitslehre</pubtitle> (Leipzig 1883).
+        </p>
+
+        <p>
+            <articletitle>Beiträge zur Begründung der transfiniten Mengenlehre</articletitle>:
+            <ol marker="I.">
+                <li><pubtitle>Math. Ann.</pubtitle> 46 (1895).</li>
+                <li><pubtitle>Math. Ann.</pubtitle> 49 (1897).</li>
+            </ol>
+            Der Ausdruck <pubtitle>Paradoxieen des Unendlichen</pubtitle> ist Titel einer Schrift von
+            B. <em>Bolzano</em> (Leipzig 1851, 2. Aufl. Berlin 1889).
+        </p>
+
+        <p xml:id="appendix-note-s2">
+            <xref ref="ch1-sec-mengenbegriff" text="custom">S. 2</xref>.
+            E. <em>Zermelo</em>, <articletitle>Untersuchungen über die Grundlagen der Mengenlehre
+            I</articletitle>, <pubtitle>Math. Ann.</pubtitle> 65 (1908).
+            Die wirklichen und angeblichen Antinomieen der Mengenlehre haben zu ausgedehnten Kontroversen
+            Anlaß gegeben.
+            Das Paradoxon der <q>Menge aller Ordnungszahlen</q> wurde von C. <em>Burali-Forti</em>
+            bemerkt: <articletitle>Una questione sui numeri transfiniti</articletitle>, <pubtitle>Rend.
+            Palermo</pubtitle> 11 (1897); das mehr logischen als mathematischen Typus tragende Paradoxon
+            der <q>Menge aller sich selbst nicht enthaltenden Mengen</q> von B. <em>Russell</em>,
+            <pubtitle>The principles of mathematics</pubtitle> I (Cambridge 1903), ch. X.
+            Vgl. die Darstellung bei G. <em>Hessenberg</em>, <pubtitle>Grundbegriffe der
+            Mengenlehre</pubtitle> (Göttingen 1906) und das soeben erschienene nachgelassene Werk von
+            J. <em>König</em>, <pubtitle>Neue Grundlagen der Logik, Arithmetik und Mengenlehre</pubtitle>
+            (Leipzig 1914).
+        </p>
+
+        <p>
+            Hierher gehört auch die vielumstrittene Frage, unter welchen Bedingungen ein mathematisches
+            Objekt, etwa eine Zahl, eine Menge, eine Funktion als <q>definiert</q> anzusehen sei (die Frage
+            nach der Definition einer <q>Definition</q>).
+            Wir folgen der freien Auffassung <em>Cantors</em> (Punktmengen III) und verlangen nicht, daß die
+            logische Disjunktion, ob ein Ding einer Menge angehört oder nicht, mit unseren aktuellen
+            Mitteln wirklich entschieden werden könne.
+            Eine reelle Zahl ist entweder algebraisch oder transzendent, und damit ist die Menge der
+            transzendenten Zahlen <q>wohldefiniert</q>, obgleich man zur Zeit der ebengenannten
+            <em>Cantorschen</em> Abhandlung noch nicht wußte, daß <m>\pi</m> zu ihr gehört (die berühmte
+            Arbeit von F. <em>Lindemann</em> steht übrigens in demselben Annalenband an späterer Stelle),
+            und heute noch nicht weiß, ob etwa <m>\pi^\pi</m> zu ihr gehört.
+            Die Funktion <m>f(x)</m>, die für rationales <m>x</m> gleich 1 und für irrationales gleich 0
+            ist, ist wohldefiniert, obgleich wir die Werte <m>f(2^e)</m>, <m>f(2^\pi)</m>,
+            <m>f(\pi^\pi)</m> usw. nicht kennen.
+            Dieser Mengenbegriff und dieser (<em>Dirichletsche</em>) Funktionenbegriff bindet sich weder an
+            <q>Kriterien, die nur eine endliche Anzahl von Versuchen erfordern</q>, noch an
+            <q>analytische Darstellungen</q> u. dgl.
+            Bekanntlich ist die gegenteilige, allerengste Einschränkung der mathematischen Definition von
+            L. <em>Kronecker</em> gefordert, aber von niemandem je ernstlich durchgeführt worden.
+        </p>
+    </paragraphs>
+
+    <!-- page 451 (PDF 465) -->
+    <!-- Original: § 6. -->
+    <paragraphs xml:id="appendix-kap1-par6">
+        <title>§ 6</title>
+
+        <p xml:id="appendix-note-s14">
+            <xref ref="ch1-sec-symmetrische-mengen" text="custom">S. 14</xref>.
+            <em>Zum Inhaltsproblem.</em>
+            Die Ankündigung am Schlusse des Paragraphen bezog sich auf eine ursprünglich geplante
+            Darstellung der Inhaltstheorie (<xref ref="ch10" text="custom">Kap. X</xref>), die jetzt zwar
+            durch eine andere, kürzere ersetzt worden ist, über die aber folgende Angaben ein gewisses
+            Interesse zu verdienen scheinen.
+        </p>
+
+        <p>
+            Nehmen wir an, den Mengen <m>A</m> eines Ringes <m>\mathfrak{M}</m> seien bereits
+            <q>Inhalte</q> <m>f(A)</m> zugeordnet, die das Symmetrieaxiom erfüllen
+            (S. 403<!-- XREF: ch10, page 403 (PDF 417), the Symmetrieaxiom -->),<!-- Original: footnote 1 --><fn xml:id="appendix-fn-nullmenge-inhalt">Die Nullmenge soll den Inhalt 0 haben, sodaß aus dem Symmetrieaxiom speziell das Summenaxiom <m>f(X_1 + X_2) = f(X_1) + f(X_2)</m> folgt.</fn>
+            d. h. für
+            <md>
+                <mrow>A_1 = \mathfrak{S}(X_1, X_2), \quad A_2 = \mathfrak{D}(X_1, X_2)</mrow>
+            </md>
+            sei
+            <md>
+                <mrow>f(X_1) + f(X_2) = f(A_1) + f(A_2).</mrow>
+            </md>
+            Dann gilt allgemein:
+        </p>
+
+        <!-- Original: unnumbered statement in spaced type, PDF 465; the text later calls it "Der Satz" -->
+        <theorem xml:id="appendix-thm-symmetriegesetz">
+            <statement>
+                <p>
+                    sind <m>X_1, X_2, \ldots, X_m</m> Mengen des Ringes und <m>A_1, A_2, \ldots, A_m</m> ihre
+                    symmetrischen Grundmengen, so ist
+                    <md>
+                        <mrow>f(X_1) + f(X_2) + \ldots + f(X_m) = f(A_1) + f(A_2) + \ldots + f(A_m).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <!-- "sind" is in lower case as printed: the statement continues the sentence "Dann gilt allgemein:". -->
+
+        <p>
+            Man beweist dies durch den Schluß von <m>m</m> auf <m>m + 1</m>.
+            Nehmen wir eine <m>(m + 1)^{\text{te}}</m> Menge <m>Y</m> hinzu und bezeichnen die
+            symmetrischen Grundmengen von <m>X_1, \ldots, X_m, Y</m> mit <m>C_1, C_2, \ldots, C_{m+1}</m>,
+            so ist nach <xref ref="ch1-eq-6-5" text="custom">(5)</xref>,
+            <xref ref="ch1-eq-6-5" text="custom">S. 12</xref> für <m>i = 1, 2, \ldots, m + 1</m>
+            <md>
+                <mrow>C_i = \mathfrak{S}\bigl(A_i, \mathfrak{D}(A_{i-1}, Y)\bigr),</mrow>
+            </md>
+            wobei <m>A_{m+1} = 0</m> und unter <m>A_0</m> eine die Mengen <m>X_i</m>, <m>Y</m> umfassende
+            Menge, etwa ihre Summe zu verstehen ist.
+            Schreiben wir <m>\mathfrak{D}(A_i, Y) = D_i</m>, so ist
+            <md>
+                <mrow>\mathfrak{S}(A_i, D_{i-1}) = C_i, \quad \mathfrak{D}(A_i, D_{i-1}) = D_i,</mrow>
+            </md>
+            letzteres, weil <m>A_i \subseteq A_{i-1}</m>.
+            Danach ist
+            <md>
+                <mrow>f(C_i) + f(D_i) = f(A_i) + f(D_{i-1}),</mrow>
+            </md>
+            also
+            <md>
+                <mrow>\amp f(C_1) + f(C_2) + \ldots + f(C_{m+1})</mrow>
+                <mrow>\amp = f(A_1) + f(A_2) + \ldots + f(A_{m+1}) + f(D_0) - f(D_{m+1})</mrow>
+                <mrow>\amp = f(A_1) + f(A_2) + \ldots + f(A_m) + f(Y)</mrow>
+                <mrow>\amp = f(X_1) + f(X_2) + \ldots + f(X_m) + f(Y),</mrow>
+            </md>
+            weil <m>A_{m+1} = D_{m+1} = 0</m>, <m>D_0 = Y</m>.
+            Der Satz gilt also für <m>m + 1</m> Mengen, wenn er für <m>m</m> Mengen gilt.
+        </p>
+
+        <p>
+            Hiernach läßt sich zeigen, <em>daß es, und zwar nur auf eine einzige Weise, möglich ist, auch
+            den Mengen des kleinsten Körpers</em> <m>\mathfrak{K} = \mathfrak{M}_\kappa</m> <em>Inhalte
+            zuzuordnen</em>.
+            Diese Mengen lassen sich nach <xref ref="ch1-sec-ringe-koerper" text="custom">S. 16</xref> in
+            der Form
+            <md>
+                <mrow>A = (Z_1 - Y_1) + (Z_2 - Y_2) + \ldots + (Z_m - Y_m)</mrow>
+            </md>
+            <!-- page 452 (PDF 466) -->darstellen, wo <m>Z_i</m> und <m>Y_i \subseteq Z_i</m> Mengen aus
+            <m>\mathfrak{M}</m> sind.
+            Wenn eine die Inhalte von <m>\mathfrak{M}</m> unverändert lassende und das Summenaxiom
+            erfüllende Inhaltsbestimmung für <m>\mathfrak{K}</m> möglich sein soll, so muß <m>A</m>
+            jedenfalls den Inhalt
+            <md>
+                <mrow>f(A) = \Sigma[f(Z_i) - f(Y_i)]</mrow>
+            </md>
+            bekommen; es ist aber zu zeigen, daß dieser nur von <m>A</m> und nicht von der gewählten
+            Darstellung abhängt.
+            Ist nun gleichzeitig
+            <md>
+                <mrow>A = (W_1 - V_1) + (W_2 - V_2) + \ldots + (W_n - V_n),</mrow>
+            </md>
+            so hatten wir <xref ref="ch1-eq-6-10" text="custom">S. 14</xref> gesehen, daß die
+            Mengensysteme <m>Z_i</m>, <m>V_k</m> und <m>Y_i</m>, <m>W_k</m> dieselben symmetrischen
+            Grundmengen haben; nach dem verallgemeinerten Symmetriegesetze ist daher
+            <md>
+                <mrow>\Sigma f(Z_i) + \Sigma f(V_k) = \Sigma f(Y_i) + \Sigma f(W_k),</mrow>
+            </md>
+            also in der Tat
+            <md>
+                <mrow>\Sigma[f(Z_i) - f(Y_i)] = \Sigma[f(W_k) - f(V_k)].</mrow>
+            </md>
+            Da gleichzeitig <m>f(A) + f(B) = f(A + B)</m>, so befolgen die Inhalte der Mengen von
+            <m>\mathfrak{K}</m> das Summenaxiom und, weil es sich um einen Körper handelt, damit auch das
+            Symmetrieaxiom.
+        </p>
+
+        <p>
+            Um auch den weiteren Gang der ursprünglich beabsichtigten Inhaltsdarstellung noch anzudeuten,
+            werde in bezug auf ein bereits mit Inhalten versehenes System <m>\mathfrak{M}</m> jeder Menge
+            <m>A</m> durch <q>Interpolation</q> ein äußerer Inhalt <m>\varphi(A)</m> und ein innerer Inhalt
+            <m>\psi(A)</m> zugeordnet, nämlich <m>\varphi(A)</m> als untere Schranke der <m>f(P)</m> und
+            <m>\psi(A)</m> als obere Schranke der <m>f(Q)</m>, wo <m>P \supseteq A</m> und
+            <m>Q \subseteq A</m> Mengen aus <m>\mathfrak{M}</m> sind.
+            Diese äußeren und inneren Inhalte genügen den Symmetrie- oder Summenformeln Kap. X, § 2, (1),
+            (2), (3)<!-- XREF: ch10, § 2, (1), (2), (3) -->, jenachdem <m>\mathfrak{M}</m> ein Ring oder
+            ein Körper ist.
+            Es sei dann <m>\mathfrak{F}_0</m> der Ring der abgeschlossenen Polygone, <m>\mathfrak{G}_0</m>
+            der Ring der Polygongebiete, <m>\mathfrak{K}_0</m> der kleinste Körper über
+            <m>\mathfrak{F}_0</m> oder <m>\mathfrak{G}_0</m>; <m>\mathfrak{F}</m> der Ring der
+            (beschränkten) abgeschlossenen Mengen, <m>\mathfrak{G}</m> der Ring der (beschränkten) Gebiete,
+            <m>\mathfrak{K}</m> der kleinste Körper über <m>\mathfrak{F}</m> oder <m>\mathfrak{G}</m>.
+            Die elementargeometrisch definierte Inhaltsbestimmung von <m>\mathfrak{F}_0</m> (oder
+            <m>\mathfrak{G}_0</m>) läßt sich zu einer solchen von <m>\mathfrak{K}_0</m> erweitern; die aus
+            <m>\mathfrak{K}_0</m> (oder <m>\mathfrak{F}_0</m> oder <m>\mathfrak{G}_0</m> selbst) durch
+            Interpolation gewonnenen äußeren und inneren Inhalte <m>\varphi_0(A)</m>, <m>\psi_0(A)</m>
+            entsprechen dem <em>Peano-Jordanschen</em> Standpunkt.
+            Die äußeren Inhalte <m>\varphi_0(F)</m> abgeschlossener Mengen, oder die inneren Inhalte
+            <m>\psi_0(G)</m> von Gebieten erfüllen das Symmetrieaxiom, und die damit gewonnene
+            Inhaltsbestimmung von <m>\mathfrak{F}</m> oder <m>\mathfrak{G}</m> läßt sich nun zu einer (in
+            beiden Fällen übereinstimmenden) Inhaltsbestimmung von <m>\mathfrak{K}</m> erweitern.
+            Endlich sind dann die aus <m>\mathfrak{K}</m> durch Interpolation hervorgehenden Zahlen
+            <m>\varphi(A)</m>, <m>\psi(A)</m> das äußere und innere <em>Lebesguesche</em> Maß von <m>A</m>,
+            wobei <m>\mathfrak{K}</m> für die Bestimmung von <m>\varphi(A)</m> auch durch
+            <m>\mathfrak{G}</m>, für die Bestimmung von <m>\psi(A)</m> auch durch <m>\mathfrak{F}</m>
+            vertreten werden kann.
+        </p>
+    </paragraphs>
+
+    <!-- page 453 (PDF 467) -->
+    <!-- Original: § 8. -->
+    <paragraphs xml:id="appendix-kap1-par8">
+        <title>§ 8</title>
+
+        <p xml:id="appendix-note-s18">
+            <xref ref="ch1-sec-folgen" text="custom">S. 18</xref>.
+            Der Ausdruck <q>fast alle</q> von G. <em>Kowalewski</em>, <pubtitle>Einführung in die
+            Infinitesimalrechnung</pubtitle> (Leipzig 1908), S. 14.
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 9. -->
+    <paragraphs xml:id="appendix-kap1-par9">
+        <title>§ 9</title>
+
+        <p xml:id="appendix-note-s21">
+            <xref ref="ch1-sec-folgen-von-mengen" text="custom">S. 21</xref>.
+            Die Mengen <m>\Lim\sup X_i</m> und <m>\Lim\inf X_i</m> treten natürlich implicite an vielen
+            Stellen in der mengentheoretischen Literatur auf; wie ich nachträglich sehe, hat sie schon
+            E. <em>Borel</em> besonders betrachtet und als ensemble limite complet, ensemble limite
+            restreint bezeichnet: <pubtitle>Leçons sur les fonctions de variables réelles</pubtitle> (Paris
+            1905), S. 18.
+        </p>
+    </paragraphs>
+</section>
+
+<!-- Original: Zweites Kapitel. -->
+<section xml:id="appendix-sec-kap2">
+    <title>Zweites Kapitel</title>
+
+    <!-- Original: § 1. -->
+    <paragraphs xml:id="appendix-kap2-par1">
+        <title>§ 1</title>
+
+        <p xml:id="appendix-note-s32">
+            S. 32<!-- XREF: ch2, § 1, page 32 (PDF 46), the ordered pair -->.
+            Das geordnete Paar <m>(a, b)</m> ist die natürliche Grundlage der Funktionsbeziehung.
+            Wenn man es vermeiden und nur mit Mengen operieren will, so kann man eine Funktion
+            <m>b = f(a)</m> zunächst nur dann definieren, wenn die von <m>a</m>, <m>b</m> durchlaufenen
+            Mengen <m>A</m>, <m>B</m> kein gemeinsames Element haben, und erst durch Vermittlung zweier
+            solcher Funktionen den allgemeinen Fall realisieren; so verfährt E. <em>Zermelo</em>,
+            <articletitle>Untersuchungen über die Grundlagen der Mengenlehre I</articletitle>,
+            <pubtitle>Math. Ann.</pubtitle> 65 (1908).
+            Da aber schon bei der grundlegenden Relation <q><m>a</m> ist Element von <m>b</m></q>
+            (<m>a \varepsilon b</m>, <em>Zermelo</em>) die Reihenfolge von <m>a</m>, <m>b</m> wesentlich
+            ist, so scheint mir die Ausschaltung des geordneten Paares illusorisch.
+        </p>
+    </paragraphs>
+</section>
+
+<!-- Original: Drittes Kapitel. -->
+<section xml:id="appendix-sec-kap3">
+    <title>Drittes Kapitel</title>
+
+    <!-- Original: § 1. -->
+    <paragraphs xml:id="appendix-kap3-par1">
+        <title>§ 1</title>
+
+        <p xml:id="appendix-note-s46">
+            S. 46<!-- XREF: ch3, § 1, page 46 (PDF 60), the definition of Mächtigkeit -->.
+            Diese Erklärungen der Mächtigkeit bei <em>Cantor</em>, Beiträge I, S. 481 und
+            B. <em>Russell</em>, <pubtitle>The principles of mathematics</pubtitle> I (Cambridge 1903),
+            S. 115.
+            <em>Cantor</em> bezeichnet im Sinne jener doppelten Abstraktion die Mächtigkeit von <m>M</m> mit
+            <m>\overline{\overline{M}}</m>, den Ordnungstypus mit <m>\overline{M}</m>.
+            Die sogenannte Definition durch Abstraktion (wobei man auf Grund einer symmetrischen,
+            transitiven Relation die Dinge in <q>Klassen</q> einteilt und das den Individuen einer Klasse
+            Gemeinsame als selbständiges Gedankending hypostasiert) ist in der Mathematik typisch, leidet
+            aber häufig an einer gewissen Unklarheit.
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 2. -->
+    <paragraphs xml:id="appendix-kap3-par2">
+        <title>§ 2</title>
+
+        <p xml:id="appendix-note-s48">
+            S. 48<!-- XREF: ch3, § 2, page 48 (PDF 62), the cases (1) to (4) of the equivalence theorem -->.
+            Wenn man wie <em>Schoenflies</em> (<pubtitle>Bericht</pubtitle> I, S. 15,
+            <pubtitle>Mengenlehre</pubtitle>, S. 33) unter <m>A'</m>, <m>B'</m> <em>echte</em> Teilmengen
+            versteht (<m>A' \subset A</m>, <m>B' \subset B</m>), so muß man zwischen endlichen und
+            unendlichen Mengen <!-- page 454 (PDF 468) -->unterscheiden; bei jenen ist der Fall
+            (1)<!-- XREF: ch3, § 2, (1), probably the first of the cases on page 48 --> ausgeschlossen und
+            (4)<!-- XREF: ch3, § 2, (4), probably the fourth of the cases on page 48 --> gibt Äquivalenz,
+            bei diesen umgekehrt (nachdem der Wohlordnungssatz bewiesen und alle Mengen als vergleichbar
+            erkannt sind).
+            Es ist dies nicht der einzige Grund, aus dem wir den Sprachgebrauch, zu den Teilmengen von
+            <m>A</m> die Menge <m>A</m> selbst nicht mitzurechnen, für durchaus unzweckmäßig halten.
+        </p>
+
+        <p>
+            Über die Literatur zum Äquivalenzsatz vgl. <em>Schoenflies</em>,
+            <pubtitle>Mengenlehre</pubtitle>, S. 34.
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 4. -->
+    <paragraphs xml:id="appendix-kap3-par4">
+        <title>§ 4</title>
+
+        <p xml:id="appendix-note-s57">
+            S. 57<!-- XREF: ch3, § 4, page 57 (PDF 71) -->.
+            J. <em>König</em>, <articletitle>Zum Kontinuumproblem</articletitle>, <pubtitle>Math.
+            Ann.</pubtitle> 60 (1904).
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 5. -->
+    <paragraphs xml:id="appendix-kap3-par5">
+        <title>§ 5</title>
+
+        <p xml:id="appendix-note-s61">
+            S. 61<!-- XREF: ch3, § 5, page 61 (PDF 75) -->.
+            <em>Cantor</em>, <articletitle>Über eine Eigenschaft des Inbegriffs aller reellen algebraischen
+            Zahlen</articletitle>, <pubtitle>Journ. f. Math.</pubtitle> 77 (1874).
+        </p>
+
+        <p xml:id="appendix-note-s62">
+            S. 62<!-- XREF: ch3, § 5, page 62 (PDF 76) -->.
+            Der Leser, der sich für weitere Kuriositäten des Unendlichen interessiert, sei z. B. auf
+            J. <em>Richard</em>, <pubtitle>Sur la philosophie des mathématiques</pubtitle> (Paris 1903)
+            verwiesen.
+        </p>
+
+        <p xml:id="appendix-note-s64">
+            S. 64<!-- XREF: ch3, § 5, page 64 (PDF 78), the uncountability of the continuum -->.
+            Die Unabzählbarkeit des Kontinuums entdeckte <em>Cantor</em> schon 1874 (Zitat zu
+            <xref ref="appendix-note-s61" text="custom">S. 61</xref>).
+            Der Beweis des Textes stammt ebenfalls von ihm: <articletitle>Über eine elementare Frage der
+            Mannigfaltigkeitslehre</articletitle>, <pubtitle>Jahresber. d. Deutschen Math.-Vg.</pubtitle>
+            1 (1892).
+        </p>
+
+        <p xml:id="appendix-note-s65">
+            S. 65<!-- XREF: ch3, § 5, page 65 (PDF 79) -->.
+            <em>Cantor</em>, <articletitle>Ein Beitrag zur Mannigfaltigkeitslehre</articletitle>,
+            <pubtitle>Journ. f. Math.</pubtitle> 84 (1877).
+            Hier ist zuerst die Kontinuumhypothese in der Form ausgesprochen, daß jede unendliche lineare
+            Punktmenge entweder abzählbar oder von der Mächtigkeit des Kontinuums sei.
+            Ebenda ist die Entdeckung mitgeteilt, daß auch die Ebene und der mehrdimensionale Raum nur die
+            Mächtigkeit des Kontinuums haben.
+        </p>
+    </paragraphs>
+</section>
+
+<!-- Original: Viertes Kapitel. -->
+<section xml:id="appendix-sec-kap4">
+    <title>Viertes Kapitel</title>
+
+    <p>
+        Zur Theorie der geordneten Mengen vergleiche man <em>Cantors</em> Beiträge, ferner (insbesondere
+        auch zu <xref ref="ch6" text="custom">Kap. VI</xref>) F. <em>Hausdorff</em>,
+        <articletitle>Untersuchungen über Ordnungstypen I<ndash/>V</articletitle>, <pubtitle>Berichte der
+        Sächs. Ges. d. Wiss.</pubtitle> 58 (1906), 59 (1907); <articletitle>Grundzüge einer Theorie der
+        geordneten Mengen</articletitle>, <pubtitle>Math. Ann.</pubtitle> 65 (1908), sowie neuere
+        Arbeiten von P. <em>Mahlo</em> in den ebengenannten Leipziger Berichten (seit 1909).
+    </p>
+
+    <!-- Original: § 1. -->
+    <paragraphs xml:id="appendix-kap4-par1">
+        <title>§ 1</title>
+
+        <p xml:id="appendix-note-s70">
+            S. 70<!-- XREF: ch4, § 1, page 70 (PDF 84), ordering of a set by functions f(p) or Paarmengen P -->.
+            Daß eine Menge stets geordnet werden kann, d. h. daß es Funktionen <m>f(p)</m> oder Paarmengen
+            <m>P</m> der bezeichneten Art gibt, erscheint hier noch fraglich; später (Kap. V,
+            § 7<!-- XREF: ch5, § 7 -->) wird aber bewiesen, daß jede Menge sogar wohlgeordnet werden kann.
+        </p>
+
+        <p xml:id="appendix-note-s79">
+            S. 79<!-- XREF: ch4, page 79 (PDF 93), the type ω + ω -->.
+            Für <m>\omega + \omega</m> schreibt <em>Cantor</em> anfänglich <m>2\omega</m>, in den Beiträgen
+            <m>\omega 2</m>.
+        </p>
+    </paragraphs>
+
+    <!-- page 455 (PDF 469) -->
+    <!-- Original: § 5. -->
+    <paragraphs xml:id="appendix-kap4-par5">
+        <title>§ 5</title>
+
+        <p xml:id="appendix-note-s90">
+            S. 90<!-- XREF: ch4, § 5, page 90 (PDF 104) -->.
+            R. <em>Dedekind</em>, <pubtitle>Stetigkeit und irrationale Zahlen</pubtitle> (Braunschweig
+            1872).
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 7. -->
+    <paragraphs xml:id="appendix-kap4-par7">
+        <title>§ 7</title>
+
+        <p xml:id="appendix-note-s97">
+            S. 97<!-- XREF: ch4, § 7, page 97 (PDF 111), the power of the type class T(ℵ_0) -->.
+            Der Beweis, daß die Mächtigkeit von <m>T(\aleph_0) \geqq \aleph</m>, ist von <em>Cantor</em>;
+            daß sie <m>\leqq \aleph</m>, von F. <em>Bernstein</em>; beide mitgeteilt in
+            <em>Bernsteins</em> Dissertation, <pubtitle>Untersuchungen aus der Mengenlehre</pubtitle>
+            (Halle 1901).
+            Der Satz läßt sich ohne Schwierigkeit dahin verallgemeinern, daß die Typenklasse
+            <m>T(\aleph_\alpha)</m> die Mächtigkeit <m>2^{\aleph_\alpha}</m> hat; die Zahlenklasse
+            <m>Z(\aleph_\alpha)</m> hat die Mächtigkeit <m>\aleph_{\alpha+1} \leqq 2^{\aleph_\alpha}</m>
+            (vgl. S. 122<!-- XREF: ch5, page 122 (PDF 136) -->).
+        </p>
+
+        <p xml:id="appendix-note-s99">
+            S. 99<!-- XREF: ch4, § 7, page 99 (PDF 113), Satz II -->.
+            Satz II<!-- XREF: ch4, § 7, Satz II --> von <em>Cantor</em>, Beiträge I, S. 504.
+            Die Menge <m>R_a</m> der rationalen Zahlen <m>\gt a</m> hat also stets den Typus <m>\eta</m>;
+            eine ähnliche Abbildung von <m>R_0</m> auf <m>R_a</m> läßt sich offenbar zu einer stetigen,
+            umkehrbar eindeutigen Abbildung <m>y = f(x)</m> der ganzen Halbgeraden <m>x \gt 0</m> auf die
+            Halbgerade <m>y \gt a</m> vervollständigen, bei der <m>y</m> mit <m>x</m> zugleich rational oder
+            irrational ist (wie es für rationales <m>a</m> die triviale Abbildung <m>y = a + x</m> tut).
+        </p>
+
+        <p>
+            Ordnet man einer beliebigen Folge natürlicher Zahlen <m>a_1, a_2, a_3, \ldots</m> einerseits den
+            unendlichen dyadischen Bruch
+            <md>
+                <mrow>x = \left(\frac{1}{2}\right)^{a_1} + \left(\frac{1}{2}\right)^{a_1 + a_2} + \left(\frac{1}{2}\right)^{a_1 + a_2 + a_3} + \cdots,</mrow>
+            </md>
+            andererseits den Kettenbruch
+            <md>
+                <mrow>y = 1 : (a_1 + 1) - 1 : (a_2 + 1) - 1 : (a_3 + 1) - \ldots</mrow>
+            </md>
+            zu, so ist dadurch <m>\bigl(</m>mit Hinzufügung von <m>f(0) = 0\bigr)</m> eine im Intervall
+            <m>(0, 1)</m> stetige monotone Funktion <m>y = f(x)</m> definiert, bei der einem dyadisch
+            rationalen <m>x</m> ein rationales <m>y</m>, einem rationalen, aber nicht dyadischen <m>x</m> ein
+            quadratisch irrationales <m>y</m> entspricht.
+            Vgl. H. <em>Minkowski</em>, <articletitle>Zur Geometrie der Zahlen</articletitle>,
+            <pubtitle>Verh. d. Heidelberger Kongr.</pubtitle> (Leipzig 1905).
+        </p>
+    </paragraphs>
+</section>
+
+<!-- Original: Fünftes Kapitel. -->
+<section xml:id="appendix-sec-kap5">
+    <title>Fünftes Kapitel</title>
+
+    <p>
+        Zur Theorie der wohlgeordneten Mengen vgl. außer <em>Cantors</em> Beiträgen insbesondere
+        G. <em>Hessenberg</em>, <pubtitle>Grundbegriffe der Mengenlehre</pubtitle> (Göttingen 1906), die
+        erste allgemein gehaltene Darstellung.
+    </p>
+
+    <!-- Original: § 3. -->
+    <paragraphs xml:id="appendix-kap5-par3">
+        <title>§ 3</title>
+
+        <p xml:id="appendix-note-s114">
+            S. 114<!-- XREF: ch5, § 3, page 114 (PDF 128), Normalfunktionen -->.
+            Weiteres über Normalfunktionen bei O. <em>Veblen</em>, <articletitle>Continuous increasing
+            functions of finite and transfinite ordinals</articletitle>, <pubtitle>Trans. Amer. Math.
+            Soc.</pubtitle> 9 (1908).
+            Ferner sei verwiesen auf E. <em>Jacobsthal</em>, <articletitle>Über den Aufbau der transfiniten
+            Arithmetik</articletitle>, <pubtitle>Math. Ann.</pubtitle> 66 (1908); <articletitle>Zur
+            Arithmetik der transfiniten Zahlen</articletitle>, <pubtitle>Math. Ann.</pubtitle> 67 (1909).
+        </p>
+    </paragraphs>
+
+    <!-- page 456 (PDF 470) -->
+    <!-- Original: § 5. -->
+    <paragraphs xml:id="appendix-kap5-par5">
+        <title>§ 5</title>
+
+        <p xml:id="appendix-note-s127">
+            S. 127<!-- XREF: ch5, § 5, page 127 (PDF 141), the equation ℵ_α^2 = ℵ_α -->.
+            Den ersten (umständlicheren) Beweis der Gleichung <m>\aleph_\alpha^2 = \aleph_\alpha</m> gab
+            G. <em>Hessenberg</em>, <pubtitle>Grundbegriffe der Mengenlehre</pubtitle>, S. 593; der auf dem
+            Diagonalverfahren beruhende Beweis wurde zuerst von Ph. <em>Jourdain</em> publiziert,
+            <articletitle>On the multiplication of Alephs</articletitle>, <pubtitle>Math. Ann.</pubtitle>
+            65 (1908).
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 7. -->
+    <paragraphs xml:id="appendix-kap5-par7">
+        <title>§ 7</title>
+
+        <p>
+            E. <em>Zermelo</em>, <articletitle>Beweis, daß jede Menge wohlgeordnet werden
+            kann</articletitle>, <pubtitle>Math. Ann.</pubtitle> 59 (1904); <articletitle>Neuer Beweis für
+            die Möglichkeit einer Wohlordnung</articletitle>, <pubtitle>Math. Ann.</pubtitle> 65 (1908).
+        </p>
+    </paragraphs>
+</section>
+
+<!-- Original: Sechstes Kapitel. -->
+<section xml:id="appendix-sec-kap6">
+    <title>Sechstes Kapitel</title>
+
+    <!-- Original: § 2. -->
+    <paragraphs xml:id="appendix-kap6-par2">
+        <title>§ 2</title>
+
+        <p xml:id="appendix-note-s146">
+            S. 146<!-- XREF: ch6, § 2, page 146 (PDF 160), sets of prescribed species -->.
+            Den Existenzbeweis für Mengen vorgeschriebener Spezies habe ich geführt in den
+            <articletitle>Grundzügen einer Theorie der geordneten<!-- The n of "geordneten" is broken in the print (PDF 470) and looks like a u. --> Mengen</articletitle>, <pubtitle>Math. Ann.</pubtitle> 65 (1908),
+            § 21.
+            Anzahl der Spezies und Geschlechter § 22.
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 3. -->
+    <paragraphs xml:id="appendix-kap6-par3">
+        <title>§ 3</title>
+
+        <p xml:id="appendix-note-s158">
+            S. 158<!-- XREF: ch6, § 3, page 158 (PDF 172) -->.
+            Jede beschränkte, perfekte, nirgendsdichte Menge reeller Zahlen hat, der Größe nach geordnet,
+            den Typus <m>2^{\omega^*}</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 10. -->
+    <paragraphs xml:id="appendix-kap6-par10">
+        <title>§ 10</title>
+
+        <p>
+            Hierzu vgl. F. <em>Hausdorff</em>, <articletitle>Die Graduierung nach dem
+            Endverlauf</articletitle>, <pubtitle>Abhandl. der Sächs. Ges. d. Wiss.</pubtitle> 31 (1909);
+            <articletitle>Untersuchungen über Ordnungstypen V (Über Pantachietypen)</articletitle>,
+            <pubtitle>Berichte der Sächs. Ges. d. Wiss.</pubtitle> 59 (1907), wo man auch
+            Literaturangaben und eine Kritik der vielfach unzutreffenden Vorstellungen über das
+            Graduierungsproblem findet.
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 11. -->
+    <paragraphs xml:id="appendix-kap6-par11">
+        <title>§ 11</title>
+
+        <p xml:id="appendix-note-s199">
+            S. 199<!-- XREF: ch6, § 11, page 199 (PDF 213), non-Archimedean systems -->.
+            H. <em>Hahn</em>, <articletitle>Über die nichtarchimedischen Größensysteme</articletitle>,
+            <pubtitle>Ber. d. Wiener Ak. d. Wiss.</pubtitle> 116 (1907).
+            Vgl. auch die dort zitierten Arbeiten, insbesondere G. <em>Veronese</em>, <pubtitle>Fondamenti
+            di geometria</pubtitle> (Padua 1891), deutsch von A. <em>Schepp</em> (Leipzig 1894).
+        </p>
+    </paragraphs>
+</section>
+
+<!-- Original: Siebentes Kapitel. -->
+<section xml:id="appendix-sec-kap7">
+    <title>Siebentes Kapitel</title>
+
+    <!-- Original: § 1. -->
+    <paragraphs xml:id="appendix-kap7-par1">
+        <title>§ 1</title>
+
+        <p xml:id="appendix-note-s210">
+            S. 210<!-- XREF: ch7, § 1, page 210 (PDF 224), the notion of limit -->.
+            Auf den Limesbegriff stützt sich die Theorie von M. <em>Fréchet</em>, <pubtitle>Sur quelques
+            points du calcul fonctionnel</pubtitle>, Thèse (Paris 1906) = <pubtitle>Rend.
+            Palermo</pubtitle> 22 (1906).
+            Die Grundzüge der hier <!-- page 457 (PDF 471) -->entwickelten Umgebungstheorie habe ich im
+            Sommersemester 1912 in einer Vorlesung über Mengenlehre an der Universität Bonn vorgetragen.
+        </p>
+
+        <p xml:id="appendix-note-s211">
+            S. 211<!-- XREF: ch7, § 1, page 211 (PDF 225) -->.
+            H. <em>Weyl</em>, <pubtitle>Die Idee der <em>Riemannschen</em> Fläche</pubtitle> (Leipzig
+            u. Berlin 1913).
+        </p>
+
+        <p xml:id="appendix-note-s214">
+            S. 214<!-- XREF: ch7, § 1, page 214 (PDF 228), neighbourhoods in an ordered set -->.
+            Bei einer beliebigen geordneten Menge (die also auch ein erstes oder letztes Element haben kann)
+            sind alle Strecken (auch Anfangs- und Endstrecken), die <m>x</m> enthalten, als Umgebungen von
+            <m>x</m> aufzufassen.
+            Bei diesen zweiseitigen Umgebungen würde übrigens die Ordnung etwas in den Hintergrund gedrängt
+            werden.
+            Aber auch die rechtsseitigen Umgebungen von <m>x</m>, durch <m>x \leqq y</m> oder
+            <m>x \leqq y \lt b</m> definiert, wie die linksseitigen, durch <m>y \leqq x</m> oder
+            <m>a \lt y \leqq x</m> definierten, erfüllen die Umgebungsaxiome.
+            <mdash/> Mit der Übertragung der Punktmengentheorie auf geordnete Mengen beschäftigen sich
+            A. <em>Haar</em> und D. <em>König</em>, <articletitle>Über einfach geordnete
+            Mengen</articletitle>, <pubtitle>Journ. f. Math.</pubtitle> 139 (1908); H. <em>Hahn</em>,
+            <articletitle>Über einfach geordnete Mengen</articletitle>, <pubtitle>Ber. d. Wiener Ak. d.
+            Wiss.</pubtitle> 122 (1913).
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 3. -->
+    <paragraphs xml:id="appendix-kap7-par3">
+        <title>§ 3</title>
+
+        <p xml:id="appendix-note-s229">
+            S. 229<!-- XREF: ch7, § 3, page 229 (PDF 243) -->.
+            Man kann in naheliegender Verallgemeinerung die Menge <m>D = \FD_P P_\alpha</m> betrachten, wo
+            <m>P</m> alle in <m>A</m> enthaltenen Mengen einer gewissen Art oder <m>Q = A - P</m> alle in
+            <m>A</m> enthaltenen Mengen der entsprechenden Art durchläuft.
+            Z. B., mit Bezug auf spätere Textstellen: <m>Q</m> eine Menge <m>F_\sigma</m>, oder <m>Q</m>
+            eine Menge erster Kategorie in bezug auf <m>A</m>.
+            Unter gewissen Umständen ist <m>D = 0</m> das hinreichende (jedenfalls notwendige) Kriterium
+            dafür, daß <m>A</m> selbst eine Menge <m>Q</m> ist.
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 4. -->
+    <paragraphs xml:id="appendix-kap7-par4">
+        <title>§ 4</title>
+
+        <p xml:id="appendix-note-s230">
+            S. 230<!-- XREF: ch7, § 4, page 230 (PDF 244), Satz I -->.
+            Der Satz I<!-- XREF: ch7, § 4, Satz I --> findet sich angedeutet bei <em>Cantor</em>,
+            Punktmengen II.
+        </p>
+
+        <p xml:id="appendix-note-s231">
+            S. 231<!-- XREF: ch7, § 4, page 231 (PDF 245), the Borel theorem -->.
+            Für den Borelschen Satz sind viele, zum Teil unbegreiflich komplizierte Beweise gegeben worden,
+            vgl. <em>Schoenflies</em>, <pubtitle>Mengenlehre</pubtitle>, S. 234.
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 5. -->
+    <paragraphs xml:id="appendix-kap7-par5">
+        <title>§ 5</title>
+
+        <p xml:id="appendix-note-s234">
+            S. 234<!-- XREF: ch7, § 5, page 234 (PDF 248), the limit constructions -->.
+            Wir hoffen hier in die Limesbildungen etwas System gebracht zu haben; die abgeschlossenen
+            Limites (zu denen aber noch in Kap. VIII, § 6<!-- XREF: ch8, § 6 --> der metrische Limes
+            hinzutritt) sind, mehr oder minder klar, schon vielfach behandelt worden, z. B.
+            <em>Schoenflies</em>, <pubtitle>Bericht</pubtitle> II, S. 109, während mir zu den
+            Limesgebieten nur ein Ansatz von C. <em>Carathéodory</em> bekannt ist:
+            <articletitle>Untersuchungen über die konformen Abbildungen von festen und veränderlichen
+            Gebieten</articletitle>, <pubtitle>Math. Ann.</pubtitle> 72 (1912), S. 124.
+        </p>
+    </paragraphs>
+
+    <!-- page 458 (PDF 472) -->
+    <!-- Original: § 6. -->
+    <paragraphs xml:id="appendix-kap7-par6">
+        <title>§ 6</title>
+
+        <p>
+            Die auf eine <em>beliebige</em> Teilmenge <m>M</m> des Raumes <m>E</m> bezüglichen
+            Relativbegriffe spielen in diesem Buch eine systematische Rolle; Keime dazu, in der Regel unter
+            unnötigen Voraussetzungen über <m>M</m> (z. B. daß <m>M</m> perfekt oder nirgendsdicht sei)
+            finden sich auch anderwärts.
+            Die relative Ableitung in bezug auf eine beliebige Menge <m>M</m> im euklidischen Raume bei
+            <em>Schoenflies</em>, <pubtitle>Mengenlehre</pubtitle>, S. 262.
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 7. -->
+    <paragraphs xml:id="appendix-kap7-par7">
+        <title>§ 7</title>
+
+        <p xml:id="appendix-note-s244">
+            S. 244<!-- XREF: ch7, § 7, page 244 (PDF 258), connectedness of a set -->.
+            Für den Zusammenhang einer Menge gibt <em>Cantor</em>, Punktmengen V, S. 575 die hier auf
+            S. 300, Anm.<!-- XREF: ch8, page 300 (PDF 314), the footnote on Cantor's definition of connectedness -->
+            erwähnte Definition, die sich mit der unserigen nicht deckt, da z. B. nach ihr die Menge der
+            rationalen Zahlen zusammenhängend ist.
+            Sodann definiert C. <em>Jordan</em>, <pubtitle>Cours d'analyse</pubtitle> I, 2. Aufl. (Paris
+            1893), S. 25 und unabhängig von ihm <em>Schoenflies</em>, <articletitle>Beiträge zur Theorie
+            der Punktmengen I</articletitle>, <pubtitle>Math. Ann.</pubtitle> 58 (1902) eine abgeschlossene
+            (perfekte) Menge als zusammenhängend, wenn sie sich nicht in zwei abgeschlossene Teilmengen
+            spalten läßt; ferner nennt E. <em>Study</em>, <pubtitle>Geometrie der Dynamen</pubtitle>
+            (Leipzig 1903), S. 248 eine Punktmenge ein Kontinuum, wenn je zwei Punkte einer abgeschlossenen
+            zusammenhängenden Teilmenge von ihr angehören.
+            Ein Kontinuum ist auch in unserem Sinne zusammenhängend, aber nicht umgekehrt; z. B. ist die
+            aus den Punkten <m>x \gt 0</m>, <m>y = \sin\frac{1}{x}</m> und dem Koordinatenanfang
+            <m>x = y = 0</m> bestehende Punktmenge <m>B</m> zusammenhängend, aber kein Kontinuum.
+            Das stetige Bild eines Kontinuums braucht kein Kontinuum zu sein (die gegenteilige Behauptung
+            bei <em>Schoenflies</em>, <pubtitle>Bericht</pubtitle> II, S. 153, trifft allerdings dann zu,
+            wenn man nur mit <em>beschränkten</em> euklidischen Mengen operiert).
+            Die aus den Punkten <m>x \gt 0</m>, <m>y = \frac{1}{x} \sin\frac{1}{x}</m> und der
+            Ordinatenachse <m>x = 0</m> bestehende Punktmenge <m>A</m> ist abgeschlossen und
+            zusammenhängend; ordnet man jedem Punkt <m>(x, y)</m> von ihr den Punkt <m>(x, xy)</m> als Bild
+            zu, so wird die obengenannte Menge <m>B</m> stetiges Bild von <m>A</m>, ohne ein Kontinuum zu
+            sein.
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 8. -->
+    <paragraphs xml:id="appendix-kap7-par8">
+        <title>§ 8</title>
+
+        <p xml:id="appendix-note-s254">
+            S. 254<!-- XREF: ch7, § 8, page 254 (PDF 268) -->.
+            <em>Cantor</em>, Punktmengen V, S. 590.
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 9. -->
+    <paragraphs xml:id="appendix-kap7-par9">
+        <title>§ 9</title>
+
+        <p xml:id="appendix-note-s259">
+            S. 259<!-- XREF: ch7, § 9, page 259 (PDF 273), the numbers u_α, v_α of a sequence -->.
+            Nimmt man statt der Zahlenfolge einen Zahlenkomplex oder eine reelle Funktion <m>f(x)</m>, so
+            hätte man <m>y</m> als eine Zahl <m>u_\alpha</m>, <m>u_\beta</m>, <m>u_\gamma</m> zu bezeichnen,
+            wenn die Ungleichung <m>y \gt f(x)</m> für kein <m>x</m>, resp. nur endlich viele, resp.
+            höchstens abzählbar viele <m>x</m> erfüllt ist; als eine <!-- page 459 (PDF 473) -->Zahl
+            <m>v_\alpha</m>, <m>v_\beta</m>, <m>v_\gamma</m>, wenn diese Ungleichung für mindestens ein
+            <m>x</m>, resp. unendlich viele, resp. unabzählbar viele <m>x</m> erfüllt ist.
+            Von den durch die Zerlegungen <m>T = U_\alpha + V_\alpha = U_\beta + V_\beta = U_\gamma +
+            V_\gamma</m> bestimmten Zahlen <m>\xi_\alpha</m>, <m>\xi_\beta</m>, <m>\xi_\gamma</m> spielt im
+            allgemeinen nur <m>\xi_\alpha</m>, die untere Schranke der Funktion, eine Rolle; sie ist
+            zugleich die untere Schranke der von den <em>verschiedenen</em> Funktionswerten gebildeten
+            Zahlenmenge.
+            Die Zahl <m>\xi_\beta</m> wäre nach Analogie als <m>\liminf f(x)</m> zu bezeichnen, hat aber
+            nichts mit dem sonst in der Analysis gebräuchlichen <m>\liminf\limits_{x=a} f(x)</m> zu
+            schaffen, bei dem die S. 395<!-- XREF: ch9, page 395 (PDF 409), the division of the real numbers for lim sup -->
+            (für lim sup) beschriebene Einteilung der reellen Zahlen zugrunde liegt.
+        </p>
+    </paragraphs>
+</section>
+
+<!-- Original: Achtes Kapitel. -->
+<section xml:id="appendix-sec-kap8">
+    <title>Achtes Kapitel</title>
+
+    <!-- Original: § 3. -->
+    <paragraphs xml:id="appendix-kap8-par3">
+        <title>§ 3</title>
+
+        <p>
+            Kugeln mit rationalen Mittelpunkten und Radien oder Würfel mit rationalen Eckpunkten sind schon
+            mehrfach (von F. <em>Bernstein</em>, L. E. J. <em>Brouwer</em> u. a.) zur Vereinfachung der
+            Theorie euklidischer Punktmengen benutzt worden.
+            Unsere Darstellung dürfte erkennen lassen, daß die kleinste Mächtigkeit einer im Raume dichten
+            Menge, oder eines mit dem gegebenen gleichwertigen Systems von Umgebungen, von zentraler
+            Bedeutung und die Quelle aller Mächtigkeitstheoreme ist.
+        </p>
+
+        <p xml:id="appendix-note-s269">
+            S. 269<!-- XREF: ch8, § 3, page 269 (PDF 283), Satz II -->.
+            Satz II<!-- XREF: ch8, § 3, Satz II --> verbunden mit
+            § 9, IV<!-- XREF: ch8, § 9, Satz IV (probably: no chapter is named, so the same chapter) -->
+            enthält den sogenannten <em>Cantorschen</em> Hauptsatz (Punktmengen VI, S. 471), daß eine
+            abgeschlossene Menge <m>A</m> in einen höchstens abzählbaren und einen perfekten Bestandteil
+            zerfällt (<m>A = A_s + A_k = A_s + A_\gamma</m>).
+        </p>
+
+        <p xml:id="appendix-note-s270">
+            S. 270<!-- XREF: ch8, § 3, page 270 (PDF 284), Satz III -->.
+            Satz III<!-- XREF: ch8, § 3, Satz III --> von <em>Cantor</em>, Punktmengen III mit Hilfe der
+            Gebietsvolumina bewiesen.
+        </p>
+
+        <p xml:id="appendix-note-s271">
+            S. 271<!-- XREF: ch8, § 3, page 271 (PDF 285), Satz IV -->.
+            Satz IV<!-- XREF: ch8, § 3, Satz IV --> von F. <em>Bernstein</em>, <pubtitle>Untersuchungen aus
+            der Mengenlehre</pubtitle> (Halle 1901), S. 44.
+        </p>
+
+        <p xml:id="appendix-note-s272">
+            S. 272<!-- XREF: ch8, § 3, page 272 (PDF 286), Sätze V, VI -->.
+            Die Sätze V, VI<!-- XREF: ch8, § 3, Sätze V, VI --> gehen auf W. H. <em>Young</em>,
+            F. <em>Bernstein</em> und E. <em>Lindelöf</em> zurück, vgl. <em>Schoenflies</em>,
+            <pubtitle>Mengenlehre</pubtitle>, S. 236, 244.
+        </p>
+
+        <p xml:id="appendix-note-s273">
+            S. 273<!-- XREF: ch8, § 3, page 273 (PDF 287), Satz IX -->.
+            Der Satz IX<!-- XREF: ch8, § 3, Satz IX --> gilt übrigens für jeden metrischen Raum, auch ohne
+            die Voraussetzung einer abzählbaren dichten Teilmenge.
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 4. -->
+    <paragraphs xml:id="appendix-kap8-par4">
+        <title>§ 4</title>
+
+        <p xml:id="appendix-note-s275">
+            S. 275<!-- XREF: ch8, § 4, page 275 (PDF 289) -->.
+            E. <em>Lindelöf</em>, <articletitle>Remarques sur un théorème fondamental de la théorie des
+            ensembles</articletitle>, <pubtitle>Acta Math.</pubtitle> 29 (1905).
+        </p>
+
+        <p>
+            G. <em>Cantor</em>, <articletitle>Über verschiedene Theoreme aus der Theorie der Punktmengen in
+            einem <m>n</m>-fach ausgedehnten stetigen Raume <m>G_n</m></articletitle>, <pubtitle>Acta
+            Math.</pubtitle> 7 (1885).
+        </p>
+
+        <!-- page 460 (PDF 474) -->
+        <p xml:id="appendix-note-s284">
+            S. 284<!-- XREF: ch8, § 4, page 284 (PDF 298), reducible sets -->.
+            <em>Reduzible Mengen.</em>
+            Die S. 281<!-- XREF: ch8, § 4, page 281 (PDF 295), the residues and the last residue A_l -->
+            erwähnte Darstellung von <m>A - A_l</m> oder der Menge <m>A</m> selbst, falls sie reduzibel
+            ist, als Differenzensumme abgeschlossener Mengen lautet
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="appendix-eq-1" number="yes">A = \mathop{\Sigma}\limits_{\xi} (M_{2\xi} - M_{2\xi+1}),</mrow>
+            </md>
+            wo
+            <md>
+                <mrow>M_{2\xi} = A_{\xi\alpha}, \quad M_{2\xi+1} = \psi(A_\xi)_\alpha;</mrow>
+            </md>
+            dies geht aus der Formel
+            <md>
+                <mrow>M - \varphi(M) = M_\alpha - \psi(M)_\alpha</mrow>
+            </md>
+            hervor, aus der zugleich wegen <m>M_\alpha \supseteq \psi(M)_\alpha \supseteq \varphi(M)_\alpha</m>
+            folgt, daß die Mengen <m>M_\xi</m> <em>absteigend wohlgeordnet</em> sind, d. h.
+            <m>M_\xi \supseteq M_\eta</m> für <m>\xi \lt \eta</m>.
+            Umgekehrt ist aber auch jede Menge der Form <xref ref="appendix-eq-1"/> mit absteigend
+            wohlgeordneten, abgeschlossenen <m>M_\xi</m> reduzibel, wobei die Summe über alle Zahlen
+            <m>\xi \lt \eta</m> bei beliebigem <m>\eta</m> erstreckt werden kann: in Wahrheit werden ja nach
+            einer höchstens abzählbaren Menge von Schritten die <m>M_\xi</m> gleich und die Summanden in
+            <xref ref="appendix-eq-1"/> verschwinden.
+            Wenn nämlich <m>M</m> abgeschlossen und <m>A</m> in <m>M - B</m> abgeschlossen ist, so ist
+            <m>\psi(A) = \mathfrak{D}(A_\alpha, B)</m> in <m>B</m> abgeschlossen (vgl. S. 282
+            unten<!-- XREF: ch8, § 4, page 282 (PDF 296), foot of the page -->); wenn also <m>M</m> und
+            <m>M'</m> abgeschlossen, <m>M \supseteq M' \supseteq C</m> und <m>A</m> in <m>M - M' + C</m>
+            abgeschlossen ist, so ist <m>\psi(A)</m> in <m>M' - C</m> und <m>\varphi(A)</m> in <m>C</m>
+            abgeschlossen.
+            Hiernach ist, wenn mit absteigenden, abgeschlossenen <m>M_\xi</m> die Gleichung
+            <xref ref="appendix-eq-1"/> oder
+            <md>
+                <mrow>A = (M_0 - M_1) + (M_2 - M_3) + (M_4 - M_5) + \ldots</mrow>
+            </md>
+            besteht, <m>\varphi(A)</m> in <m>(M_2 - M_3) + (M_4 - M_5) + \ldots</m>,
+            <m>\varphi\varphi(A)</m> in <m>(M_4 - M_5) + \ldots</m>, also nach leichtem Induktionsbeweis
+            jedes Residuum <m>A_\xi</m> in
+            <md>
+                <mrow>(M_{2\xi} - M_{2\xi+1}) + \cdots</mrow>
+            </md>
+            abgeschlossen, sodaß <m>A_\xi</m> schließlich verschwindet und <m>A</m> reduzibel ist.
+            <em>Die reduziblen Mengen sind also identisch mit den Differenzensummen absteigend
+            wohlgeordneter, abgeschlossener Mengen</em>; man kann diese Mengen als naturgemäße Übertragung
+            der endlichen <em>Differenzenketten</em> mit assoziativem Gesetz
+            (<xref ref="ch1-sec-differenzenketten" text="custom">S. 9</xref>) ins Abzählbare ansehen.
+            Während aber jede Summe von endlich vielen Differenzen abgeschlossener Mengen sich auch als
+            endliche Differenzenkette mit absteigenden abgeschlossenen Mengen darstellen ließ, ist das
+            gleiche bei unendlicher Gliederzahl nicht richtig.
+            Z. B. ist die Menge <m>R</m> der rationalen Zahlen wohl als Summe von abzählbar vielen
+            Differenzen abgeschlossener Mengen (mit Minuenden aus je einem Punkt und verschwindenden
+            Subtrahenden) darstellbar, nicht aber mit absteigend wohlgeordneten abgeschlossenen Mengen, da
+            ja eben <m>R</m> nicht reduzibel ist.
+        </p>
+
+        <p>
+            <!-- page 461 (PDF 475) -->Der Leser möge zur Übung das Komplement <m>N - A</m> in bezug auf
+            eine abgeschlossene Menge <m>N</m> wieder als Differenzenkette darstellen: es ist
+            <md>
+                <mrow>N - A = \mathop{\Sigma}\limits_{\xi} (N_{2\xi} - N_{2\xi+1}),</mrow>
+                <mrow>N_0 = N, \quad N_\eta = \FD_{\xi} M_\xi \qquad (\xi \lt \eta),</mrow>
+            </md>
+            wobei der Einfachheit wegen <m>M_0 \subseteq N</m> und die <m>M_\xi</m> schließlich
+            verschwindend angenommen sind (die erste Annahme ist durch Schneiden von <m>A</m> mit <m>N</m>
+            zu realisieren, die zweite evident zulässig).
+        </p>
+
+        <!-- Original: unnumbered statement in spaced type, PDF 475 -->
+        <theorem xml:id="appendix-thm-reduzible-koerper">
+            <statement>
+                <p>
+                    Die reduziblen Mengen bilden einen Körper.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Wir zeigen zunächst, daß der Durchschnitt <m>P = \mathfrak{D}(A, B)</m> reduzibler Mengen
+            wieder reduzibel ist.
+            Das letzte Residuum <m>P_l</m> ist in <m>P</m> abgeschlossen, der Durchschnitt von <m>P</m> mit
+            einer abgeschlossenen Menge <m>F</m>; <m>P_l = \mathfrak{D}(P, F)</m> ist der Durchschnitt von
+            <m>\mathfrak{D}(A, F)</m> und <m>\mathfrak{D}(B, F)</m>, welche Mengen mit <m>A</m> und
+            <m>B</m> ebenfalls reduzibel sind.
+            Ändern wir die Bezeichnung dahin, daß wir die Durchschnitte von <m>A, B, P</m> mit <m>F</m>
+            jetzt wieder <m>A, B, P</m> nennen, so haben wir zu zeigen, daß der Durchschnitt
+            <m>P = \mathfrak{D}(A, B)</m> reduzibler Mengen der Gleichung <m>\varphi(P) = P</m> nur dann
+            genügen kann, wenn er verschwindet.
+        </p>
+
+        <p>
+            Allgemein folgt aus <m>P = \mathfrak{D}(A, B)</m> nach leichter Rechnung oder Überlegung:
+            <m>\psi(P) \subseteq \mathfrak{S}\bigl(\psi(A), \psi(B)\bigr)</m>.
+        </p>
+
+        <p>
+            Nehmen wir nun an, <m>P</m> verschwinde nicht, und setzen <m>\psi(P) = Q</m>, also
+            <md>
+                <mrow>P_\alpha = P + Q = Q_\alpha.</mrow>
+            </md>
+            Es ist dann <m>Q \subseteq \mathfrak{S}\bigl(\psi(A), \psi(B)\bigr)</m> oder
+            <md>
+                <mrow>Q = \mathfrak{S}(A', B'), \quad A' = \mathfrak{D}\bigl(\psi(A), Q\bigr), \quad B' = \mathfrak{D}\bigl(\psi(B), Q\bigr).</mrow>
+            </md>
+            Wir unterscheiden zwei Fälle:
+        </p>
+
+        <p>
+            (<m>\alpha</m>) <m>A'</m> und <m>B'</m> seien beide in <m>Q</m> dicht.
+        </p>
+
+        <p>
+            Wir behaupten, daß dann jedes Residuum <m>A_\xi</m> von <m>A</m> die Teilmenge <m>P</m>
+            enthält: <m>A_\xi \supseteq P</m>.
+            Für <m>A_0 = A</m> ist dies richtig und offenbar auch für jedes <m>A_\eta</m> mit
+            Limeszahlindex, wenn es für alle <m>\xi \lt \eta</m> richtig ist; der Induktionsbeweis kann sich
+            also auf den Schluß von <m>\xi</m> auf <m>\xi + 1</m> beschränken.
+            Wenn <m>A_\xi \supseteq P</m>, so ist <m>A_{\xi\alpha} \supseteq P_\alpha \supseteq Q \supseteq
+            A'</m>.
+            Nun haben <m>A_\xi</m> und <m>A'</m> keinen Punkt gemein, denn <m>A_\xi \subseteq A</m>,
+            <m>A' \subseteq \psi(A)</m>.
+            Durch Tilgung von <m>A_\xi</m> aus <m>A_{\xi\alpha}</m> wird also kein Punkt von <m>A'</m>
+            mitgetilgt, d. h. es ist noch
+            <md>
+                <mrow>A_{\xi\alpha} - A_\xi \supseteq A', \quad \psi(A_\xi) \supseteq A'.</mrow>
+            </md>
+            Da nun <m>A'</m> in <m>Q</m> dicht ist, so folgt
+            <md>
+                <mrow>\psi(A_\xi)_\alpha \supseteq A'_\alpha = Q_\alpha \supseteq P.</mrow>
+            </md>
+            <m>\psi(A_\xi)</m> hat mit <m>P</m> keinen Punkt gemein; denn <m>P \subseteq A</m>,
+            <m>\psi(A_\xi) \subseteq \psi(A)</m> <!-- page 462 (PDF 476) -->(weil <m>A_\xi</m> in <m>A</m>
+            abgeschlossen ist, ist <m>\psi(A_\xi)</m> in <m>\psi(A)</m> abgeschlossen).
+            Nach derselben Schlußweise wie soeben ist also noch
+            <md>
+                <mrow>\psi(A_\xi)_\alpha - \psi(A_\xi) \supseteq P, \quad \varphi(A_\xi) = A_{\xi+1} \supseteq P.</mrow>
+            </md>
+            Hiermit ist der Induktionsbeweis geliefert; dann ist aber <m>A_l \supseteq P</m> und <m>A</m> wäre
+            nicht reduzibel.
+        </p>
+
+        <p>
+            (<m>\beta</m>) Eine der Mengen <m>A'</m>, <m>B'</m> ist nicht in <m>Q</m> dicht.
+        </p>
+
+        <p>
+            Sei etwa <m>B'</m> in <m>Q</m> nicht dicht; d. h. es gibt ein <em>nichtverschwindendes</em>
+            Relativgebiet <m>Q' = \mathfrak{D}(Q, G)</m>, das keinen Punkt von <m>B'</m> enthält und
+            demzufolge ganz zu <m>A'</m> gehört: <m>Q' \subseteq A'</m>.
+            Wir setzen auch <m>P' = \mathfrak{D}(P, G)</m> und erinnern uns
+            (S. 241<!-- XREF: ch7, page 241 (PDF 255), the formulas for the coherence of a relative domain -->)
+            der Formeln
+            <md>
+                <mrow>\amp P'_\alpha \supseteq \mathfrak{D}(P_\alpha, G), \quad Q'_\alpha \supseteq \mathfrak{D}(Q_\alpha, G),</mrow>
+                <intertext>also</intertext>
+                <mrow>\amp P'_\alpha \supseteq P' + Q', \qquad Q'_\alpha \supseteq P' + Q';</mrow>
+            </md>
+            auch <m>P'</m> verschwindet nicht.
+        </p>
+
+        <p>
+            Wir behaupten jetzt, daß jedes Residuum <m>A_\xi</m> die Menge <m>P'</m> enthält: wieder ist nur
+            der Schluß von <m>\xi</m> auf <m>\xi + 1</m> erforderlich, der genau so wie zuvor
+            verläuft.<!-- The page shows two dots after "verläuft" (PDF 476); read as one full stop. -->
+            Aus <m>A_\xi \supseteq P'</m> folgt <m>A_{\xi\alpha} \supseteq P_\alpha' \supseteq Q'</m>, und da
+            <m>A_\xi \subseteq A</m> und <m>Q' \subseteq A' \subseteq \psi(A)</m> keinen Punkt gemein haben:
+            <m>\psi(A_\xi) \supseteq Q'</m>.
+            Sodann <m>\psi(A_\xi)_\alpha \supseteq Q_\alpha' \supseteq P'</m>, und da <m>P' \subseteq A</m>
+            und <m>\psi(A_\xi) \subseteq \psi(A)</m> keinen Punkt gemein haben,
+            <m>\varphi(A_\xi) \supseteq P'</m>.
+            Auch hier würde also <m>A_l \supseteq P'</m> und <m>A</m> nicht reduzibel sein.
+        </p>
+
+        <p>
+            Da nun das Komplement einer reduziblen Menge wieder reduzibel ist, so ist neben dem
+            Durchschnitt auch die Summe und die Differenz zweier reduzibler Mengen wieder reduzibel; die
+            reduziblen Mengen bilden einen Körper.
+        </p>
+
+        <p>
+            Wir fügen gleich hier noch folgendes hinzu.
+            In einem metrischen Raume mit abzählbarer dichter Teilmenge ist eine reduzible Menge sowohl ein
+            <m>F_\sigma</m> als auch ein <m>G_\delta</m>
+            (S. 306<!-- XREF: ch8, § 7, page 306 (PDF 320), separated sets are G_δ -->).
+            In einem <em>vollständigen</em> Raume mit abzählbarer dichter Teilmenge ist dies umkehrbar,
+            d. h. eine Menge <m>A</m>, die gleichzeitig ein <m>F_\sigma</m> und <m>G_\delta</m> ist,
+            reduzibel, sodaß hier also der Körper der reduziblen Mengen einfach der Durchschnitt der Ringe
+            <m>\mathfrak{F}_\sigma</m>, <m>\mathfrak{G}_\delta</m> ist.
+            In der Tat: sei <m>A_l = P</m> das letzte Residuum, <m>Q = \psi(P)</m>, ferner
+            <md>
+                <mrow>M = P_\alpha = P + Q = Q_\alpha;</mrow>
+            </md>
+            diese Menge ist perfekt, da <m>P</m> insichdicht ist
+            (S. 281<!-- XREF: ch8, § 4, page 281 (PDF 295), the last residue is insichdicht -->), also,
+            falls sie nicht verschwindet, in bezug auf sich selbst von zweiter Kategorie
+            (S. 328<!-- XREF: ch8, § 9, page 328 (PDF 342), sets of the second category -->).
+            Andrerseits aber ist <m>P</m> in <m>A</m> abgeschlossen, also selbst gleichzeitig ein
+            <m>F_\sigma</m> und <m>G_\delta</m>, ebenso <m>Q</m>, und beide in <m>M</m> dicht; also müßte
+            <m>P</m>, als <m>F_\sigma</m> mit dichtem Komplement, in bezug auf <m>M</m> von erster Kategorie
+            sein, ebenso <m>Q</m>, und <m>M</m> in bezug auf sich selbst von erster Kategorie.
+            Dieser Widerspruch zeigt, daß <m>P</m> nicht von Null verschieden sein kann.
+        </p>
+    </paragraphs>
+
+    <!-- page 463 (PDF 477) -->
+    <!-- Original: § 5. -->
+    <paragraphs xml:id="appendix-kap8-par5">
+        <title>§ 5</title>
+
+        <p xml:id="appendix-note-s287">
+            S. 287<!-- XREF: ch8, § 5, page 287 (PDF 301) -->.
+            D. <em>Hilbert</em>, <articletitle>Grundzüge einer allgemeinen Theorie der linearen
+            Integralgleichungen IV</articletitle>, <pubtitle>Gött. Nachr.</pubtitle> 8 (1906).
+        </p>
+
+        <p xml:id="appendix-note-s288">
+            S. 288<!-- XREF: ch8, § 5, page 288 (PDF 302), the definition of distance by 1/n -->.
+            Die Definition <m>\overline{xy} = \frac{1}{n}</m> subsumiert die Untersuchungen von
+            R. <em>Baire</em> über Elementfolgen unter unsere Theorie; vgl. <em>Schoenflies</em>,
+            <pubtitle>Mengenlehre</pubtitle>, S. 386.
+        </p>
+
+        <p xml:id="appendix-note-s290">
+            S. 290<!-- XREF: ch8, § 5, page 290 (PDF 304), the space of functions -->.
+            Nennt man zwei, nicht identisch verschwindende Funktionen <m>x(t)</m>, <m>y(t)</m>
+            <em>orthogonal</em>, wenn <m>\int\limits_0^1 x(t)y(t)\,dt = 0</m>, so ist in diesem Falle
+            <md>
+                <!-- The bar over xy (the distance, as in the note to S. 288) is printed as an arc here (PDF 477). -->
+                <mrow>\overline{xy}^2 \geqq \int\limits_0^1 x(t)^2\,dt \gt 0,</mrow>
+            </md>
+            <m>x</m> also nicht Häufungselement von Funktionen, die zu <m>x</m> orthogonal sind.
+            Eine Menge paarweise orthogonaler Funktionen ist also isoliert, demnach höchstens abzählbar.
+            Vgl. F. <em>Riesz</em>, <articletitle>Sur les ensembles de fonctions</articletitle>,
+            <pubtitle>Compt. r.</pubtitle> 143 (1906), S. 738.
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 6. -->
+    <paragraphs xml:id="appendix-kap8-par6">
+        <title>§ 6</title>
+
+        <p xml:id="appendix-note-s293">
+            S. 293<!-- XREF: ch8, § 6, page 293 (PDF 307), the distance of two sets AB -->.
+            Zur Definition von <m>\overline{AB}</m> vgl. D. <em>Pompéju</em>, <articletitle>Sur la
+            continuité des fonctions de variables complexes</articletitle>, <pubtitle>Ann. Fac.
+            Toulouse</pubtitle> (2) 7 (1905).
+        </p>
+
+        <p xml:id="appendix-note-s298">
+            S. 298<!-- XREF: ch8, § 6, page 298 (PDF 312) -->.
+            Zum Folgenden vgl. L. E. J. <em>Brouwer</em>, <articletitle>On the structure of perfect sets of
+            points</articletitle>, <pubtitle>Amsterdam Akad. Proc.</pubtitle> 12 (1910).
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 7. -->
+    <paragraphs xml:id="appendix-kap8-par7">
+        <title>§ 7</title>
+
+        <p xml:id="appendix-note-s304">
+            S. 304<!-- XREF: ch8, § 7, page 304 (PDF 318), Borel sets -->.
+            E. <em>Borel</em>, <pubtitle>Leçons sur les fonctions de variables réelles</pubtitle> (Paris
+            1905), S. 17.
+            <em>Schoenflies</em> nennt nur die Mengen <m>G_\delta</m> <em>Borelsche</em> Mengen
+            (<pubtitle>Mengenlehre</pubtitle>, S. 350).
+        </p>
+
+        <p xml:id="appendix-note-s306">
+            S. 306<!-- XREF: ch8, § 7, page 306 (PDF 320), separated sets are G_δ -->.
+            Daß eine separierte Menge ein <m>G_\delta</m> ist, dürfte zuerst von W. H. <em>Young</em>
+            bemerkt sein, <pubtitle>Theory of sets</pubtitle> (Cambridge 1906), S. 67, Theorem 35a.
+        </p>
+
+        <p xml:id="appendix-note-s308">
+            S. 308<!-- XREF: ch8, § 7, page 308 (PDF 322), the series (α) -->.
+            E. <em>Borel</em>, <pubtitle>Leçons sur la théorie des fonctions</pubtitle> (Paris 1898),
+            S. 63, 93.
+        </p>
+
+        <p>
+            Die Menge <m>D</m> der Stellen, wo die Reihe
+            (<m>\alpha</m>)<!-- XREF: ch8, § 7, (α), the series on page 308 --> nicht konvergiert, ist,
+            falls <m>A</m> insichdicht ist, zu <m>A</m> dicht (im allgemeinen Falle zum Kern <m>A_k</m>
+            dicht).
+            Man wähle nämlich die <em>wachsenden</em> natürlichen Zahlen <m>p, q, r, \ldots</m> und die
+            positiven Zahlen <m>\delta_p, \delta_q, \delta_r, \ldots</m> folgendermaßen:
+            <!-- page 464 (PDF 478) -->
+            <md>
+                <mrow>\amp \quad p \text{ beliebig;}</mrow>
+                <mrow>\amp 2\delta_p \lt \gamma_p;</mrow>
+                <mrow>\amp \quad q \text{ so, daß } |a_q - a_p| \lt \delta_p;</mrow>
+                <mrow>\amp 2\delta_q \lt \gamma_q,\ \delta_p,\ |a_1 - a_q|;</mrow>
+                <mrow>\amp \quad r \text{ so, daß } |a_r - a_q| \lt \delta_q;</mrow>
+                <mrow>\amp 2\delta_r \lt \gamma_r,\ \delta_q,\ |a_2 - a_r| \quad \text{usw.}</mrow>
+            </md>
+            Dann ist
+            <md>
+                <mrow>x = a_p + (a_q - a_p) + (a_r - a_q) + \ldots</mrow>
+            </md>
+            konvergent, und zwar
+            <md>
+                <mrow>|x - a_p| \lt \delta_p + \delta_q + \delta_r + \ldots \lt \delta_p\left(1 + \tfrac{1}{2} + \tfrac{1}{4} + \ldots\right) = 2\delta_p,</mrow>
+            </md>
+            ebenso
+            <md>
+                <mrow>\amp |x - a_q| \lt 2\delta_q \lt |a_1 - a_q|,</mrow>
+                <mrow>\amp |x - a_r| \lt 2\delta_r \lt |a_2 - a_r| \quad \text{usw.},</mrow>
+            </md>
+            wonach <m>x</m> von <m>a_1, a_2, \ldots</m> verschieden ist; ferner ist für
+            <m>n = p, q, r, \ldots</m>
+            <md>
+                <mrow>\left|\frac{c_n}{x - a_n}\right| \gt \frac{\gamma_n}{2\delta_n} \gt 1,</mrow>
+            </md>
+            also die Reihe (<m>\alpha</m>) nicht konvergent.
+            Da man <m>p</m> beliebig und <m>\delta_p</m> beliebig klein wählen kann, so liegt in jeder
+            Umgebung eines Punktes von <m>A</m> ein Punkt von <m>D</m>.
+        </p>
+
+        <p xml:id="appendix-note-s310">
+            S. 310<!-- XREF: ch8, § 7, page 310 (PDF 324), the series (α) -->.
+            Das erste Beispiel einer solchen Reihe (<m>\alpha</m>) dürfte von H. <em>Bruns</em> stammen,
+            <articletitle>Bemerkungen zur Theorie der allgemeinen Störungen</articletitle>,
+            <pubtitle>Astr. Nachr.</pubtitle> 109 (1884): es ist die Reihe
+            <md>
+                <mrow>\Sigma \frac{\alpha^p\beta^q}{qx - p} = \Sigma \frac{c_{pq}}{x - \frac{p}{q}}, \quad c_{pq} = \frac{\alpha^p\beta^q}{q},</mrow>
+            </md>
+            wobei <m>\alpha, \beta</m> zwei feste positive Zahlen <m>\lt 1</m> sind und <m>p, q</m> alle
+            natürlichen Zahlen durchlaufen.
+            Die Menge <m>A</m> ist die der positiven rationalen Zahlen, wobei das Auftreten jeder solchen in
+            unendlich vielen Reihengliedern nur eine unwesentliche formale Differenz gegenüber unserer
+            Darstellung ist.
+            Beschränken wir uns auf positive <m>x</m>, so ist die Menge <m>D</m> der
+            Nichtkonvergenzstellen dicht, hat aber das Längenmaß Null, weil
+            <m>\Sigma c_{pq}^{\frac{1}{2}}</m> konvergiert; die Menge <m>C</m> der Konvergenzstellen umfaßt
+            alle irrationalen algebraischen Zahlen, weil <m>\Sigma \frac{c_{pq}}{\vartheta^q}</m> für
+            geeignetes <m>\vartheta \lt 1</m> (nämlich <m>\beta \lt \vartheta \lt 1</m>) konvergiert.
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 8. -->
+    <paragraphs xml:id="appendix-kap8-par8">
+        <title>§ 8</title>
+
+        <p xml:id="appendix-note-s315">
+            S. 315<!-- XREF: ch8, § 8, page 315 (PDF 329) -->.
+            G. <em>Cantor</em>, <articletitle>Über die Ausdehnung eines Satzes aus der Theorie der
+            trigonometrischen Reihen</articletitle>, <pubtitle>Math. Ann.</pubtitle> 5 (1872);
+            E. <em>Heine</em>, <articletitle>Die Elemente der Funktionenlehre</articletitle>,
+            <pubtitle>Journ. f. Math.</pubtitle> 74 (1872).
+            Ch. <em>Méray</em>, <pubtitle>Nouveau précis d'analyse infinitésimale</pubtitle> (Paris 1872).
+        </p>
+    </paragraphs>
+
+    <!-- page 465 (PDF 479) -->
+    <!-- Original: § 9. -->
+    <paragraphs xml:id="appendix-kap8-par9">
+        <title>§ 9</title>
+
+        <p xml:id="appendix-note-s318">
+            S. 318<!-- XREF: ch8, § 9, page 318 (PDF 332) -->.
+            <em>Cantor</em>, Punktmengen VI, S. 488.
+        </p>
+
+        <p xml:id="appendix-note-s319">
+            S. 319<!-- XREF: ch8, § 9, page 319 (PDF 333), Young's theorem -->.
+            W. H. <em>Young</em>, <pubtitle>Theory of sets</pubtitle>, S. 64, Theorem 31.
+        </p>
+
+        <p xml:id="appendix-note-s320">
+            S. 320<!-- XREF: ch8, § 9, page 320 (PDF 334), Young's theorem -->.
+            Die nächste Verschärfung des <em>Youngschen</em> Satzes,<!-- The mark after "Satzes" looks like a full stop on the page (PDF 479); read as a comma. -->
+            die sich noch mit denselben Hilfsmitteln beweisen läßt, lautet:
+        </p>
+
+        <!-- Original: unnumbered statement in spaced type, PDF 479 -->
+        <theorem xml:id="appendix-thm-g-delta-sigma-delta">
+            <statement>
+                <p>
+                    In einem vollständigen Raume mit abzählbarer dichter Teilmenge ist eine Menge
+                    <m>G_{\delta\sigma\delta}</m>, wenn sie unabzählbar ist, von der Mächtigkeit des
+                    Kontinuums.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Die fragliche Menge sei
+            <md>
+                <mrow>P = \mathfrak{D}(A, B, C, \ldots),</mrow>
+            </md>
+            wobei
+            <md>
+                <!-- The mark after A_0 looks like a semicolon on the page (PDF 479); read as a comma. -->
+                <mrow>A \amp = \mathfrak{S}(A_0, A_1, A_2, \ldots), \quad B = \mathfrak{S}(B_0, B_1, B_2, \ldots), \quad \ldots</mrow>
+                <mrow>A_i \amp = \mathfrak{D}(A_{i1}, A_{i2}, \ldots), \quad B_k = \mathfrak{D}(B_{k1}, B_{k2}, \ldots), \quad \ldots</mrow>
+            </md>
+            und die Mengen <m>A_{in}, B_{kn}, \ldots</m> Gebiete sind.
+            Wir können die <m>A_i</m> mit dem Index aufsteigend annehmen
+            (<m>A_0 \subseteq A_1 \subseteq A_2 \subseteq \ldots</m>), indem wir andernfalls <m>A_i</m>
+            durch <m>\mathfrak{S}(A_0, A_1, \ldots, A_i)</m> ersetzen, welche Menge als Summe endlich vieler
+            <m>G_\delta</m> wieder ein <m>G_\delta</m> ist.
+            Gleiches gilt für die <m>B_k, C_l, \ldots</m>.
+            Wir setzen noch
+            <md>
+                <mrow>P_i = \mathfrak{D}(A_i, B, C, D, \ldots), \quad P_{ik} = \mathfrak{D}(A_i, B_k, C, D, \ldots), \quad \ldots.</mrow>
+            </md>
+            Ist nun <m>P = \FS_i P_i</m> unabzählbar, so ist mindestens eine der Mengen <m>P_i</m>
+            unabzählbar.
+            Da <m>P_0 \subseteq P_1 \subseteq P_2 \subseteq \ldots</m> und
+            <m>P = \mathfrak{S}(P_i, P_{i+1}, \ldots)</m>, so können wir mit eventueller Nummernänderung
+            bereits <m>P_0</m> als unabzählbar annehmen.
+            Es seien <m>x_1, x_2</m> zwei zu <m>P_0</m> gehörige Verdichtungspunkte von <m>P_0</m> (deren
+            Existenz durch § 3, I<!-- XREF: ch8, § 3, Satz I --> gesichert ist).
+            Wir umgeben sie mit abgeschlossenen Kugeln <m>V_1, V_2</m>, die keinen Punkt gemein haben und
+            dem Gebiet <m>G_1 = A_{01} \supseteq A_0 \supseteq P_0</m> angehören; <m>U_1, U_2</m> seien die
+            entsprechenden Kugelgebiete mit gleichem Radius.
+            In <m>U_1</m> liegen unabzählbar viele Punkte von <m>P_0 = \FS_k P_{0k}</m>, also unabzählbar
+            viele von mindestens einem <m>P_{0k}</m>; ebenso liegen in <m>U_2</m> unabzählbar viele Punkte
+            von einem <m>P_{0k}</m>; wegen <m>P_{00} \subseteq P_{01} \subseteq P_{02} \subseteq \ldots</m>
+            können wir wieder annehmen, daß bereits <m>P_{00}</m> unabzählbar viele Punkte mit <m>U_1</m>
+            und <m>U_2</m> gemein habe.
+            Nun seien (für <m>p = 1, 2</m>) <m>x_{p1}, x_{p2}</m> zwei zu
+            <m>\mathfrak{D}(P_{00}, U_p)</m> gehörige Verdichtungspunkte dieser Menge.
+            Wir umgeben sie mit abgeschlossenen Kugeln <m>V_{p1}, V_{p2}</m>, die keinen Punkt gemein
+            haben, in <m>V_p</m> und außerdem in dem Gebiet
+            <md>
+                <mrow>G_2 = \mathfrak{D}(A_{02}, B_{01}, B_{02}) \supseteq \mathfrak{D}(A_0, B_0) \supseteq P_{00}</mrow>
+            </md>
+            liegen.
+            In dem zu <m>V_{pq}</m> (<m>p, q = 1, 2</m>) gehörigen Kugelinnern <m>U_{pq}</m> liegen
+            unabzählbar viele Punkte von <m>P_{00} = \FS_l P_{00l}</m>, also von mindestens einem
+            <m>P_{00l}</m>; abermals können wir annehmen, daß dies für alle vier
+            <!-- page 466 (PDF 480) -->Kombinationen <m>p, q</m> bereits auf <m>P_{000}</m> zutreffe.
+            Sind dann <m>x_{pq1}, x_{pq2}</m> zwei zu <m>\mathfrak{D}(P_{000}, U_{pq})</m> gehörige
+            Verdichtungspunkte dieser Menge, so umgeben wir sie mit abgeschlossenen Kugeln
+            <m>V_{pq1}, V_{pq2}</m>, die keinen Punkt gemein haben, in <m>V_{pq}</m> und außerdem in dem
+            Gebiet
+            <md>
+                <mrow>G_3 = \mathfrak{D}(A_{03}, B_{03}, C_{01}, C_{02}, C_{03}) \supseteq \mathfrak{D}(A_0, B_0, C_0) \supseteq P_{000}</mrow>
+            </md>
+            liegen, und fahren so fort.
+            Für jede aus den Ziffern 1, 2 gebildete Folge <m>p, q, r, \ldots</m> hat man dann
+            <md>
+                <mrow>V_p \subseteq G_1, \quad V_{pq} \subseteq G_2, \quad V_{pqr} \subseteq G_3, \quad \ldots;</mrow>
+            </md>
+            läßt man überdies die Radien der <m>V</m> nach 0 konvergieren, so ist die dyadische Menge
+            <m>\mathfrak{D}(\Sigma V_p, \Sigma V_{pq}, \Sigma V_{pqr}, \ldots)</m> Teilmenge des
+            Durchschnitts
+            <md>
+                <mrow>\mathfrak{D}(G_1, G_2, G_3, \ldots) = \mathfrak{D}(A_0, B_0, C_0, \ldots);</mrow>
+            </md>
+            dieser Durchschnitt und die Menge
+            <md>
+                <mrow>P = \mathfrak{D}(A, B, C, \ldots) \supseteq \mathfrak{D}(A_0, B_0, C_0, \ldots)</mrow>
+            </md>
+            ist also (mindestens und auch höchstens) von der Mächtigkeit des Kontinuums.
+        </p>
+
+        <p>
+            In einem Raume ohne abzählbare dichte Teilmenge versagt dieser Beweis, weil dann eine
+            unabzählbare Menge keine Verdichtungspunkte zu haben braucht.
+            So ist der S. 289<!-- XREF: ch8, § 5, page 289 (PDF 303), the space of ℵ_1 dimensions -->
+            erwähnte Raum von <m>\aleph_1</m> Dimensionen mit den Punkten
+            <md>
+                <mrow>x = (x_0, x_1, \ldots, x_\omega, \ldots)</mrow>
+            </md>
+            vollständig, was ebenso wie für den <em>Hilbertschen</em> Raum bewiesen wird
+            (S. 317<!-- XREF: ch8, § 8, page 317 (PDF 331), completeness of the Hilbert space -->); die
+            Menge der Punkte, die nur eine Eins und sonst lauter Nullen als Koordinaten haben, ist von der
+            Mächtigkeit <m>\aleph_1</m> und hat keinen Verdichtungspunkt, nicht einmal einen
+            Häufungspunkt, da ihre Punkte paarweise die Entfernung <m>\sqrt{2}</m> haben.
+            Auf sie ist also das Beweisverfahren nicht anwendbar, obwohl alle sonstigen Voraussetzungen
+            zutreffen (die Menge ist divergent, also abgeschlossen, folglich ein <m>G_\delta</m> und erst
+            recht ein <m>G_{\delta\sigma}</m> oder <m>G_{\delta\sigma\delta}</m>); wäre der Satz auch in
+            diesem Falle richtig, so wäre damit das Kontinuumproblem im <em>Cantorschen</em> Sinne gelöst.
+        </p>
+
+        <p>
+            In einem vollständigen Raume mit abzählbarer dichter Teilmenge sind demgemäß die Mengen
+            <m>G_{\delta\sigma\delta}</m> und offenbar auch noch die Mengen <m>G_{\delta\sigma\delta\sigma}</m>
+            entweder endlich, abzählbar oder von der Mächtigkeit des Kontinuums; das trifft also auf die
+            Mengen <m>G, G_\delta, G_{\delta\sigma}, G_{\delta\sigma\delta}, G_{\delta\sigma\delta\sigma}</m>
+            und <m>F, F_\sigma, F_{\sigma\delta}, F_{\sigma\delta\sigma}</m> zu.
+            Der Versuch scheint nicht aussichtslos, das gleiche für alle <em>Borelschen</em> Mengen zu
+            beweisen, d. h. die aus den Gebieten oder abgeschlossenen Mengen durch Summen- und
+            Durchschnittsbildung über Folgen hervorgehen.
+        </p>
+
+        <p xml:id="appendix-note-s321">
+            <!-- page 467 (PDF 481) -->S. 321<!-- XREF: ch8, § 9, page 321 (PDF 335) -->.
+            In der euklidischen Ebene ist die Menge der Punkte mit rationalem <m>x</m> ein <m>F_\sigma</m>
+            (Summe einer Folge von Geraden), aber kein <m>G_\delta</m>, da sonst ihr Durchschnitt mit einer
+            Geraden <m>y = \text{const}</m> ein lineares <m>G_\delta</m> wäre.
+            Die Menge der Punkte mit irrationalem <m>x</m> ist ein <m>G_\delta</m>, aber kein
+            <m>F_\sigma</m>.
+            Die Menge der Punkte mit rationalem <m>x</m> und irrationalem <m>y</m> ist weder ein
+            <m>F_\sigma</m> noch ein <m>G_\delta</m>, wohl aber von der Form
+            <m>\mathfrak{D}(F_\sigma, G_\delta)</m>, also sowohl ein <m>F_{\sigma\delta}</m> wie ein
+            <m>G_{\delta\sigma}</m>.
+        </p>
+
+        <p xml:id="appendix-note-s323">
+            S. 323<!-- XREF: ch8, § 9, page 323 (PDF 337) -->.
+            Vgl. das Zitat zu <xref ref="appendix-note-s298" text="custom">S. 298</xref>.
+        </p>
+
+        <p xml:id="appendix-note-s328">
+            S. 328<!-- XREF: ch8, § 9, page 328 (PDF 342), sets of the first and second category -->.
+            R. <em>Baire</em>, <articletitle>Sur les fonctions de variables réelles</articletitle>,
+            <pubtitle>Annali di Mat.</pubtitle> (3) 3 (1899).
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 11. -->
+    <paragraphs xml:id="appendix-kap8-par11">
+        <title>§ 11</title>
+
+        <p xml:id="appendix-note-s343">
+            S. 343<!-- XREF: ch8, § 11, page 343 (PDF 357), Satz VI -->.
+            Ohne die Voraussetzungen über <m>F</m> kann der Satz VI<!-- XREF: ch8, § 11, Satz VI -->
+            versagen.
+            Die Summe der Rechtecke Fig. 6<!-- XREF: ch7, Fig. 6 -->,
+            S. 249<!-- XREF: ch7, page 249 (PDF 263), Fig. 6 --> (ohne die beiden Geraden) trennt einen
+            rechts davon gelegenen Punkt von einem links gelegenen, obwohl es kein einzelnes Rechteck tut.
+        </p>
+
+        <p xml:id="appendix-note-s346">
+            S. 346<!-- XREF: ch8, § 11, page 346 (PDF 360) -->.
+            L. E. J. <em>Brouwer</em>, <articletitle>Zur Analysis situs</articletitle>, <pubtitle>Math.
+            Ann.</pubtitle> 68 (1910), S. 427.
+        </p>
+
+        <p xml:id="appendix-note-s354">
+            S. 354<!-- XREF: ch8, § 11, page 354 (PDF 368), the Jordan curve theorem -->.
+            C. <em>Jordan</em>, <pubtitle>Cours d'Analyse</pubtitle> I (2. Aufl., Paris 1893), S. 91.
+            Von dem <em>Jordanschen</em> Satz sind, teilweise unter einschränkenden Annahmen, viele Beweise
+            gegeben worden, vgl. <em>Schoenflies</em>, <pubtitle>Bericht</pubtitle> II, S. 168; Young,
+            <pubtitle>Theory of sets</pubtitle>, S. 225.
+            Der hier reproduzierte von L. E. J. <em>Brouwer</em>, <articletitle>Beweis des
+            <em>Jordanschen</em> Kurvensatzes</articletitle>, <pubtitle>Math. Ann.</pubtitle> 69 (1910);
+            methodisch steht ihm am nächsten der von O. <em>Veblen</em>, <articletitle>Theory of plane curves
+            in non-metrical analysis situs</articletitle>, <pubtitle>Trans. Amer. Math. Soc.</pubtitle> 6
+            (1905).
+        </p>
+    </paragraphs>
+</section>
+
+<!-- Original: Neuntes Kapitel. -->
+<section xml:id="appendix-sec-kap9">
+    <title>Neuntes Kapitel</title>
+
+    <!-- Original: § 1. -->
+    <paragraphs xml:id="appendix-kap9-par1">
+        <title>§ 1</title>
+
+        <p xml:id="appendix-note-s363">
+            S. 363<!-- XREF: ch9, § 1, page 363 (PDF 377), the set of maximum values -->.
+            Daß die Menge der Maximalwerte höchstens abzählbar ist, bemerkte <em>Schoenflies</em>,
+            <pubtitle>Bericht</pubtitle> I, S. 157.
+        </p>
+
+        <p xml:id="appendix-note-s368">
+            S. 368<!-- XREF: ch9, § 1, page 368 (PDF 382), extension of a uniformly continuous function -->.
+            Die Erweiterung einer in <m>P</m> gleichmäßig stetigen Funktion bei T. <em>Brodén</em>,
+            <articletitle>Beiträge zur Theorie der stetigen Funktionen einer reellen
+            Veränderlichen</articletitle>, <pubtitle>Journ. f. Math.</pubtitle> 118 (1897).
+            Der Gegenstand ist vielfach behandelt worden, in besonders einfacher Weise von
+            G. <em>Faber</em>, <articletitle>Über stetige Funktionen I, II</articletitle>, <pubtitle>Math.
+            Ann.</pubtitle> 66 (1908) und 69 (1910).
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 2. -->
+    <paragraphs xml:id="appendix-kap9-par2">
+        <title>§ 2</title>
+
+        <p xml:id="appendix-note-s369">
+            S. 369<!-- XREF: ch9, § 2, page 369 (PDF 383), space-filling curves -->.
+            G. <em>Peano</em>, <articletitle>Sur une courbe qui remplit toute une aire
+            plane</articletitle>, <pubtitle>Math. Ann.</pubtitle> 36 (1890).
+            D. <em>Hilbert</em>, <articletitle>Über die stetige Abbildung einer Linie auf ein
+            Flächenstück</articletitle>, <pubtitle>Math. Ann.</pubtitle> 38 (1891).
+            <!-- page 468 (PDF 482) -->Die allgemeine Untersuchung der stetigen Kurven von
+            <em>Schoenflies</em>, <pubtitle>Bericht</pubtitle> II, Kap. VI.
+        </p>
+
+        <p xml:id="appendix-note-s373">
+            S. 373<!-- XREF: ch9, page 373 (PDF 387) -->.
+            <em>Schoenflies</em>, <pubtitle>Bericht</pubtitle> II, Kap. V.
+        </p>
+
+        <p xml:id="appendix-note-s374">
+            S. 374<!-- XREF: ch9, page 374 (PDF 388), Jordan curves of positive area -->.
+            Die ersten Beispiele gaben W. F. <em>Osgood</em>, <articletitle>A Jordan curve of positive
+            area</articletitle>, <pubtitle>Trans. Amer. Math. Soc.</pubtitle> 4 (1902), und
+            H. <em>Lebesgue</em>, <articletitle>Sur le problème des aires</articletitle>, <pubtitle>Bull.
+            Soc. Math.</pubtitle> 31 (1903).
+            Nach F. <em>Riesz</em>, <articletitle>Sur les ensembles discontinus</articletitle>,
+            <pubtitle>Compt. r.</pubtitle> 141 (1905), S. 650 kann man durch jede beschränkte punkthafte
+            abgeschlossene Menge eine <em>Jordansche</em> Kurve legen.
+        </p>
+
+        <p xml:id="appendix-note-s377">
+            S. 377<!-- XREF: ch9, page 377 (PDF 391), the problem of dimension -->.
+            Zum Dimensionenproblem vgl. <em>Schoenflies</em>, <pubtitle>Bericht</pubtitle> II, S. 164.
+        </p>
+
+        <p xml:id="appendix-note-s378">
+            S. 378<!-- XREF: ch9, page 378 (PDF 392) -->.
+            L. E. J. <em>Brouwer</em>, <articletitle>Beweis der Invarianz der Dimensionenzahl</articletitle>,
+            <pubtitle>Math. Ann.</pubtitle> 70 (1911); <articletitle>Beweis der Invarianz des
+            <m>n</m>-dimensionalen Gebiets</articletitle>, <articletitle>Beweis des <em>Jordanschen</em>
+            Satzes für den <m>n</m>-dimensionalen Raum</articletitle>, <articletitle>Über
+            <em>Jordansche</em> Mannigfaltigkeiten</articletitle>, <pubtitle>Math. Ann.</pubtitle> 71
+            (1912); <articletitle>Beweis der Invarianz der geschlossenen Kurve</articletitle>,
+            <pubtitle>Math. Ann.</pubtitle> 72 (1912) u. a.
+            Die den Leser zu vielen eigenen Ergänzungen zwingende Kürze der <em>Brouwerschen</em>
+            Publikationen ist bei dem Mangel einer sonstigen einwandfreien und ausführlichen Darstellung
+            sehr zu bedauern.
+        </p>
+
+        <p xml:id="appendix-note-s379">
+            S. 379<!-- XREF: ch9, page 379 (PDF 393) -->.
+            E. <em>Jürgens</em>, <pubtitle>Allgemeine Sätze über Systeme von zwei eindeutigen und stetigen
+            reellen Funktionen von zwei reellen Veränderlichen</pubtitle> (Leipzig 1879).
+        </p>
+
+        <p xml:id="appendix-note-s381">
+            S. 381<!-- XREF: ch9, page 381 (PDF 395), the example in the footnote -->.
+            Das Beispiel in der Anmerkung von E. <em>Study</em>, <pubtitle>Vorlesungen über ausgewählte
+            Gegenstände der Geometrie</pubtitle> II (Konforme Abbildung einfach-zusammenhängender Bereiche)
+            (Leipzig und Berlin 1913), S. 45.
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 4. -->
+    <paragraphs xml:id="appendix-kap9-par4">
+        <title>§ 4</title>
+
+        <p xml:id="appendix-note-s384">
+            S. 384<!-- XREF: ch9, § 4, page 384 (PDF 398), uniform convergence -->.
+            Wenn für jedes <m>\varepsilon</m> die Gleichung <m>\eta_n \lt \varepsilon</m> für
+            <em>unendlich viele</em> <m>n</m> und alle <m>x</m> erfüllt ist, nennt man die Folge
+            <em>einfach gleichmäßig</em> konvergent; vgl. U. <em>Dini</em>, <pubtitle>Grundlagen für eine
+            Theorie der Funktionen einer veränderlichen reellen Größe</pubtitle> (deutsch von
+            J. <em>Lüroth</em> und A. <em>Schepp</em>, Leipzig 1892), S. 137.
+            Wenn <m>f(x)</m> mit keinem <m>f_n(x)</m> identisch ist, ist einfach gleichmäßige und uniforme
+            Konvergenz dasselbe.
+        </p>
+
+        <p xml:id="appendix-note-s386">
+            S. 386<!-- XREF: ch9, § 4, page 386 (PDF 400) -->.
+            C. <em>Arzelà</em>, <articletitle>Sulle serie di funzioni di variabili reali</articletitle>,
+            <pubtitle>Rend. Bologna</pubtitle> (2) 7 (1903).
+        </p>
+
+        <p xml:id="appendix-note-s388">
+            S. 388<!-- XREF: ch9, § 4, page 388 (PDF 402), Satz IV -->.
+            In IV<!-- XREF: ch9, § 4, Satz IV --> sind Sätze und Beweise von <em>Osgood</em>,
+            <em>Baire</em>, <em>Van Vleck</em> u. a. zusammengeflossen.
+        </p>
+
+        <p xml:id="appendix-note-s389">
+            S. 389<!-- XREF: ch9, § 4, page 389 (PDF 403), the theorem of Baire -->.
+            R. <em>Baire</em>, <pubtitle>Leçons sur les fonctions discontinues</pubtitle> (Paris 1905); vgl.
+            auch das Zitat zu <xref ref="appendix-note-s328" text="custom">S. 328</xref>.
+            Die im Text nicht bewiesene Hälfte des <em>Baireschen</em> Satzes kommt darauf hinaus, daß für
+            eine <!-- page 469 (PDF 483) -->Funktion <m>f(x)</m>, die nicht Limes stetiger Funktionen ist,
+            eine in <m>A</m> abgeschlossene Menge <m>P</m> existiert, in der <m>f(x|P)</m> überall
+            unstetig ist.
+            Dies hat besonders einfach H. <em>Lebesgue</em> bewiesen, <articletitle>Démonstration d'un
+            théorème de M. Baire</articletitle>, Note II in E. <em>Borel</em>, <pubtitle>Leçons sur les
+            fonctions de variables réelles</pubtitle> (Paris 1905).
+        </p>
+    </paragraphs>
+</section>
+
+<!-- Original: Zehntes Kapitel. -->
+<section xml:id="appendix-sec-kap10">
+    <title>Zehntes Kapitel</title>
+
+    <!-- Original: § 1. -->
+    <paragraphs xml:id="appendix-kap10-par1">
+        <title>§ 1</title>
+
+        <p xml:id="appendix-note-s400">
+            S. 400<!-- XREF: ch10, § 1, page 400 (PDF 414), the literature on content and measure -->.
+            H. <em>Hankel</em>, <articletitle>Untersuchungen über die unendlich oft oszillierenden und
+            unstetigen Funktionen</articletitle>, <pubtitle>Math. Ann.</pubtitle> 20 (1882).
+            G. <em>Cantor</em>, Punktmengen VI, S. 473.
+            G. <em>Peano</em>, <pubtitle>Applicazioni geometriche del calcolo infinitesimale</pubtitle>
+            (Turin 1887), S. 153.
+            C. <em>Jordan</em>, <articletitle>Remarques sur les intégrales définies</articletitle>,
+            <pubtitle>Journal de Math.</pubtitle> (4) 8 (1892).
+            E. <em>Borel</em>, <pubtitle>Leçons sur la théorie des fonctions</pubtitle> (Paris 1898), S. 46;
+            <pubtitle>Leçons sur les fonctions de variables réelles</pubtitle> (Paris 1905),<!-- The mark after "(Paris 1905)" is faint and may be a full stop (PDF 483); read as a comma, as in the other citations. -->
+            S. 16.
+            H. <em>Lebesgue</em>, <pubtitle>Intégrale, longueur, aire</pubtitle>, Thèse (Paris 1902) =
+            <pubtitle>Annali di Mat.</pubtitle> (3) 7 (1902); <pubtitle>Leçons sur
+            l'intégration</pubtitle> (Paris 1904).
+        </p>
+
+        <p xml:id="appendix-note-s402">
+            S. 402<!-- XREF: ch10, § 1, page 402 (PDF 416), the problem of content -->.
+            <em>Die Unlösbarkeit des Inhaltproblems.</em>
+            Wir zeigen, daß es nicht möglich ist, allen Punktmengen auf einer Kugelfläche <m>K</m> Inhalte
+            zuzuordnen, die den Forderungen (<m>\alpha</m>), (<m>\gamma</m>) von
+            S. 401<!-- XREF: ch10, § 1, page 401 (PDF 415), the requirements (α), (β), (γ) --> genügen und
+            wobei <m>f(K)</m> positiv ausfällt.
+            Der Beweis beruht auf der merkwürdigen Tatsache, daß eine <em>Kugelhälfte und ein Kugeldrittel
+            kongruent</em> sein können, oder daß (von einer abzählbaren Menge abgesehen) <m>K</m> in drei
+            Mengen <m>A, B, C</m> gespalten werden kann, die sowohl untereinander als auch mit
+            <m>B + C</m> kongruent sind.
+            Nun müßte eine abzählbare Menge <m>Q</m> jedenfalls den Inhalt 0 haben; denn wählt man eine
+            Drehungsachse, die durch keinen Punkt von <m>Q</m> geht, und einen Drehungswinkel, der keiner
+            der geographischen Längendifferenzen zweier Punkte von <m>Q</m> gleich ist, so erhält man eine
+            Drehung, die <m>Q</m> in eine Teilmenge von <m>P = K - Q</m> überführt, und durch Wiederholung
+            dieses Verfahrens erkennt man, daß <m>K</m> beliebig viele, paarweise fremde, mit <m>Q</m>
+            kongruente Teilmengen hat, also <m>f(Q) \leqq \frac{1}{n} f(K)</m> für
+            <m>n = 1, 2, 3, \ldots</m> und demnach <m>f(Q) = 0</m> ist.
+            Bei der angegebenen Zerlegung
+            <md>
+                <mrow>K = Q + A + B + C</mrow>
+            </md>
+            müßte also <m>f(A)</m> gleichzeitig <m>= \frac{1}{2} f(K)</m> und <m>= \frac{1}{3} f(K)</m>
+            sein, was der Annahme <m>f(K) \gt 0</m> widerspricht.
+        </p>
+
+        <p>
+            Um eine solche Zerlegung herzustellen, verstehen wir unter <m>\varphi</m> eine Halbdrehung (um
+            <m>\pi</m>) und unter <m>\psi</m> eine Dritteldrehung (um <m>\frac{2}{3}\pi</m>) um eine von der
+            ersten verschiedene Achse.
+            Sie erzeugen eine Gruppe <m>G</m> <!-- page 470 (PDF 484) -->von Drehungen, deren Elemente wir
+            nach der Faktorenzahl geordnet (wobei <m>\varphi, \psi, \psi^2</m> als einfache Faktoren gezählt
+            werden) so schreiben:
+            <md>
+                <!-- Original: (G) -->
+                <mrow xml:id="appendix-eq-G">1 \mid \varphi, \psi, \psi^2 \mid \varphi\psi, \varphi\psi^2, \psi\varphi, \psi^2\varphi \mid \ldots. \tag{G}</mrow>
+            </md>
+            Bei geeigneter Wahl der Drehungsachsen bestehen außer <m>\varphi^2 = \psi^3 = 1</m> keine
+            Relationen zwischen <m>\varphi</m> und <m>\psi</m>.
+            Da dies der Nerv der ganzen Betrachtung ist, wollen wir es ausführlich beweisen.
+            Die Produkte von zwei oder mehr Faktoren sind von einer der vier Formen
+            <md>
+                <mrow>\alpha \amp = \varphi\psi^{m_1}\varphi\psi^{m_2} \ldots \varphi\psi^{m_n}</mrow>
+                <mrow>\beta \amp = \psi^{m_1}\varphi\psi^{m_2}\varphi \ldots \psi^{m_n}\varphi</mrow>
+                <mrow>\gamma \amp = \varphi\psi^{m_1}\varphi\psi^{m_2} \ldots \varphi\psi^{m_n}\varphi</mrow>
+                <mrow>\delta \amp = \psi^{m_1}\varphi\psi^{m_2} \quad \ldots \varphi\psi^{m_n},</mrow>
+            </md>
+            wo <m>n</m> eine natürliche Zahl und <m>m_1, m_2, \ldots, m_n</m> gleich 1 oder 2 sind.
+            Eine Relation <m>\rho = \sigma</m> zwischen zwei formal verschiedenen Produkten würde
+            <m>\rho\sigma^{-1} = 1</m> zur Folge haben, d. h. ein von der Identität 1 formal verschiedenes
+            Produkt müßte tatsächlich <m>= 1</m> sein; dies Produkt müßte mindestens zwei Faktoren haben, und
+            die fragliche Relation könnte in der Form <m>\alpha = 1</m> angenommen werden (aus
+            <m>\beta = 1</m> würde <m>\varphi\beta\varphi = \alpha = 1</m>, aus <m>\gamma = 1</m> ebenso
+            <m>\varphi\gamma\varphi = \delta = 1</m>, aus <m>\delta = 1</m> schließlich
+            <m>\psi^{-m_1}\delta\psi^{m_1} = \alpha' = 1</m> folgen).
+            Es ist also zu zeigen, daß bei geeigneter Wahl der beiden Drehungsachsen alle Produkte
+            <m>\alpha</m> von 1 verschieden sind.
+        </p>
+
+        <p>
+            Legen wir durch den Kugelmittelpunkt ein rechtwinkliges Achsensystem, die <m>\psi</m>-Achse in
+            die <m>z</m>-Achse, die <m>\varphi</m>-Achse in die <m>xz</m>-Ebene, bezeichnen den Winkel
+            beider mit <m>\frac{1}{2}\vartheta</m> und setzen
+            <md>
+                <mrow>\lambda = \cos\frac{2}{3}\pi = -\frac{1}{2}, \quad \mu = \sin\frac{2}{3}\pi = \frac{\sqrt{3}}{2},</mrow>
+            </md>
+            so lauten die unseren Drehungen entsprechenden orthogonalen Transformationen
+            <md>
+                <!-- Original: (ψ) -->
+                <mrow xml:id="appendix-eq-psi">\left\{\begin{aligned} x' \amp = x\lambda - y\mu \\ y' \amp = x\mu + y\lambda \\ z' \amp = z \end{aligned}\right. \tag{\psi}</mrow>
+            </md>
+            <md>
+                <!-- Original: (φ) -->
+                <mrow xml:id="appendix-eq-phi">\left\{\begin{aligned} x' \amp = -x\cos\vartheta + z\sin\vartheta \\ y' \amp = -y \\ z' \amp = \phantom{-}x\sin\vartheta + z\cos\vartheta \end{aligned}\right. \tag{\varphi}</mrow>
+            </md>
+            <md>
+                <!-- Original: (φψ) -->
+                <mrow xml:id="appendix-eq-phi-psi">\left\{\begin{aligned} x' \amp = -x\lambda\cos\vartheta + y\mu + z\lambda\sin\vartheta \\ y' \amp = -x\mu\cos\vartheta - y\lambda + z\mu\sin\vartheta \\ z' \amp = \phantom{-}x\sin\vartheta \phantom{{} + y\mu} + z\cos\vartheta. \end{aligned}\right. \tag{\varphi\psi}</mrow>
+            </md>
+            Durch Vertauschung von <m>\mu</m> mit <m>-\mu</m> tritt <m>\psi^2</m> an Stelle von <m>\psi</m>.
+            Nun bedeute <m>\alpha</m> ein Produkt von <m>n</m> Doppelfaktoren <m>\varphi\psi</m> oder
+            <m>\varphi\psi^2</m>, <m>\alpha' = \alpha\varphi\psi</m> <!-- page 471 (PDF 485) -->oder
+            <m>\alpha' = \alpha\varphi\psi^2</m> ein Produkt von <m>n + 1</m> solchen; der Punkt mit den
+            Koordinaten 0, 0, 1 gehe durch <m>\alpha</m> in <m>x, y, z</m>, durch <m>\alpha'</m> in
+            <m>x', y', z'</m> über, sodaß zwischen diesen Koordinaten die Gleichungen
+            <xref ref="appendix-eq-phi-psi" text="custom">(<m>\varphi\psi</m>)</xref> oder die durch
+            Vertauschung von <m>\mu</m> mit <m>-\mu</m> daraus hervorgehenden Gleichungen
+            (<m>\varphi\psi^2</m>) bestehen.
+            Wir behaupten, daß <m>\frac{x}{\sin\vartheta}, \frac{y}{\sin\vartheta}</m> Polynome
+            <m>(n - 1)^{\text{ten}}</m> Grades, <m>z</m> ein Polynom <m>n^{\text{ten}}</m> Grades in
+            <m>\cos\vartheta</m> ist, also
+            <md>
+                <mrow>x \amp = \sin\vartheta\,(a\cos\vartheta^{n-1} + \ldots)</mrow>
+                <mrow>y \amp = \sin\vartheta\,(b\cos\vartheta^{n-1} + \ldots)</mrow>
+                <mrow>z \amp = c\cos\vartheta^n + \ldots.</mrow>
+            </md>
+            Dies ist nämlich für <m>n = 1</m> richtig, da der Punkt 0, 0, 1 durch <m>\varphi\psi</m> oder
+            <m>\varphi\psi^2</m> in den Punkt <m>\lambda\sin\vartheta, \pm\mu\sin\vartheta, \cos\vartheta</m>
+            übergeht, und überträgt sich von <m>n</m> auf <m>n + 1</m>, da nach den Gleichungen
+            <xref ref="appendix-eq-phi-psi" text="custom">(<m>\varphi\psi</m>)</xref> oder
+            (<m>\varphi\psi^2</m>)
+            <md>
+                <mrow>x' \amp = \sin\vartheta\,(a'\cos\vartheta^n + \ldots)</mrow>
+                <mrow>y' \amp = \sin\vartheta\,(b'\cos\vartheta^n + \ldots)</mrow>
+                <mrow>z' \amp = c'\cos\vartheta^{n+1} + \ldots</mrow>
+            </md>
+            ist.
+            Für die höchsten Koeffizienten bestehen dabei die Formeln
+            <md>
+                <mrow>a' = \lambda(c - a), \quad b' = \pm\mu(c - a), \quad c' = c - a,</mrow>
+                <mrow>c' - a' = (1 - \lambda)(c - a) = \tfrac{3}{2}(c - a),</mrow>
+            </md>
+            aus denen man durch wiederholte Anwendung <m>c - a = \left(\frac{3}{2}\right)^n</m> schließt.
+            Die <m>z</m>-Koordinate des Punktes 0, 0, 1 wird also durch ein aus <m>n</m> Doppelfaktoren
+            bestehendes Produkt <m>\alpha</m> in
+            <md>
+                <mrow>z = \left(\frac{3}{2}\right)^{n-1} \cos\vartheta^n + \ldots</mrow>
+            </md>
+            transformiert und reduziert sich jedenfalls nicht identisch (für alle <m>\vartheta</m>) auf den
+            Wert 1.
+            Es gibt also nur endlich viele Werte von <m>\cos\vartheta</m>, für die <m>\alpha = 1</m> sein
+            könnte, und es ist möglich, mit Vermeidung von höchstens abzählbar vielen Werten den Winkel
+            <m>\vartheta</m> so zu wählen, daß kein Produkt <m>\alpha</m> gleich 1 wird.
+        </p>
+
+        <p>
+            Die hiernach nicht nur formal, sondern wirklich paarweise verschiedenen Drehungen
+            <xref ref="appendix-eq-G" text="custom">(G)</xref> verteilen wir nunmehr auf drei Klassen
+            <m>A, B, C</m> in der Weise, daß von zwei Drehungen <m>\rho, \rho\varphi</m> die eine zu
+            <m>A</m>, die andere zu <m>B + C</m> und von drei Drehungen <m>\rho, \rho\psi, \rho\psi^2</m> je
+            eine zu <m>A, B, C</m> gehört.
+            Diese Verteilung ist möglich.
+            Wenn sie nämlich für die Produkte von höchstens <m>n</m> Faktoren bereits geglückt ist (soweit
+            die fraglichen Drehungen <m>\rho, \rho\varphi</m> usw. höchstens <m>n</m> Faktoren haben), so
+            läßt sie sich auch für die Produkte von höchstens <m>n + 1</m> Faktoren durchführen; denn ein
+            Produkt von <m>n + 1</m> Faktoren ist entweder <m>= \rho\varphi</m>, wo <m>\rho</m> ein mit
+            <m>\psi</m> oder <m>\psi^2</m> endigendes <!-- page 472 (PDF 486) -->Produkt von <m>n</m>
+            Faktoren ist, und werde, jenachdem <m>\rho</m> zur Klasse <m>A, B, C</m> gehört, der Klasse
+            <m>B, A, A</m><!-- The mark after the first A looks like a semicolon on the page (PDF 486); read as a comma. -->
+            zugewiesen, oder es ist <m>= \sigma\psi</m> oder <m>\sigma\psi^2</m>, wo <m>\sigma</m> ein mit
+            <m>\varphi</m> endigendes Produkt von <m>n</m> Faktoren ist, und dann werde, jenachdem
+            <m>\sigma</m> zu <m>A, B, C</m> gehört, <m>\sigma\psi</m> der Klasse <m>B, C, A</m> und
+            <m>\sigma\psi^2</m> der Klasse <m>C, A, B</m> zugewiesen.
+            Eine Kollision dieser Bestimmungen ist ausgeschlossen.
+            Der Anfang des Verfahrens ist aus folgender Aufstellung ersichtlich (wenn wir die Identität 1
+            zur Klasse <m>A</m> rechnen):
+            <md>
+                <mrow>\begin{array}{c|c|c|c|c|c} A \amp 1 \amp \amp \psi\varphi,\ \psi^2\varphi,\ \varphi\psi^2 \amp \varphi\psi\varphi \amp \ldots \\ B \amp \amp \varphi,\ \psi \amp \amp \varphi\psi^2\varphi,\ \psi\varphi\psi,\ \psi^2\varphi\psi \amp \ldots \\ C \amp \amp \psi^2 \amp \varphi\psi \amp \psi\varphi\psi^2,\ \psi^2\varphi\psi^2 \amp \ldots \end{array}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Endlich sei <m>Q</m> die abzählbare Menge der Fixpunkte (Drehungspole) der von 1 verschiedenen
+            Drehungen unserer Gruppe und <m>K = P + Q</m>.
+            Ein Punkt <m>x</m> von <m>P</m> geht durch die Drehungen
+            <xref ref="appendix-eq-G" text="custom">(G)</xref> in die paarweise verschiedenen Punkte
+            <md>
+                <mrow>x, x\varphi, x\psi, x\psi^2, \ldots</mrow>
+            </md>
+            über, deren Menge <m>P_x</m> heiße, und zwei solche Mengen <m>P_x, P_y</m> sind entweder
+            identisch oder haben keinen Punkt gemein.
+            Aus jeder Menge <m>P_x</m> werde genau ein Punkt <m>x</m> ausgewählt und auf diese Weise die
+            Menge <m>M = \{x, y, \ldots\}</m> gebildet; dann ist
+            <md>
+                <mrow>P = M + M\varphi + M\psi + M\psi^2 + \ldots.</mrow>
+            </md>
+            Endlich zerfällt, gemäß der obigen Klasseneinteilung der Drehungen, <m>P</m> ebenfalls in drei
+            Mengen, die wir wieder mit <m>A, B, C</m> bezeichnen wollen:
+            <md>
+                <mrow>P \amp = A + B + C,</mrow>
+                <mrow>A \amp = M + M\psi\varphi + M\psi^2\varphi + M\varphi\psi^2 + \ldots</mrow>
+                <mrow>B \amp = M\varphi + M\psi + \ldots</mrow>
+                <mrow>C \amp = M\psi^2 + M\varphi\psi + \ldots</mrow>
+            </md>
+            und nach Konstruktion ist
+            <md>
+                <mrow>A\varphi = B + C, \quad A\psi = B, \quad A\psi^2 = C,</mrow>
+            </md>
+            also die Mengen <m>A, B, C, B + C</m> kongruent, womit der Beweis vollendet ist.
+        </p>
+
+        <p>
+            Eine den Forderungen (<m>\alpha</m>), (<m>\beta</m>), (<m>\gamma</m>) von
+            S. 401<!-- XREF: ch10, § 1, page 401 (PDF 415), the requirements (α), (β), (γ) --> genügende,
+            alle beschränkten Mengen umfassende Inhaltsbestimmung ist also im drei- (und mehr-)dimensionalen
+            euklidischen Raume unmöglich, da sie sonst auch auf der Kugel möglich wäre (indem man einer
+            Menge auf der Kugel das Volumen des entsprechenden konischen Körpers als Inhalt zuordnet).
+            Für die gerade Linie und die Ebene muß die Frage offen bleiben, da die Struktur der
+            Bewegungsgruppe in diesen Fällen das obige Verfahren nicht zuläßt.
+        </p>
+    </paragraphs>
+
+    <!-- page 473 (PDF 487) -->
+    <!-- Original: § 4. -->
+    <paragraphs xml:id="appendix-kap10-par4">
+        <title>§ 4</title>
+
+        <p xml:id="appendix-note-s418">
+            S. 418<!-- XREF: ch10, § 4, page 418 (PDF 432), non-measurable sets -->.
+            Beispiele unmeßbarer Mengen bei <em>Schoenflies</em>, <pubtitle>Mengenlehre</pubtitle>, S. 374;
+            das erste stammt von G. <em>Vitali</em>, <pubtitle>Sul problema della misura dei gruppi di punti
+            di una retta</pubtitle> (Bologna 1905).
+        </p>
+
+        <p xml:id="appendix-note-s419">
+            S. 419<!-- XREF: ch10, § 4, page 419 (PDF 433) -->.
+            E. <em>Borel</em>, <articletitle>Les probabilités dénombrables et leurs applications
+            arithmétiques</articletitle>, <pubtitle>Rend. Palermo</pubtitle> 27 (1909).
+        </p>
+
+        <p xml:id="appendix-note-s422">
+            S. 422<!-- XREF: ch10, § 4, page 422 (PDF 436), the continued-fraction problem -->.
+            Das Kettenbruchproblem ist von H. <em>Gyldén</em>, A. <em>Wiman</em>, T. <em>Brodén</em>,
+            E. <em>Borel</em> und F. <em>Bernstein</em> behandelt worden.
+        </p>
+
+        <p xml:id="appendix-note-s429">
+            S. 429<!-- XREF: ch10, § 4, page 429 (PDF 443) -->.
+            M. <em>Fréchet</em>, <articletitle>Sur quelques points du calcul fonctionnel</articletitle>,
+            <pubtitle>Rend. Palermo</pubtitle> 22 (1906).
+            H. <em>Lebesgue</em>, <articletitle>Contribution à l'étude des correspondances de
+            M. <em>Zermelo</em></articletitle>, <pubtitle>Bull. Soc. Math.</pubtitle> 35 (1907).
+        </p>
+    </paragraphs>
+
+    <!-- Original: § 5. -->
+    <paragraphs xml:id="appendix-kap10-par5">
+        <title>§ 5</title>
+
+        <p>
+            Für das Folgende vgl. die zu <xref ref="appendix-note-s400" text="custom">S. 400</xref>
+            zitierten Werke von H. <em>Lebesgue</em>.
+        </p>
+    </paragraphs>
+</section>
 </appendix>
