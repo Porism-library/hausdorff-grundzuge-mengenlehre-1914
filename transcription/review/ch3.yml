@@ -1,0 +1,10 @@
+entry: ch3
+decisions:
+  - pdf_page: 78
+    where: "§ 5, bracket notation x = [a_1, a_2, a_3, ...], second display labelled (2) (printed page 64)"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page does print (2) a second time beside the bracket form. PreTeXt cannot give one mrow the same number as another: number=\"yes\" would print a new, different number that the page does not have, and PreTeXt does not allow arbitrary \\tag labels. The series display above carries the PreTeXt number for (2), and the comment before the bracket display already records the repeated printed label, as the skill's rule on original numbers asks."
+summary: "Both reviewers found nothing but the repeated label (2) beside the bracket notation on PDF 78. It is rejected as a PreTeXt limit: the printed label is recorded in a comment, and the file is unchanged."

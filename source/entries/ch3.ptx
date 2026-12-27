@@ -1,8 +1,1580 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: III. Kardinalzahlen oder Mächtigkeiten -->
+<!-- Original: Drittes Kapitel. Kardinalzahlen oder Mächtigkeiten. -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Kardinalzahlen oder Mächtigkeiten</title>
+
+<!-- page 45 (PDF 59): the chapter begins in mid-page, below the end of Chapter II -->
+<!-- Original: § 1. Äquivalenz und Kardinalzahl. -->
+<section xml:id="ch3-sec-aequivalenz-kardinalzahl">
+    <title>Äquivalenz und Kardinalzahl</title>
+
     <p>
-        Not yet transcribed (printed pages 45-69).
+        Wenn man eine Menge von Äpfeln mit einer Menge von Birnen in bezug auf die Anzahl der
+        Gegenstände <em>vergleichen</em> will, so geschieht dies auf dem primitiven Standpunkt in der
+        Weise, daß man einen Apfel mit einer Birne zusammenlegt, dann einen zweiten Apfel mit einer
+        zweiten Birne, und dieses Verfahren bis zu seinem Ende fortsetzt, d. h. bis die eine von beiden
+        Mengen erschöpft ist.
+        Ist damit gleichzeitig auch die andere erschöpft, so haben wir ebenso viele Äpfel wie Birnen.
+        Das ist nun gar nichts anderes als die Bildung einer Menge von <em>Paaren</em>
+        <m>p = (a, b)</m>, worin jeder Apfel <m>a</m> und jede Birne <m>b</m> in höchstens einem Paar
+        vorkommt; und gelingt es insbesondere die Paarmenge <m>P</m> so zu bilden, daß jedes <m>a</m>
+        und jedes <m>b</m> in genau einem Paare vorkommt, so haben wir gleiche Anzahl von Äpfeln und
+        Birnen oder (<xref ref="ch2-sec-eindeutige-funktionen" text="custom">Kap. II, § 1</xref>) die
+        Äquivalenz beider Mengen <m>A</m> und <m>B</m> konstatiert.
     </p>
+
+    <p>
+        Wenn aber die Äpfel und die Birnen sich an verschiedenen Orten befinden und ein Transport der
+        einen Menge zu der anderen mit Schwierigkeiten verknüpft ist, so wird der erfinderische
+        Menschengeist auf der nächsthöheren Stufe sich einer vermittelnden Menge bequem transportabler
+        Gegenstände, seien es Steine, Muscheln, Holzstücke, bedienen und aus den Äquivalenzen
+        <m>A \sim C</m>, <m>B \sim C</m> die Äquivalenz <m>A \sim B</m> erschließen.
+        Endlich aber wird auch dieser Erdenrest noch überwunden und an Stelle der vermittelnden Menge
+        tritt ein System gesprochener, geschriebener oder gedachter <em>Zeichen</em>, der
+        <!-- page 46 (PDF 60) -->Zahlzeichen 1, 2, ...
+        Das <em>Vergleichen</em> wird damit zum <em>Zählen</em>, und äquivalente Mengen erhalten nun
+        eine gemeinsame Eigenschaft, die Anzahl ihrer Elemente.
+    </p>
+
+    <p>
+        Diese Bemerkungen, die weder nach der psychologischen noch nach der kulturgeschichtlichen Seite
+        hin irgendwelchen Anspruch erheben wollen, sollen nur verständlich machen, daß die Äquivalenz
+        die natürliche Grundlage der Vergleichung von Mengen ist und daß mit ihrer Hilfe sogar der
+        anscheinend paradoxe Versuch unternommen werden konnte, auch unendliche Mengen zu zählen.
+    </p>
+
+    <p>
+        Wir wissen bereits, daß zwei Mengen, die einer dritten äquivalent sind, auch miteinander
+        äquivalent sind, oder daß die Äquivalenz das transitive Gesetz:
+        <md>
+            <mrow>\text{aus } A \sim B,\ B \sim C \text{ folgt } A \sim C</mrow>
+        </md>
+        erfüllt.
+        Mengen eines Systems, die einer gegebenen Menge und damit auch untereinander äquivalent sind,
+        haben etwas Gemeinsames, das im Falle endlicher Mengen die Anzahl der Elemente ist und das man
+        auch im allgemeinen Falle die Anzahl oder <em>Kardinalzahl</em> oder <em>Mächtigkeit</em> nennt.
+        Über die absolute Beschaffenheit dieses neu eingeführten Etwas kann man allerhand verschiedene
+        Auffassungen hegen.
+        G. <em>Cantor</em> definiert die Mächtigkeit einer Menge als den Allgemeinbegriff, der durch
+        Abstraktion von der individuellen Beschaffenheit<!-- Original: footnote 1 --><fn xml:id="ch3-fn-anordnung">und der Anordnung; von dieser brauchen wir nicht abzusehen, da wir die Ordnung gar nicht als ursprünglichen Bestandteil in den Mengenbegriff aufgenommen haben, sondern umgekehrt aus einer Menge erst durch zusätzliche Bestimmungen eine geordnete Menge hervorgehen lassen. Dies illustriert übrigens unsere Bemerkung (S. 32<!-- XREF: ch2, § 1, page 32 (PDF 46), the remark that ordered pairs and ordered connexion are psychologically earlier than unordered -->), daß geordnete Mengen psychologisch früher da sind als ungeordnete.</fn>
+        ihrer Elemente entsteht.
+        B. Russell definiert sie geradezu als die Gesamtheit oder Klasse <q>aller</q> mit jener Menge
+        äquivalenten Mengen; dies halten wir bei der uferlosen und antinomischen Beschaffenheit dieser
+        Klasse für bedenklich.
+        Wenn wir analoge Beispiele aus anderen Gebieten der Mathematik herbeiziehen, wird die
+        gegenwärtige Situation nicht klarer; denn wenn wir kongruenten Punktpaaren eine gemeinsame
+        <q>Entfernung</q>, parallelen Geraden eine gemeinsame <q>Richtung</q>, ähnlichen Figuren eine
+        gemeinsame <q>Form</q> beilegen, so können ja diese Begriffe außerdem wirklich durch Strecken,
+        Winkel oder Zahlen präzisiert werden.
+        Andererseits könnte man den Begriff Mächtigkeit freilich entbehren und alles auf die Betrachtung
+        äquivalenter Mengen beschränken, worunter aber die Bequemlichkeit des Ausdrucks erheblich leiden
+        würde.
+        Übrigens ist darauf aufmerksam zu machen, daß die genannten Schwierigkeiten auch schon bei
+        endlichen Mengen bestehen, wo es ja an verschiedenen Auffassungen des Zahlbegriffes
+        <!-- page 47 (PDF 61) -->durchaus nicht mangelt.
+        Wir werden uns einfach auf den formalen Standpunkt stellen und sagen: einem System von Mengen
+        <m>A</m> ordnen wir eindeutig ein System von Dingen <m>\mathfrak{a}</m> zu derart, daß
+        äquivalenten Mengen und nur solchen dasselbe Ding entspricht, d. h. daß aus <m>A \sim B</m>
+        immer <m>\mathfrak{a} = \mathfrak{b}</m> folgt und umgekehrt.
+        Diese neuen Dinge oder Zeichen nennen wir Kardinalzahlen oder Mächtigkeiten; wir sagen:
+        <m>A</m> hat die Mächtigkeit <m>\mathfrak{a}</m>, <m>A</m> ist von der Mächtigkeit
+        <m>\mathfrak{a}</m>, <m>\mathfrak{a}</m> ist die Mächtigkeit von <m>A</m>, wohl auch (indem wir
+        <m>\mathfrak{a}</m> als Zahlwort verwenden) <m>A</m> hat <m>\mathfrak{a}</m> Elemente.
+    </p>
+
+    <p>
+        Ist <m>n</m> eine natürliche Zahl<!-- Original: footnote 1 --><fn xml:id="ch3-fn-endliche-mengen">Die vollständige Mengenlehre hat auch die Theorie der endlichen Mengen ab ovo zu entwickeln, also die gewöhnliche Arithmetik und ihre Erweiterungen zu begründen. Wir verzichten bei unserer Darstellung auf diesen Teil des Programms, der ja auch vor und außerhalb der Mengenlehre genügend behandelt worden ist, und setzen das System der natürlichen, ganzen, rationalen, reellen und komplexen Zahlen als bekannt voraus.</fn>,
+        so ordnen wir einer endlichen, aus <m>n</m> Elementen bestehenden Menge als Mächtigkeit die
+        Zahl <m>n</m> zu.
+        Der Nullmenge 0 ordnen wir die Zahl 0 als Mächtigkeit zu.
+    </p>
+
+    <p>
+        Der Menge der natürlichen Zahlen 1, 2, 3, ... geben wir die Mächtigkeit <m>\aleph_0</m>
+        (gesprochen Alef-Null).
+        Die Mengen dieser Mächtigkeit, die also mit der Menge der natürlichen Zahlen äquivalent oder
+        als <em>Folgen</em> verschiedener Elemente darstellbar sind, heißen <em>abzählbar</em>, wie
+        bereits erwähnt wurde.
+    </p>
+
+    <p>
+        Der Menge der reellen Zahlen oder der damit äquivalenten Menge der Punkte einer geraden Linie
+        geben wir die Mächtigkeit <m>\aleph</m> (Alef), die auch (mit einem später zu rechtfertigenden
+        Ausdruck) die <em>Mächtigkeit des Kontinuums</em> genannt wird.
+    </p>
+</section>
+
+<!-- Original: § 2. Vergleichung von Kardinalzahlen. -->
+<section xml:id="ch3-sec-vergleichung">
+    <title>Vergleichung von Kardinalzahlen</title>
+
+    <p>
+        Wir haben die Gleichheit von Kardinalzahlen durch die Äquivalenz zugehöriger Mengen definiert.
+        Wenn wir nun zwei nicht äquivalente Mengen <m>A</m>, <m>B</m>, also zwei verschiedene
+        Mächtigkeiten <m>\mathfrak{a}</m>, <m>\mathfrak{b}</m> haben, ist es dann möglich, die eine von
+        ihnen als die größere, die andere als die kleinere zu charakterisieren?
+        Oder, wie man sich ausdrückt, haben die Kardinalzahlen <em>Größencharakter</em>?
+    </p>
+
+    <p>
+        Wenn wir eine Menge Äpfel und eine Menge Birnen durch Zusammenlegung zu Paaren vergleichen, so
+        waren ja nur drei Fälle möglich.
+        Entweder werden beide Mengen gleichzeitig erschöpft, oder es bleiben Birnen übrig, oder es
+        bleiben Äpfel übrig.
+        Im ersten Fall ist <m>A \sim B</m>, im zweiten ist <m>A</m> mit einer echten (d. h. von
+        <m>B</m> verschiedenen) Teilmenge von <m>B</m>, im dritten <m>B</m> mit einer echten Teilmenge
+        von <m>A</m> äquivalent.
+        Für die endlichen Anzahlen <m>\mathfrak{a}</m>, <m>\mathfrak{b}</m> gilt nach
+        <!-- page 48 (PDF 62) -->der bekannten Bedeutung der Zeichen <m>\lt</m> (kleiner) und
+        <m>\gt</m> (größer) im ersten Fall <m>\mathfrak{a} = \mathfrak{b}</m>, im zweiten
+        <m>\mathfrak{a} \lt \mathfrak{b}</m>, im dritten <m>\mathfrak{a} \gt \mathfrak{b}</m>.
+    </p>
+
+    <p>
+        Wollte man nach diesem Vorbild stets, falls <m>A</m> mit einer echten Teilmenge von <m>B</m>
+        äquivalent ist, <m>\mathfrak{a} \lt \mathfrak{b}</m> definieren, so würde man etwas höchst
+        Unzweckmäßiges begehen, nämlich zulassen, daß eine Kardinalzahl kleiner als sie selbst sein
+        könnte.
+        Unsere Beispiele (<xref ref="ch2-sec-eindeutige-funktionen" text="custom">Kap. II, § 1</xref>)
+        zeigten ja, daß eine Menge recht wohl mit einer ihrer echten Teilmengen äquivalent sein kann,
+        z. B. die Menge der natürlichen Zahlen <m>n</m> mit der Menge der Quadratzahlen <m>n^2</m>.
+        Diese Eigenschaft kann offenbar nur unendlichen Mengen zukommen und kommt ihnen, wie wir sehen
+        werden (<xref ref="ch3-sec-ungleichungen" text="custom">§ 4</xref>), auch stets zu.
+        Wenn wir also den Zeichen <m>=</m> <m>\lt</m> <m>\gt</m> die übliche Bedeutung lassen und
+        insbesondere verlangen wollen, daß von den drei Fällen
+        <md>
+            <mrow>\mathfrak{a} = \mathfrak{b}, \quad \mathfrak{a} \lt \mathfrak{b}, \quad \mathfrak{a} \gt \mathfrak{b}</mrow>
+        </md>
+        immer nur einer eintreten kann, so werden wir darauf verzichten müssen, jeder echten Teilmenge
+        von <m>A</m> eine Kardinalzahl <m>\lt \mathfrak{a}</m> zu geben; wir müssen das geheiligte Axiom
+        <q>totum parte majus</q> verletzen, wie wir uns überhaupt darauf gefaßt machen müssen, daß die
+        Rechnung mit unendlichen Kardinalzahlen in vielen Punkten von der mit endlichen abweichen wird,
+        ohne daß darin der geringste Einwand gegen diese unendlichen Zahlen zu erblicken wäre.
+    </p>
+
+    <p>
+        Wir sind durch die Vergleichung von Mengen darauf geführt worden, neben einer Menge zugleich
+        ihre Teilmengen in Betracht zu ziehen.
+        Bezeichnet <m>A'</m> irgend eine Teilmenge (<m>0 \subseteq A' \subseteq A</m>) von <m>A</m>,
+        <m>B'</m> eine von <m>B</m>, so sind zwischen den beiden Mengen offenbar vier Beziehungen
+        möglich, von denen eine und nur eine eintreten muß, die also eine <q>vollständige
+        Disjunktion</q> bilden:
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch3-eq-2-1" number="yes">\text{Es gibt ein } A' \sim B, \amp \quad \text{und es gibt ein } B' \sim A.</mrow>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch3-eq-2-2" number="yes">\text{Es gibt kein } A' \sim B, \amp \quad \text{aber es gibt ein } B' \sim A.</mrow>
+            <!-- Original: (3) -->
+            <mrow xml:id="ch3-eq-2-3" number="yes">\text{Es gibt ein } A' \sim B, \amp \quad \text{aber es gibt kein } B' \sim A.</mrow>
+            <!-- Original: (4) -->
+            <mrow xml:id="ch3-eq-2-4" number="yes">\text{Es gibt kein } A' \sim B, \amp \quad \text{und es gibt kein } B' \sim A.</mrow>
+        </md>
+        Der erste Schritt, den wir zu tun haben, besteht im Nachweis der Äquivalenz <m>A \sim B</m> im
+        Falle <xref ref="ch3-eq-2-1"/>.
+        Es gilt nämlich der
+    </p>
+
+    <!-- Original: Satz I (Äquivalenzsatz), statement in spaced type -->
+    <theorem xml:id="ch3-thm-aequivalenzsatz">
+        <title>Äquivalenzsatz</title>
+        <statement>
+            <p>
+                Zwei Mengen, von denen jede einer Teilmenge der anderen äquivalent ist, sind selbst
+                äquivalent.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Es sei also
+        <md>
+            <mrow>A' \sim B, \quad B' \sim A</mrow>
+        </md>
+        und die Behauptung lautet:
+        <md>
+            <mrow>A \sim B.</mrow>
+        </md>
+        Vermöge der umkehrbar eindeutigen Beziehung, die zwischen <m>B</m> und <m>A'</m>
+        <!-- page 49 (PDF 63) -->besteht, wird die Teilmenge <m>B'</m> von <m>B</m> auf eine Teilmenge
+        <m>A''</m> von <m>A'</m> abgebildet, so daß also
+        <md>
+            <mrow>A \supseteq A' \supseteq A'', \quad A'' \sim B' \sim A.</mrow>
+        </md>
+        Die Behauptung kann in der Form <m>A \sim A'</m> und damit der ganze Satz in der Form
+        ausgesprochen werden:
+    </p>
+
+    <p>
+        <em>Wenn</em><!-- Only this first word is letter-spaced on the page (PDF 63). -->
+        <m>A \supseteq A' \supseteq A''</m> und <m>A \sim A''</m>, so ist auch <m>A \sim A'</m>, oder:
+        ist <m>A</m> mit einer Teilmenge <m>A''</m> äquivalent, so ist es auch mit jeder Teilmenge
+        <m>A'</m> zwischen <m>A</m> und <m>A''</m> äquivalent (d. h. die in <m>A</m> enthalten ist und
+        <m>A''</m> enthält).
+    </p>
+
+    <p>
+        Setzen wir noch
+        <md>
+            <mrow>A'' = P, \quad A' - A'' = Q, \quad A - A' = R,</mrow>
+        </md>
+        so lautet der zu beweisende Satz: ist <m>P + Q + R \sim P</m>, so ist auch
+        <m>P + Q \sim P</m>.
+    </p>
+
+    <p>
+        Wir nehmen alle drei Mengen <m>P, Q, R \supset 0</m> an, da in jedem anderen Falle der Satz
+        trivial ist.
+    </p>
+
+    <p>
+        Bei der umkehrbar eindeutigen Abbildung zwischen <m>P + Q + R</m>
+    </p>
+
+    <!-- Original: Fig. 3., set in the middle of the sentence -->
+    <figure xml:id="ch3-fig-3">
+        <caption/>
+        <image source="ch3-figure-3" width="60%">
+            <description>
+                <p>
+                    A long horizontal strip divided into three parts labelled P, Q and R from left to
+                    right, P taking about two thirds of the length. Below it, a second strip, as long as
+                    P and flush with it on the left, divided in the same proportions into
+                    <m>P_1</m>, <m>Q_1</m>, <m>R_1</m>. Below that, a third strip as long as
+                    <m>P_1</m>, divided into <m>P_2</m>, <m>Q_2</m>, <m>R_2</m>, and below
+                    that a fourth strip as long as <m>P_2</m>, divided into three unlabelled parts in
+                    the same proportions.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        und <m>P</m> wird jeder Teilmenge <m>X</m> von <m>P + Q + R</m> eine Teilmenge
+        <m>Y = f(X)</m> von <m>P</m> zugeordnet, und nach den Bemerkungen in
+        <xref ref="ch2-sec-nichteindeutige-funktionen" text="custom">Kap. II, § 4</xref> ist
+        <md>
+            <mrow>f(X_1 + X_2 + \ldots) = f(X_1) + f(X_2) + \ldots</mrow>
+        </md>
+        Wir haben daher:
+        <md>
+            <mrow>P \amp = f(P + Q + R) = f(P) + f(Q) + f(R) = P_1 + Q_1 + R_1</mrow>
+            <mrow>P_1 \amp = f(P_1 + Q_1 + R_1) = f(P_1) + f(Q_1) + f(R_1) = P_2 + Q_2 + R_2</mrow>
+            <mrow>P_2 \amp = f(P_2 + Q_2 + R_2) = f(P_2) + f(Q_2) + f(R_2) = P_3 + Q_3 + R_3</mrow>
+            <mrow>\amp \text{usw.,}</mrow>
+        </md>
+        wobei
+        <md>
+            <mrow>P_1 = f(P), \quad P_2 = f(P_1), \quad P_3 = f(P_2), \ldots</mrow>
+        </md>
+        (und analog für die anderen Mengen) gesetzt ist.
+    </p>
+
+    <p>
+        Hierbei ist <m>P \supset P_1 \supset P_2 \supset \ldots</m>.
+        Sei nun
+        <md>
+            <mrow>P_\omega = \mathfrak{D}(P, P_1, P_2, \ldots).</mrow>
+        </md>
+        Ein Element <m>p</m> von <m>P</m> gehört dann entweder allen <m>P_n</m>
+        (<m>n = 1, 2, \ldots</m>) an, also zu <m>P_\omega</m>, oder, wenn nicht, so gibt es eine
+        kleinste Zahl <m>n</m> derart, daß <m>p</m> nicht mehr zu <m>P_n</m>, aber noch zu
+        <m>P_{n-1}</m>, also zu
+        <md>
+            <mrow>P_{n-1} - P_n = Q_n + R_n</mrow>
+        </md>
+        <!-- page 50 (PDF 64) -->gehört (<m>P_0 = P</m> gesetzt).
+        Es ist also
+        <md>
+            <mrow>P \amp = P_\omega + \sum_n (P_{n-1} - P_n)</mrow>
+            <mrow>\amp = P_\omega + \sum_n (Q_n + R_n).</mrow>
+        </md>
+        Nach dem assoziativen Gesetz und dem der Summenäquivalenz folgt daraus
+        <md>
+            <mrow>P \amp = P_\omega + Q_1 + R_1 + Q_2 + R_2 + Q_3 + R_3 + \ldots</mrow>
+            <mrow>\amp \sim P_\omega + Q + R_1 + Q_1 + R_2 + Q_2 + R_3 + \ldots</mrow>
+            <mrow>\amp = Q + P,</mrow>
+        </md>
+        also <m>P \sim P + Q</m>, was zu beweisen war.
+    </p>
+
+    <p>
+        Dieser Beweis ist von F. <em>Bernstein</em> gegeben worden.
+        Von demjenigen in der Anmerkung <xref ref="ch3-fn-endliche-mengen" text="custom">S. 47</xref>
+        bezeichneten Standpunkt aus, der auch die Theorie der endlichen Mengen in die Mengenlehre
+        verweist, würde man einen so grundlegenden Satz <em>vor</em> der Einführung der natürlichen
+        Zahlenreihe in der folgenden Art nach E. Zermelo beweisen.
+        Nennen wir, für den Augenblick, <m>X</m> eine <q>normale</q> Teilmenge von <m>P + Q + R</m>,
+        wenn sie <m>Q</m> und ihre Bildmenge <m>f(X)</m> umfaßt, welche Bedingung wegen
+        <m>f(X) \subseteq P</m> durch
+        <md>
+            <mrow>X \supseteq f(X) + Q</mrow>
+        </md>
+        ausgedrückt wird.
+        Man sieht unmittelbar, daß <m>X' = f(X) + Q</m> wieder eine normale Teilmenge ist, daß der
+        Durchschnitt beliebig vieler normaler Teilmengen wieder normal ist, und daß es normale
+        Teilmengen gibt, z. B. <m>P + Q + R</m>.
+        Ist jetzt <m>X</m> der Durchschnitt aller normalen Teilmengen, oder die <em>kleinste</em>
+        normale Teilmenge, so muß nach dem Gesagten
+        <md>
+            <mrow>X = f(X) + Q</mrow>
+        </md>
+        sein, und setzt man mit Rücksicht auf <m>f(X) \subseteq P</m>
+        <md>
+            <mrow>P = Y + f(X),</mrow>
+        </md>
+        so ist
+        <md>
+            <mrow>P + Q \amp = Y + f(X) + Q = Y + X</mrow>
+            <mrow>\amp \sim Y + f(X) = P.</mrow>
+        </md>
+        Um beide Beweise in Zusammenhang zu bringen, genügt die Bemerkung, daß eine normale Teilmenge
+        ihre eigene Bildmenge, also auch die jeder ihrer Teilmengen enthalten soll; da sie <m>Q</m>
+        enthalten soll, enthält sie auch <m>f(Q) = Q_1</m>, <m>f(Q_1) = Q_2</m> usw. und die kleinste
+        normale Teilmenge ist
+        <md>
+            <mrow>X = Q + Q_1 + Q_2 + \ldots</mrow>
+        </md>
+        Nach dem Beweise des Äquivalenzsatzes kehren wir zu der obigen vierfachen Disjunktion zurück.
+    </p>
+
+    <p>
+        Im Falle <xref ref="ch3-eq-2-1"/> ist also <m>\mathfrak{a} = \mathfrak{b}</m>.
+    </p>
+
+    <p>
+        Im Falle <xref ref="ch3-eq-2-2"/> definieren wir <m>\mathfrak{a} \lt \mathfrak{b}</m>.
+    </p>
+
+    <p>
+        Im Falle <xref ref="ch3-eq-2-3"/> definieren wir <m>\mathfrak{a} \gt \mathfrak{b}</m>.
+    </p>
+
+    <p>
+        <!-- page 51 (PDF 65) -->Hiermit hätten wir zwar erreicht, daß diese drei Beziehungen einander
+        ausschließen, also höchstens eine von ihnen eintreten kann; aber es ist noch nicht erreicht,
+        daß von ihnen wirklich eine eintreten muß, denn es ist mit der Möglichkeit des vierten Falles
+        zu rechnen, in welchem uns nichts übrig bliebe, als die beiden Mengen <m>A</m>, <m>B</m> und
+        ihre Mächtigkeiten für <em>unvergleichbar</em> zu erklären (was wir vorläufig durch das Zeichen
+        <m>\mathfrak{a} \parallel \mathfrak{b}</m> ausdrücken wollen).
+        Bei den endlichen Mengen ist der vierte Fall ausgeschlossen, da die Bildung von Paaren eben zu
+        einem Ende kommen muß und die eine Menge dann auf eine Teilmenge der anderen eineindeutig
+        bezogen ist.
+        Erst später, in der Lehre von den <em>wohlgeordneten</em> Mengen, werden wir allgemein zeigen
+        können, daß der vierte Fall überhaupt ausgeschlossen ist und die vierfache Disjunktion also in
+        eine dreifache, in die Trichotomie
+        <md>
+            <mrow>\mathfrak{a} = \mathfrak{b} \quad \text{oder} \quad \mathfrak{a} \lt \mathfrak{b} \quad \text{oder} \quad \mathfrak{a} \gt \mathfrak{b}</mrow>
+        </md>
+        übergeht.
+        Vorläufig können wir uns das höchstens in einer undeutlichen Weise plausibel machen, indem wir
+        sagen: man nehme ein Element <m>a_1</m> und ein Element <m>b_1</m>, die zu einem Paar
+        <m>p_1</m> vereinigt werden, dann ein zweites Element <m>a_2</m> und ein zweites Element
+        <m>b_2</m>, ein drittes Element <m>a_3</m> und ein drittes Element <m>b_3</m> usw.
+        Kommt man hierbei nicht zu Ende, kann man also für jede natürliche Zahl <m>n</m> ein Paar
+        <m>p_n = (a_n, b_n)</m> bilden, ohne eine der Mengen zu erschöpfen, so muß man das Verfahren
+        weiter fortsetzen.
+        Aber eben diese Fortsetzung über die Folge der natürlichen Zahlen hinaus, bis zur Aufzehrung
+        einer der beiden Mengen, ist hier noch eine ganz nebelhafte Forderung und muß in einer erst
+        später zu präzisierenden Anordnung geschehen.
+    </p>
+
+    <p>
+        Ist <m>A</m> einer Teilmenge von <m>B</m> äquivalent, tritt also der Fall
+        <xref ref="ch3-eq-2-1"/> oder <xref ref="ch3-eq-2-2"/> ein, so schreiben wir
+        <md>
+            <mrow>\mathfrak{a} \leqq \mathfrak{b},</mrow>
+        </md>
+        welche Formel also bedeutet, daß entweder <m>\mathfrak{a} = \mathfrak{b}</m> oder
+        <m>\mathfrak{a} \lt \mathfrak{b}</m>.
+    </p>
+
+    <p>
+        <md>
+            <mrow>\text{Ist} \qquad \amp \mathfrak{a} = \mathfrak{b},\ \mathfrak{a} \lt \mathfrak{b},\ \mathfrak{a} \gt \mathfrak{b},\ (\mathfrak{a} \parallel \mathfrak{b}),</mrow>
+            <mrow>\text{so ist} \qquad \amp \mathfrak{b} = \mathfrak{a},\ \mathfrak{b} \gt \mathfrak{a},\ \mathfrak{b} \lt \mathfrak{a},\ (\mathfrak{b} \parallel \mathfrak{a}).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Aus <m>\mathfrak{a} = \mathfrak{b}</m>, <m>\mathfrak{b} \mathbin{\rho} \mathfrak{c}</m> folgt
+        <m>\mathfrak{a} \mathbin{\rho} \mathfrak{c}</m>, wenn <m>\rho</m> eine der vier Relationen
+        ist.
+    </p>
+
+    <p>
+        Aus <m>\mathfrak{a} \lt \mathfrak{b}</m>, <m>\mathfrak{b} \lt \mathfrak{c}</m> folgt
+        <m>\mathfrak{a} \lt \mathfrak{c}</m> (transitives Gesetz).
+    </p>
+</section>
+
+<!-- Original: § 3. Summe, Produkt, Potenz. -->
+<section xml:id="ch3-sec-summe-produkt-potenz">
+    <title>Summe, Produkt, Potenz</title>
+
+    <p>
+        Wir hatten gesehen, daß <m>\mathfrak{S}(A, B)</m> und <m>\mathfrak{D}(A, B)</m> bei Ersetzung
+        von <m>A</m>, <m>B</m> durch äquivalente Mengen ihrerseits nicht in äquivalente Mengen
+        überzugehen brauchen.
+        Wohl aber ist <m>A + B \sim A' + B'</m>, falls <m>A \sim A'</m>, <m>B \sim B'</m> und
+        <m>A</m> mit <m>B</m>, <m>A'</m> mit <m>B'</m> keine gemeinsamen Elemente hat.
+    </p>
+
+    <p>
+        <!-- page 52 (PDF 66) -->Wir definieren daher die Summe
+        <m>\mathfrak{a} + \mathfrak{b} = \mathfrak{b} + \mathfrak{a}</m> zweier Kardinalzahlen
+        <m>\mathfrak{a}</m>, <m>\mathfrak{b}</m> als Mächtigkeit einer Menge <m>A + B</m>, wenn
+        <m>A</m> und <m>B</m> irgend zwei <em>fremde</em> Mengen von den Mächtigkeiten
+        <m>\mathfrak{a}</m> und <m>\mathfrak{b}</m> sind.
+        Nach dem eben bemerkten ist <m>\mathfrak{a} + \mathfrak{b}</m> nur von <m>\mathfrak{a}</m>
+        und <m>\mathfrak{b}</m>, nicht von den gewählten Mengen <m>A</m> und <m>B</m> abhängig.
+    </p>
+
+    <p>
+        Allgemein: sind den Elementen <m>i</m> einer Menge <m>J</m> Kardinalzahlen
+        <m>\mathfrak{a}_i</m> zugeordnet (die also einen Komplex mit dem Argument <m>J</m> bilden), so
+        verstehen wir unter der <em>Summe</em>
+        <md>
+            <mrow>\sum_i^J \mathfrak{a}_i = \mathfrak{a}_i + \mathfrak{a}_k + \mathfrak{a}_l + \ldots</mrow>
+        </md>
+        die Mächtigkeit der <em>Mengensumme</em>
+        <md>
+            <mrow>\sum_i^J A_i = A_i + A_k + A_l + \ldots,</mrow>
+        </md>
+        wo die <m>A_i</m> paarweise <em>fremde</em> Mengen von den Mächtigkeiten
+        <m>\mathfrak{a}_i</m> sind.
+        Die Zahlensumme hängt von der Wahl dieser Mengen nicht ab, da die Mengensumme bei Ersetzung der
+        <m>A_i</m> durch äquivalente, wieder paarweise fremde Mengen in eine äquivalente Summe übergeht.
+        Das kommutative und assoziative Gesetz ist aus
+        <xref ref="ch2-sec-verknuepfungsgesetze" text="custom">Kap. II, § 3</xref> unmittelbar zu
+        entnehmen.
+    </p>
+
+    <p>
+        <em>Beispiele.</em>
+        In <xref ref="ch1-sec-folgen" text="custom">Kap. I, § 8</xref> sahen wir, daß eine Folge mit
+        einer endlichen Menge oder einer Folge sich wieder zu einer Folge vereinigen läßt.
+        Das gibt also die Gleichungen (<m>n</m> eine natürliche Zahl)
+        <md>
+            <mrow>\aleph_0 + n = \aleph_0 + \aleph_0 = \aleph_0,</mrow>
+        </md>
+        die ersten Beispiele jener in Aussicht gestellten Abweichungen zwischen endlichen und
+        unendlichen Zahlen.
+        Das unendliche <m>\aleph_0</m> wird also durch Hinzufügung des endlichen <m>n</m> gar nicht
+        vermehrt; aber selbst durch Hinzufügung seiner selbst wird es nicht vergrößert.
+        Aus den weiteren Überlegungen des zitierten Paragraphen oder unter Anwendung des assoziativen
+        Gesetzes finden wir weiter
+        <md>
+            <mrow>\aleph_0 + \aleph_0 + \aleph_0 = (\aleph_0 + \aleph_0) + \aleph_0 = \aleph_0 + \aleph_0 = \aleph_0</mrow>
+        </md>
+        und allgemein
+        <md>
+            <mrow>\sum_i^{\{1, \ldots, n\}} \aleph_0 = \aleph_0 + \aleph_0 + \ldots + \aleph_0 = \aleph_0.</mrow>
+        </md>
+        Aber selbst eine <em>Folge von Folgen</em> oder endlichen Mengen <m>\supset 0</m> gibt durch
+        Vereinigung wieder eine Folge.
+        Ordnen wir also jeder natürlichen Zahl <m>i</m> eine Kardinalzahl <m>\mathfrak{a}_i</m> zu, die
+        entweder eine natürliche Zahl oder <m>= \aleph_0</m> ist, so ist
+        <md>
+            <mrow>\mathfrak{a}_1 + \mathfrak{a}_2 + \mathfrak{a}_3 + \ldots \amp = \aleph_0,</mrow>
+            <mrow>\text{z. B.} \qquad 1 + 1 + 1 + \ldots \amp = \aleph_0,</mrow>
+            <mrow>2 + 2 + 2 + \ldots \amp = \aleph_0,</mrow>
+            <mrow>1 + 2 + 3 + \ldots \amp = \aleph_0,</mrow>
+            <mrow>\aleph_0 + \aleph_0 + \aleph_0 + \ldots \amp = \aleph_0.</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- page 53 (PDF 67) -->Als <em>Produkt</em>
+        <md>
+            <mrow>\FP_i^J \mathfrak{a}_i = \mathfrak{a}_i \mathfrak{a}_k \mathfrak{a}_l \ldots</mrow>
+        </md>
+        definieren wir die Mächtigkeit des Mengenprodukts
+        <md>
+            <mrow>\FP_i^J A_i = A_i A_k A_l \ldots,</mrow>
+        </md>
+        worin <m>A_i</m> eine Menge der Mächtigkeit <m>\mathfrak{a}_i</m> ist.
+        Wiederum ist die Wahl dieser Mengen gleichgültig.
+    </p>
+
+    <p>
+        Insbesondere ist <m>\mathfrak{a}\mathfrak{b} = \mathfrak{b}\mathfrak{a}</m> die Mächtigkeit
+        jedes Produkts<!-- Original: footnote 1 --><fn xml:id="ch3-fn-zwei-elemente">mit beliebigem, aus zwei Elementen bestehenden Argument.</fn>
+        <m>AB</m> oder der Menge der geordneten Paare <m>(a, b)</m>.
+    </p>
+
+    <p>
+        Die Summe <m>\sum\limits_i^J \mathfrak{a}_i</m> geht, wenn alle
+        <m>\mathfrak{a}_i = \mathfrak{a}</m>, in das Produkt <m>\mathfrak{a}\mathfrak{i}</m> über
+        (<m>\mathfrak{i}</m> die Mächtigkeit von <m>J</m>).
+    </p>
+
+    <p>
+        Wir begnügen uns, bezüglich dieser Tatsachen sowie bezüglich des kommutativen, assoziativen und
+        distributiven Gesetzes (zwischen Summe und Produkt) an die entsprechenden Formeln in
+        <xref ref="ch2-sec-verknuepfungsgesetze" text="custom">Kap. II, § 3</xref> zu erinnern.
+    </p>
+
+    <p>
+        Als <em>Potenz</em> <m>\mathfrak{a}^{\mathfrak{i}}</m> definieren wir die Mächtigkeit von
+        <m>A^J</m>, wenn <m>A</m>, <m>J</m> von der Mächtigkeit <m>\mathfrak{a}</m>,
+        <m>\mathfrak{i}</m> sind <mdash/> wobei die Wahl dieser Mengen wieder gleichgültig ist.
+    </p>
+
+    <p>
+        Das Produkt <m>\FP_i^J \mathfrak{a}_i</m> geht, wenn alle <m>\mathfrak{a}_i = \mathfrak{a}</m>,
+        in die Potenz <m>\mathfrak{a}^{\mathfrak{i}}</m> über.
+    </p>
+
+    <p>
+        Aus dem mehrfach zitierten
+        <xref ref="ch2-sec-verknuepfungsgesetze" text="custom">Kap. II, § 3</xref> entnehmen wir die
+        Potenzgesetze:
+        <md>
+            <mrow>\mathfrak{a}^{\mathfrak{b}_1} \cdot \mathfrak{a}^{\mathfrak{b}_2} \ldots \amp = \mathfrak{a}^{\mathfrak{b}_1 + \mathfrak{b}_2 + \ldots},</mrow>
+            <mrow>(\mathfrak{a}^{\mathfrak{b}})^{\mathfrak{c}} \amp = \mathfrak{a}^{\mathfrak{b}\mathfrak{c}},</mrow>
+            <mrow>\mathfrak{a}_1^{\mathfrak{b}} \cdot \mathfrak{a}_2^{\mathfrak{b}} \ldots \amp = (\mathfrak{a}_1 \mathfrak{a}_2 \ldots)^{\mathfrak{b}}.</mrow>
+        </md>
+        <!-- In the first and third lines the page prints four dots ("....") after the second factor (PDF 67); read as an ellipsis. -->
+    </p>
+
+    <p>
+        <em>Beispiele.</em>
+        <md>
+            <mrow>2 \aleph_0 \amp = \aleph_0 + \aleph_0 = \aleph_0,</mrow>
+            <mrow>3 \aleph_0 \amp = \aleph_0 + \aleph_0 + \aleph_0 = \aleph_0,</mrow>
+            <mrow>n \aleph_0 \amp = \aleph_0 + \aleph_0 + \ldots + \aleph_0 = \aleph_0.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Die Verwandlung einer Doppelfolge in eine einfache gibt
+        <md>
+            <mrow>\aleph_0 \aleph_0 = \aleph_0 + \aleph_0 + \aleph_0 + \ldots = \aleph_0,</mrow>
+        </md>
+        also
+        <md>
+            <mrow>\aleph_0^2 = \aleph_0 \aleph_0 = \aleph_0,</mrow>
+        </md>
+        ebenso
+        <md>
+            <mrow>\aleph_0^3 \amp = \aleph_0 \aleph_0 \aleph_0 = \aleph_0,</mrow>
+            <mrow>\aleph_0^n \amp = \aleph_0 \aleph_0 \ldots \aleph_0 = \aleph_0.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Durchläuft <m>i</m> die natürlichen Zahlen, so ist
+        <md>
+            <mrow>\FP_i \mathfrak{a}_i = \mathfrak{a}_1 \mathfrak{a}_2 \mathfrak{a}_3 \ldots</mrow>
+        </md>
+        <!-- page 54 (PDF 68) -->die Mächtigkeit der Menge aller Elementenkomplexe oder Folgen
+        <m>(a_1, a_2, a_3, \ldots)</m>, wo jedes <m>a_i</m> eine Menge <m>A_i</m> der Mächtigkeit
+        <m>\mathfrak{a}_i</m> durchläuft; sind alle diese Mächtigkeiten gleich
+        (<m>\mathfrak{a}_i = \mathfrak{a}</m>), so entsteht die Potenz
+        <md>
+            <mrow>\FP_i \mathfrak{a} = \mathfrak{a}\mathfrak{a}\mathfrak{a} \ldots = \mathfrak{a}^{\aleph_0}.</mrow>
+        </md>
+        Z. B. ist <m>2^{\aleph_0}</m> die Mächtigkeit der Menge aller Folgen, die aus zwei Elementen,
+        etwa den Ziffern 0, 1 gebildet sind; <m>10^{\aleph_0}</m> die der Menge aller Folgen, die aus
+        10 Elementen, etwa den Ziffern 0, 1, ..., 9 gebildet sind, oder, wenn man jeder solchen Folge
+        <m>(a_1, a_2, a_3, \ldots)</m> den Dezimalbruch
+        <md>
+            <mrow>0{,}\, a_1\, a_2\, a_3 \ldots = \frac{a_1}{10} + \frac{a_2}{10^2} + \frac{a_3}{10^3} + \ldots</mrow>
+        </md>
+        zuordnet, so ist <m>10^{\aleph_0}</m> die Mächtigkeit der Menge dieser Dezimalbrüche, wobei zwei
+        Dezimalbrüche auch dann noch als verschieden anzusehen sind, wenn sie dieselbe reelle Zahl
+        darstellen (z. B. <m>0{,}4999\ldots</m> und <m>0{,}5000\ldots</m>).
+    </p>
+
+    <p>
+        Die Mächtigkeit der Menge aller Folgen natürlicher Zahlen ist
+        <md>
+            <mrow>\aleph_0^{\aleph_0} = \aleph_0 \aleph_0 \aleph_0 \ldots</mrow>
+        </md>
+    </p>
+
+    <p>
+        Hat <m>A</m> die Mächtigkeit <m>\mathfrak{a}</m>, so hat die Menge aller Teilmengen von
+        <m>A</m> die Mächtigkeit <m>2^{\mathfrak{a}}</m>
+        (<xref ref="ch2-sec-summe-produkt-potenz" text="custom">Kap. II, § 2</xref>, Schluß).
+    </p>
+</section>
+
+<!-- Original: § 4. Ungleichungen zwischen Mächtigkeiten. -->
+<section xml:id="ch3-sec-ungleichungen">
+    <title>Ungleichungen zwischen Mächtigkeiten</title>
+
+    <p>
+        Unsere Kenntnisse in bezug auf die Vergleichung von Kardinalzahlen sind noch sehr gering; wir
+        stellen hier die bezüglichen Sätze zusammen.
+    </p>
+
+    <p>
+        Zunächst folgt aus der Definition von Summe und Produkt unmittelbar, daß bei gleichem Argument
+        <md>
+            <mrow>\sum_i \mathfrak{a}_i \amp \leqq \sum_i \mathfrak{b}_i,</mrow>
+            <mrow>\FP_i \mathfrak{a}_i \amp \leqq \FP_i \mathfrak{b}_i</mrow>
+        </md>
+        ist, falls, für jedes <m>i</m>, <m>\mathfrak{a}_i \leqq \mathfrak{b}_i</m> ist.
+        Selbst wenn, für jedes <m>i</m>, <m>\mathfrak{a}_i \lt \mathfrak{b}_i</m> ist, darf in diesen
+        Formeln das Gleichheitszeichen nicht ausgeschlossen werden,<!-- Original: footnote 1 --><fn xml:id="ch3-fn-satz-iv">Vgl. dagegen den <xref ref="ch3-thm-koenig" text="custom">Satz IV</xref>.</fn>
+        wie für die Summen das Beispiel (<m>i = 1, 2, 3, \ldots</m>)
+        <md>
+            <mrow>\sum_i 1 = \sum_i 2 = \aleph_0</mrow>
+        </md>
+        lehrt; wir werden nachher sehen, daß auch <m>\FP_i 2 = \FP_i 3</m> ist
+        (<xref ref="ch3-sec-maechtigkeiten" text="custom">§ 5</xref>, <xref ref="ch3-eq-5-1"/>).
+    </p>
+
+    <p>
+        Insbesondere ist
+        <md>
+            <mrow>\mathfrak{a} \amp = \mathfrak{a} + 0 \leqq \mathfrak{a} + \mathfrak{b},</mrow>
+            <mrow>\mathfrak{a} \amp = \mathfrak{a} \cdot 1 \leqq \mathfrak{a}\mathfrak{b} \quad \text{für} \quad \mathfrak{b} \gt 0.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Ein Produkt verschwindet nur, wenn einer seiner Faktoren verschwindet.
+        Denn der Mengenkomplex <m>(A_1, A_2, \ldots)</m> enthält, wenn alle <m>A_i \supset 0</m>,
+        mindestens einen Elementenkomplex <m>(a_1, a_2, \ldots)</m>.
+    </p>
+
+    <p>
+        <!-- page 55 (PDF 69) -->Mit Hilfe des assoziativen Gesetzes kann man auch Summen und Produkte
+        verschiedener Argumente vergleichen.
+        Z. B. ist
+        <md>
+            <mrow>\sum_i^{J_1 + J_2} \mathfrak{a}_i \amp = \sum_i^{J_1} \mathfrak{a}_i + \sum_i^{J_2} \mathfrak{a}_i \geqq \sum_i^{J_1} \mathfrak{a}_i,</mrow>
+            <mrow>\FP_i^{J_1 + J_2} \mathfrak{a}_i \amp = \FP_i^{J_1} \mathfrak{a}_i \cdot \FP_i^{J_2} \mathfrak{a}_i \geqq \FP_i^{J_1} \mathfrak{a}_i,</mrow>
+        </md>
+        letzteres nur, falls, für jedes Element <m>i</m> von <m>J_2</m>, <m>\mathfrak{a}_i \gt 0</m>.
+    </p>
+
+    <p>
+        Für Potenzen folgt daraus:
+        <md>
+            <mrow>\mathfrak{a}^{\mathfrak{i}} \leqq (\mathfrak{a} + \mathfrak{b})^{\mathfrak{i}}, \quad \mathfrak{a}^{\mathfrak{i}} \leqq \mathfrak{a}^{\mathfrak{i} + \mathfrak{k}}.</mrow>
+        </md>
+        <!-- The second exponent is read as Fraktur i + k; the k is small and worn (PDF 69, 600 dpi). -->
+    </p>
+
+    <p>
+        Weiter beweisen wir jetzt folgende Sätze:
+    </p>
+
+    <!-- Original: I., statement in spaced type -->
+    <theorem xml:id="ch3-thm-unendlich-abzaehlbar">
+        <statement>
+            <p>
+                Jede unendliche Mächtigkeit ist <m>\geqq \aleph_0</m>; d. h. jede unendliche Menge
+                enthält eine abzählbare Teilmenge.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Denn die unendliche Menge <m>A</m> enthält mindestens ein Element <m>a_1</m>; die Menge
+        <m>A_1 = A - \{a_1\}</m> ist noch unendlich und enthält wieder ein Element <m>a_2</m>, das von
+        <m>a_1</m> verschieden ist; die Menge
+        <md>
+            <mrow>A_2 = A_1 - \{a_2\} = A - \{a_1, a_2\}</mrow>
+        </md>
+        enthält wieder ein von <m>a_1</m>, <m>a_2</m> verschiedenes Element <m>a_3</m> usw.
+        Da für jede natürliche Zahl <m>n</m> die Menge <m>A_n = A - \{a_1, a_2, \ldots, a_n\}</m> noch
+        unendlich ist und ein weiteres Element <m>a_{n+1}</m> enthält, so enthält <m>A</m> die Menge
+        <m>\{a_1, a_2, \ldots\}</m>, die mit der Menge <m>\{1, 2, \ldots\}</m> der natürlichen Zahlen
+        äquivalent ist.<!-- Original: footnote 1 --><fn xml:id="ch3-fn-wohlordnung">Hierzu ist der spätere Beweis (<xref ref="ch5" text="custom">Kap. V</xref>) zu vergleichen, daß jede Menge wohlgeordnet werden kann.</fn>
+    </p>
+
+    <p>
+        Mit Rücksicht auf <xref ref="ch3-thm-unendlich-abzaehlbar" text="custom">I</xref> kann
+        <m>\aleph_0</m> als <em>kleinste</em> unendliche Mächtigkeit bezeichnet werden; man nennt es auch
+        die <em>erste Mächtigkeit</em>.
+    </p>
+
+    <p>
+        Jede unendliche Teilmenge einer abzählbaren Menge (z. B. die Menge der Primzahlen) ist
+        abzählbar.
+        Denn ihre Mächtigkeit ist <m>\leqq \aleph_0</m>, nach
+        <xref ref="ch3-thm-unendlich-abzaehlbar" text="custom">I</xref> aber auch
+        <m>\geqq \aleph_0</m>, also nach dem Äquivalenzsatz <m>= \aleph_0</m>.
+    </p>
+
+    <p>
+        Jede unendliche Menge <m>A</m> kann nach dem Obigen in der Gestalt
+        <md>
+            <mrow>A = B + C</mrow>
+        </md>
+        dargestellt werden, wo <m>C = \{c_1, c_2, \ldots\}</m> eine abzählbare Menge ist.
+        Oder jede unendliche Mächtigkeit <m>\mathfrak{a}</m> kann in der Form
+        <md>
+            <mrow>\mathfrak{a} = \mathfrak{b} + \aleph_0</mrow>
+        </md>
+        dargestellt werden.
+        Es folgt daraus für jede natürliche Zahl <m>n</m>
+        <md>
+            <mrow>\mathfrak{a} + n = (\mathfrak{b} + \aleph_0) + n = \mathfrak{b} + (\aleph_0 + n) = \mathfrak{b} + \aleph_0 = \mathfrak{a},</mrow>
+        </md>
+        ebenso
+        <md>
+            <mrow>\mathfrak{a} + \aleph_0 = (\mathfrak{b} + \aleph_0) + \aleph_0 = \mathfrak{b} + (\aleph_0 + \aleph_0) = \mathfrak{b} + \aleph_0 = \mathfrak{a};</mrow>
+        </md>
+        jede unendliche Kardinalzahl bleibt also bei Hinzufügung einer endlichen oder von
+        <m>\aleph_0</m> ungeändert.
+    </p>
+
+    <p>
+        <!-- page 56 (PDF 70) --><em>Jede unendliche Menge ist einer echten Teilmenge äquivalent.</em>
+        Z. B. ist ja bei der obigen Zerlegung
+        <md>
+            <mrow>A \amp = B + \{c_1, c_2, c_3, \ldots\}</mrow>
+            <mrow>\amp \sim B + \{c_2, c_3, c_4, \ldots\}</mrow>
+            <mrow>\amp \sim B + \{c_2, c_4, c_6, \ldots\}</mrow>
+        </md>
+        und dergl.
+        Umgekehrt ist eine Menge, die einer echten Teilmenge äquivalent ist, notwendig unendlich, d. h.
+        nicht endlich.
+        Nach dem Vorgang von R. <em>Dedekind</em> wird die Äquivalenz mit einer echten Teilmenge
+        bisweilen als <em>Definition</em> der unendlichen Mengen gewählt.
+    </p>
+
+    <p>
+        Entfernt man von einer unendlichen Menge <m>A</m> endlich viele Elemente, so bleibt eine mit
+        <m>A</m> äquivalente Menge.
+        Denn ist
+        <md>
+            <mrow>\mathfrak{a} = \mathfrak{b} + n,</mrow>
+        </md>
+        so ist mit <m>\mathfrak{a}</m> auch <m>\mathfrak{b}</m> unendlich, also nach dem vorigen
+        <md>
+            <mrow>\mathfrak{b} = \mathfrak{b} + n = \mathfrak{a}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Entfernt man von einer <em>unabzählbaren</em><!-- Original: footnote 1 --><fn xml:id="ch3-fn-unabzaehlbar">Darunter verstehen wir eine <em>unendliche</em>, nicht abzählbare Menge.</fn>
+        Menge <m>A</m> eine abzählbare Menge, so bleibt eine mit <m>A</m> äquivalente Menge.
+        Denn ist
+        <md>
+            <mrow>\mathfrak{a} = \mathfrak{b} + \aleph_0,</mrow>
+        </md>
+        so ist unter den gemachten Voraussetzungen <m>\mathfrak{b}</m> unendlich, also
+        <md>
+            <mrow>\mathfrak{b} = \mathfrak{b} + \aleph_0 = \mathfrak{a}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: II., statement in spaced type -->
+    <theorem xml:id="ch3-thm-potenzmenge">
+        <statement>
+            <p>
+                Es ist stets <m>2^{\mathfrak{a}} \gt \mathfrak{a}</m>, d. h. die Menge der Teilmengen
+                einer Menge <m>A</m> ist von größerer Mächtigkeit als <m>A</m> selbst.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Bezeichnet <m>\mathfrak{A}</m> das System der Teilmengen von <m>A</m>, so ist zunächst
+        <m>A</m> einem Teilsystem von <m>\mathfrak{A}</m> äquivalent, denn jedem Element <m>a</m>
+        entspricht umkehrbar eindeutig die aus diesem einen Element <m>a</m> bestehende Teilmenge
+        <m>\{a\}</m>.
+        Jedenfalls ist also <m>\mathfrak{a} \leqq 2^{\mathfrak{a}}</m>.
+    </p>
+
+    <p>
+        Daß aber nicht <m>\mathfrak{a} = 2^{\mathfrak{a}}</m> sein kann (also
+        <m>\mathfrak{a} \lt 2^{\mathfrak{a}}</m> sein muß), zeigen wir so: ist <m>\mathfrak{A}'</m> ein
+        mit <m>A</m> äquivalentes System von Teilmengen
+        (<m>\mathfrak{A}' \subseteq \mathfrak{A}</m>, <m>\mathfrak{A}' \sim A</m>), so kann
+        <m>\mathfrak{A}'</m> nicht mit dem ganzen System <m>\mathfrak{A}</m> identisch sein.
+        In der Tat, es entspreche umkehrbar eindeutig jedem Element <m>a</m> eine Teilmenge
+        <m>A_a</m>, und die letzteren bilden also das System <m>\mathfrak{A}'</m>.
+        Die Menge
+        <md>
+            <mrow>B = A - \sum_a^A \mathfrak{D}(\{a\}, A_a)</mrow>
+        </md>
+        ist dann eine Teilmenge von <m>A</m><!-- A small dot after A on the page (PDF 70), probably a speck; read as no punctuation. -->
+        und besteht aus denjenigen Elementen <m>a</m>, die nicht Elemente der zugehörigen Menge
+        <m>A_a</m> sind; d. h. gehört <m>a</m> zu <m>A_a</m>, so gehört es nicht zu <m>B</m>, und gehört
+        <m>a</m> nicht zu <m>A_a</m>, so gehört es zu <m>B</m>.
+        Infolgedessen ist <m>B</m> von jedem <m>A_a</m> verschieden und gehört dem System
+        <m>\mathfrak{A}'</m> nicht an.
+    </p>
+
+    <p>
+        Hiermit erkennen wir, daß nicht etwa alle unendlichen Mengen <!-- page 57 (PDF 71) -->von
+        gleicher Mächtigkeit sind; das Unendliche ist nicht schlechthin die indifferente Negation des
+        Endlichen, sondern wie dieses der Abstufung fähig.
+        Wir erhalten aus einer unendlichen Mächtigkeit <m>\mathfrak{a}</m> (z. B. <m>\aleph_0</m>) der
+        Reihe nach höhere, indem wir bilden
+        <md>
+            <mrow>\mathfrak{a}_1 \amp = 2^{\mathfrak{a}} \gt \mathfrak{a},</mrow>
+            <mrow>\mathfrak{a}_2 \amp = 2^{\mathfrak{a}_1} \gt \mathfrak{a}_1,</mrow>
+            <mrow>\mathfrak{a}_3 \amp = 2^{\mathfrak{a}_2} \gt \mathfrak{a}_2 \quad \text{usw.}</mrow>
+        </md>
+        Übrigens gilt der Satz auch für endliche Kardinalzahlen, z. B.
+        <md>
+            <mrow>1 \amp = 2^0 \gt 0,</mrow>
+            <mrow>2 \amp = 2^1 \gt 1,</mrow>
+            <mrow>4 \amp = 2^2 \gt 2,</mrow>
+            <mrow>8 \amp = 2^3 \gt 3 \quad \text{usw.}</mrow>
+        </md>
+    </p>
+
+    <!-- Original: III., statement in spaced type -->
+    <theorem xml:id="ch3-thm-summe-groesser">
+        <statement>
+            <p>
+                Ist <m>(\mathfrak{a}_i, \mathfrak{a}_k, \ldots)</m> ein Komplex von Kardinalzahlen, worin
+                zu jeder Kardinalzahl <m>\mathfrak{a}_i</m> eine größere
+                <m>\mathfrak{a}_k \gt \mathfrak{a}_i</m> vorhanden ist, so ist die Summe
+                <md>
+                    <mrow>\sum_i \mathfrak{a}_i</mrow>
+                </md>
+                größer als jede Zahl des Komplexes.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        In der Tat ist ja
+        <md>
+            <mrow>\sum_i \mathfrak{a}_i \geqq \mathfrak{a}_k \gt \mathfrak{a}_i.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Das gleiche gilt von einer Menge von Kardinalzahlen: eine solche Menge umfaßt also niemals alle
+        Kardinalzahlen, und die Gesamtheit aller Kardinalzahlen kann nicht als Menge angesehen werden
+        (vgl. <xref ref="ch1-sec-mengenbegriff" text="custom">Kap. I, § 1</xref>).
+    </p>
+
+    <p>
+        Danach kommt der Prozeß des Aufsteigens zu immer höheren Mächtigkeiten nie zum Abschluß.
+        Haben wir z. B. aus einer Mächtigkeit <m>\mathfrak{a}</m> nach der vorhin angegebenen Methode
+        die Folge aufsteigender Mächtigkeiten
+        <md>
+            <mrow>\mathfrak{a} \lt \mathfrak{a}_1 \lt \mathfrak{a}_2 \lt \ldots</mrow>
+        </md>
+        gebildet, so ist
+        <md>
+            <mrow>\mathfrak{b} = \mathfrak{a} + \mathfrak{a}_1 + \mathfrak{a}_2 + \ldots</mrow>
+        </md>
+        eine Mächtigkeit über allen <m>\mathfrak{a}_i</m>, mit der nun wieder
+        <m>2^{\mathfrak{b}} \gt \mathfrak{b}</m> usf. gebildet werden kann.
+    </p>
+
+    <!-- Original: IV. (Satz von J. König.), statement in spaced type -->
+    <theorem xml:id="ch3-thm-koenig">
+        <title>Satz von J. König</title>
+        <statement>
+            <p>
+                Sind <m>(\mathfrak{a}_1, \mathfrak{a}_2, \ldots, \mathfrak{a}_i, \ldots)</m> und
+                <m>(\mathfrak{b}_1, \mathfrak{b}_2, \ldots, \mathfrak{b}_i, \ldots)</m> zwei
+                Zahlenkomplexe desselben Arguments und ist, für jedes <m>i</m>,
+                <m>\mathfrak{a}_i \lt \mathfrak{b}_i</m>, so ist
+                <md>
+                    <mrow>\sum_i \mathfrak{a}_i \lt \FP_i \mathfrak{b}_i.</mrow>
+                </md>
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Die Summe ist die Mächtigkeit einer Menge
+                <md>
+                    <mrow>S = \sum_i A_i = A_1 + A_2 + \ldots + A_i + \ldots,</mrow>
+                </md>
+                <!-- page 58 (PDF 72) -->wo die <m>A_i</m> paarweise fremde Mengen der Mächtigkeit
+                <m>\mathfrak{a}_i</m> sind, das Produkt die Mächtigkeit einer Menge
+                <md>
+                    <mrow>P = \FP_i B_i = B_1 B_2 \ldots B_i \ldots,</mrow>
+                </md>
+                wo die <m>B_i</m> Mengen der Mächtigkeit <m>\mathfrak{b}_i</m> sind.
+                <m>A_i</m> ist hierbei einer Teilmenge von <m>B_i</m> äquivalent, und wegen der
+                Ersetzbarkeit der <m>A_i</m> oder <m>B_i</m> durch äquivalente Mengen können wir
+                <m>A_i \subset B_i</m>,
+                <md>
+                    <mrow>B_i = A_i + C_i</mrow>
+                </md>
+                annehmen, wo <m>C_i \supset 0</m>, weil sonst <m>\mathfrak{a}_i = \mathfrak{b}_i</m> sein
+                würde.
+            </p>
+
+            <p>
+                Die Elemente von <m>P</m> sind die verschiedenen Elementkomplexe
+                <md>
+                    <mrow>p = (b_1, b_2, \ldots, b_i, \ldots),</mrow>
+                </md>
+                wo <m>\mathfrak{b}_i</m><!-- As printed (PDF 72, 600 dpi): a Fraktur b, although the element b_i of the display above is meant. -->
+                die Menge <m>B_i</m> zu durchlaufen hat.
+            </p>
+
+            <p>
+                Zunächst ist nun <m>S</m> einer Teilmenge von <m>P</m> äquivalent, also
+                <md>
+                    <mrow>\sum_i \mathfrak{a}_i \leqq \FP_i \mathfrak{b}_i.</mrow>
+                </md>
+                Dann versteht man unter <m>c_i</m> ein bestimmtes, festes Element von <m>C_i</m>,
+                während <m>a_i</m> die sämtlichen Elemente von <m>A_i</m> durchlaufen soll, so bilden
+                die Komplexe
+                <md>
+                    <mrow>(a_1, c_2, c_3, \ldots, c_i, \ldots)</mrow>
+                    <mrow>(c_1, a_2, c_3, \ldots, c_i, \ldots)</mrow>
+                    <mrow>.\quad .\quad .\quad .\quad .</mrow>
+                    <mrow>(c_1, c_2, c_3, \ldots, a_i, \ldots)</mrow>
+                    <mrow>.\quad .\quad .\quad .\quad .</mrow>
+                </md>
+                Mengen, die resp. mit <m>A_1</m>, <m>A_2</m>, ..., <m>A_i</m>, ... äquivalent und
+                paarweise fremd sind, da ja z. B. wegen <m>a_1 \neq c_1</m>, <m>a_2 \neq c_2</m> kein
+                Komplex der ersten Zeile mit einem der zweiten Zeile übereinstimmen kann.
+                Die Menge aller dieser Komplexe ist also eine mit
+                <md>
+                    <mrow>A_1 + A_2 + \ldots + A_i + \ldots = S</mrow>
+                </md>
+                äquivalente Teilmenge von <m>P</m>.
+            </p>
+
+            <p>
+                Daß andererseits nicht <m>S \sim P</m> sein kann, zeigen wir wieder so: <m>Q</m> sei
+                eine mit <m>S</m> äquivalente Teilmenge von <m>P</m>
+                (<m>Q \subseteq P</m>, <m>Q \sim S</m>), dann kann <m>Q</m> nicht mit der ganzen Menge
+                <m>P</m> identisch sein.
+                Vermöge der umkehrbar eindeutigen Beziehung zwischen <m>S</m> und <m>Q</m> entspricht
+                jedem <m>A_i</m> eine äquivalente Teilmenge <m>Q_i</m> von <m>Q</m>, und es ist
+                <md>
+                    <mrow>Q = Q_1 + Q_2 + \ldots + Q_i + \ldots</mrow>
+                </md>
+            </p>
+
+            <p>
+                Es sei <m>p = (b_1, b_2, \ldots, b_i, \ldots)</m> ein zu <m>Q_i</m> gehöriger Komplex,
+                und wir fassen insbesondere das dem Index <m>i</m> entsprechende Element <m>b_i</m> ins
+                Auge.
+                Wegen <m>A_i \sim Q_i</m> entspricht jedem Element <m>a_i</m> von <m>A_i</m> ein solches
+                Element <m>b_i</m>, jedem Element <m>a_i'</m> von <m>A_i</m> wieder ein Element
+                <m>b_i'</m>, das von <m>b_i</m> nicht notwendig verschieden ist.
+                Diese sämtlichen Elemente <m>b_i</m> bilden also, wenn <m>p</m> die Menge <m>Q_i</m>
+                durchläuft, eine Menge <m>D_i</m>
+                <!-- page 59 (PDF 73) --><m>\subseteq B_i</m>),<!-- As printed: PDF 72 ends with "eine Menge D_i" (the line is full; nothing is lost at the edge) and PDF 73 begins "≦ B_i),", so the closing parenthesis has no opening one. -->
+                deren Elemente eindeutig, nicht notwendig umkehrbar eindeutig, den Elementen <m>a_i</m>
+                entsprechen, und deren Mächtigkeit also <m>\mathfrak{d}_i \leqq \mathfrak{a}_i</m>.
+                Setzt man also jetzt
+                <md>
+                    <mrow>B_i = D_i + E_i,</mrow>
+                </md>
+                so ist <m>E_i \supset 0</m>, da sonst <m>\mathfrak{b}_i \leqq \mathfrak{a}_i</m> wäre.
+                Wählt man nun endlich aus jeder Menge <m>E_i</m> beliebig ein Element <m>e_i</m>, so ist
+                <md>
+                    <mrow>(e_1, e_2, \ldots, e_i, \ldots)</mrow>
+                </md>
+                ein Elementenkomplex, der nicht zu <m>Q_i</m> gehört, da ein zu <m>Q_i</m> gehöriger
+                Komplex von der Form
+                <md>
+                    <mrow>(b_1, b_2, \ldots, d_i, \ldots)</mrow>
+                </md>
+                und <m>d_i \neq e_i</m> ist.
+                Da dies für jedes <m>i</m> gilt, so gehört jener Komplex auch nicht zu
+                <m>Q = \sum\limits_i Q_i</m>, und <m>Q</m> ist demnach nicht mit <m>P</m> identisch.
+            </p>
+        </proof>
+    </theorem>
+
+    <p>
+        Man kann den Satz <xref ref="ch3-thm-potenzmenge" text="custom">II</xref> als Spezialfall
+        dieses Satzes <xref ref="ch3-thm-koenig" text="custom">IV</xref> auffassen.
+        In der Tat ist ja
+        <md>
+            <mrow>\mathfrak{a} = \sum_a^A 1 \lt \FP_a^A 2 = 2^{\mathfrak{a}},</mrow>
+        </md>
+        z. B.
+        <md>
+            <mrow>\aleph_0 = 1 + 1 + 1 + \ldots \lt 2 \cdot 2 \cdot 2 \cdot \ldots = 2^{\aleph_0}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Eine andere Anwendung bezieht sich auf die Summe
+        <m>\mathfrak{a} = \mathfrak{a}_1 + \mathfrak{a}_2 + \ldots</m> und das Produkt
+        <m>\mathfrak{b} = \mathfrak{a}_1 \mathfrak{a}_2 \ldots</m> einer aufsteigenden Folge von
+        Mächtigkeiten, wo
+        <md>
+            <mrow>0 \lt \mathfrak{a}_1 \lt \mathfrak{a}_2 \lt \ldots.</mrow>
+        </md>
+        Man hat hier
+        <md>
+            <mrow>\mathfrak{a}_n \lt \mathfrak{a}_{n+1} \lt \mathfrak{a},</mrow>
+        </md>
+        also
+        <md>
+            <mrow>\mathfrak{a}_1 + \mathfrak{a}_2 + \mathfrak{a}_3 + \ldots \amp \lt \mathfrak{a}_2 \mathfrak{a}_3 \mathfrak{a}_4 \ldots = 1 \cdot \mathfrak{a}_2 \mathfrak{a}_3 \mathfrak{a}_4 \ldots</mrow>
+            <mrow>\amp \leqq \mathfrak{a}_1 \mathfrak{a}_2 \mathfrak{a}_3 \ldots \leqq \mathfrak{a}\mathfrak{a}\mathfrak{a} \ldots,</mrow>
+        </md>
+        <!-- The first line ends in two faint dots (". .") on the page (PDF 73); read as an ellipsis. -->
+        d. h.
+        <md>
+            <mrow>\mathfrak{a} \lt \mathfrak{b} \leqq \mathfrak{a}^{\aleph_0}.</mrow>
+        </md>
+        Die Summe ist also kleiner als das Produkt, dieses höchstens gleich der <m>\aleph_0</m>ten Potenz
+        der Summe.
+    </p>
+</section>
+
+<!-- Original: § 5. Die Mächtigkeiten ℵ_0, 2^ℵ_0, 2^2^ℵ_0. -->
+<section xml:id="ch3-sec-maechtigkeiten">
+    <title>Die Mächtigkeiten <m>\aleph_0</m>, <m>2^{\aleph_0}</m>, <m>2^{2^{\aleph_0}}</m></title>
+
+    <p>
+        Von diesen wichtigsten Mächtigkeiten sind noch einige Worte zu sagen, wobei sich, da wir sie
+        bereits als Beispiele zu allgemeinen Tatsachen zu verwenden hatten, einige Wiederholungen nicht
+        vermeiden lassen.
+    </p>
+
+    <p>
+        Die <em>erste Mächtigkeit</em> <m>\aleph_0</m>, die der abzählbaren Mengen, kommt allen Mengen
+        zu, die sich als Folgen darstellen lassen, so auch der Summe von zwei, drei oder <m>n</m>
+        Folgen, einer Folge von Folgen oder Doppelfolge oder dem Produkt von zwei Folgen, dem Produkt
+        <!-- page 60 (PDF 74) -->von drei oder <m>n</m> Folgen.
+        Wir zitieren noch einige Beispiele außer den genannten.
+    </p>
+
+    <p>
+        Die Menge der <em>ganzen Zahlen</em>
+        <md>
+            <mrow>\ldots, -3, -2, -1, 0, 1, 2, 3, \ldots</mrow>
+        </md>
+        ist abzählbar, da sie sich in Gestalt der Folge
+        <md>
+            <mrow>0, 1, -1, 2, -2, 3, -3, \ldots</mrow>
+        </md>
+        bringen läßt.
+        Oder auch: sie setzt sich aus der Menge der negativen ganzen Zahlen (die der Menge der positiven
+        äquivalent ist), der Zahl 0 und der der positiven ganzen Zahlen zusammen, hat also die
+        Mächtigkeit
+        <md>
+            <mrow>\aleph_0 + 1 + \aleph_0 = \aleph_0.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Die Menge der <em>rationalen Zahlen</em> ist abzählbar.
+        Betrachten wir etwa die <em>positiven</em> rationalen Zahlen <m>p/q</m> (<m>p, q</m> natürliche
+        Zahlen ohne gemeinsamen Teiler); sie lassen sich in Gestalt einer Folge schreiben, indem man
+        etwa zunächst nach der Summe von Zähler und Nenner, sodann nach dem Zähler ordnet, d. h.
+        <m>p/q</m> vor <m>p'/q'</m> setzt, wenn entweder <m>p + q \lt p' + q'</m> oder
+        <m>p + q = p' + q'</m>, <m>p \lt p'</m>.
+        So entsteht die Folge
+        <md>
+            <mrow>\frac{1}{1}, \frac{1}{2}, \frac{2}{1}, \frac{1}{3}, \frac{3}{1}, \frac{1}{4}, \frac{2}{3}, \frac{3}{2}, \frac{4}{1}, \frac{1}{5}, \frac{5}{1}, \ldots</mrow>
+        </md>
+        Wir können auch sagen: lassen wir jeder rationalen Zahl <m>p/q</m> das geordnete Zahlenpaar
+        <m>(p, q)</m> entsprechen, so erhalten wir eine unendliche Menge von Zahlenpaaren (nicht alle,
+        weil ja <m>p</m> und <m>q</m> teilerfremd sein sollen).
+        Da die Menge <em>aller</em> Paare die Mächtigkeit <m>\aleph_0 \aleph_0 = \aleph_0</m> hat, so
+        hat jede unendliche Teilmenge von ihr ebenfalls die Mächtigkeit <m>\aleph_0</m>.
+    </p>
+
+    <p>
+        Die Menge aller rationalen Zahlen besteht aus den positiven, den negativen und der Zahl 0, hat
+        also wieder die Mächtigkeit <m>\aleph_0</m>.
+    </p>
+
+    <p>
+        Auch die Menge aller rationalen Zahlen <m>r</m> eines Intervalls
+        (<m>a \leqq r \leqq b</m>, für <m>a \lt b</m>) ist abzählbar, da sie unendlich ist.
+        Wir bringen z. B. die rationalen Zahlen zwischen 0 und 1 noch auf eine zweite Art in eine Folge,
+        indem wir erst nach den Nennern, sodann nach den Zählern ordnen:
+        <md>
+            <mrow>\frac{0}{1}, \frac{1}{1}, \frac{1}{2}, \frac{1}{3}, \frac{2}{3}, \frac{1}{4}, \frac{3}{4}, \frac{1}{5}, \frac{2}{5}, \frac{3}{5}, \frac{4}{5}, \ldots</mrow>
+        </md>
+        Die Äquivalenz der Menge der ganzen Zahlen mit der doch viel umfassenderen der rationalen Zahlen
+        gehört mit zu den Tatsachen der Mengenlehre, die bei erster Bekanntschaft den Eindruck des
+        Erstaunlichen, ja Paradoxen hervorrufen: namentlich wenn man das geometrische Bild (die
+        Zuordnung zwischen Zahlen und Punkten einer geraden Linie) vor Augen hat und sich einerseits die
+        in endlichen Abständen isoliert liegenden <q>ganzzahligen</q> Punkte, andererseits
+        <!-- page 61 (PDF 75) -->die über die ganze Linie wie ein Staub von mehr als mikroskopischer
+        Feinheit verteilten <q>rationalen</q> Punkte vergegenwärtigt.
+    </p>
+
+    <p>
+        Die Menge der <em>algebraischen</em> Zahlen ist abzählbar, die ihrerseits wieder unendlich
+        umfassender ist als die der rationalen Zahlen.
+        Die (reelle oder komplexe) algebraische Zahl <m>x</m> genüge der Gleichung <m>n</m>ten Grades
+        <md>
+            <!-- Original: (α) -->
+            <mrow xml:id="ch3-eq-5-alpha">x^n + r_1 x^{n-1} + r_2 x^{n-2} + \ldots + r_{n-1} x + r_n = 0, \tag{$\alpha$}</mrow>
+        </md>
+        wo <m>n</m> eine natürliche Zahl und <m>r_1</m>, <m>r_2</m>, ..., <m>r_n</m> rationale Zahlen
+        sind.
+        Sie heißt eine algebraische Zahl <m>n</m>ten Grades, wenn sie einer Gleichung <m>n</m>ten und
+        nicht niedrigeren Grades genügt; es kann nur eine solche Gleichung niedrigsten Grades von der
+        obigen Form geben, und diese Gleichung ist irreduzibel, d. h. ihre linke Seite nicht in ein
+        Produkt gleichgeformter Ausdrücke niedrigeren Grades zerlegbar.
+        Beschränken wir uns also auf irreduzible Gleichungen, so gehört zu jeder algebraischen Zahl
+        <m>x</m> eine einzige Gleichung
+        <xref ref="ch3-eq-5-alpha" text="custom">(<m>\alpha</m>)</xref> und zu jeder Gleichung
+        <xref ref="ch3-eq-5-alpha" text="custom">(<m>\alpha</m>)</xref> gehören <m>n</m> algebraische
+        Zahlen, ihre <m>n</m> verschiedenen Wurzeln.
+        Ordnen wir nun der Gleichung <xref ref="ch3-eq-5-alpha" text="custom">(<m>\alpha</m>)</xref>
+        den Komplex rationaler Zahlen <m>(r_1, r_2, \ldots, r_n)</m> zu.
+        Es gibt im ganzen <m>\aleph_0^n = \aleph_0</m> solcher Komplexe, darunter unendlich viele, also
+        wieder <m>\aleph_0</m>, die irreduziblen Gleichungen entsprechen; d. h. es gibt
+        <m>\aleph_0</m> irreduzible Gleichungen <m>n</m>ten Grades und
+        <m>n \cdot \aleph_0 = \aleph_0</m> algebraische Zahlen <m>n</m>ten Grades, also endlich
+        <md>
+            <mrow>\sum_n \aleph_0 = \aleph_0 + \aleph_0 + \aleph_0 + \ldots = \aleph_0</mrow>
+        </md>
+        algebraische Zahlen überhaupt.
+        Die rationalen Zahlen sind die algebraischen Zahlen ersten Grades.
+    </p>
+
+    <p>
+        Die Menge aller <em>endlichen Komplexe</em>, die aus den Elementen einer endlichen oder
+        abzählbaren Menge <m>A</m> gebildet werden können, ist abzählbar.
+        Denn die Mächtigkeit der Menge der <m>n</m>-gliedrigen Komplexe
+        <m>(a_1, a_2, \ldots, a_n)</m> ist <m>\mathfrak{a}^n</m>, wenn <m>\mathfrak{a}</m> die
+        Mächtigkeit von <m>A</m>, also eine natürliche Zahl oder <m>\aleph_0</m> ist, und die der Menge
+        aller Komplexe
+        <md>
+            <mrow>\sum_n \mathfrak{a}^n = \aleph_0.</mrow>
+        </md>
+        Man sieht, wie man dies auf die vorigen Beispiele anwenden kann; wenn man z. B. die <m>n</m>
+        Wurzeln der irreduziblen Gleichung
+        <xref ref="ch3-eq-5-alpha" text="custom">(<m>\alpha</m>)</xref> irgendwie numeriert, so kann
+        man ihrer <m>k</m>ten Wurzel den <m>(n + 1)</m> gliedrigen Komplex
+        <m>(r_1, r_2, \ldots, r_n, k)</m> zuordnen.
+        Auch auf außermathematische Dinge ist diese Betrachtung häufig übertragen worden.
+        Aus einem <q>Alphabet</q>, d. h. einer endlichen Menge von <q>Buchstaben</q>, kann man eine
+        abzählbare Menge endlicher Buchstabenkomplexe, d. h. <q>Worte</q> bilden, unter denen sich
+        natürlich auch sinnlose wie abracadabra befinden.
+        Nimmt man zu den Buchstaben weitere Elemente wie
+        <!-- page 62 (PDF 76) -->Interpunktionszeichen, Druckspatien, Ziffern, Noten usw. hinzu, so
+        sieht man, daß auch die Menge aller Bücher, Kataloge, Symphonien, Opern abzählbar ist und
+        abzählbar bleiben würde, wenn man selbst abzählbar viele Zeichen (aber für jeden Komplex nur
+        endlich viele) verwenden wollte.
+        Beschränkt man dagegen, bei endlicher Zeichenzahl, die Komplexe auf eine Maximalzahl von
+        Elementen, indem man etwa Worte von mehr als hundert Buchstaben und Bücher von mehr als einer
+        Million Worten für unstatthaft erklärt, so werden diese Mengen endlich, und wenn man mit
+        <em>Giordano Bruno</em> eine unendliche Menge von Weltkörpern annimmt, mit sprechenden,
+        schreibenden und musizierenden Bewohnern, so folgt mit mathematischer Gewißheit, daß auf
+        unendlich vielen dieser Weltkörper dieselbe Oper mit demselben Libretto, denselben Namen des
+        Komponisten, des Textdichters, der Orchestermitglieder und Sänger aufgeführt werden muß.
+    </p>
+
+    <p>
+        <em>Die Mächtigkeit des Kontinuums.</em>
+        Wir nannten <m>\aleph</m> die Mächtigkeit der Menge aller reellen Zahlen oder aller Punkte einer
+        Geraden.<!-- Original: footnote 1 --><fn xml:id="ch3-fn-synonyma">Wir dürfen jetzt wohl, an die Gewohnheiten der analytischen Geometrie anknüpfend, reelle Zahlen <m>x</m> und Punkte einer Geraden, ebenso geordnete Zahlenpaare <m>(x, y)</m> und Punkte einer Ebene usw. als Synonyma behandeln, obwohl es sich strenggenommen nicht um Identität, sondern nur um Äquivalenz handelt.</fn>
+        Nun wird z. B. durch eine Funktion wie <m>y = \operatorname{tg} x</m>, wo <m>x</m> das
+        Intervall <m>-\frac{\pi}{2} \lt x \lt \frac{\pi}{2}</m>, <m>y</m> alle reellen Zahlen
+        durchläuft, die ganze Gerade auf eine endliche <em>Strecke</em> (ohne Endpunkte) umkehrbar
+        eindeutig abgebildet, und eine leichte Modifikation zeigt, daß die Länge dieser Strecke keine
+        Rolle spielt.
+        Jede noch so kleine Strecke ist also, als Punktmenge, ebenfalls von der Mächtigkeit
+        <m>\aleph</m>, und jede Punktmenge auf der geraden Linie (lineare Punktmenge), die eine Strecke
+        enthält, hat eine Mächtigkeit, die zugleich <m>\leqq \aleph</m> und <m>\geqq \aleph</m>, also
+        <m>= \aleph</m> ist.
+    </p>
+
+    <p>
+        Bildet man die Summe einer endlichen Menge oder Folge<!-- Original: footnote 2 --><fn xml:id="ch3-fn-strecken">z. B. aller Strecken <m>n - 1 \lt x \leqq n</m> (<m>n = 1, 2, 3, \ldots</m>), die zusammen die Halbgerade <m>x \gt 0</m> ergeben.</fn>
+        paarweiser fremder Strecken, so erhält man demgemäß
+        <md>
+            <mrow>2 \aleph \amp = \aleph + \aleph = \aleph,</mrow>
+            <mrow>n \aleph \amp = \aleph + \aleph + \ldots + \aleph = \aleph,</mrow>
+            <mrow>\aleph_0 \aleph \amp = \aleph + \aleph + \aleph + \ldots = \aleph.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Wir hatten gesehen, daß die Menge der Dezimalbrüche
+        <md>
+            <mrow>0{,}\, a_1\, a_2\, a_3 \ldots</mrow>
+        </md>
+        die Mächtigkeit <m>10^{\aleph_0}</m> hat.
+        Nun entspricht jedem solchen Dezimalbruch eine reelle Zahl <m>x</m> des Intervalls
+        <m>0 \leqq x \leqq 1</m>, umgekehrt jeder <!-- page 63 (PDF 77) -->solchen reellen Zahl ein
+        Dezimalbruch oder zwei (z. B. <m>\frac{1}{2} = 0{,}4999\ldots</m> oder
+        <m>= 0{,}5000\ldots</m>).
+        Ist <m>\aleph'</m> die Mächtigkeit der Menge derjenigen reellen Zahlen, denen zwei Dezimalbrüche
+        entsprechen (übrigens ist <m>\aleph' = \aleph_0</m>), so ist also
+        <md>
+            <mrow>10^{\aleph_0} = \aleph + \aleph'</mrow>
+        </md>
+        und dies ist einerseits <m>\geqq \aleph</m>, andererseits
+        <m>\leqq \aleph + \aleph = \aleph</m>, also
+        <md>
+            <mrow>10^{\aleph_0} = \aleph.</mrow>
+        </md>
+        Da die Tatsache, daß wir zehn Finger haben, offenbar auf die Mengenlehre ohne Einfluß ist, so
+        können wir statt dekadischer Brüche auch dyadische, triadische usw. zur Darstellung der reellen
+        Zahlen verwenden und erhalten also
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch3-eq-5-1" number="yes">\aleph = 2^{\aleph_0} = 3^{\aleph_0} = \ldots = (n + 1)^{\aleph_0}</mrow>
+        </md>
+        für jede natürliche Zahl <m>n</m> (während <m>1^{\aleph_0} = 1</m> ist).
+    </p>
+
+    <p>
+        Diese Formel <xref ref="ch3-eq-5-1"/>, die einen merkwürdigen Zusammenhang zwischen
+        <m>\aleph_0</m> und <m>\aleph</m>, zwischen der ersten Mächtigkeit und der des Kontinuums
+        enthüllt, ist für die Mengenlehre fundamental und verdient eingehende Betrachtung.
+    </p>
+
+    <p>
+        Wir wollen die Darstellung der reellen Zahlen durch dyadische Brüche, die der Formel
+        <m>\aleph = 2^{\aleph_0}</m> entspricht, noch in eine etwas andere Form bringen.
+        Ein dyadischer Bruch
+        <md>
+            <mrow>x = \frac{d_1}{2} + \frac{d_2}{4} + \frac{d_3}{8} + \ldots, \quad d_i = 0 \text{ oder } 1</mrow>
+        </md>
+        stellt eine reelle Zahl <m>x</m> dar (<m>0 \leqq x \leqq 1</m>); umgekehrt gehört zu jeder
+        solchen Zahl <m>x</m> ein dyadischer Bruch oder zwei, z. B.
+        <md>
+            <mrow>\frac{1}{2} = \frac{1}{2} + \frac{0}{4} + \frac{0}{8} + \frac{0}{16} + \ldots = \frac{0}{2} + \frac{1}{4} + \frac{1}{8} + \frac{1}{16} + \ldots,</mrow>
+        </md>
+        genau wie das bei den dekadischen Brüchen der Fall war.
+        Um diese Zweideutigkeit zu beseitigen, vereinbaren wir, nur solche dyadische Brüche zuzulassen,
+        die <em>unendlich viele</em> Einsen enthalten; wonach wir uns also in der letzten Formel für die
+        zweite Darstellung zu entscheiden haben.
+        Mit dieser Verabredung liefert jetzt jeder dyadische Bruch eine reelle Zahl <m>x</m> des
+        Intervalls
+        <md>
+            <mrow>0 \lt x \leqq 1</mrow>
+        </md>
+        und umgekehrt jede solche Zahl <m>x</m> einen dyadischen Bruch.
+    </p>
+
+    <p>
+        Schreiben wir dann in der Formel
+        <md>
+            <mrow>x = \sum_n \frac{d_n}{2^n}</mrow>
+        </md>
+        nur die Glieder hin, wo <m>d_n = 1</m>, und lassen die übrigen mit <m>d_n = 0</m> weg, so
+        erhalten wir
+        <md>
+            <mrow>x = \left(\frac{1}{2}\right)^{p_1} + \left(\frac{1}{2}\right)^{p_2} + \left(\frac{1}{2}\right)^{p_3} + \ldots,</mrow>
+        </md>
+        <!-- page 64 (PDF 78) -->wobei <m>p_1 \lt p_2 \lt p_3 \lt \ldots</m> eine Folge wachsender
+        natürlicher Zahlen bedeuten.
+        Endlich formen wir, indem wir
+        <md>
+            <mrow>a_1 = p_1, \quad a_2 = p_2 - p_1, \quad a_3 = p_3 - p_2, \ldots</mrow>
+        </md>
+        setzen, dies in
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch3-eq-5-2" number="yes">x = \left(\frac{1}{2}\right)^{a_1} + \left(\frac{1}{2}\right)^{a_1 + a_2} + \left(\frac{1}{2}\right)^{a_1 + a_2 + a_3} + \ldots</mrow>
+        </md>
+        um, wobei die <m>a_1, a_2, a_3, \ldots</m> eine Folge natürlicher Zahlen bilden.
+        Da wir von dieser Darstellung öfter Gebrauch zu machen haben, wollen wir sie etwas kürzer mit
+        <md>
+            <!-- Original: (2), the same label printed a second time (PDF 78) for the bracket notation; left unnumbered here so that PreTeXt does not add a number the page lacks. -->
+            <mrow xml:id="ch3-eq-5-2-klammer">x = [a_1, a_2, a_3, \ldots]</mrow>
+        </md>
+        bezeichnen.
+        Jetzt entspricht also jeder reellen Zahl <m>x</m> zwischen 0 (exkl.) und 1 (inkl.) umkehrbar
+        eindeutig eine Folge natürlicher Zahlen <m>a_1, a_2, a_3, \ldots</m>, und auf Grund der
+        bekannten Mächtigkeit der Menge dieser Folgen erhalten wir die Gleichung
+        <md>
+            <mrow>\aleph = \aleph_0^{\aleph_0}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Zunächst folgt nun aus <xref ref="ch3-eq-5-1"/> nach dem Satze
+        <xref ref="ch3-thm-potenzmenge" text="custom">§ 4, II</xref>
+        <md>
+            <mrow>\aleph = 2^{\aleph_0} \gt \aleph_0,</mrow>
+        </md>
+        <em>das Kontinuum (die Menge der reellen Zahlen) ist nicht abzählbar.</em>
+        Die reellen Zahlen lassen sich also nicht in eine Folge bringen.
+        Um uns diesen wichtigen Sachverhalt noch einmal klar zu machen, wobei wir natürlich nur den
+        Grundgedanken des Beweises von <xref ref="ch3-thm-potenzmenge" text="custom">§ 4, II</xref>
+        variieren, zeigen wir, daß es zu jeder Folge reeller Zahlen noch eine weitere, von allen
+        verschiedene reelle Zahl gibt.
+        Sei, etwa in Dezimalbruchform,
+        <md>
+            <mrow>a \amp = 0{,}\, a_1\, a_2\, a_3 \ldots</mrow>
+            <mrow>b \amp = 0{,}\, b_1\, b_2\, b_3 \ldots</mrow>
+            <mrow>c \amp = 0{,}\, c_1\, c_2\, c_3 \ldots</mrow>
+            <mrow>\amp .\quad .\quad .\quad .\quad .</mrow>
+        </md>
+        eine Folge reeller Zahlen des Intervalls 0, 1.
+        Wir können dann ohne weiteres einen von allen diesen verschiedenen <em>Dezimalbruch</em>
+        <md>
+            <mrow>x = 0{,}\, x_1\, x_2\, x_3 \ldots</mrow>
+        </md>
+        angeben, indem wir nur einfach
+        <md>
+            <mrow>x_1 \neq a_1, \quad x_2 \neq b_2, \quad x_3 \neq c_3, \ldots</mrow>
+        </md>
+        wählen, und können durch Vermeidung der Ziffern 0 und 9 nebenbei dafür sorgen, daß auch dem
+        <em>Werte</em> nach <m>x</m> von <m>a, b, c, \ldots</m> verschieden ausfällt.
+    </p>
+
+    <p>
+        Nach den Bemerkungen im Anschluß an
+        <xref ref="ch3-thm-unendlich-abzaehlbar" text="custom">§ 4, I</xref> bleibt, wenn man von den
+        reellen Zahlen endlich oder abzählbar viele entfernt, immer noch eine Menge der Mächtigkeit
+        <m>\aleph</m> zurück.
+        Entfernt man die abzählbare Menge der rationalen Zahlen, so bleibt die Menge der
+        <em>irrationalen</em>, entfernt man die abzählbare Menge <!-- page 65 (PDF 79) -->der (reellen)
+        algebraischen Zahlen, so bleibt die Menge der <em>transzendenten</em> Zahlen; beide Mengen haben
+        die Mächtigkeit <m>\aleph</m>, und es gibt also, sozusagen, unendlich viel mehr irrationale als
+        rationale, unendlich viel mehr transzendente als algebraische Zahlen.
+    </p>
+
+    <p>
+        Wir können auch eine einfache Zuordnung zwischen der Menge aller reellen Zahlen <m>x</m> des
+        Intervalls <m>0 \lt x \leqq 1</m> und der Menge aller irrationalen Zahlen <m>y</m> desselben
+        Intervalls <m>0 \lt y \lt 1</m> angeben, indem wir nämlich der Folge natürlicher Zahlen
+        <m>(a_1, a_2, a_3, \ldots)</m> einerseits nach <xref ref="ch3-eq-5-2"/> die Zahl <m>x</m>,
+        andererseits den <em>Kettenbruch</em>
+        <md>
+            <mrow>y = \cfrac{1}{a_1 + \cfrac{1}{a_2 + \cfrac{1}{a_3 + \ldots}}}</mrow>
+        </md>
+        zuordnen.
+    </p>
+
+    <p>
+        Wir sahen, daß <m>\aleph \gt \aleph_0</m>.
+        Schon vor vielen Jahren hat G. <em>Cantor</em> die Vermutung ausgesprochen, daß <m>\aleph</m>
+        die auf <m>\aleph_0</m> nächstfolgende Mächtigkeit sei, d. h. daß jede unabzählbare Menge eine
+        Mächtigkeit <m>\geqq \aleph</m> habe.
+        Wir werden später eine solche auf <m>\aleph_0</m> unmittelbar folgende Mächtigkeit, die
+        <em>zweite Mächtigkeit</em> <m>\aleph_1</m>, auf anderem Wege kennen lernen.
+        Für diese wissen wir dann, daß <m>\aleph \geqq \aleph_1</m>; die <em>Cantor</em>sche Vermutung
+        lautet also, daß <m>\aleph = \aleph_1</m>.
+        Der Beweis oder die Widerlegung dieser Vermutung, das <em>Kontinuumproblem</em>, hat bis jetzt
+        allen Bemühungen widerstanden.
+    </p>
+
+    <p>
+        Da sich die Punkte der Ebene umkehrbar eindeutig den geordneten Paaren <m>(x, y)</m> reeller
+        Zahlen zuordnen lassen, so hat ihre Menge die Mächtigkeit <m>\aleph\aleph = \aleph^2</m>.
+        In ähnlicher elementarer Weise, wie man die Gerade auf eine Strecke (ohne Endpunkte)
+        eineindeutig abbilden konnte, kann man auch die Ebene auf ein Quadrat, ein Rechteck, einen Kreis
+        (d. h. auf das Innere dieser Flächen) abbilden, und erkennt somit, daß jede ebene Punktmenge,
+        die ein Quadrat enthält, jede <em>zweidimensionale</em> Punktmenge (wie wir der Kürze halber
+        sagen wollen, vorbehaltlich späterer eingehender Diskussion des Begriffs Dimension) dieselbe
+        Mächtigkeit <m>\aleph^2</m> hat.
+        Nun ist aber nach <xref ref="ch3-eq-5-1"/> und den Potenzgesetzen
+        <md>
+            <mrow>\aleph^2 = \aleph\aleph = 2^{\aleph_0} \cdot 2^{\aleph_0} = 2^{\aleph_0 + \aleph_0} = 2^{\aleph_0} = \aleph,</mrow>
+        </md>
+        <em>die Ebene hat also nur dieselbe Mächtigkeit wie die Gerade</em>, das Quadrat dieselbe wie die
+        Strecke, eine zweidimensionale Punktmenge dieselbe wie eine eindimensionale.
+        Diese ebenfalls höchst paradoxe Entdeckung G. <em>Cantor</em>s, die den Dimensionenbegriff
+        vollkommen umzustoßen und den Unterschied zwischen Linien und Flächen aufzuheben scheint, wollen
+        wir uns auch noch einmal direkt <!-- page 66 (PDF 80) -->klar machen, wobei wir ja weiter nichts
+        tun, als die obige abstrakte Formel in die entsprechenden Verknüpfungen zwischen Mengen
+        zurückübersetzen.
+    </p>
+
+    <p>
+        Benutzen wir die Darstellung <xref ref="ch3-eq-5-2"/>, so können wir einem geordneten Paar
+        <m>p = (x, y)</m> von zwei reellen Zahlen
+        <md>
+            <mrow>x \amp = [a_1, a_2, a_3, \ldots]</mrow>
+            <mrow>y \amp = [b_1, b_2, b_3, \ldots]</mrow>
+        </md>
+        unmittelbar eine dritte Zahl
+        <md>
+            <mrow>t = [a_1, b_1, a_2, b_2, a_3, b_3, \ldots]</mrow>
+        </md>
+        <!-- The ellipsis in t has a stray mark in the print (PDF 80); read as an ellipsis. -->
+        zuordnen, die hierdurch (wegen der Eindeutigkeit der Darstellung <xref ref="ch3-eq-5-2"/> d. h.
+        der umkehrbar eindeutigen Beziehung zwischen <m>x</m> und der Zahlenfolge
+        <m>a_1, a_2, \ldots</m>) eine eindeutige Funktion
+        <md>
+            <mrow>t = F(p) = f(x, y)</mrow>
+        </md>
+        von <m>p</m> oder <m>x, y</m> wird.
+        Ist umgekehrt
+        <md>
+            <mrow>t = [c_1, c_2, c_3, c_4, \ldots]</mrow>
+        </md>
+        gegeben, so erhält man daraus
+        <md>
+            <mrow>x \amp = [c_1, c_3, c_5, \ldots]</mrow>
+            <mrow>y \amp = [c_2, c_4, c_6, \ldots]</mrow>
+        </md>
+        und es werden <m>x, y, p</m> eindeutige Funktionen von <m>t</m>:
+        <md>
+            <mrow>p = \Phi(t), \quad x = \varphi(t), \quad y = \psi(t).</mrow>
+        </md>
+        Damit ist also eine umkehrbar eindeutige Beziehung zwischen der Strecke
+        <md>
+            <mrow>0 \lt t \leqq 1</mrow>
+        </md>
+        und dem (halbberandeten) Quadrat
+        <md>
+            <mrow>0 \lt x \leqq 1, \quad 0 \lt y \leqq 1</mrow>
+        </md>
+        hergestellt.
+        Der Übergang zwischen <m>x, y</m> und <m>t</m> ist ja nichts anderes als der zwischen einem Paar
+        von Folgen und einer einfachen Folge, also die konkrete Deutung der Formel
+        <m>\aleph_0 + \aleph_0 = \aleph_0</m>, auf der eben die Gleichung <m>\aleph^2 = \aleph</m>
+        beruhte.
+        Die hier auftretenden <q>Funktionen</q> haben allerdings äußerst geringe Ähnlichkeit mit denen,
+        die der Leser aus den Elementen der Analysis kennt und die ja auch als Punktmenge
+        <md>
+            <mrow>x = \varphi(t), \quad y = \psi(t)</mrow>
+        </md>
+        eine <q>Kurve</q>, nicht wie hier eine Fläche liefern würden; von Stetigkeit, geschweige
+        Differenzierbarkeit ist keine Rede, und bei dem Versuche, sich ihren Verlauf vorzustellen,
+        versagt die Anschauung.
+    </p>
+
+    <p>
+        Wir werden in der Lehre von den Funktionen auf diese Dinge zurückzukommen haben.
+    </p>
+
+    <p>
+        <!-- page 67 (PDF 81) -->Daß auch der Raum oder die Menge der Zahlenkomplexe <m>(x, y, z)</m>,
+        allgemein der <m>n</m>-dimensionale Raum oder die Menge der Komplexe
+        <m>(x_1, x_2, \ldots, x_n)</m> reeller Zahlen nur die Mächtigkeit <m>\aleph</m> hat, ist ja nun
+        gemäß der Formel
+        <md>
+            <mrow>\aleph^n = \aleph\aleph \ldots \aleph = \aleph</mrow>
+        </md>
+        nichts Neues.
+        Aber sogar die Menge der <em>Folgen</em> reeller Zahlen
+        <md>
+            <mrow>(x_1, x_2, x_3, \ldots)</mrow>
+        </md>
+        oder, wenn man so sagen will, der Punkte des <m>\aleph_0</m>-dimensionalen Raumes hat keine
+        höhere Mächtigkeit, denn es ist ja
+        <md>
+            <mrow>\aleph^{\aleph_0} = (2^{\aleph_0})^{\aleph_0} = 2^{\aleph_0 \aleph_0} = 2^{\aleph_0} = \aleph.</mrow>
+        </md>
+        Wollen wir auch dies durch eine umkehrbar eindeutige Zuordnung zwischen der Menge jener Folgen
+        und der Menge der reellen Zahlen <m>t</m> verifizieren, so nehmen wir wieder, unter Beschränkung
+        auf die Intervalle
+        <md>
+            <mrow>0 \lt x_n \leqq 1, \quad 0 \lt t \leqq 1,</mrow>
+        </md>
+        die Darstellung <xref ref="ch3-eq-5-2"/> zu Hilfe.
+        Aus
+        <md>
+            <mrow>x_1 \amp = [a_{11}, a_{12}, a_{13}, \ldots]</mrow>
+            <mrow>x_2 \amp = [a_{21}, a_{22}, a_{23}, \ldots]</mrow>
+            <mrow>x_3 \amp = [a_{31}, a_{32}, a_{33}, \ldots]</mrow>
+            <mrow>\amp .\quad .\quad .\quad .\quad .\quad .</mrow>
+        </md>
+        erhalten wir dann nach dem früheren <em>Diagonalverfahren</em>
+        (S. 18<!-- XREF: ch1, § 8, page 18 (PDF 32), the diagonal arrangement of a double sequence into a single sequence -->),
+        das eine Doppelfolge in eine einfache verwandelt:
+        <md>
+            <mrow>t \amp = [a_{11}, a_{12}, a_{21}, a_{13}, a_{22}, a_{31}, \ldots]</mrow>
+            <mrow>\amp = f(x_1, x_2, x_3, \ldots)</mrow>
+        </md>
+        als eindeutige Funktion der Folge <m>(x_1, x_2, x_3, \ldots)</m>, und umgekehrt aus
+        <md>
+            <mrow>t \amp = [c_1, c_2, c_3, c_4, \ldots]:</mrow>
+            <mrow>x_1 \amp = [c_1, c_2, c_4, \ldots] = \varphi_1(t)</mrow>
+            <mrow>x_2 \amp = [c_3, c_5, c_8, \ldots] = \varphi_2(t)</mrow>
+            <mrow>x_3 \amp = [c_6, c_9, c_{13}, \ldots] = \varphi_3(t)</mrow>
+            <mrow>\amp .\quad .\quad .\quad .\quad .\quad .\quad .\quad .</mrow>
+        </md>
+        als eindeutige Funktionen von <m>t</m>.
+    </p>
+
+    <p>
+        Bilden <m>\mathfrak{a}_1, \mathfrak{a}_2, \mathfrak{a}_3, \ldots</m> eine Folge von
+        Mächtigkeiten, die zwischen 2 und <m>\aleph</m> liegen
+        (<m>2 \leqq \mathfrak{a}_n \leqq \aleph</m>), so ist
+        <md>
+            <mrow>\FP \mathfrak{a}_n = \mathfrak{a}_1 \mathfrak{a}_2 \mathfrak{a}_3 \ldots = \aleph;</mrow>
+        </md>
+        denn dieses Produkt ist zugleich <m>\geqq 2^{\aleph_0} = \aleph</m> und
+        <m>\leqq \aleph^{\aleph_0} = \aleph</m>.
+        Die Formel gilt auch noch, wenn unendlich viele <m>\mathfrak{a}_n</m> zwischen 2 und
+        <m>\aleph</m> liegen und die übrigen <m>= 1</m> sind.
+        Z. B. ist
+        <md>
+            <mrow>1 \cdot 2 \cdot 3 \cdot 4 \ldots = \aleph.</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- page 68 (PDF 82) -->Wir konstatieren noch, daß <m>\aleph</m> sicher nicht die Summe einer
+        aufsteigenden Folge von Mächtigkeiten sein kann, denn für eine solche Summe <m>\mathfrak{a}</m>
+        gilt nach <xref ref="ch3-thm-koenig" text="custom">§ 4, IV</xref>
+        <m>\mathfrak{a} \lt \mathfrak{a}^{\aleph_0}</m>, während <m>\aleph = \aleph^{\aleph_0}</m> ist.
+    </p>
+
+    <p>
+        <em>Die Mächtigkeit</em> <m>2^{\aleph}</m>.
+        Sie ist wieder <m>\gt \aleph</m>.
+        Nach der Definition ist sie die Mächtigkeit der Menge aller eindeutigen Funktionen <m>f(x)</m>
+        einer reellen Variablen <m>x</m>, wenn diese Funktion zwei Werte, z. B. 1 und 2, annehmen kann.
+        Sie ist auch die Mächtigkeit des Systems aller Teilmengen einer Menge von der Mächtigkeit
+        <m>\aleph</m>, z. B. des Systems aller linearen oder ebenen oder räumlichen Punktmengen.
+    </p>
+
+    <p>
+        Die Menge aller reellen Funktionen einer reellen Variablen, wo also <m>f(x)</m> alle reellen
+        Zahlen als Werte annehmen kann, hat auch nur die Mächtigkeit
+        <md>
+            <mrow>\aleph^{\aleph} = (2^{\aleph_0})^{\aleph} = 2^{\aleph_0 \aleph} = 2^{\aleph}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Auch die Menge von Funktionensystemen
+        <md>
+            <mrow>y_1 \amp = f_1(x_1, x_2, \ldots, x_m)</mrow>
+            <mrow>y_2 \amp = f_2(x_1, x_2, \ldots, x_m)</mrow>
+            <mrow>\amp .\quad .\quad .\quad .\quad .\quad .</mrow>
+            <mrow>y_n \amp = f_n(x_1, x_2, \ldots, x_m)</mrow>
+        </md>
+        hat nur diese Mächtigkeit.
+        Denn man fasse die Komplexe
+        <md>
+            <mrow>x = (x_1, x_2, \ldots, x_m), \quad y = (y_1, y_2, \ldots, y_n)</mrow>
+        </md>
+        als Punkte eines <m>m</m>- resp. <m>n</m>-dimensionalen Raumes auf; die Menge der Funktionen
+        <m>y = f(x)</m> hat die Mächtigkeit <m>\aleph^{\aleph} = 2^{\aleph}</m>.
+        Dasselbe gilt auch noch für abzählbar viele reelle Funktionen abzählbar vieler reeller
+        Variabler.
+    </p>
+
+    <p>
+        Spezielle Funktionenklassen können natürlich geringere Mächtigkeit haben.
+        So hat, wie wir hier vorwegnehmen, die Menge der <em>stetigen</em> Funktionen <m>f(x)</m> nur
+        die Mächtigkeit <m>\aleph</m>.
+        Denn eine stetige Funktion ist durch ihre Werte <m>f(r)</m> an den rationalen Stellen <m>r</m>
+        bestimmt.
+        Da die Menge aller reellen Funktionen <m>f(r)</m> (auch die mitgerechnet, die keine stetige
+        Funktion <m>f(x)</m> liefern) die Mächtigkeit <m>\aleph^{\aleph_0} = \aleph</m> hat, so hat die
+        Menge aller stetigen Funktionen eine Mächtigkeit <m>\leqq \aleph</m>, andererseits auch
+        <m>\geqq \aleph</m>, da schon die stetigen Funktionen <m>f(x) = \text{constans}</m> eine Menge
+        von der Mächtigkeit <m>\aleph</m> bilden, also schließlich die Mächtigkeit <m>\aleph</m>.
+    </p>
+
+    <p>
+        Wir schließen dies Kapitel mit einer Formelzusammenstellung, in der man alle Summen
+        <m>\mathfrak{a} + \mathfrak{b}</m>, Produkte <m>\mathfrak{a}\mathfrak{b}</m> und Potenzen
+        <m>\mathfrak{a}^{\mathfrak{b}}</m> beisammen hat, die sich aus einer natürlichen Zahl <m>n</m>,
+        aus <m>\aleph_0</m> und <m>\aleph</m> bilden lassen, mit Ausnahme der Kombinationen aus zwei
+        natürlichen Zahlen.
+        <!-- page 69 (PDF 83) -->
+        <md>
+            <!-- Original: (α) -->
+            <mrow xml:id="ch3-eq-tafel-alpha">1^{\aleph_0} = 1^{\aleph} = 1. \tag{$\alpha$}</mrow>
+            <!-- Original: (β) -->
+            <mrow xml:id="ch3-eq-tafel-beta">n + \aleph_0 = n \cdot \aleph_0 = \aleph_0^n = \aleph_0 + \aleph_0 = \aleph_0 \cdot \aleph_0 = \aleph_0. \tag{$\beta$}</mrow>
+            <!-- Original: (γ), one label for three lines -->
+            <mrow xml:id="ch3-eq-tafel-gamma">\begin{aligned} (n + 1)^{\aleph_0} \amp = \aleph_0^{\aleph_0} = n + \aleph = n \cdot \aleph = \aleph^n \\ \amp = \aleph_0 + \aleph = \aleph_0 \cdot \aleph = \aleph^{\aleph_0} \\ \amp = \aleph + \aleph = \aleph \cdot \aleph = \aleph. \end{aligned} \tag{$\gamma$}</mrow>
+            <!-- Original: (δ) -->
+            <mrow xml:id="ch3-eq-tafel-delta">(n + 1)^{\aleph} = \aleph_0^{\aleph} = \aleph^{\aleph} = 2^{\aleph}. \tag{$\delta$}</mrow>
+        </md>
+        Soweit diese Formeln noch nicht aufgetreten sind, sind sie mit Anwendung des Äquivalenzsatzes
+        leicht zu beweisen.
+    </p>
+</section>
 </chapter>
