@@ -722,18 +722,18 @@
         <em>kongruent</em> nennen und dies durch das Zeichen
         <md>
             <!-- Original: (α) -->
-            <mrow xml:id="ch1-eq-6-alpha">X_1,\ X_2,\ \ldots,\ X_m \equiv U_1,\ U_2,\ \ldots,\ U_p \tag{\alpha}</mrow>
+            <mrow xml:id="ch1-eq-6-alpha">X_1,\ X_2,\ \ldots,\ X_m \equiv U_1,\ U_2,\ \ldots,\ U_p \tag{$\alpha$}</mrow>
         </md>
         andeuten.
         Aus <xref ref="ch1-eq-6-alpha" text="custom">(<m>\alpha</m>)</xref> und
         <md>
             <!-- Original: (β) -->
-            <mrow xml:id="ch1-eq-6-beta">Y_1,\ Y_2,\ \ldots,\ Y_n \equiv V_1,\ V_2,\ \ldots,\ V_q \tag{\beta}</mrow>
+            <mrow xml:id="ch1-eq-6-beta">Y_1,\ Y_2,\ \ldots,\ Y_n \equiv V_1,\ V_2,\ \ldots,\ V_q \tag{$\beta$}</mrow>
         </md>
         folgt dann wegen <xref ref="ch1-eq-6-5"/>
         <md>
             <!-- Original: (γ) -->
-            <mrow xml:id="ch1-eq-6-gamma">X_1, \ldots, X_m,\ Y_1, \ldots, Y_n \equiv U_1, \ldots, U_p,\ V_1, \ldots, V_q, \tag{\gamma}</mrow>
+            <mrow xml:id="ch1-eq-6-gamma">X_1, \ldots, X_m,\ Y_1, \ldots, Y_n \equiv U_1, \ldots, U_p,\ V_1, \ldots, V_q, \tag{$\gamma$}</mrow>
         </md>
         umgekehrt aber wegen <xref ref="ch1-eq-6-6"/> aus
         <xref ref="ch1-eq-6-beta" text="custom">(<m>\beta</m>)</xref> und
