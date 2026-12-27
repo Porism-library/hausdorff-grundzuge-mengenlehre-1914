@@ -1,8 +1,2094 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: IV. Geordnete Mengen. Ordnungstypen -->
+<!-- Original: Viertes Kapitel. Geordnete Mengen. Ordnungstypen. -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Geordnete Mengen. Ordnungstypen</title>
+
+<!-- page 69 (PDF 83): the chapter begins in mid-page, below the end of Chapter III -->
+<!-- Original: § 1. Ordnung. -->
+<section xml:id="ch4-sec-ordnung">
+    <title>Ordnung</title>
+
     <p>
-        Not yet transcribed (printed pages 69-101).
+        Unser Ziel, auch unendliche Mengen zu <em>zählen</em>, haben wir bisher nur sehr
+        unvollkommen erreicht.
+        Wir haben zwar jeder Menge eine Mächtigkeit oder Kardinalzahl zugewiesen, aber sind noch
+        nicht sicher, daß zwei verschiedene Mächtigkeiten stets miteinander vergleichbar sind, daß
+        die eine die größere und die andere die kleinere ist.
+        Ferner ist das Zählen einer endlichen Menge noch mehr als die bloße Feststellung des
+        Endresultats, daß diese Menge aus so und so vielen Dingen bestehe: während des Zählaktes
+        ordnen wir ja den Elementen selbst Zahlzeichen oder Zahlworte zu.
+        Hieran knüpft sich die doppelte Bedeutung der Zahl als <em>Ordinalzahl</em> oder Nummer
+        eines Elements und als <em>Kardinalzahl</em> oder Elementenvorrat einer Menge; während wir
+        zählen 1, 2, 3, 4, 5, benennen wir die einzelnen Gegenstände, um dann im Ergebnis zu
+        konstatieren, daß die Menge aus 5 Gegenständen besteht.
+        In beiden Beziehungen fehlt uns für die unendlichen Mengen noch ein Instrument, wie es für
+        die endlichen die <em>natürliche Zahlenreihe</em> ist: ein System von Zeichen in
+        festgelegter Reihenfolge, Zeichen, mit denen wir die Elemente einer Menge benennen und deren
+        Anordnung nicht nur in einer Menge das frühere Element von dem späteren, sondern auch bei
+        verschiedenen Mengen die kleinere von der größeren zu unterscheiden gestattet.
     </p>
+
+    <p>
+        Wir werden bei dem Versuch, diese Bemerkungen über den Zählprozeß für unendliche Mengen zu
+        verwerten, schrittweise vorgehen müssen und in erster Linie konstatieren, daß Zählen ein
+        <!-- page 70 (PDF 84) -->Ordnen ist, ein Vorgang, durch den von zwei verschiedenen Elementen
+        das eine <em>vor</em> das andere, dieses hinter jenes gereiht wird.
+    </p>
+
+    <p>
+        Dieser Prozeß der Ordnung läßt sich nun unmittelbar auf beliebige Mengen übertragen.
+        Wir ordnen eine Menge, indem wir eine Vorschrift geben, nach der von zwei verschiedenen
+        ihrer Elemente, <m>a</m> und <m>b</m>, das eine als das frühere, das andere als das spätere
+        charakterisiert wird.
+        Soll <m>a</m> das frühere, <m>b</m> das spätere sein, so schreiben wir
+        <md>
+            <mrow>a \lt b \quad \text{oder} \quad b \gt a;</mrow>
+        </md>
+        wir lesen dies <q><m>a</m> vor <m>b</m></q>, <q><m>b</m> nach <m>a</m></q>, finden es aber
+        entbehrlich, hierfür andere Zeichen als die gewöhnlichen für kleiner und größer zu benutzen.
+        Ist umgekehrt <m>b</m> das frühere, <m>a</m> das spätere Element, so ist zu schreiben
+        <md>
+            <mrow>b \lt a \quad \text{oder} \quad a \gt b.</mrow>
+        </md>
+        Hierbei ist aber noch eine wichtige Bestimmung zu beachten: wenn <m>a</m> vor <m>b</m> und
+        <m>b</m> vor <m>c</m> steht, so soll auch <m>a</m> vor <m>c</m> stehen, also
+        <md>
+            <mrow>\text{aus } a \lt b,\ b \lt c \text{ folgt } a \lt c.</mrow>
+        </md>
+        Das Zeichen <m>\lt</m> (und ebenso <m>\gt</m>) soll, wie man sagt, das <em>transitive
+        Gesetz</em> befolgen.
+    </p>
+
+    <p>
+        Wie kann man eine solche ordnende Vorschrift geben?
+        Nun, die Sache ist uns gar nichts Neues, sondern subsumiert sich unter unseren allgemeinen
+        <em>Funktionenbegriff</em>.
+        Wir haben auf der einen Seite die Menge der geordneten Paare
+        <md>
+            <mrow>p = (a, b),</mrow>
+        </md>
+        die aus zwei verschiedenen Elementen (<m>a \neq b</m>) einer Menge gebildet sind und wobei
+        also <m>p</m> von dem umgekehrten Paar
+        <md>
+            <mrow>p^* = (b, a)</mrow>
+        </md>
+        verschieden ist; auf der anderen Seite haben wir eine Menge, aus zwei Elementen bestehend, die
+        diesmal nur in anscheinend sonderbarer Weise mit <m>\lt</m> und <m>\gt</m> bezeichnet sind.
+        Nun bilden wir eine eindeutige Funktion <m>f(p)</m>, die einen der <q>Werte</q>
+        <m>\lt</m> oder <m>\gt</m> haben soll, nur daß wir kürzer
+        <md>
+            <mrow>\text{statt } f(p) = {\lt} \amp \ :\ a \lt b,</mrow>
+            <mrow>\text{statt } f(p) = {\gt} \amp \ :\ a \gt b</mrow>
+        </md>
+        schreiben, und daß <m>f(p)</m> nicht völlig willkürlich ist, sondern <m>f(p^*)</m> immer den
+        anderen Wert als <m>f(p)</m> haben soll, also <m>f(p^*) \neq f(p)</m>, und überdies das
+        transitive Gesetz gelten soll: wenn <m>p = (a, b)</m>, <m>q = (b, c)</m>, <m>r = (a, c)</m>
+        und <m>f(p) = f(q)</m>, so ist auch <m>f(p) = f(r)</m>.
+    </p>
+
+    <p>
+        Noch übersichtlicher wird dies, wenn wir uns erinnern, daß eine zweiwertige Funktion eine
+        Zerlegung des Arguments in zwei komplementäre Teilmengen bestimmt und umgekehrt.
+        Wir haben <!-- page 71 (PDF 85) -->dann einfach folgendes: es sei eine Menge <m>P</m>
+        geordneter Paare und ihr Komplement <m>P^*</m> gegeben, derart, daß <m>P + P^*</m> die
+        Menge aller geordneten Paare (aus verschiedenen Elementen der Menge <m>A</m>) ist.
+        Diese Mengen sollen folgenden speziellen Charakter haben:
+    </p>
+
+    <p>
+        (<m>\alpha</m>) von zwei inversen Paaren <m>p</m>, <m>p^*</m> gehört das eine zu <m>P</m>
+        und das andere zu <m>P^*</m>,
+    </p>
+
+    <p>
+        (<m>\beta</m>) gehört <m>p = (a, b)</m> und <m>q = (b, c)</m> zu <m>P</m>, so auch
+        <m>r = (a, c)</m>.
+    </p>
+
+    <p>
+        Drückt man dann die Tatsache, daß <m>p = (a, b)</m> zu <m>P</m> resp. zu <m>P^*</m> gehört,
+        durch
+        <md>
+            <mrow>a \lt b \quad \text{resp.} \quad a \gt b</mrow>
+        </md>
+        aus, so bestimmt <m>P</m> eine Ordnung der Menge <m>A</m>, wie umgekehrt jede Ordnung die
+        Menge <m>P</m> derjenigen Paare <m>(a, b)</m>, für die <m>a \lt b</m> ist, damit auch die
+        andere Menge <m>P^*</m> bestimmt und die Eigenschaften (<m>\alpha</m>), (<m>\beta</m>)
+        realisiert.
+        <m>P</m> heiße die <em>ordnende Paarmenge</em> für die geordnete Menge <m>A</m>.
+        Um ein ganz einfaches Beispiel zu geben: wenn wir aus den Paaren der Menge
+        <m>\{a, b, c\}</m> die folgenden Mengen bilden
+        <md>
+            <!-- The first line ends without a comma, as printed (PDF 85). -->
+            <mrow>P\phantom{^*} \amp : (a, b),\ (b, c),\ (a, c)</mrow>
+            <mrow>P^* \amp : (b, a),\ (c, b),\ (c, a),</mrow>
+        </md>
+        so ist unseren Forderungen (<m>\alpha</m>), (<m>\beta</m>) genügt und die Ordnung
+        <m>a \lt b \lt c</m> definiert.
+    </p>
+
+    <p>
+        Wir bezeichnen in diesem und den beiden folgenden Kapiteln <em>geordnete Mengen</em> mit
+        großen lateinischen Buchstaben; unter der Gleichung <m>A = A'</m> verstehen wir dann nicht
+        bloß, wie früher, daß beide Mengen dieselben Elemente haben, sondern auch dieselbe Ordnung,
+        d. h. daß die ordnenden Paarmengen <m>P</m>, <m>P'</m> identisch sind.
+    </p>
+
+    <p>
+        Wie man sieht, erfüllt die Menge <m>P^*</m> genau dieselben Bedingungen wie <m>P</m>.
+        Nimmt man sie statt <m>P</m> als ordnende Paarmenge, so erhält man die zu <m>A</m>
+        <em>invers</em> geordnete Menge <m>A^*</m>; ist nämlich in <m>A</m> <m>a \lt b</m>, so ist
+        in <m>A^*</m> <m>a \gt b</m>.
+    </p>
+
+    <p>
+        Die Ordnung einer Menge hat mit Zeit, Größe usw. nichts zu schaffen, wenn wir auch die
+        zeitlich oder räumlich klingenden Präpositionen <q>vor</q> und <q>nach</q> verwenden,
+        sondern kann willkürlich festgesetzt werden.
+        Auch Mengen, die wir uns gewöhnlich in einer festen, <q>natürlichen</q> Ordnung denken,
+        können nach Belieben umgeordnet werden.
+        Wir geben einige Beispiele für Ordnung der Menge der natürlichen Zahlen, wobei wir der Kürze
+        wegen (wie wir dies öfter tun werden) die Ordnung nur durch die Reihenfolge des Schreibens
+        andeuten, so daß, für <m>a \lt b</m>, <m>a</m> links von <m>b</m> steht; die beigesetzten
+        Zeichen <m>\omega</m> usw. werden später ihre Erklärung finden:
+        <md>
+            <!-- The type signs stand at the left margin, in parentheses, like equation labels. -->
+            <mrow xml:id="ch4-ex-omega">1\ 2\ 3\ 4 \cdots \tag{$\omega$}</mrow>
+            <mrow xml:id="ch4-ex-omega-star">\cdots 4\ 3\ 2\ 1 \tag{$\omega^*$}</mrow>
+            <!-- page 72 (PDF 86) -->
+            <mrow xml:id="ch4-ex-omega-plus-omega">1\ 3\ 5\ 7 \cdots 2\ 4\ 6\ 8 \cdots \tag{$\omega + \omega$}</mrow>
+            <mrow xml:id="ch4-ex-omega-plus-omega-star">1\ 3\ 5\ 7 \cdots \qquad \cdots 8\ 6\ 4\ 2 \tag{$\omega + \omega^*$}</mrow>
+            <mrow xml:id="ch4-ex-omega-star-plus-omega">\cdots 8\ 6\ 4\ 2\ 1\ 3\ 5\ 7 \cdots \tag{$\omega^* + \omega$}</mrow>
+            <mrow xml:id="ch4-ex-omega-omega">1\ 2\ 4 \cdots 3\ 5\ 8 \cdots 6\ 9\ 13 \ldots\ldots\ldots\ldots \tag{$\omega\omega$}</mrow>
+        </md>
+        Zuerst stehen die Zahlen in <q>natürlicher</q> Ordnung, dann umgekehrt; in der dritten
+        Zeile die ungeraden vor den geraden, beide in natürlicher Ordnung; in der vierten und fünften
+        stehen die ungeraden Zahlen in natürlicher, die geraden in umgekehrter Ordnung, das eine Mal
+        die ungeraden vor den geraden, das andere Mal umgekehrt.
+        Die letzte Zeile ist entstanden, indem man die Zahlenfolge nach bekanntem
+        Diagonalverfahren in eine Doppelfolge
+        <md>
+            <mrow>\begin{array}{rrrrrrr} 1 \amp 2 \amp 4 \amp 7 \amp 11 \amp \cdot \amp \cdot \\ 3 \amp 5 \amp 8 \amp 12 \amp \cdot \amp \cdot \amp \cdot \\ 6 \amp 9 \amp 13 \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ 10 \amp 14 \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ 15 \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \end{array}</mrow>
+        </md>
+        bringt und die Elemente einer Zeile von links nach rechts, die ganzen Zeilen von oben nach
+        unten ordnet.<!-- Original: footnote 1 --><fn xml:id="ch4-fn-reelle-zahlen">Ebenso könnte man z. B. die reellen Zahlen statt in natürlicher Reihenfolge auch so ordnen, daß jede rationale Zahl <em>vor</em> jeder irrationalen steht, während die rationalen unter sich und die irrationalen unter sich in natürlicher Ordnung stehen.</fn>
+    </p>
+
+    <p>
+        Wir wollen noch auf eine dritte, formal wieder etwas andere Definition der Ordnung
+        verweisen.
+        Die Menge <m>P</m> der Paare bestimmt
+        (<xref ref="ch2-sec-nichteindeutige-funktionen" text="custom">Kap. II, § 4</xref>) die Menge
+        <m>F(a)</m> derjenigen Elemente <m>b</m>, die als zweite Elemente mit dem ersten Element
+        <m>a</m> verbunden auftreten; oder die Menge <m>F(a)</m> derjenigen Elemente von <m>A</m>,
+        die <m>\gt a</m>.
+        Umgekehrt ist durch Zuordnung einer Teilmenge <m>F(a)</m> von <m>A</m> zu jedem Element
+        <m>a</m> unter geeigneten Bedingungen eine Ordnung definiert, und zwar genügt es folgende
+        Vorschrift zu geben:
+    </p>
+
+    <p>
+        Wenn <m>b</m> Element von <m>F(a)</m> ist, so ist <m>F(b)</m> echte Teilmenge von
+        <m>F(a)</m>; für <m>a \neq b</m> ist entweder <m>b</m> Element von <m>F(a)</m> oder <m>a</m>
+        Element von <m>F(b)</m>.
+    </p>
+
+    <p>
+        Drücken wir dann die Tatsache, daß <m>b</m> Element von <m>F(a)</m> ist, durch
+        <m>a \lt b</m> aus, so folgt: für <m>a \neq b</m> ist entweder <m>a \lt b</m> und
+        <m>F(b) \subset F(a)</m>, oder <m>b \lt a</m> und <m>F(a) \subset F(b)</m>, also beide Fälle
+        schließen einander aus.
+        Für <m>a \lt b</m>, <m>b \lt c</m> ist <m>c</m> Element von <m>F(b) \subset F(a)</m>, also
+        auch <m>c</m> Element von <m>F(a)</m> und daher <m>a \lt c</m>.
+        Das System der Mengen <m>F(a)</m> definiert also eine Ordnung der Menge <m>A</m>.
+    </p>
+
+    <p>
+        Zwei geordnete Mengen <m>A</m>, <m>B</m> heißen <em>gleichgeordnet</em> oder
+        <em>ähnlich</em>, in Zeichen
+        <md>
+            <mrow>A \simeq B \quad \text{oder} \quad B \simeq A,</mrow>
+        </md>
+        <!-- page 73 (PDF 87) -->wenn es eine umkehrbar eindeutige Beziehung <m>b = f(a)</m>,
+        <m>a = \varphi(b)</m> zwischen ihnen gibt, bei der die Ordnung entsprechender Elemente
+        dieselbe, d. h. mit <m>a \lt a'</m> zugleich <m>f(a) \lt f(a')</m> ist.
+    </p>
+
+    <p>
+        Z. B. sind die beiden in natürlicher Ordnung genommenen Zahlenfolgen
+        <md>
+            <mrow>1\ 2\ 3\ 4 \ldots \quad \text{und} \quad 2\ 3\ 4\ 5 \ldots</mrow>
+        </md>
+        ähnlich, da man jeder Zahl <m>a</m> der ersten die Zahl <m>b = a + 1 = f(a)</m> der zweiten
+        zuordnen kann.
+    </p>
+
+    <p>
+        Ist <m>A \simeq B</m>, <m>B \simeq C</m>, so ist auch <m>A \simeq C</m>.
+    </p>
+
+    <p>
+        Das den ähnlichen Mengen Gemeinsame bezeichnen wir als <em>Ordnungstypus</em>, wie wir das
+        den äquivalenten Mengen Gemeinsame als Mächtigkeit bezeichneten.
+        Wir ordnen nämlich jeder Menge <m>A</m> ein Zeichen <m>\alpha</m> zu, derart, daß ähnlichen
+        Mengen und nur solchen dasselbe Zeichen entspricht, daß also mit <m>A \simeq B</m> zugleich
+        <m>\alpha = \beta</m> und umgekehrt mit <m>\alpha = \beta</m> zugleich <m>A \simeq B</m> ist.
+        Dieses Zeichen <m>\alpha</m> heißt der Ordnungstypus (oder Typus) der Menge <m>A</m>.
+    </p>
+
+    <p>
+        Ähnlichkeit bedingt Äquivalenz, aber nicht umgekehrt; aus <m>A \simeq B</m> folgt
+        <m>A \sim B</m>, aus <m>\alpha = \beta</m> folgt <m>\mathfrak{a} = \mathfrak{b}</m>.
+        Wir dürfen daher auch sagen, ein Typus <m>\alpha</m> habe die Mächtigkeit
+        <m>\mathfrak{a}</m>.
+    </p>
+
+    <p>
+        Hat <m>A</m> den Typus <m>\alpha</m>, so soll die invers geordnete Menge <m>A^*</m> den Typus
+        <m>\alpha^*</m> haben.
+    </p>
+
+    <p>
+        Eine endliche Menge aus <m>n</m> Elementen (<m>n \gt 1</m>) kann zwar auf verschiedene Weise
+        geordnet werden, indessen sind die sämtlichen so entstehenden geordneten Mengen einander
+        ähnlich.
+        Bei jeder Anordnung muß es nämlich ein erstes Element geben, das <em>vor</em> allen anderen
+        steht; denn in einer Menge ohne erstes Element gibt es zu jedem Element ein früheres, also
+        enthält die Menge eine absteigende Folge <m>a_1 \gt a_2 \gt a_3 \gt \ldots</m> und ist
+        demnach unendlich.
+        Es gibt also in einer endlichen geordneten Menge <m>A</m> ein erstes Element <m>a_1</m>, in
+        <m>A - \{a_1\}</m> wieder ein erstes <m>a_2</m> usw., d. h. <m>A</m> erscheint in der
+        Anordnung <m>a_1 \lt a_2 \lt \ldots \lt a_n</m> und ist mit der in natürlicher Reihenfolge
+        genommenen Menge der natürlichen Zahlen <m>1, 2, \ldots, n</m> ähnlich.
+        Wir bezeichnen den Typus dieser Zahlenmenge mit <m>n</m>, so daß jede geordnete Menge aus
+        <m>n</m> Elementen den Typus <m>n</m> hat.
+        Daß wir hier Kardinalzahl und Ordnungstypus gleich bezeichnen, ist
+        unbedenklich.<!-- Original: footnote 1 --><fn xml:id="ch4-fn-gleichung-typen">Treten in einer Gleichung unendliche Mengen auf, bei denen ja zwischen Mächtigkeit und Typus unterschieden wird, so sieht man ihr eben dadurch an, ob sie als Gleichung zwischen Typen oder Mächtigkeiten gemeint ist, z. B. <!-- Set as a display on its own line in the footnote (PDF 87); a footnote holds no display in PreTeXt. --><m>1 + 1 + 1 + \ldots = \omega, \quad 1 + 1 + 1 + \ldots = \aleph_0</m>. Treten nur endliche Mengen auf, so ist es gleichgültig, ob man die Zahlen als Typen oder Mächtigkeiten auffaßt.</fn>
+        <mdash/> Eine Menge aus einem einzigen Element, die also,
+        <!-- page 74 (PDF 88) -->wie man es nun auffassen will, wegen Mangels an Paaren nicht
+        geordnet werden kann oder eo ipso schon geordnet ist, erhalte den Typus 1, die Nullmenge den
+        Typus 0.
+    </p>
+
+    <p>
+        Den Typus der natürlichen Zahlenmenge in natürlicher Ordnung bezeichnen wir mit
+        <m>\omega</m>, in umgekehrter Ordnung also mit <m>\omega^*</m>.
+    </p>
+
+    <p>
+        Im Gegensatz zu den endlichen Mengen kann jede unendliche Menge zu mehreren (unendlich
+        vielen) Mengen von verschiedenen Typen geordnet werden.
+        Die natürliche Zahlenreihe läßt z. B. außer den schon oben angeführten folgende Anordnungen
+        zu, denen wir wieder nachher zu erklärende Typenzeichen beisetzen:
+        <md>
+            <mrow xml:id="ch4-ex-omega-n">1\ 2\ 3\ 4 \cdots \tag{$\omega$}</mrow>
+            <mrow>2\ 3\ 4\ 5 \cdots 1 \tag{$\omega + 1$}</mrow>
+            <mrow>3\ 4\ 5\ 6 \cdots 1\ 2 \tag{$\omega + 2$}</mrow>
+            <mrow>4\ 5\ 6\ 7 \cdots 1\ 2\ 3 \tag{$\omega + 3$}</mrow>
+            <mrow>\cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot</mrow>
+        </md>
+        Bei der ersten Anordnung gibt es kein Element, dem nicht unendlich viele nachfolgen, bei der
+        zweiten gibt es ein solches (1), bei der dritten zwei (1, 2), bei der vierten drei (1, 2, 3)
+        usw.; diese Typen sind also alle verschieden.
+        Für eine allgemeine unendliche Menge kann man eine ähnliche Betrachtung anstellen.
+    </p>
+</section>
+
+<!-- Original: § 2. Verknüpfungen geordneter Mengen. -->
+<section xml:id="ch4-sec-verknuepfungen">
+    <title>Verknüpfungen geordneter Mengen</title>
+
+    <p>
+        Die geordnete Menge <m>A</m> prägt auch allen ihren Teilmengen <m>A'</m> eine bestimmte
+        Ordnung auf, diejenige nämlich, die die Elemente von <m>A'</m> als Elemente von <m>A</m>
+        haben, oder die man erhält, wenn man aus der ordnenden Paarmenge <m>P</m> die Menge
+        <m>P'</m> derjenigen Paare aussondert, die nur aus Elementen von <m>A'</m> bestehen.
+        In diesem Sinne kann man auch von der geordneten Summe und dem geordneten Durchschnitt
+        <md>
+            <mrow>S = \mathfrak{S}(A_1, A_2, \ldots), \quad D = \mathfrak{D}(A_1, A_2, \ldots)</mrow>
+        </md>
+        geordneter Mengen <m>A_i</m> sprechen, wenn nämlich alle diese Mengen Teilmengen einer
+        geordneten Menge <m>A</m> sind.
+    </p>
+
+    <p>
+        Eine unendliche Menge kann mit einer echten Teilmenge nicht nur äquivalent, sondern auch
+        ähnlich sein.
+        Z. B. ist die Zahlenreihe 1 2 3 4 ... in natürlicher Ordnung mit der Menge der Quadratzahlen
+        1 4 9 16 ... ähnlich.
+        Die Menge aller reellen Zahlen in natürlicher Ordnung ist der Menge der positiven Zahlen oder
+        der Menge der reellen Zahlen eines Intervalls ohne Endpunkte ähnlich, wie die Funktionen
+        <md>
+            <mrow>y \amp = \log x \amp \amp (x \gt 0)</mrow>
+            <mrow>y \amp = \operatorname{tg} x \amp \amp \left(-\frac{\pi}{2} \lt x \lt \frac{\pi}{2}\right)</mrow>
+        </md>
+        lehren.
+    </p>
+
+    <p>
+        <!-- page 75 (PDF 89) -->Haben wir dagegen zwei geordnete Mengen <m>A</m>, <m>B</m>, die
+        noch nicht als Teilmengen einer umfassenden geordneten Menge erkannt sind, so ist eine
+        Definition der geordneten Mengen
+        <md>
+            <mrow>S = \mathfrak{S}(A, B) \quad \text{und} \quad D = \mathfrak{D}(A, B)</mrow>
+        </md>
+        im allgemeinen unmöglich.
+        Nur wenn die Anordnung, die <m>D</m> als Teilmenge von <m>A</m> empfängt, mit der von
+        <m>B</m> empfangenen übereinstimmt, ist <m>D</m> dadurch als geordnete Menge eindeutig
+        definiert; und nur in diesem Falle kann man auch <m>S</m>, im allgemeinen aber auf
+        verschiedene Arten, so ordnen, daß <m>A</m> und <m>B</m> als Teilmengen von <m>S</m> eben
+        die Ordnung empfangen, die sie schon hatten.
+    </p>
+
+    <p>
+        Wir wollen uns auf den Fall <m>D = 0</m> beschränken und unter den dann noch möglichen
+        Ordnungen von <m>S</m> eine bestimmte auszeichnen.
+    </p>
+
+    <p>
+        Unter der <em>Summe</em> <m>A + B</m> zweier geordneter, fremder Mengen versteht man die
+        Summe der beiden Mengen <m>A</m>, <m>B</m> in derjenigen Ordnung, die man erhält, wenn man
+        jedes Element <m>a</m> vor jedes Element <m>b</m> setzt, aber die Ordnung der Elemente
+        <m>a</m> unter sich und die der Elemente <m>b</m> unter sich bestehen läßt.
+    </p>
+
+    <p>
+        Anders ausgedrückt: man vereinigt die ordnenden Paarmengen von <m>A</m> und <m>B</m> und
+        fügt noch die Menge der Paare <m>(a, b)</m> hinzu.
+        Man sieht unmittelbar: wenn <m>A \simeq A'</m>, <m>B \simeq B'</m>, und wenn <m>A</m> mit
+        <m>B</m>, <m>A'</m> mit <m>B'</m> fremd ist, so ist
+        <md>
+            <mrow>A + B \simeq A' + B'.</mrow>
+        </md>
+        Dies berechtigt, die Summe <m>\alpha + \beta</m> zweier Typen als Typus der Summe
+        <m>A + B</m> zu definieren, wenn <m>A</m>, <m>B</m> zwei fremde Mengen vom Typus
+        <m>\alpha</m>, <m>\beta</m> sind.
+    </p>
+
+    <p>
+        Hier gilt das <em>kommutative Gesetz nicht mehr</em>; die geordneten Mengen <m>B + A</m> und
+        <m>A + B</m> sind, obwohl als Mengen schlechthin aus denselben Elementen zusammengesetzt,
+        verschieden und im allgemeinen auch nicht ähnlich (<m>\beta + \alpha \neq \alpha + \beta</m>).
+    </p>
+
+    <p>
+        Wir schließen sofort die Definition einer Summe mit beliebigem Argument an.
+        Den Elementen <m>i</m> einer <em>geordneten</em> Menge <m>J</m> weisen wir <em>paarweise
+        fremde</em>, geordnete Mengen <m>A_i</m> zu und verstehen dann unter der Summe
+        <md>
+            <mrow>S = \sum_{i}^{J} A_i</mrow>
+        </md>
+        die Summe der Mengen <m>A_i</m> in folgender Anordnung: zwei Elemente von <m>A_i</m> behalten
+        in <m>S</m> die Ordnung, die sie in <m>A_i</m> hatten; hingegen ist für ein Element
+        <m>a_i</m> von <m>A_i</m> und ein Element <m>a_k</m> von <m>A_k</m> (<m>i \neq k</m>)
+        <md>
+            <!-- The sign is < over > (two parts, no bar), read on a 433-dpi zoom (PDF 89). -->
+            <mrow>a_i \lessgtr a_k \text{ in } S, \text{ je nachdem } i \lessgtr k \text{ in } J.</mrow>
+        </md>
+        Die ordnende Paarmenge von <m>S</m> entsteht also durch Vereinigung
+        <!-- page 76 (PDF 90) -->aller ordnenden Paarmengen der <m>A_i</m> und Hinzufügung der Paare
+        <m>(a_i, a_k)</m> für <m>i \lt k</m>.
+    </p>
+
+    <p>
+        Hier gilt wieder das <em>assoziative Gesetz</em>, nämlich für
+        <md>
+            <mrow>J = \sum_{m}^{M} J_m</mrow>
+        </md>
+        ist
+        <md>
+            <mrow>\sum_{i}^{J} A_i = \sum_{m}^{M} \sum_{i}^{J_m} A_i.</mrow>
+        </md>
+        In der Tat, bezeichnen wir die linke und rechte Seite der letzten Formel mit <m>L</m> und
+        <m>R</m>, so ist die Identität der Elemente beider Mengen schon bekannt.
+        Um die Identität der Ordnung einzusehen, unterscheiden wir für zwei verschiedene Elemente
+        <m>a</m>, <m>b</m> folgende Fälle:
+    </p>
+
+    <p>
+        (1) Sie gehören derselben Menge <m>A_i</m> an: ihre Ordnung ist dann in <m>L</m> und
+        <m>R</m> dieselbe wie in <m>A_i</m>.
+    </p>
+
+    <p>
+        (2) Sie gehören verschiedenen Mengen <m>A_i</m> an, <m>a</m> zu <m>A_i</m> und <m>b</m> zu
+        <m>A_k</m>.
+        Die Ordnung von <m>a, b</m> in <m>L</m> ist dieselbe wie die von <m>i, k</m> in <m>J</m>.
+        Dieser Fall spaltet sich in zwei Unterfälle:
+    </p>
+
+    <p>
+        (21) Die Indices <m>i</m>, <m>k</m> gehören derselben Menge <m>J_m</m> an.
+        Die Ordnung von <m>a, b</m> ist in <m>R</m> dieselbe wie die von <m>i, k</m> in <m>J_m</m>,
+        und diese ist auch die Ordnung von <m>i, k</m> in <m>J</m>.
+    </p>
+
+    <p>
+        (22) Die Indices <m>i</m>, <m>k</m> gehören verschiedenen Mengen <m>J_m</m> an, <m>i</m> zu
+        <m>J_m</m> und <m>k</m> zu <m>J_n</m>.
+        Die Ordnung von <m>a, b</m> in <m>R</m> ist dieselbe wie die von <m>m, n</m> in <m>M</m>,
+        also dieselbe wie die Ordnung von <m>i, k</m> in <m>J</m>.
+    </p>
+
+    <p>
+        Spezielle Fälle des assoziativen Gesetzes sind
+        <md>
+            <mrow>A + (B + C) = (A + B) + C = A + B + C.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Ein <em>kommutatives</em> Gesetz gilt nicht; schon wenn wir die Zuordnung der <m>A_i</m> zu
+        den <m>i</m> beibehalten und nur aus <m>J</m> eine andere Menge <m>J'</m> mit denselben
+        Elementen in anderer Ordnung bilden, sind die geordneten Mengen
+        <md>
+            <mrow>\sum_{i}^{J} A_i \quad \text{und} \quad \sum_{i}^{J'} A_i</mrow>
+        </md>
+        verschieden und im allgemeinen unähnlich.
+        Nur die Ersetzung von <m>J</m> durch eine ähnliche Menge <m>K</m> ist statthaft: bezeichnet
+        <m>i = \varphi(k)</m> eine umkehrbar eindeutige, ähnliche Abbildung von <m>J</m> auf
+        <m>K</m>, und ordnen wir dem Element <m>k</m> die Menge <m>B_k = A_{\varphi(k)}</m> zu, so
+        ist
+        <md>
+            <mrow>\sum_{k}^{K} B_k = \sum_{i}^{J} A_i.</mrow>
+        </md>
+        Ferner geht die Summe
+        <md>
+            <mrow>\sum_{i}^{J} A_i</mrow>
+        </md>
+        bei Ersetzung der <m>A_i</m> durch ähnliche, wieder paarweise fremde
+        <!-- page 77 (PDF 91) -->Mengen in eine ähnliche Summe über; dies berechtigt, als
+        Typensumme
+        <md>
+            <mrow>\sum_{i}^{J} \alpha_i</mrow>
+        </md>
+        den Typus der Mengensumme
+        <md>
+            <mrow>\sum_{i}^{J} A_i</mrow>
+        </md>
+        zu definieren, wo die <m>A_i</m> paarweise fremde Mengen vom Typus <m>\alpha_i</m> sind.
+    </p>
+
+    <p>
+        Wenn wir in
+        <md>
+            <mrow>\sum_{i}^{J} A_i</mrow>
+        </md>
+        einige Indices hervorheben und demgemäß die Summe unter Verwendung von Pluszeichen schreiben
+        wollen, so soll für die Reihenfolge der Indices in <m>J</m> wie die der Summanden die
+        Schreibweise von links nach rechts maßgebend sein; wir würden also, um auszudrücken, daß
+        <m>i \lt k \lt l</m>, schreiben:
+        <md>
+            <mrow>J = \{\ldots, i, \ldots, k, \ldots, l, \ldots\},</mrow>
+            <mrow>\sum_{i}^{J} A_i = \ldots + A_i + \ldots + A_k + \ldots + A_l + \ldots</mrow>
+        </md>
+        Die Punkte deuten die eventuelle Anwesenheit weiterer Elemente vor <m>i</m>, zwischen
+        <m>i</m> und <m>k</m> usw. an; das Fehlen solcher Punkte würde also bezeichnen, daß etwa
+        <m>i</m> das erste, <m>k</m> das auf <m>i</m> unmittelbar folgende Element von <m>J</m> ist
+        usw.
+    </p>
+
+    <p>
+        <em>Beispiele.</em>
+        <m>\omega</m> war der Typus der natürlichen Zahlenmenge in natürlicher Ordnung.
+        Setzen wir dieser ein Element 0 voran, so entsteht der Typus <m>1 + \omega</m> der Menge
+        <m>\{0, 1, 2, \ldots\}</m>, die aber der natürlichen Zahlenreihe ähnlich ist.
+        Also haben wir
+        <md>
+            <mrow>1 + \omega = \omega</mrow>
+        </md>
+        und ebenso, etwa nach dem assoziativen Gesetz,
+        <md>
+            <mrow>2 + \omega = (1 + 1) + \omega = 1 + (1 + \omega) = 1 + \omega = \omega,</mrow>
+            <mrow>n + \omega = \omega.</mrow>
+        </md>
+        Setzen wir dagegen der Zahlenreihe ein Element nach, so entsteht der Typus
+        <m>\omega + 1</m> der Menge <m>\{1, 2, 3, \ldots, 0\}</m>, die ein letztes Element hat und der
+        Zahlenreihe demnach nicht ähnlich ist, also ist <m>\omega + 1 \neq \omega</m> und
+        <md>
+            <mrow>\omega + 1 \neq 1 + \omega,</mrow>
+        </md>
+        was die Ungültigkeit des kommutativen Gesetzes beleuchtet.
+        Die geordneten Mengen auf <xref ref="ch4-ex-omega-n" text="custom">S. 74</xref> von den Typen
+        <m>\omega, \omega + 1, \omega + 2, \omega + 3, \ldots</m> sind sämtlich verschieden.
+        Auf <xref ref="ch4-ex-omega" text="custom">S. 71, 72</xref> haben wir Mengen der Typen
+        <m>\omega</m>, <m>\omega^*</m>, <m>\omega + \omega</m>, <m>\omega + \omega^*</m>,
+        <m>\omega^* + \omega</m> angegeben, die, wie man sich leicht klar macht, ebenfalls
+        untereinander und von den Typen <m>\omega + n</m>
+        <!-- page 78 (PDF 92) -->verschieden sind.
+        <m>\omega^* + \omega</m> ist der Typus der Reihe der ganzen Zahlen
+        <md>
+            <mrow>\ldots, -3, -2, -1, 0, 1, 2, 3, \ldots</mrow>
+        </md>
+        in natürlicher Ordnung.
+    </p>
+
+    <p>
+        Ordnen wir jeder natürlichen Zahl <m>i</m> eine natürliche Zahl <m>\alpha_i</m> zu, so ist
+        <md>
+            <mrow>\sum_{i} \alpha_i = \alpha_1 + \alpha_2 + \alpha_3 + \ldots = \omega;</mrow>
+        </md>
+        denn wir können als Mengen <m>A_i</m> die folgenden Mengen natürlicher Zahlen wählen:
+        <md>
+            <mrow>A_1 \amp = \{1, \ldots, \alpha_1\}</mrow>
+            <mrow>A_2 \amp = \{\alpha_1 + 1, \ldots, \alpha_1 + \alpha_2\}</mrow>
+            <mrow>A_3 \amp = \{\alpha_1 + \alpha_2 + 1, \ldots, \alpha_1 + \alpha_2 + \alpha_3\}</mrow>
+            <mrow>\amp \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot</mrow>
+        </md>
+        wonach <m>\sum_{i} A_i</m> einfach die natürliche Zahlenreihe wird.
+        Z. B. ist
+        <md>
+            <mrow>1 + 1 + 1 + \ldots = \omega,</mrow>
+            <mrow>2 + 2 + 2 + \ldots = \omega,</mrow>
+            <mrow>1 + 2 + 3 + \ldots = \omega.</mrow>
+        </md>
+    </p>
+
+    <p>
+        <em>Produkte endlich vieler Faktoren.</em>
+        Als das Produkt zweier Mengen <m>A</m>, <m>B</m> hatten wir im
+        wesentlichen<!-- Original: footnote 1 --><fn xml:id="ch4-fn-zweigliedrig">Eigentlich war eine Zuordnung zu einem zweigliedrigen Argument, etwa <m>\{1, 2\}</m>, zu verabreden: wir dachten uns diese durch geordnete Schreibweise ausgedrückt.</fn>
+        die Menge der geordneten Paare <m>(a, b)</m> definiert, wo <m>a</m> die Menge <m>A</m>,
+        <m>b</m> die Menge <m>B</m> durchläuft.
+        Um im Falle geordneter Mengen auch das Produkt zu ordnen, bietet sich ein Verfahren dar, das
+        man mit glücklichem Ausdruck die <em>lexikographische Anordnung</em> genannt hat.
+        Die Reihenfolge der Worte in einem Lexikon ist ja die, daß man die Worte zunächst nach der
+        alphabetischen Reihenfolge der ersten Buchstaben ordnet, bei Übereinstimmung dieser nach der
+        Reihenfolge der zweiten Buchstaben, bei Gleichheit auch dieser nach der Reihenfolge der
+        dritten Buchstaben usw.
+        Übertragen wir dies auf unsere Paare <m>(a, b)</m>, worin <m>a</m> das erste, <m>b</m> das
+        zweite Element ist, so werden wir also definieren:
+        <md>
+            <mrow>(a, b) \lt (a', b'),</mrow>
+        </md>
+        wenn entweder
+        <md>
+            <mrow>a \lt a' \text{ in } A</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>a = a',\ b \lt b' \text{ in } B.</mrow>
+        </md>
+        Das so geordnete Produkt bezeichnen wir mit <m>BA</m>; es ist von der Menge <m>AB</m> der
+        lexikographisch geordneten Paare <m>(b, a)</m> zu unterscheiden, mit der es äquivalent, aber
+        im allgemeinen nicht ähnlich
+        <!-- page 79 (PDF 93) -->ist.<!-- Original: footnote 1 --><fn xml:id="ch4-fn-reihenfolge-faktoren">Die Reihenfolge der Faktoren ist natürlich konventionell; G. <em>Cantor</em> selbst hat die Bezeichnungsweise gewechselt und wir haben uns hier an seine zweite, auch sonst ziemlich allgemein akzeptierte Schreibart angeschlossen. Es wäre übrigens auch möglich, <m>AB</m> als geordnete Menge der Paare <m>(a, b)</m> zu definieren, die aber dann <q>antilexikographisch</q> nicht nach dem ersten, sondern nach dem letzten differierenden Element zu ordnen wäre, d. h. so, daß <m>(a, b) \lt (a', b')</m>, wenn entweder <m>b \lt b'</m> oder <m>b = b'</m>, <m>a \lt a'</m>. Diese Modifikation wäre für die spätere Ausdehnung des Produktbegriffs weniger zweckmäßig.</fn>
+        Auch bei der Multiplikation geordneter Mengen gilt also kein kommutatives Gesetz.
+        Ersetzen wir <m>A</m>, <m>B</m> durch <em>ähnliche</em> Mengen <m>A'</m>, <m>B'</m>, so geht
+        auch das Produkt <m>BA</m> in ein <em>ähnliches</em> <m>B'A'</m> über.
+        Dies berechtigt, als Produkt <m>\beta\alpha</m> zweier Typen den Typus des Produkts
+        <m>BA</m> zu definieren, wenn <m>A</m>, <m>B</m> irgend zwei Mengen von den Typen
+        <m>\alpha</m>, <m>\beta</m> sind.
+    </p>
+
+    <p>
+        Ist <m>P</m> irgend eine Menge geordneter Paare <m>(a, b)</m>, wobei <m>a</m> eine Menge
+        <m>A</m> und, bei festem <m>a</m>, <m>b</m> eine Menge <m>B_a</m> durchläuft, so können wir,
+        falls <m>A</m> und jedes <m>B_a</m> geordnet ist, auch die Menge <m>P</m> lexikographisch
+        ordnen.<!-- Original: footnote 2 --><fn xml:id="ch4-fn-verschiedene-ba">Die verschiedenen <m>B_a</m> brauchen nicht einer und derselben geordneten Menge anzugehören.</fn>
+        Ist <m>P_a</m> die Menge der Paare mit festem <m>a</m>, so ist offenbar
+        <md>
+            <mrow>P = \sum_{a}^{A} P_a, \quad P_a \simeq B_a.</mrow>
+        </md>
+        Wenn alle <m>B_a = B</m> sind, so ist <m>P = BA</m>; bezeichnet man die Typen von <m>A</m>,
+        <m>B</m> mit <m>\alpha</m>, <m>\beta</m>, so ist also
+        <md>
+            <!-- The page shows a small point after βα here and after "Typus α" in the next line (PDF 93); read as commas, which the lower-case words after them require. -->
+            <mrow>\sum_{a}^{A} \beta = \beta\alpha,</mrow>
+        </md>
+        die Summe gleicher Summanden <m>\beta</m>, über ein Argument vom Typus <m>\alpha</m>, gibt
+        das Produkt <m>\beta\alpha</m>.
+        Diese Beziehung zwischen Summe und Produkt ist nützlich, um sich die Bedeutung der
+        Reihenfolge der Faktoren in einem Produkt einzuprägen: <m>\beta\alpha</m> wird erhalten,
+        indem man für jedes Element von <m>A</m> eine Menge vom Typus <m>\beta</m> setzt,
+        <q><m>\beta</m> in <m>\alpha</m> einsetzt</q>.
+    </p>
+
+    <p>
+        Aus dem assoziativen Summengesetz folgt für die oben erklärte Menge <m>P</m>:
+        <md>
+            <mrow>\sum_{a}^{A} P_a = \sum_{i}^{J} \sum_{a}^{A_i} P_a, \text{ falls } A = \sum_{i}^{J} A_i</mrow>
+        </md>
+        und insbesondere für Gleichheit aller <m>B_a = B</m>:
+        <md>
+            <mrow>BA = \sum_{i}^{J} BA_i</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>B \sum_{i}^{J} A_i = \sum_{i}^{J} BA_i.</mrow>
+        </md>
+        <!-- page 80 (PDF 94) -->Ein Produkt, dessen <em>letzter</em> (zweiter) Faktor eine Summe
+        ist, kann also in eine Summe von Produkten aufgelöst werden: das ist der Teil des
+        <em>distributiven</em> Gesetzes zwischen Summe und Produkt, der bei geordneten Mengen
+        bestehen bleibt.
+        Insbesondere ist
+        <md>
+            <mrow>B(A_1 + A_2) = BA_1 + BA_2.</mrow>
+        </md>
+        Die Mengen <m>(B_1 + B_2)A</m> und <m>B_1 A + B_2 A</m> sind dagegen zwar als ungeordnete
+        Mengen identisch, aber als geordnete verschieden und im allgemeinen unähnlich (hierzu wie zur
+        Ungültigkeit des kommutativen Gesetzes vgl. die späteren Beispiele).
+    </p>
+
+    <p>
+        Analog definieren wir das Produkt aus einer endlichen
+        Faktorenzahl.<!-- Original: footnote 1 --><fn xml:id="ch4-fn-folge-von-mengen">Selbst, wenn es sich um eine <em>Folge</em> von Mengen handelt, wäre das lexikographische Verfahren noch anwendbar. Wir verschieben diesen Fall indessen bis zur Entwicklung des allgemeinen Produktbegriffs (Kap. VI, § 3<!-- XREF: ch6, § 3 -->).</fn>
+        Wir ordnen den Zahlen <m>1, 2, \ldots, m</m> die Mengen <m>A_1, A_2, \ldots, A_m</m> zu,
+        bilden also einen Mengenkomplex <m>(A_1, A_2, \ldots, A_m)</m> und ordnen die Menge der
+        zugehörigen Elementenkomplexe <m>(a_1, a_2, \ldots, a_m)</m> lexikographisch, nämlich
+        <md>
+            <mrow>(a_1, a_2, \ldots, a_m) \lt (b_1, b_2, \ldots, b_m),</mrow>
+        </md>
+        wenn entweder
+        <md>
+            <mrow>a_1 \lt b_1 \text{ in } A_1,</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>a_1 = b_1,\ a_2 \lt b_2 \text{ in } A_2,</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>a_1 = b_1,\ a_2 = b_2,\ a_3 \lt b_3 \text{ in } A_3 \text{ usw.}</mrow>
+        </md>
+        Auch der Ausdruck: Ordnung nach den <em>ersten differierenden Elementen</em> oder nach
+        <em>ersten Differenzen</em> ist geeignet, das Wesen dieser Anordnung zu bezeichnen.
+    </p>
+
+    <p>
+        Das in dieser Weise geordnete Produkt <m>\mathfrak{P} A_i</m> bezeichnen wir mit
+        <md>
+            <mrow>A_m A_{m-1} \cdots A_2 A_1</mrow>
+        </md>
+        und seinen Typus, der nur von den Typen <m>\alpha_i</m> der Mengen <m>A_i</m> abhängt, mit
+        <md>
+            <mrow>\alpha_m \alpha_{m-1} \cdots \alpha_2 \alpha_1.</mrow>
+        </md>
+        Das kommutative Gesetz gilt nicht, wohl aber das <em>assoziative</em>, von dem wir uns auf
+        einen Spezialfall beschränken können, aus dem die allgemeine Formel, da es sich nur um
+        endliche Faktorenzahl handelt, abgeleitet werden kann.
+        Es ist nämlich
+        <md>
+            <mrow>(CB)A \simeq C(BA) \simeq CBA</mrow>
+        </md>
+        und demnach
+        <md>
+            <mrow>(\gamma\beta)\alpha = \gamma(\beta\alpha) = \gamma\beta\alpha;</mrow>
+        </md>
+        denn der Komplex <m>(a, b, c)</m>, das geordnete Paar <m>(p, c) = \bigl((a, b), c\bigr)</m>,
+        dessen erstes Element selbst ein geordnetes Paar <m>p = (a, b)</m> ist, und das
+        <!-- page 81 (PDF 95): the page is faded; it was read on zooms of 300 to 600 dpi. -->
+        <!-- The inner parentheses of (a, (b, c)) are too faint to see (PDF 95); supplied, as the complex (a, b, c) above requires. -->
+        geordnete Paar <m>(a, q) = \bigl(a, (b, c)\bigr)</m> entsprechen einander umkehrbar
+        eindeutig, und die lexikographische Anordnung ist in allen drei Fällen dieselbe, wenn
+        <m>a</m>, <m>b</m>, <m>c</m>, <m>p</m>, <m>q</m> resp. die Mengen <m>A</m>, <m>B</m>,
+        <m>C</m>, <m>BA</m>, <m>CB</m> durchlaufen.
+    </p>
+
+    <p>
+        Das <em>distributive</em> Gesetz gestattet wiederum nur die Auflösung des <em>letzten
+        Faktors</em>, z. B.
+        <md>
+            <mrow>CB \sum_{i}^{J} A_i = \sum_{i}^{J} CBA_i.</mrow>
+        </md>
+        Wir fügen noch die leicht einzusehenden Formeln für <em>Umkehrung</em> einer Summe oder eines
+        Produkts hinzu.
+        Es ist
+        <md>
+            <!-- Faded (PDF 95): the opening parenthesis before the sum sign and the lower index i of both sums cannot be seen; supplied, since the inverse of the whole sum is meant. -->
+            <mrow>\Bigl(\sum_{i}^{J} A_i\Bigr)^* = \sum_{i}^{J^*} A_i^*.</mrow>
+        </md>
+        z. B.
+        <md>
+            <mrow>(A_1 + A_2)^* = A_2^* + A_1^*.</mrow>
+        </md>
+        und
+        <md>
+            <mrow>(BA)^* = B^* A^*.</mrow>
+            <mrow>(CBA)^* = C^* B^* A^* \quad \text{usw.}</mrow>
+        </md>
+        Bei der Summe sind also nicht nur die Summanden, sondern auch das Argument, d. h. die
+        Reihenfolge der Summanden umzukehren: beim Produkt sind nur die Faktoren, nicht ihre
+        Reihenfolge umzukehren.
+    </p>
+
+    <p>
+        Auf Grund der Definitionen, die für Summe und Produkt von Mächtigkeiten einerseits, von
+        Ordnungstypen andererseits gegeben worden sind, hat der Typus <m>\sum \alpha_i</m> die
+        Mächtigkeit <m>\sum \mathfrak{a}_i</m>, wenn <m>\mathfrak{a}_i</m> die Mächtigkeit des Typus
+        <m>\alpha_i</m> ist, und das Produkt <m>\beta\alpha</m> die Mächtigkeit
+        <m>\mathfrak{b}\mathfrak{a} = \mathfrak{a}\mathfrak{b}</m>, wenn <m>\mathfrak{a}</m>,
+        <m>\mathfrak{b}</m> die Mächtigkeiten der Typen <m>\alpha</m>, <m>\beta</m> sind.
+        <!-- The subscripts i of these 𝔞_i and α_i are too faint to see (PDF 95); supplied from Σα_i before them. -->
+    </p>
+
+    <p>
+        Eine Definition des geordneten Produkts im Falle eines allgemeinen Arguments können wir erst
+        später geben, ebenso auch die Definition einer <em>Potenz</em> mit beliebiger geordneter
+        Basis und geordnetem Exponenten.
+        Indessen hat es natürlich kein Bedenken, schon jetzt <m>\alpha\alpha = \alpha^2</m>,
+        <m>\alpha\alpha\alpha = \alpha^3</m> usw. zu schreiben.
+    </p>
+
+    <p>
+        <em>Beispiele.</em>
+        Es ist
+        <md>
+            <mrow>2\omega \amp = 2 + 2 + 2 + \ldots = \omega,</mrow>
+            <mrow>\omega 2 \amp = \omega + \omega.</mrow>
+        </md>
+        Ist nämlich <m>A = \{1, 2, 3, \ldots\}</m> die natürliche Zahlenreihe vom Typus
+        <m>\omega</m>, <m>B = \{1, 2\}</m> eine Menge von zwei Elementen, also vom Typus 2, so ist
+        <m>\beta\alpha = 2\omega</m> der Typus der lexikographisch geordneten Menge von Paaren
+        <m>(a, b)</m>, hingegen <m>\alpha\beta = \omega 2</m> der Typus der lexikographisch
+        <!-- page 82 (PDF 96) -->geordneten Menge von Paaren <m>(b, a)</m>.
+        Die erste Menge <m>BA</m> besteht aus den Paaren
+        <md>
+            <mrow>(1, 1)\ (1, 2)\ (2, 1)\ (2, 2)\ (3, 1)\ (3, 2)\ \ldots</mrow>
+        </md>
+        in der hier angegebenen Reihenfolge (von links nach rechts), die zweite Menge <m>AB</m> aus
+        den Paaren
+        <md>
+            <mrow>(1, 1)\ (1, 2)\ (1, 3)\ \ldots\ (2, 1)\ (2, 2)\ (2, 3)\ \ldots.</mrow>
+        </md>
+        Die erste Menge ist der natürlichen Zahlenreihe ähnlich, die zweite nicht, also ist
+        <md>
+            <mrow>2\omega \neq \omega 2</mrow>
+        </md>
+        (Ungültigkeit des kommutativen Gesetzes).
+        Eben daraus folgt auch
+        <md>
+            <mrow>(1 + 1)\omega = 2\omega = \omega \neq \omega + \omega = 1\omega + 1\omega,</mrow>
+        </md>
+        ein Beispiel für die Ungültigkeit des distributiven Gesetzes bezüglich des ersten Faktors.
+    </p>
+
+    <p>
+        Ebenso ist für jede natürliche Zahl <m>n</m>
+        <md>
+            <mrow>n\omega \amp = n + n + n + \ldots = \omega,</mrow>
+            <mrow>\omega n \amp = \omega + \omega + \ldots + \omega,</mrow>
+        </md>
+        und die Typen <m>\omega n</m> sind allesamt verschieden, da eine Menge vom Typus
+        <m>\omega n</m> genau <m>n</m> Elemente <em>ohne unmittelbaren Vorgänger</em>
+        (<xref ref="ch4-sec-strecken" text="custom">§ 3</xref>) besitzt.
+    </p>
+
+    <p>
+        Der Typus
+        <md>
+            <mrow>\omega^2 = \omega\omega = \omega + \omega + \omega + \ldots</mrow>
+        </md>
+        ist der der lexikographisch geordneten Paarmenge
+        <md>
+            <mrow>(1, 1)\ (1, 2)\ (1, 3) \ldots (2, 1)\ (2, 2)\ (2, 3) \ldots (3, 1)\ (3, 2)\ (3, 3) \ldots \ldots,</mrow>
+        </md>
+        also einer Folge (vom Typus <m>\omega</m>) von Folgen des Typus <m>\omega</m>.
+        Eine Menge dieses Typus ist auch die letzte in der Zusammenstellung
+        <xref ref="ch4-ex-omega-omega" text="custom">S. 72</xref>.
+    </p>
+
+    <p>
+        Weiter ist z. B.
+        <md>
+            <mrow>\omega + \omega^2 = \omega(1 + \omega) = \omega\omega = \omega^2,</mrow>
+        </md>
+        während
+        <md>
+            <mrow>\omega^2 + \omega = \omega(\omega + 1)</mrow>
+        </md>
+        ein neuer Typus ist.
+    </p>
+
+    <p>
+        Nach dem assoziativen Summengesetz ist
+        <md>
+            <mrow>(\omega + \omega)\omega \amp = (\omega + \omega) + (\omega + \omega) + (\omega + \omega) + \ldots</mrow>
+            <mrow>\amp = \omega + \omega + \omega + \omega + \ldots = \omega^2,</mrow>
+        </md>
+        oder nach dem assoziativen Produktgesetz
+        <md>
+            <mrow>(\omega + \omega)\omega = (\omega 2)\omega = \omega(2\omega) = \omega\omega = \omega^2.</mrow>
+        </md>
+        Hingegen ist
+        <md>
+            <mrow>\omega(\omega + \omega) = \omega\omega 2 = \omega^2 2 = \omega^2 + \omega^2</mrow>
+        </md>
+        ein neuer Typus.
+    </p>
+
+    <p>
+        Wir haben hier mehrfach die Verschiedenheit von Typen behauptet, ohne sie ausführlich zu
+        begründen, was gelegentlich bei der Theorie
+        <!-- page 83 (PDF 97) -->der Ordnungszahlen (<xref ref="ch5" text="custom">Kap. V</xref>)
+        nachgeholt werden wird.
+        Die bisherigen Fälle subsumieren sich größtenteils unter den allgemeineren, daß zwei
+        <em>Polynome</em> der Form
+        <md>
+            <mrow>\omega^n a_0 + \omega^{n-1} a_1 + \ldots + \omega^2 a_{n-2} + \omega a_{n-1} + a_n,</mrow>
+        </md>
+        worin der <q>Grad</q> <m>n</m> eine natürliche Zahl, die <q>Koeffizienten</q>
+        <m>a_0 \ldots a_n</m> ganze Zahlen <m>\geqq 0</m> und <m>a_0 \gt 0</m> ist, nur dann gleich
+        sind, wenn der Grad und die Koeffizienten beiderseits übereinstimmen.
+    </p>
+
+    <p>
+        Kehrt man die Menge <m>\{1, 2, 3, \ldots, 0\}</m> um, so entsteht
+        <!-- The mark after the 3 looks like a point, a worn comma (PDF 97). -->
+        <m>\{0, \ldots, 3, 2, 1\}</m>, also ist
+        <md>
+            <mrow>(\omega + 1)^* = 1 + \omega^* = 1^* + \omega^*,</mrow>
+        </md>
+        nicht etwa <m>= \omega^* + 1</m>, welches <m>= (1 + \omega)^* = \omega^*</m> ist.
+    </p>
+
+    <p>
+        Ebenso ist
+        <md>
+            <mrow>(\omega + \omega)^* = \omega^* + \omega^*,</mrow>
+        </md>
+        also
+        <md>
+            <mrow>(\omega 2)^* = \omega^* 2 = \omega^* 2^*,</mrow>
+        </md>
+        nicht etwa <m>= 2^* \omega^* = (2\omega)^* = \omega^*</m>.
+    </p>
+
+    <p>
+        Die Umkehrung von
+        <md>
+            <mrow>\omega\omega = \omega + \omega + \omega + \ldots</mrow>
+        </md>
+        ist
+        <md>
+            <mrow>\omega^* \omega^* = \ldots + \omega^* + \omega^* + \omega^*.</mrow>
+        </md>
+    </p>
+</section>
+
+<!-- Original: § 3. Die Strecken einer geordneten Menge. -->
+<section xml:id="ch4-sec-strecken">
+    <title>Die Strecken einer geordneten Menge</title>
+
+    <p>
+        Jedes Element <m>a</m> der geordneten Menge <m>A</m> bestimmt die Menge <m>A^a</m> der ihm
+        vorhergehenden und die Menge <m>A_a</m> der ihm folgenden Elemente, wobei im Sinne geordneter
+        Addition
+        <md>
+            <mrow>A = A^a + \{a\} + A_a</mrow>
+        </md>
+        ist; wir nennen <m>A^a</m> die zu <m>a</m> gehörige <em>Anfangsstrecke</em> und <m>A_a</m>
+        die <em>Endstrecke</em>.
+        Wenn <m>A^a = 0</m> ist, so ist <m>a</m> das erste Element (Anfangselement) von <m>A</m> und
+        umgekehrt: natürlich braucht <m>A</m> kein erstes Element zu haben.
+        Entsprechendes gilt von <m>A_a</m> und dem etwaigen letzten Element.
+        Das erste oder letzte Element bezeichnen wir als ein <em>Randelement</em>; <m>A</m> kann
+        zwei Randelemente oder eins oder keins haben.
+        Eine nichtverschwindende Menge ohne Randelemente heiße <em>offen</em>; eine offene Menge ist
+        jedenfalls unendlich.
+    </p>
+
+    <p>
+        Zwei Elemente <m>a \lt b</m> von <m>A</m> bestimmen die Menge
+        <md>
+            <mrow>A_a^b = \mathfrak{D}(A_a, A^b)</mrow>
+        </md>
+        der Elemente, die gleichzeitig <m>\gt a</m> und <m>\lt b</m> oder <em>zwischen</em> <m>a</m>
+        und <m>b</m> liegen; wir nennen sie die zu <m>a, b</m> gehörige <em>Mittelstrecke</em>.
+        Es ist
+        <md>
+            <mrow>A = A^a + \{a\} + A_a^b + \{b\} + A_b.</mrow>
+        </md>
+        Ist <m>A_a^b = 0</m>, so daß also kein Element zwischen <m>a</m> und <m>b</m> liegt, so heißen
+        diese Elemente <em>benachbart</em> (konsekutiv), <m>a</m> der <em>unmittelbare
+        <!-- page 84 (PDF 98) -->Vorgänger</em> von <m>b</m>, <m>b</m> der <em>unmittelbare
+        Nachfolger</em> von <m>a</m>.
+        Mengen ohne benachbarte Elemente (die Nullmenge und Mengen aus einem Element ausgeschlossen)
+        heißen <em>dicht</em>; eine dichte Menge ist jedenfalls unendlich.
+        Zwischen zwei Elementen einer dichten Menge liegen unendlich viele weitere Elemente.
+    </p>
+
+    <p>
+        Die Mengen der reellen oder rationalen oder irrationalen Zahlen in natürlicher Ordnung sind
+        dicht.
+    </p>
+
+    <p>
+        Anfangs-, End- und Mittelstrecken heißen zusammen <em>Strecken</em>.
+        Wir rechnen ihnen also die bestimmenden Elemente nicht zu; soll dies geschehen, so werden wir
+        gelegentlich von <em>Intervallen</em> sprechen.
+    </p>
+
+    <p>
+        Wir geben die Anfangs- und Endstrecken einer <em>Summe</em> und eines <em>Produkts</em> an.
+        Ist
+        <md>
+            <mrow>A = \sum_{i}^{J} A_i,</mrow>
+        </md>
+        <m>a_i</m> ein Element von <m>A_i</m>, und gelten die Zerlegungen
+        <md>
+            <mrow>A_i \amp = B_i + \{a_i\} + C_i,</mrow>
+            <mrow>J \amp = K + \{i\} + L,</mrow>
+        </md>
+        (also <m>K</m> die zu <m>i</m> gehörige Anfangsstrecke von <m>J</m>, <m>B_i</m> die zu
+        <m>a_i</m> gehörige Anfangsstrecke von <m>A_i</m>, ebenso <m>L</m> und <m>C_i</m> die
+        bezüglichen Endstrecken), so ist nach dem assoziativen Gesetz
+        <md>
+            <mrow>A = \sum_{k}^{K} A_k + B_i + \{a_i\} + C_i + \sum_{l}^{L} A_l,</mrow>
+        </md>
+        also
+        <md>
+            <mrow>\sum_{k}^{K} A_k + B_i, \quad C_i + \sum_{l}^{L} A_l</mrow>
+        </md>
+        die durch <m>a_i</m> bestimmte Anfangs- resp. Endstrecke von <m>A</m>.
+    </p>
+
+    <p>
+        Für ein Produkt
+        <md>
+            <mrow>A = A_m A_{m-1} \cdots A_2 A_1,</mrow>
+        </md>
+        d. h. die lexikographisch geordnete Menge der Elementkomplexe
+        <md>
+            <mrow>a = (a_1, a_2, \ldots, a_{m-1}, a_m)</mrow>
+        </md>
+        bestimmt sich die durch <m>a</m> bewirkte Zerlegung <m>A = B + \{a\} + C</m> aus den
+        Zerlegungen
+        <md>
+            <mrow>A_i = B_i + \{a_i\} + C_i \qquad (i = 1, 2, \ldots, m)</mrow>
+        </md>
+        auf folgende Art, die wir der einfachen Schreibweise wegen an einem Produkt von drei Faktoren
+        illustrieren.
+        Zunächst ist nach dem distributiven Gesetz
+        <md>
+            <mrow>A_3 A_2 A_1 = A_3 A_2 B_1 + A_3 A_2 \{a_1\} + A_3 A_2 C_1.</mrow>
+        </md>
+        In der mittleren Menge kann man, da der letzte Faktor aus einem Element besteht, die
+        zugehörigen Komplexe also ein festes
+        <!-- page 85 (PDF 99) -->Anfangselement <m>a_1</m> haben, ersichtlich auf den vorletzten
+        Faktor das distributive Gesetz anwenden und erhält
+        <md>
+            <mrow>A_3 A_2 \{a_1\} = A_3 B_2 \{a_1\} + A_3 \{a_2\}\{a_1\} + A_3 C_2 \{a_1\},</mrow>
+        </md>
+        ebenso
+        <md>
+            <mrow>A_3 \{a_2\}\{a_1\} = B_3 \{a_2\}\{a_1\} + \{a_3\}\{a_2\}\{a_1\} + C_3 \{a_2\}\{a_1\}.</mrow>
+        </md>
+        Die mittlere Menge der letzten Formel besteht nunmehr aus dem einen Komplex
+        <m>a = (a_1, a_2, a_3)</m>; dieser bestimmt also in <m>A</m> die Anfangsstrecke
+        <md>
+            <mrow>B = A_3 A_2 B_1 + A_3 B_2 \{a_1\} + B_3 \{a_2\}\{a_1\}</mrow>
+        </md>
+        und die Endstrecke
+        <md>
+            <mrow>C = C_3 \{a_2\}\{a_1\} + A_3 C_2 \{a_1\} + A_3 A_2 C_1.</mrow>
+        </md>
+        Die entsprechende Typenzerlegung ist:
+        <md>
+            <mrow>\alpha \amp = \alpha_3 \alpha_2 \alpha_1,</mrow>
+            <mrow>\alpha_i \amp = \beta_i + 1 + \gamma_i, \quad \alpha = \beta + 1 + \gamma:</mrow>
+            <mrow>\beta \amp = \alpha_3 \alpha_2 \beta_1 + \alpha_3 \beta_2 + \beta_3,</mrow>
+            <mrow>\gamma \amp = \gamma_3 + \alpha_3 \gamma_2 + \alpha_3 \alpha_2 \gamma_1.</mrow>
+        </md>
+        Es ist leicht, diese Formeln auch unmittelbar aus der lexikographischen Ordnung zu gewinnen.
+    </p>
+</section>
+
+<!-- Original: § 4. Die Stücke einer geordneten Menge. -->
+<section xml:id="ch4-sec-stuecke">
+    <title>Die Stücke einer geordneten Menge</title>
+
+    <p>
+        Ist <m>a</m> ein Element, <m>M</m> eine nichtverschwindende Teilmenge von <m>A</m>, so drücken
+        wir durch
+        <md>
+            <mrow>a \lt M \quad \text{oder} \quad M \gt a</mrow>
+        </md>
+        aus, daß <m>a</m> jedem Element <m>m</m> von <m>M</m> vorangeht; analog ist <m>a \gt M</m>
+        oder <m>M \lt a</m> zu erklären.
+        Für zwei nichtverschwindende Teilmengen <m>M</m>, <m>N</m> bedeute
+        <md>
+            <mrow>M \lt N \quad \text{oder} \quad N \gt M,</mrow>
+        </md>
+        daß jedes Element <m>m</m> jedem Element <m>n</m>
+        vorangeht.<!-- Original: footnote 1 --><fn xml:id="ch4-fn-kollisionen">Damit dies nicht zu Kollisionen mit den bereits definierten Elementbeziehungen <m>a \lessgtr b</m> führe, wollen wir voraussetzen, daß kein Element von <m>A</m> zugleich Teilmenge von <m>A</m> sei, oder wenigstens, daß von zwei verschiedenen Elementen von <m>A</m> nie zugleich das eine eine Menge und das andere ein Element dieser Menge sei. Sollte dann <m>m</m> zugleich Element und nichtverschwindende Teilmenge <m>M</m> von <m>A</m> sein, so ist <m>m = M = \{m\}</m>, und die Relationen <m>a \lt m</m> und <m>a \lt M</m> widersprechen einander nicht. Dem Leser wird die gemachte Voraussetzung so selbstverständlich erscheinen, daß er schon ihre Erwähnung für überflüssig hält (vgl. <xref ref="ch2-fn-kollisionen" text="custom">S. 43 Anm.</xref>); der Verzicht auf sie würde im folgenden eine umständlichere und weniger suggestive Bezeichnungsweise bedingen.</fn>
+    </p>
+
+    <p>
+        Eine nichtverschwindende Teilmenge <m>M</m> von <m>A</m> bestimmt drei weitere Teilmengen von
+        <m>A</m>:
+        <!-- page 86 (PDF 100) -->
+        <md>
+            <mrow>A^M \amp = \text{Menge der Elemente } x \lt M,</mrow>
+            <mrow>A_M \amp = \text{Menge der Elemente } z \gt M,</mrow>
+            <mrow>|M| \amp = \text{Menge der übrigen Elemente } y.</mrow>
+        </md>
+        Zu den <m>y</m> gehören die Elemente von <m>M</m> selbst, es ist also <m>|M|</m> von Null
+        verschieden, wogegen eine der ersten beiden Mengen oder beide auch verschwinden können.
+        Soweit diese Elemente vorhanden sind, ist stets <m>x \lt y \lt z</m>, und es gilt also die
+        Summenformel
+        <md>
+            <mrow>A = A^M + |M| + A_M,</mrow>
+        </md>
+        analog der Zerlegung von <m>A</m> durch ein Element.
+    </p>
+
+    <p>
+        Ist z. B. <m>A</m> die Menge der reellen Zahlen in natürlicher Ordnung, <m>M</m> die Menge der
+        rationalen Zahlen <m>\gt 0</m> und <m>\lt 1</m>, so ist
+        <md>
+            <mrow>\amp A^M \text{ die Menge der reellen Zahlen } \leqq 0,</mrow>
+            <mrow>\amp A_M \text{ die Menge der reellen Zahlen } \geqq 1,</mrow>
+            <mrow>\amp |M| \text{ die Menge der reellen Zahlen } \gt 0 \text{ und } \lt 1.</mrow>
+        </md>
+        Wenn <m>A^M = 0</m>, wenn es also kein Element <m>x \lt M</m> gibt, so könnte man <m>M</m>
+        (analog zu einem Anfangselement) eine Anfangsmenge von <m>A</m> nennen; wir wollen lieber
+        sagen: <m>A</m> ist mit <m>M</m> <em>koinitial</em>.
+        Wenn <m>A_M = 0</m>, wenn es also kein Element <m>z \gt M</m> gibt, so sagen wir: <m>A</m>
+        ist mit <m>M</m> <em>konfinal</em>.<!-- Original: footnote 1 --><fn xml:id="ch4-fn-einseitig">Wir haben also, was der Leser beachten möge, hiermit einseitige Relationen einer Menge zu einer nicht verschwindenden Teilmenge definiert; der Ausdruck <q><m>A</m> ist mit <m>M</m> koinitial oder konfinal</q> setzt stillschweigend <m>A \supseteq M \supset 0</m> voraus. Natürlich könnte man auch eine symmetrische Definition geben: die beiden nichtverschwindenden Teilmengen <m>M</m>, <m>N</m> heißen koinitial, wenn <m>A^M = A^N</m>. Obwohl dies den Sprachgebrauch weniger beengen würde, haben wir es vorteilhafter gefunden, bei der Definition des Textes zu bleiben.</fn>
+        Z. B. ist die Menge der reellen Zahlen mit der Menge der natürlichen Zahlen konfinal, weil
+        keine reelle Zahl größer ist als sämtliche natürliche Zahlen, und mit der Menge der ganzen
+        Zahlen sowohl koinitial als konfinal.
+        Alles, was von der einen der beiden Relationen koinitial und konfinal gesagt ist, ist mit den
+        entsprechenden Vertauschungen (z. B. der Zeichen <m>\lessgtr</m>) auch auf die andere zu
+        übertragen.
+    </p>
+
+    <p>
+        Wir können dem Leser den Beweis der <em>Transitivität</em> dieser Relationen überlassen:
+    </p>
+
+    <!-- Original: I., statement in spaced type -->
+    <theorem xml:id="ch4-thm-koinitial-transitiv">
+        <title>I</title>
+        <statement>
+            <p>
+                Ist <m>A</m> mit <m>B</m>, <m>B</m> mit <m>C</m> koinitial, so ist auch <m>A</m> mit
+                <m>C</m> koinitial.
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- Original: II., statement in spaced type -->
+    <theorem xml:id="ch4-thm-koinitial-zwischen">
+        <title>II</title>
+        <statement>
+            <p>
+                Ist <m>A \supseteq B \supseteq C</m> und <m>A</m> mit <m>C</m> koinitial, so ist auch
+                <m>A</m> mit <m>B</m> und <m>B</m> mit <m>C</m> koinitial.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Wenn <m>M</m> kein letztes, aber <m>A_M</m> ein erstes Element <m>z</m> hat (<m>z</m> also das
+        erste Element <m>\gt M</m> ist), so schreibt man
+        <md>
+            <mrow>z = \limsup M</mrow>
+        </md>
+        <!-- page 87 (PDF 101) -->und nennt <m>z</m> einen <em>oberen Limes</em>; <m>z</m> ist
+        zugleich oberer Limes der Anfangsstrecke <m>A^z</m> und aller Mengen, mit denen diese konfinal
+        ist.
+        Entsprechend ist ein unterer Limes
+        <md>
+            <mrow>x = \liminf M</mrow>
+        </md>
+        dadurch definiert, daß <m>A^M</m> ein letztes Element <m>x</m> und <m>M</m> kein erstes
+        Element hat.
+        Die Elemente von <m>A</m> zerfallen hiernach in vier Arten: sie sind entweder nur obere
+        Limites oder nur untere oder beides oder keins von beiden.
+        Z. B. ist in der Menge der reellen oder rationalen Zahlen jedes Element beiderseitiger Limes;
+        in der Menge
+        <md>
+            <mrow>\left\{\frac{0}{1}, \frac{1}{2}, \frac{2}{3}, \frac{3}{4}, \ldots, 1\right\}</mrow>
+        </md>
+        ist nur 1 oberer Limes.
+    </p>
+
+    <p>
+        Zwei nichtverschwindende Teilmengen <m>M</m>, <m>N</m> von <m>A</m>, für die <m>M \lt N</m>,
+        bestimmen die Menge
+        <md>
+            <mrow>A_M^N = \mathfrak{D}(A_M, A^N)</mrow>
+        </md>
+        aller Elemente, die zugleich <m>\gt M</m> und <m>\lt N</m>, also zwischen <m>M</m> und
+        <m>N</m> liegen.
+        Offenbar gilt die Summenformel
+        <md>
+            <mrow>A = A^M + |M| + A_M^N + |N| + A_N</mrow>
+        </md>
+        analog der Zerlegung von <m>A</m> durch zwei Elemente; zugleich ist
+        <md>
+            <mrow>A^N \amp = A^M + |M| + A_M^N,</mrow>
+            <mrow>A_M \amp = A_M^N + |N| + A_N.</mrow>
+        </md>
+        Wenn <m>A_M^N = 0</m>, also zwischen <m>M</m> und <m>N</m> kein Element liegt, so heißen diese
+        beide Teilmengen <em>benachbart</em>; z. B. sind in der Menge der reellen Zahlen die Menge der
+        rationalen Zahlen <m>\lt 0</m> und die Menge der rationalen Zahlen <m>\geqq 0</m> benachbart.
+        Für benachbarte Teilmengen <m>M \lt N</m> ist
+        <md>
+            <mrow>A = A^N + A_M.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Unter einem <em>Stück</em> einer geordneten Menge <m>A</m> verstehen wir eine Teilmenge
+        <m>M</m>, die zugleich mit zwei Elementen jedes zwischen ihnen liegende Element enthält (wenn
+        also <m>a \lt b</m> zu <m>M</m> gehören, soll <m>A_a^b \subset M</m> sein).
+        Wir rechnen zu den Stücken auch die Nullmenge und die aus einem einzigen Element bestehenden
+        Teilmengen.
+    </p>
+
+    <p>
+        Ist <m>M</m> ein nichtverschwindendes Stück, so muß jedes Element von <m>A - M</m> entweder
+        <m>\lt M</m> oder <m>\gt M</m> sein, wie unmittelbar aus der Definition folgt.
+        Demnach ist
+        <md>
+            <mrow>A = A^M + M + A_M,</mrow>
+        </md>
+        <!-- The bars of |M| are too faint to see (PDF 101); supplied, as the sense requires. -->
+        die früher definierte Menge <m>|M|</m> ist hier mit <m>M</m> identisch.
+        Zu jedem Stück <m>M</m> ist also eine Summendarstellung <m>A = P + M + Q</m> möglich (auch für
+        <m>M = 0</m>, wo diese Darstellung allerdings nicht eindeutig
+        <!-- page 88 (PDF 102) -->bestimmt ist); umgekehrt ist evident, daß bei dieser wie bei
+        jeder Summendarstellung <m>A = \sum A_i</m> jeder Summand ein Stück ist.
+    </p>
+
+    <p>
+        Der Durchschnitt beliebig vieler Stücke ist wieder ein Stück.
+        Die Summe zweier fremder Stücke, deren keins Null ist, ist nur dann ein Stück, wenn die beiden
+        Summanden benachbart sind; die Summe zweier Stücke mit gemeinsamen Elementen ist immer ein
+        Stück.
+        Die Summe beliebig vieler Stücke, die paarweise mindestens ein Element gemein haben, ist
+        jedenfalls ein Stück.
+    </p>
+
+    <p>
+        <em>Anfangsstück</em> von <m>A</m> nennen wir eine Teilmenge <m>M</m>, die zu jedem Element
+        gleichzeitig jedes frühere Element enthält (wenn <m>a</m> zu <m>M</m> gehört, soll
+        <m>A^a \subset M</m> sein); entsprechend ist ein <em>Endstück</em> zu erklären.
+        Die Nullmenge betrachten wir sowohl als Anfangs- wie als Endstück.
+        Für ein nichtverschwindendes Anfangsstück resp. Endstück gilt
+        <md>
+            <mrow>A = M + A_M \quad \text{resp.} \quad A = A^M + M,</mrow>
+        </md>
+        d. h. eine Summendarstellung <m>A = M + Q</m> resp. <m>A = P + M</m> (auch für <m>M = 0</m>
+        gilt das gleiche); umgekehrt ist der erste resp. letzte Summand einer Summe <m>A</m> ein
+        Anfangsstück resp. Endstück von <m>A</m>.
+    </p>
+
+    <p>
+        Anfangs- und Endstücke sind spezielle Fälle von Stücken; Strecken sind spezielle Fälle von
+        Stücken, insbesondere Anfangsstrecken von Anfangsstücken, Endstrecken von Endstücken.
+        Summe und Durchschnitt beliebig vieler Anfangsstücke (Endstücke) ist wieder ein solches.
+        Von zwei verschiedenen Anfangsstücken (Endstücken) ist das eine eine Teilmenge des anderen.
+    </p>
+
+    <p>
+        Die oben definierten Mengen <m>A^M</m>, <m>A_M</m>, <m>|M|</m>, <m>A_M^N</m> sind sämtlich
+        Stücke von <m>A</m>.
+        Die Menge <m>|M|</m> ist das Stück, das mit <m>M</m> zugleich koinitial und konfinal ist;
+        <m>A^M + |M|</m> ist das Anfangsstück, das mit <m>M</m> konfinal ist, <m>|M| + A_M</m> das mit
+        <m>M</m> koinitiale Endstück.
+        Bei benachbarten Mengen <m>M \lt N</m> ist <m>A^N</m> mit <m>M</m> konfinal, <m>A_M</m> mit
+        <m>N</m> koinitial.
+    </p>
+
+    <p>
+        Wir geben wieder die Anfangs- und Endstücke einer <em>Summe</em> und eines
+        <em>Produkts</em>, d. h. die Zerlegungen
+        <md>
+            <mrow>A = B + C</mrow>
+        </md>
+        an (<m>B</m> und <m>C</m> seien von Null verschieden).
+        Der Kürze halber bemerken wir voraus: für eine nichtverschwindende Teilmenge <m>A'</m> von
+        <m>A</m> ist
+        <md>
+            <mrow>A' = \mathfrak{D}(A', B) + \mathfrak{D}(A', C) = B' + C';</mrow>
+        </md>
+        sind <m>B'</m>, <m>C'</m> beide von Null verschieden, so sagen wir, daß <m>A'</m>
+        zerlegt wird, andernfalls, daß <m>A'</m> unzerlegt bleibt.
+        Ist nun
+        <md>
+            <mrow>A = \sum_{i}^{J} A_i,</mrow>
+        </md>
+        wobei wir zur Vermeidung nutzloser Weitläufigkeiten alle
+        <!-- page 89 (PDF 103) -->Summanden <m>\supset 0</m> annehmen, so bleibt
+        <em>entweder</em> jeder Summand unzerlegt und dann ist
+        <md>
+            <mrow>J = K + L,</mrow>
+            <mrow>B = \sum_{k}^{K} A_k, \quad C = \sum_{l}^{L} A_l;</mrow>
+        </md>
+        <em>oder</em> ein Summand <m>A_i</m> (und nur einer) wird zerlegt, und dann ist
+        <md>
+            <mrow>J = K + \{i\} + L, \quad A_i = B_i + C_i,</mrow>
+            <mrow>B = \sum_{k}^{K} A_k + B_i, \quad C = C_i + \sum_{l}^{L} A_l.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Für ein Produkt, bei dem wir uns wieder auf drei Faktoren
+        <md>
+            <mrow>A = A_3 A_2 A_1</mrow>
+        </md>
+        beschränken wollen, ist zu unterscheiden: <em>entweder</em> bleibt die Menge der Komplexe
+        <m>(a_1, a_2, a_3)</m> mit festem <m>a_1</m> stets unzerlegt, <em>oder</em> eine dieser Mengen
+        wird zerlegt, aber die Menge der Komplexe mit festem <m>a_1</m> und <m>a_2</m> bleibt stets
+        unzerlegt, <em>oder</em> auch eine von diesen Mengen wird zerlegt.
+        Je nachdem haben wir: entweder
+        <md>
+            <mrow>A_1 = B_1 + C_1,</mrow>
+            <mrow>B = A_3 A_2 B_1, \quad C = A_3 A_2 C_1;</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>A_1 = B_1 + \{a_1\} + C_1, \quad A_2 = B_2 + C_2,</mrow>
+            <mrow>B = A_3 A_2 B_1 + A_3 B_2 \{a_1\}, \quad C = A_3 C_2 \{a_1\} + A_3 A_2 C_1;</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>A_1 = B_1 + \{a_1\} + C_1, \quad A_2 = B_2 + \{a_2\} + C_2, \quad A_3 = B_3 + C_3,</mrow>
+            <mrow>B = A_3 A_2 B_1 + A_3 B_2 \{a_1\} + B_3 \{a_2\}\{a_1\},</mrow>
+            <mrow>C = C_3 \{a_2\}\{a_1\} + A_3 C_2 \{a_1\} + A_3 A_2 C_1.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Wir schließen hier noch die Definition der <em>relativen Dichtigkeit</em> an.
+        Die Beziehungen koinitial und konfinal können wir auch so definieren: die
+        (nichtverschwindende) Menge <m>A</m> ist mit <m>M</m> koinitial, wenn es zu jedem Element
+        <m>a</m> von <m>A</m> ein Element <m>m</m> von <m>M</m> derart gibt, daß <m>m \leqq a</m>,
+        oder wenn jedes <em>Anfangsintervall</em> <m>A^a + \{a\}</m> mindestens ein Element von
+        <m>M</m> enthält.
+        <m>A</m> ist mit <m>M</m> konfinal, wenn es zu jedem <m>a</m> ein <m>m \geqq a</m> gibt, oder
+        wenn jedes <em>Endintervall</em> <m>\{a\} + A_a</m> mindestens ein Element von <m>M</m>
+        enthält.
+        Nach dieser Analogie definieren wir (allerdings mit verändertem sprachlichem Ausdruck) für
+        eine aus mindestens zwei Elementen bestehende Menge <m>A</m>: die Menge
+        <m>M \subseteq A</m> heißt in <m>A</m> <em>dicht</em>, wenn es zu jedem Elementpaar
+        <m>a \lt b</m> von <m>A</m> ein Elementpaar <m>m \lt n</m> von <m>M</m> derart gibt, daß
+        <m>a \leqq m \lt n \leqq b</m>, oder wenn jedes <em>Mittelintervall</em>
+        <m>\{a\} + A_a^b + \{b\}</m> mindestens zwei Elemente von <m>M</m> enthält.
+        Hier gelten wiederum die <em>Transitivitätssätze</em>:
+    </p>
+
+    <!-- page 90 (PDF 104) -->
+    <!-- Original: III., statement in spaced type -->
+    <theorem xml:id="ch4-thm-dicht-transitiv">
+        <title>III</title>
+        <statement>
+            <p>
+                <!-- A speck before B, "in ·B" (PDF 104), is not a mark of the text. -->
+                Ist <m>C</m> in <m>B</m>, <m>B</m> in <m>A</m> dicht, so ist auch <m>C</m> in
+                <m>A</m> dicht.
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- Original: IV., statement in spaced type -->
+    <theorem xml:id="ch4-thm-dicht-zwischen">
+        <title>IV</title>
+        <statement>
+            <p>
+                Ist <m>A \supseteq B \supseteq C</m> und <m>C</m> in <m>A</m> dicht, so ist auch
+                <m>C</m> in <m>B</m> und <m>B</m> in <m>A</m> dicht.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Für eine (absolut) <em>dichte</em> Menge <m>A</m> können wir einfacher sagen: <m>M</m> ist in
+        <m>A</m> dicht, wenn zwischen zwei Elementen von <m>A</m> stets ein Element von <m>M</m>
+        liegt.
+        Z. B. ist die Menge der rationalen Zahlen in der Menge der reellen Zahlen dicht.
+    </p>
+</section>
+
+<!-- Original: § 5. Stetigkeit. -->
+<section xml:id="ch4-sec-stetigkeit">
+    <title>Stetigkeit</title>
+
+    <p>
+        Eine Zerlegung in zwei nichtverschwindende Stücke
+        <md>
+            <mrow>A = P + Q</mrow>
+        </md>
+        möge ein <em>Sprung</em> heißen, wenn <m>P</m> ein letztes Element und <m>Q</m> ein erstes
+        hat; ein <em>Schnitt</em>, wenn <m>P</m> ein letztes und <m>Q</m> kein erstes, oder umgekehrt
+        <m>P</m> kein letztes und <m>Q</m> ein erstes Element hat; eine <em>Lücke</em>, wenn weder
+        <m>P</m> ein letztes noch <m>Q</m> ein erstes Element hat.
+    </p>
+
+    <p>
+        Von zwei benachbarten Teilmengen <m>M \lt N</m> sagen wir, daß sie die Zerlegung
+        <md>
+            <mrow>A = A^N + A_M = P + Q</mrow>
+        </md>
+        bestimmen (<m>P</m> das mit <m>M</m> konfinale Anfangsstück, <m>Q</m> das mit <m>N</m>
+        koinitiale Endstück).
+        Sie bestimmen einen Sprung, wenn <m>M</m> ein letztes Element <m>m</m> und <m>N</m> ein erstes
+        <m>n</m> hat, wobei <m>m</m>, <m>n</m> benachbarte Elemente sind; einen Schnitt, wenn
+        <m>M</m> ein letztes Element <m>m = \liminf N</m> und <m>N</m> kein erstes, oder <m>M</m>
+        kein letztes und <m>N</m> ein erstes Element <m>n = \limsup M</m> hat; eine Lücke, wenn
+        weder <m>M</m> ein letztes noch <m>N</m> ein erstes Element hat.
+    </p>
+
+    <p>
+        Eine <em>dichte</em> Menge war eine Menge ohne benachbarte Elemente, d. h. ohne Sprünge.
+        Ihre Zerlegungen sind also Schnitte oder Lücken.
+        Die Menge der rationalen Zahlen z. B. ist dicht; ihre Schnitte sind, wenn <m>r</m> eine
+        rationale Zahl ist,
+        <md>
+            <mrow>P = A^r + \{r\}, \quad Q = A_r</mrow>
+        </md>
+        und
+        <md>
+            <mrow>P = A^r, \quad Q = \{r\} + A_r.</mrow>
+        </md>
+        Sie hat aber auch Lücken; ist nämlich <m>i</m> eine irrationale Zahl und <m>P</m> die Menge
+        der rationalen Zahlen <m>\lt i</m>, <m>Q</m> die der rationalen Zahlen <m>\gt i</m>, so
+        liefert <m>P + Q</m> eine Lücke.
+        Ähnliches gilt von der Menge der irrationalen Zahlen.
+    </p>
+
+    <p>
+        Eine Menge (die Nullmenge und die aus einem Element bestehenden Mengen ausgeschlossen), die
+        weder Sprünge noch Lücken hat, bei der also jede Zerlegung ein Schnitt ist, heißt (im
+        <em>Dedekindschen</em> Sinne) <em>stetig</em>; eine stetige Menge ist also dicht und
+        lückenlos.
+        Die Menge aller reellen Zahlen ist
+        stetig<!-- Original: footnote 1 --><fn xml:id="ch4-fn-zahlenkontinuum">Daher die Namen Zahlenkontinuum, Mächtigkeit des Kontinuums.</fn>;
+        durch <!-- page 91 (PDF 105) -->Einführung der irrationalen Zahlen in der
+        <em>Dedekindschen</em> Art sind ja eben die Lücken der Menge der rationalen Zahlen
+        ausgefüllt.
+        Dieses Verfahren läßt sich in folgender Weise auf eine beliebige dichte Menge übertragen.
+    </p>
+
+    <p>
+        Von zwei verschiedenen Anfangsstücken einer Menge <m>A</m> ist, wie wir schon bemerkten, das
+        eine eine (echte) Teilmenge des anderen; hierdurch erscheinen diese Anfangsstücke selbst
+        geordnet, indem wir von zweien dasjenige als das <q>frühere</q> definieren, das Teilmenge des
+        anderen ist.
+        Die so geordnete Menge der Anfangsstücke hat aber stets benachbarte Elemente, nämlich
+        <m>A^a</m> und <m>A^a + \{a\}</m>, d. h. Anfangsstrecke und Anfangsintervall von <m>A</m>, die
+        zu einem Element <m>a</m> gehören.
+    </p>
+
+    <p>
+        Nehmen wir jetzt <m>A</m> als <em>offene, dichte</em> Menge an und beschränken uns auf
+        diejenigen Anfangsstücke <m>P</m>, die von 0 und <m>A</m> verschieden sind und <em>kein
+        letztes Element haben</em>; diese <m>P</m> bilden eine geordnete Menge <m>\mathfrak{P}</m>,
+        von der wir zeigen wollen, daß sie offen, dicht und <em>stetig</em> ist, und daß sie eine in
+        <m>\mathfrak{P}</m> dichte, mit <m>A</m> ähnliche Teilmenge <m>\mathfrak{A}</m> enthält.
+        In der Tat: jedem <m>P</m> entspricht ein von 0 und <m>A</m> verschiedenes Endstück <m>Q</m>
+        (<m>A = P + Q</m>); dieses hat entweder ein erstes Element <m>a</m>, in welchem Falle
+        <m>P = A^a</m> eine Anfangsstrecke und <m>P + Q</m> ein Schnitt ist, oder es hat kein erstes
+        Element und <m>P + Q</m> ist eine Lücke.
+        Die schnittbestimmenden <m>P</m>, die Anfangsstrecken, entsprechen vermöge <m>P = A^a</m>
+        umkehrbar eindeutig den Elementen <m>a</m> von <m>A</m> und haben dieselbe Ordnung, bilden
+        also eine mit <m>A</m> ähnliche Menge <m>\mathfrak{A} \subseteq \mathfrak{P}</m>; die
+        lückenbestimmenden <m>P</m> bilden das Komplement
+        <m>\mathfrak{B} = \mathfrak{P} - \mathfrak{A}</m>.
+        Ist nun <m>P</m> eins unserer Anfangsstücke, <m>p</m> ein Element von <m>P</m>, so ist
+        <m>A^p \subset P</m>, woraus folgt, daß <m>\mathfrak{P}</m> kein erstes Element hat (und mit
+        <m>\mathfrak{A}</m> koinitial ist); ist ferner <m>q</m> ein Element von <m>Q = A - P</m> und
+        zwar nicht etwa das erste (<m>Q</m> hat immer unendlich viele Elemente, da <m>A</m> offen
+        ist), so ist <m>P \subset A^q</m>, also hat <m>\mathfrak{P}</m> kein letztes Element (und ist
+        mit <m>\mathfrak{A}</m> konfinal).
+        <m>\mathfrak{P}</m> ist also eine <em>offene</em> Menge.
+        Ist <m>P_1 \subset P_2</m> und <m>p</m> ein Element von <m>P_2 - P_1</m>, aber nicht das
+        erste, so ist <m>P_1 \subset A^p \subset P_2</m>; dies besagt, daß <m>\mathfrak{P}</m>
+        <em>dicht</em> und <m>\mathfrak{A}</m> in <m>\mathfrak{P}</m> <em>dicht</em> ist.
+        Endlich sei
+        <md>
+            <mrow>\mathfrak{P} = \mathfrak{P}_1 + \mathfrak{P}_2</mrow>
+        </md>
+        eine Zerlegung von <m>\mathfrak{P}</m> in zwei nichtverschwindende Stücke, für deren Elemente
+        also durchweg <m>P_1 \subset P_2</m> gilt.
+        Die Summe <m>P</m> aller Mengen <m>P_1</m> ist wieder ein Anfangsstück von <m>A</m>, und zwar
+        wie diese von 0 und <m>A</m> verschieden und ohne letztes Element; <m>P</m> ist also Element
+        von <m>\mathfrak{P}</m>.
+        Dabei ist, wie unmittelbar ersichtlich, <m>P_1 \subseteq P \subseteq P_2</m>; <m>P</m> ist
+        also, wenn es ein <m>P_1</m> ist, das letzte, und wenn es ein <m>P_2</m> ist, das erste.
+        Die Zerlegung <m>\mathfrak{P} = \mathfrak{P}_1 + \mathfrak{P}_2</m> ist demnach jedenfalls
+        keine Lücke; die Menge <m>\mathfrak{P}</m> ist dicht und lückenlos, also stetig.
+    </p>
+
+    <p>
+        <!-- page 92 (PDF 106) -->Wir können diesem Verfahren, freilich mit Preisgabe der
+        eindeutigen Bestimmtheit, eine etwas anschaulichere Fassung geben: wir verschaffen uns eine
+        zu <m>A</m> fremde Menge <m>B</m>, die mit der Menge <m>\mathfrak{B}</m> der
+        lückenbestimmenden Anfangsstücke <m>P</m> äquivalent ist, und übertragen die Ordnung von
+        <m>\mathfrak{P} = \mathfrak{A} + \mathfrak{B}</m><!-- Original: footnote 1 --><fn xml:id="ch4-fn-ungeordnete-summen">Die Summen sind hier nur im Sinne der Addition ungeordneter Mengen zu verstehen; die Elemente von <m>\mathfrak{A}</m> und <m>\mathfrak{B}</m> liegen ja durcheinander.</fn>
+        auf die äquivalente Menge <m>A + B</m>, wobei die eineindeutige Beziehung zwischen <m>A</m>
+        und <m>\mathfrak{A}</m> durch die Zusammengehörigkeit von <m>a</m> und <m>A^a</m> gegeben
+        ist.
+        Die Menge <m>A + B</m> entsteht dann aus <m>A</m> durch <em>Ausfüllung der Lücken</em>,
+        d. h. indem man in jede Lücke <m>P + Q</m> ein Element <m>b</m> einschiebt
+        (<m>P \lt b \lt Q</m>), wodurch die <m>b</m> gegenüber den <m>a</m> und auch untereinander
+        geordnet werden.
+    </p>
+
+    <p>
+        Ist <m>A</m> die Menge der rationalen Zahlen, so ist <m>B</m> die der irrationalen,
+        <m>A + B</m> die der reellen Zahlen.
+        Was die Elemente <m>b</m> eigentlich <q>sind</q>, bleibt dabei freilich unentschieden, ist
+        aber auch gleichgültig, da es nur auf ihre Ordnung zu den <m>a</m> und untereinander (und auf
+        ihre Rechengesetze) ankommt; übrigens kann man auch die Anfangsstücke <m>P</m> selber
+        <q>reelle Zahlen</q> nennen, die schnittbestimmenden rationale reelle Zahlen, die
+        lückenbestimmenden irrationale reelle Zahlen, und dann, auf die Gefahr einer Verwechselung
+        zwischen <m>a</m> und <m>A^a</m> hin, die Weglassung des Beiworts <q>reell</q> verabreden.
+    </p>
+</section>
+
+<!-- Original: § 6. Dichte, stetige, zerstreute Mengen. -->
+<section xml:id="ch4-sec-dichte-stetige-zerstreute">
+    <title>Dichte, stetige, zerstreute Mengen</title>
+
+    <p>
+        Wir wollen zunächst die Bedingungen aufsuchen, unter denen eine Summe
+        <md>
+            <mrow>A = \sum_{i}^{J} A_i</mrow>
+        </md>
+        <em>dicht</em> ist.
+        Um wieder triviale Weitläufigkeiten zu vermeiden, nehmen wir die Summanden <m>A_i</m>
+        sämtlich als von Null verschieden an.
+    </p>
+
+    <p>
+        Zunächst darf kein Summand Nachbarelemente enthalten; jedes <m>A_i</m> muß also entweder
+        dicht sein oder aus einem einzigen Element bestehen.
+    </p>
+
+    <p>
+        Enthält ferner das Argument zwei benachbarte Elemente <m>i \lt k</m>, so darf nicht
+        gleichzeitig <m>A_i</m> ein letztes und <m>A_k</m> ein erstes Element haben.
+    </p>
+
+    <p>
+        Diese Bedingungen sind auch hinreichend.
+        Die erste sichert die Existenz eines Elementes zwischen <m>a</m> und <m>b</m>, wenn <m>a</m>,
+        <m>b</m> derselben Menge <m>A_i</m> angehören; die zweite, wenn <m>a</m> und <m>b</m>
+        verschiedenen Mengen <m>A_i</m>, <m>A_k</m> angehören.
+        Beide Bedingungen sind u. a. erfüllt, wenn alle <m>A_i</m> und <m>J</m> dicht sind, oder, bei
+        beliebigem <m>J</m>, wenn alle <m>A_i</m> dicht
+        <!-- page 93 (PDF 107) -->sind und kein letztes Element haben (gleichviel ob sie ein erstes
+        haben oder nicht), oder wenn sie dicht sind und kein erstes Element haben.
+        Also: <em>Eine Summe dichter Mengen über ein dichtes Argument ist selbst eine dichte Menge;
+        eine Summe dichter Mengen, die kein letztes (erstes) Element haben, ist eine dichte
+        Menge.</em>
+    </p>
+
+    <p>
+        Läßt man die Summanden ähnlich werden, so folgt, daß ein (von Null verschiedenes) Produkt
+        <m>BA</m> dicht ist, wenn beide Faktoren dicht sind, oder wenn der erste Faktor <m>B</m>
+        dicht ist und kein letztes (erstes) Element hat.
+        Die Übertragung auf ein Produkt von beliebig vielen Faktoren liegt auf der Hand.
+    </p>
+
+    <p>
+        <em>Beispiele.</em>
+        Man bezeichnet den Typus der (natürlich geordneten) Menge der rationalen Zahlen mit
+        <m>\eta</m>, der reellen Zahlen mit <m>\lambda</m>.
+        Beide sind offen und dicht, <m>\lambda</m> auch stetig.
+        Einfache lineare und projektive Transformationen zeigen, daß diese Typen umkehrbar sind
+        (<m>\eta^* = \eta</m>, <m>\lambda^* = \lambda</m>); daß <m>\lambda</m> auch der Typus einer
+        Strecke reeller Zahlen ist (der Menge der Zahlen <m>x \lt a</m>, <m>x \gt a</m>,
+        <m>a \lt x \lt b</m>), <m>\eta</m> der Typus einer Strecke rationaler Zahlen
+        (<m>x \lt a</m> usw. für rationale <m>x, a, b</m>).
+        <m>1 + \lambda</m> und <m>\lambda + 1</m> sind die Typen einseitig offener Intervalle,
+        <md>
+            <mrow>\vartheta = 1 + \lambda + 1</mrow>
+        </md>
+        der Typus eines Intervalls mit Endpunkten (<m>a \leqq x \leqq b</m> für <m>a \lt b</m>).
+        Durch Aneinanderreihen von Strecken resp. Intervallen erhält man Formeln wie diese
+        <md>
+            <mrow>\lambda \amp = \lambda + 1 + \lambda,</mrow>
+            <mrow>1 + \lambda \amp = 1 + \lambda + 1 + \lambda = (1 + \lambda)2 = (1 + \lambda)n</mrow>
+            <mrow>\amp = 1 + \lambda + 1 + \lambda + 1 + \lambda + \ldots = (1 + \lambda)\omega,</mrow>
+            <mrow>\lambda + 1 \amp = (\lambda + 1)2 = (\lambda + 1)n = (\lambda + 1)\omega^*,</mrow>
+            <mrow>\lambda \amp = (\lambda + 1)\omega = (1 + \lambda)\omega^*</mrow>
+        </md>
+        und dieselben für <m>\eta</m>.
+    </p>
+
+    <p>
+        Dagegen sind die Typen <m>\lambda + \lambda = \lambda 2</m>, <m>\lambda n</m>,
+        <m>\lambda\omega</m> untereinander und von <m>\lambda</m> verschieden, da sie eine resp.
+        <m>n - 1</m> resp. unendlich viele Lücken haben.
+        Alle diese Typen sind nach unseren allgemeinen Bemerkungen dicht, ebenso
+        <m>\lambda\eta</m>, <m>(1 + \lambda)\eta</m>, <m>(\lambda + 1)\eta</m>,
+        <m>\vartheta\eta</m>, <m>\lambda^2</m>, <m>\eta^2</m> usw.
+        Hingegen sind <m>2\lambda</m>, <m>\vartheta 2 = 1 + \lambda + 2 + \lambda + 1</m> u. dgl.
+        undicht.
+    </p>
+
+    <p>
+        Wir fragen zweitens, wann eine Summe
+        <md>
+            <mrow>A = \sum_{i}^{J} A_i</mrow>
+        </md>
+        mit nichtverschwindenden Summanden <em>stetig</em> ist.
+        Nach den Formeln in <xref ref="ch4-sec-stuecke" text="custom">§ 4</xref> gibt es zwei Arten
+        von Zerlegungen <m>A = B + C</m> in zwei nichtverschwindende Stücke.
+        Bei den Zerlegungen der Form
+        <!-- page 94 (PDF 108) -->
+        <md>
+            <mrow>J = K + \{i\} + L, \quad A_i = B_i + C_i,</mrow>
+            <mrow>B = \sum_{k}^{K} A_k + B_i, \quad C = C_i + \sum_{l}^{L} A_l,</mrow>
+        </md>
+        wo <m>B_i</m>, <m>C_i</m> von Null verschieden sind, muß, damit <m>B + C</m> ein Schnitt in
+        <m>A</m> sei, <m>B_i + C_i</m> ein Schnitt in <m>A_i</m> sein.
+        Also muß <em>jeder Summand entweder stetig sein oder aus einem einzigen Element
+        bestehen</em>.
+    </p>
+
+    <p>
+        Bei den Zerlegungen
+        <md>
+            <mrow>J = K + L,</mrow>
+            <mrow>B = \sum_{k}^{K} A_k, \quad C = \sum_{l}^{L} A_l</mrow>
+        </md>
+        (<m>K, L \supset 0</m>) sind folgende Fälle zu unterscheiden:
+    </p>
+
+    <p>
+        (<m>\alpha</m>) <m>K</m> hat kein letztes, <m>L</m> kein erstes Element.
+        Dann würde auch <m>B</m> kein letztes, <m>C</m> kein erstes Element haben.
+        Dieser Fall ist also auszuschließen; <em>das Argument muß lückenfrei sein</em>.
+    </p>
+
+    <p>
+        (<m>\beta</m>) <m>K</m> hat ein letztes Element <m>k_0</m>, <m>L</m> kein erstes.
+        Da dann auch <m>C</m> kein erstes Element hat, muß <m>B</m> ein letztes, d. h.
+        <m>A_{k_0}</m> ein letztes Element haben.
+    </p>
+
+    <p>
+        (<m>\gamma</m>) <m>K</m> hat kein letztes Element, <m>L</m> ein erstes <m>l_0</m>.
+        Hier muß <m>A_{l_0}</m> ein erstes Element haben.
+    </p>
+
+    <p>
+        (<m>\delta</m>) <m>K</m> hat ein letztes Element <m>k_0</m>, <m>L</m> ein erstes
+        <m>l_0</m>.
+        Dann muß <m>A_{k_0}</m> ein letztes und <m>A_{l_0}</m> kein erstes, oder <m>A_{k_0}</m> kein
+        letztes und <m>A_{l_0}</m> ein erstes Element haben.
+    </p>
+
+    <p>
+        Diese notwendigen und hinreichenden Bedingungen sind etwas verwickelt.
+        Einfache, hinreichende Bedingungen erhalten wir, wenn wir den Fall (<m>\delta</m>)
+        ausschließen: dann ist <m>J</m> stetig (von dem trivialen Fall abgesehen, daß <m>J</m> nur ein
+        Element hat), und da jedes Element <m>i</m> von <m>J</m> die Rolle von <m>k_0</m> oder
+        <m>l_0</m> übernehmen kann, muß <m>A_i</m> ein erstes und ein letztes Element haben.
+        Also:
+    </p>
+
+    <!-- Original: unnumbered statement in spaced type -->
+    <theorem xml:id="ch4-thm-summe-stetig">
+        <statement>
+            <p>
+                Eine Summe über ein stetiges Argument ist stetig, wenn jeder Summand entweder aus
+                einem Element besteht oder eine stetige Menge mit zwei Randelementen ist.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Lassen wir alle Summanden ähnlich werden, so ergibt sich: ein Produkt <m>BA</m> ist stetig,
+        wenn <m>A</m> und <m>B</m> stetig sind und <m>B</m> ein erstes und ein letztes Element hat.
+    </p>
+
+    <p xml:id="ch4-p-theta-stetig">
+        Z. B. ist der Typus <m>\vartheta = 1 + \lambda + 1</m> stetig, also auch
+        <m>\vartheta\lambda</m>, ferner <m>\vartheta^2</m>, und da dieser wieder ein erstes und
+        letztes Element hat, auch <m>\vartheta^2 \cdot \vartheta = \vartheta^3</m> und allgemein
+        <m>\vartheta^n</m> für jede natürliche Zahl <m>n</m>.
+    </p>
+
+    <p>
+        Dagegen ist <m>\lambda + \lambda = \lambda 2</m> unstetig, denn eben diese Zerlegung
+        <m>\lambda + \lambda</m> bestimmt eine Lücke; es ist der Typus der reellen Zahlenmenge nach
+        Weglassung einer Zahl, z. B. der negativen und
+        <!-- page 95 (PDF 109) -->positiven Zahlen ohne Null.
+        Auch <m>\lambda^2</m> ist unstetig, denn da dies ein offener Typus ist, so bestimmt die
+        Zerlegung
+        <md>
+            <mrow>\lambda^2 = \lambda(\lambda + 1 + \lambda) = \lambda^2 + (\lambda + \lambda^2)</mrow>
+        </md>
+        eine Lücke.
+        Auch <m>\lambda^n</m> ist ein unstetiger Typus.
+    </p>
+
+    <p>
+        Wir nennen eine Menge <em>zerstreut</em>, wenn sie keine dichte Teilmenge enthält.
+        Insbesondere sind die endlichen Mengen (zu denen wir auch die Nullmenge rechnen) zerstreut.
+        Jede Teilmenge einer zerstreuten Menge ist selbst zerstreut.
+    </p>
+
+    <p>
+        Fragen wir wieder, unter welchen Bedingungen eine Summe
+        <md>
+            <mrow>A = \sum_{i}^{J} A_i</mrow>
+        </md>
+        mit nichtverschwindenden Summanden <em>zerstreut</em> ist.
+        Die Summanden müssen, als Teilmengen von <m>A</m>, zerstreut sein; desgleichen das Argument,
+        denn <m>A</m> enthält eine mit <m>J</m> ähnliche Teilmenge, bestehend aus je einem Element
+        aller Mengen <m>A_i</m>.
+    </p>
+
+    <p>
+        Umgekehrt ist dies auch hinreichend: <em>eine Summe zerstreuter Mengen über ein zerstreutes
+        Argument ist selbst eine zerstreute Menge.</em>
+        Bei dem Beweis dieser Behauptung können wir die Annahme <m>A_i \supset 0</m> fallen lassen.
+        Soll <m>B</m> eine dichte Teilmenge von
+        <md>
+            <mrow>A = \sum_{i}^{J} A_i</mrow>
+        </md>
+        sein, wo <m>J</m> und die <m>A_i</m> zerstreut sind, so schreiben wir
+        <md>
+            <mrow>B_i = \mathfrak{D}(A_i, B), \quad B = \sum_{i}^{J} B_i</mrow>
+        </md>
+        und indem wir nur diejenigen Indices beibehalten, wo <m>B_i \supset 0</m>:
+        <md>
+            <mrow>B = \sum_{k}^{K} B_k.</mrow>
+        </md>
+        Nach unseren anfänglichen Bedingungen für die Dichtigkeit einer Summe müssen die <m>B_k</m>
+        dicht sein oder nur ein Element enthalten.
+        Da sie als Teilmengen von <m>A_k</m> nicht dicht sein können, so müssen sie aus einem Element
+        bestehen:
+        <md>
+            <mrow>B = \sum_{k}^{K} \{b_k\} \simeq K.</mrow>
+        </md>
+        <m>B</m> kann also nicht dicht sein, da <m>K</m> nicht dicht ist, als Teilmenge von
+        <m>J</m>.
+        Damit ist die Behauptung bewiesen.
+    </p>
+
+    <p>
+        Wir können hiermit einen für den Aufbau geordneter Mengen wichtigen Satz beweisen, nämlich:
+    </p>
+
+    <!-- Original: unnumbered statement in spaced type; no "Beweis" is printed, so the argument after it is plain paragraphs -->
+    <theorem xml:id="ch4-thm-zerstreut-oder-summe">
+        <statement>
+            <p>
+                Jede geordnete Menge ist entweder zerstreut oder die Summe zerstreuter Mengen über ein
+                dichtes Argument.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        <!-- page 96 (PDF 110) --><m>A</m> sei eine beliebige geordnete Menge.
+        Wir wollen einmal vorübergehend ein Element <m>a</m> mit <m>b</m> <em>kongruent</em> nennen
+        (<m>a \equiv b</m>), wenn
+        <ul marker="">
+            <li>entweder <m>b = a</m></li>
+            <li>oder, für <m>b \gt a</m>, die Mittelstrecke <m>A_a^b</m> zerstreut ist</li>
+            <li>oder, für <m>b \lt a</m>, die Mittelstrecke <m>A_b^a</m> zerstreut
+            ist.<!-- Original: footnote 1 --><fn xml:id="ch4-fn-mittelstrecken-null">Insbesondere dürfen diese Mittelstrecken auch Null sein.</fn></li>
+        </ul>
+        Zunächst folgt aus <m>a \equiv b</m> auch <m>b \equiv a</m>.
+    </p>
+
+    <p>
+        Ist ferner <m>a \equiv b</m>, <m>b \equiv c</m>, so ist auch <m>a \equiv c</m>.
+        Um das zu zeigen, können wir alle drei Elemente als verschieden annehmen, ferner
+        <m>a \lt c</m> (indem wir andernfalls alle drei Kongruenzen umdrehen); für <m>b</m> sind dann
+        die drei Lagen
+        <md>
+            <mrow>b \lt a \lt c, \quad a \lt b \lt c, \quad a \lt c \lt b</mrow>
+        </md>
+        möglich.
+        Im ersten und dritten Fall schließen wir, daß <m>A_a^c</m> als Teilmenge von <m>A_b^c</m>
+        resp. <m>A_a^b</m> zerstreut ist.
+        Im zweiten Fall ist die Summeneigenschaft zu benutzen und zu schließen, daß
+        <md>
+            <mrow>A_a^c = A_a^b + \{b\} + A_b^c</mrow>
+        </md>
+        als Summe dreier zerstreuter Mengen wieder zerstreut ist.
+    </p>
+
+    <p>
+        Wir vereinigen jetzt alle mit einem gegebenen Element <m>a</m> kongruenten Elemente zu einer
+        Menge <m>A(a)</m>, die jedenfalls das Element <m>a</m> selbst enthält.
+        Ist <m>b</m> irgend ein von <m>a</m> verschiedenes Element von <m>A(a)</m>, so ist
+        <m>A(b) = A(a)</m>, denn es ist <m>a \equiv b</m>, und alle mit <m>b</m> kongruenten Elemente
+        sind auch mit <m>a</m> kongruent und umgekehrt.
+        Zwei solche Mengen, die ein Element gemein haben, sind also identisch.
+    </p>
+
+    <p>
+        Jede Menge <m>A(a)</m> ist selbst eine <em>zerstreute</em> Menge.
+        Denn enthielte sie eine dichte Teilmenge <m>B</m>, und sind <m>b \lt c</m> zwei Elemente von
+        <m>B</m>, so wäre auch <m>B_b^c</m> dicht, während dies doch eine Teilmenge der zerstreuten
+        Menge <m>A_b^c</m> ist.
+    </p>
+
+    <p>
+        Endlich ist <m>A(a)</m> ein <em>Stück</em> von <m>A</m>.
+        Denn sind <m>b \lt c</m> zwei ihrer Elemente, <m>d</m> ein Element zwischen beiden, so ist
+        <m>A_b^d</m> als Teilmenge von <m>A_b^c</m> zerstreut, also <m>d \equiv b \equiv a</m>;
+        <m>d</m> gehört zu <m>A(a)</m>.
+    </p>
+
+    <p>
+        Zwei verschiedene Mengen <m>A(a)</m>, <m>A(b)</m> haben, wie oben bemerkt, kein Element
+        gemein; ist <m>a \lt b</m>, so gehen alle Elemente von <m>A(a)</m> allen von <m>A(b)</m>
+        voran <m>\bigl(A(a) \lt A(b)\bigr)</m>.
+        Nehmen wir aus jeder Menge <m>A(a)</m> je ein Element heraus, so bilden diese eine Teilmenge
+        <m>J</m> von <m>A</m>, und es ist
+        <md>
+            <mrow>A = \sum_{i}^{J} A(i).</mrow>
+        </md>
+        Entweder besteht nun <m>J</m> aus einem einzigen Element, dann ist <m>A</m> selbst zerstreut.
+        Wenn nicht, so kann <m>J</m> keine Nachbarelemente <m>i \lt k</m>
+        <!-- page 97 (PDF 111) -->enthalten; sonst wäre nämlich <m>A(i) + A(k)</m> zerstreut, also
+        auch <m>A_i^k</m>, folglich <m>i \equiv k</m>, während doch <m>i</m>, <m>k</m> inkongruent
+        vorausgesetzt waren.
+        In diesem Fall ist also <m>J</m> dicht, <m>A</m> eine Summe zerstreuter Mengen mit dichtem
+        Argument.
+    </p>
+</section>
+
+<!-- Original: § 7. Abzählbare Typen. -->
+<section xml:id="ch4-sec-abzaehlbare-typen">
+    <title>Abzählbare Typen</title>
+
+    <p>
+        Die Menge der Typen einer bestimmten Mächtigkeit <m>\mathfrak{a}</m> nennen wir eine
+        <em>Typenklasse</em> und bezeichnen sie mit <m>T(\mathfrak{a})</m>.
+        Die Typenklassen endlicher Mächtigkeit bestehen aus nur einem Typus: <m>T(0)</m> aus dem
+        Typus 0, <m>T(n)</m> aus dem Typus <m>n</m>.
+        Von der Klasse <m>T(\aleph_0)</m> der abzählbaren Typen kennen wir schon viele verschiedene
+        Vertreter; wir zeigen jetzt, daß sie unendlich viele Typen enthält und zwar, daß sie von der
+        <em>Mächtigkeit des Kontinuums</em> ist.
+    </p>
+
+    <p>
+        Zunächst ist jede Typenklasse <m>T(\mathfrak{a})</m> von der Mächtigkeit
+        <m>\leqq 2^{\mathfrak{a}\mathfrak{a}}</m>.
+        Betrachten wir nämlich der Reihe nach die Mengen mit folgenden Elementen:
+    </p>
+
+    <p>
+        (<m>\alpha</m>) die verschiedenen Typen der Mächtigkeit <m>\mathfrak{a}</m>;
+    </p>
+
+    <p>
+        (<m>\beta</m>) die im Typus verschiedenen Ordnungen einer Menge <m>A</m> von der Mächtigkeit
+        <m>\mathfrak{a}</m>;
+    </p>
+
+    <p>
+        (<m>\gamma</m>) alle Ordnungen der Menge <m>A</m>;
+    </p>
+
+    <p>
+        (<m>\delta</m>) alle Paarmengen (<xref ref="ch4-sec-ordnung" text="custom">§ 1</xref>)
+        <m>P</m>, die eine Ordnung von <m>A</m> hervorrufen;
+    </p>
+
+    <p>
+        (<m>\varepsilon</m>) alle Paarmengen <m>P</m> aus geordneten Paaren <m>(a, b)</m> mit
+        <m>a \neq b</m>;
+    </p>
+
+    <p>
+        (<m>\zeta</m>) alle Paarmengen <m>P</m> aus geordneten Paaren <m>(a, b)</m>.
+    </p>
+
+    <p>
+        <!-- The signs between these sets have the rounded vertex of the set sign (600-dpi zoom, PDF 111). -->
+        Hier ist <m>\alpha \sim \beta \subseteq \gamma \sim \delta \subseteq \varepsilon \subseteq \zeta</m>,
+        und <m>\zeta</m> ist das System der Teilmengen der Menge aller geordneten Paare.
+        Diese Menge aller Paare hat die Mächtigkeit <m>\mathfrak{a}\mathfrak{a} = \mathfrak{a}^2</m>,
+        die Menge <m>\zeta</m> also die Mächtigkeit <m>2^{\mathfrak{a}\mathfrak{a}}</m>, und unsere
+        gesuchte Menge eine Mächtigkeit <m>\leqq 2^{\mathfrak{a}\mathfrak{a}}</m>.
+    </p>
+
+    <p>
+        Die Klasse <m>T(\aleph_0)</m> hat demnach eine Mächtigkeit
+        <md>
+            <mrow>\leqq 2^{\aleph_0 \aleph_0} = 2^{\aleph_0} = \aleph.</mrow>
+        </md>
+        Wir zeigen, daß sie auch eine Mächtigkeit <m>\geqq \aleph</m> hat, also genau <m>\aleph</m>.
+    </p>
+
+    <p>
+        Zu diesem Zweck betrachten wir etwa, wenn <m>a = (a_1, a_2, \ldots)</m> eine Folge natürlicher
+        Zahlen ist, den Typus
+        <md>
+            <mrow>\alpha = \sum_{i} (a_i + \eta) = a_1 + \eta + a_2 + \eta + a_3 + \eta + \ldots</mrow>
+        </md>
+        der Menge
+        <md>
+            <mrow>A = \{1, 2, \ldots, a_1\} + R_1 + \{a_1 + 1, \ldots, a_1 + a_2\} + R_2 +{}</mrow>
+            <mrow>\qquad \{a_1 + a_2 + 1, \ldots, a_1 + a_2 + a_3\} + R_3 + \ldots,</mrow>
+        </md>
+        wobei alle <m>R_i</m> der Menge der rationalen Zahlen ähnlich und untereinander sowie mit der
+        Menge <m>J</m> der natürlichen Zahlen fremd sein sollen.
+        <m>A</m> ist also eine bestimmte Anordnung der aus <m>J</m> und
+        <md>
+            <mrow>R = R_1 + R_2 + R_3 + \ldots</mrow>
+        </md>
+        <!-- page 98 (PDF 112) -->gebildeten Summe <m>J + R</m> (aber nicht in der Ordnung
+        <m>J + R</m> oder <m>R + J</m>).
+    </p>
+
+    <p>
+        Wir behaupten, daß die Zahlenfolgen <m>a</m> und diese Mengen <m>A</m> oder ihre Typen
+        <m>\alpha</m> einander umkehrbar eindeutig entsprechen, d. h. daß zwei verschiedenen
+        Zahlenfolgen auch verschiedene Typen entsprechen, oder daß <m>A</m> mit
+        <md>
+            <mrow>B = \{1, 2, \ldots, b_1\} + R_1 + \{b_1 + 1, \ldots, b_1 + b_2\} + R_2 + \ldots</mrow>
+        </md>
+        nur dann ähnlich sein kann, wenn <m>a_1 = b_1</m>, <m>a_2 = b_2</m>, <m>a_3 = b_3</m>, ....
+        Nehmen wir also die beiden geordneten Mengen <m>A</m> und <m>B</m>, die ja aus denselben
+        Elementen bestehen, ähnlich an.
+        Die Elemente von <m>R</m> haben sowohl in <m>A</m> als auch in <m>B</m> kein benachbartes
+        Element, während die Elemente von <m>J</m> in beiden geordneten Mengen mindestens ein
+        benachbartes Element haben.
+        Die Abbildung <m>b = f(a)</m> kann also nur so geschehen, daß die Mengen <m>R</m>, <m>J</m>
+        einzeln auf sich selber abgebildet werden, d. h. <m>f(r)</m> ein <m>r</m> und <m>f(i)</m> ein
+        <m>i</m> ist.
+        Auf Grund der Ähnlichkeit ist die letzte Beziehung nur so möglich, daß
+        <md>
+            <mrow>f(1) = 1, \ f(2) = 2, \ \ldots, \ f(i) = i, \ \ldots</mrow>
+        </md>
+        ist.
+    </p>
+
+    <p>
+        Andererseits müssen die Elemente von <m>J</m>, die in <m>A</m> keinen unmittelbaren Nachfolger
+        haben, auf ebensolche in <m>B</m> abgebildet werden.
+        Diese Elemente sind, der Reihe nach,
+        <md>
+            <mrow>\text{in } A\colon\ a_1, a_1 + a_2, a_1 + a_2 + a_3, \ldots,</mrow>
+            <mrow>\text{in } B\colon\ b_1, b_1 + b_2, b_1 + b_2 + b_3, \ldots.</mrow>
+        </md>
+        Also folgt:
+        <md>
+            <mrow>b_1 = f(a_1) = a_1,</mrow>
+            <mrow>b_1 + b_2 = f(a_1 + a_2) = a_1 + a_2, \quad b_2 = a_2</mrow>
+        </md>
+        usw.
+    </p>
+
+    <p>
+        Hiernach enthält, da die Typen <m>\alpha</m> abzählbar sind, <m>T(\aleph_0)</m> eine mit der
+        Menge aller Folgen natürlicher Zahlen äquivalente Teilmenge; demnach ist die Mächtigkeit
+        dieser Typenklasse <m>\geqq \aleph_0^{\aleph_0} = \aleph</m> und mithin genau
+        <m>= \aleph</m>.
+    </p>
+
+    <p>
+        Natürlich könnte man statt der obigen Typen <m>\alpha</m> andere wählen; wir laden den Leser
+        ein, es z. B. mit
+        <md>
+            <!-- The second plus sign inside the parentheses carries a blot (PDF 112); read as +. -->
+            <mrow>\sum_{i} (a_i + \omega^* + \omega) = a_1 + \omega^* + \omega + a_2 + \omega^* + \omega + \ldots</mrow>
+        </md>
+        zu versuchen.
+    </p>
+
+    <p>
+        <em>Abzählbare dichte Typen.</em>
+        Wir kennen deren vier, nämlich
+        <md>
+            <mrow>\eta, \ 1 + \eta, \ \eta + 1, \ 1 + \eta + 1,</mrow>
+        </md>
+        und es ist nun eine sehr bemerkenswerte Tatsache (zu der für höhere Mächtigkeiten kein
+        Analogon oder nur ein sehr beschränktes existiert), daß es weitere abzählbare dichte Typen
+        nicht gibt, daß <!-- page 99 (PDF 113) -->insbesondere jeder <em>offene</em> abzählbare
+        dichte Typus <m>= \eta</m> ist.
+        Wir beweisen nämlich die beiden Sätze:
+    </p>
+
+    <!-- Original: I., statement in spaced type -->
+    <theorem xml:id="ch4-thm-aehnliche-teilmenge">
+        <title>I</title>
+        <statement>
+            <p>
+                Eine offene dichte Menge enthält zu jeder abzählbaren Menge eine ähnliche
+                Teilmenge.
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- Original: II., statement in spaced type -->
+    <theorem xml:id="ch4-thm-abzaehlbar-dicht-aehnlich">
+        <title>II</title>
+        <statement>
+            <p>
+                Zwei offene dichte abzählbare Mengen sind ähnlich.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        <m>B</m> sei eine offene dichte Menge, <m>A</m> eine beliebig geordnete abzählbare Menge, die
+        wir also in Gestalt einer Folge
+        <md>
+            <mrow>A = \{a_1, a_2, a_3, \ldots\}</mrow>
+        </md>
+        bringen können, wobei die Rangordnung der <m>a_i</m> in <m>A</m> aber nicht die der Indices
+        zu sein braucht.
+    </p>
+
+    <p>
+        Dem <m>a_1</m> ordnen wir ein beliebiges Element <m>b_1</m> von <m>B</m> zu.
+        Dem <m>a_2</m> müssen wir ein Element <m>b_2</m> zuordnen, das <m>\lessgtr b_1</m> ist, je
+        nachdem <m>a_2 \lessgtr a_1</m> ist; solche Elemente <m>b_2</m> existieren sicher, da
+        <m>b_1</m> weder das erste noch das letzte Element von <m>B</m> ist, und wir denken uns eins
+        von ihnen gewählt.
+        Sodann ist dem <m>a_3</m> ein <m>b_3</m> zuzuordnen, das zu <m>b_1, b_2</m> dieselbe
+        Rangordnung hat wie <m>a_3</m> zu <m>a_1, a_2</m>; auch solche <m>b_3</m> existieren sicher,
+        sei es, daß <m>a_3</m> zwischen <m>a_1</m> und <m>a_2</m> liegt oder beiden vorangeht oder
+        beiden nachfolgt, da ja in <m>B</m> kein Element das erste oder letzte und keine zwei Elemente
+        benachbart sind.
+    </p>
+
+    <p>
+        Man sieht hier schon den Umstand, auf den es ankommt und der die unbegrenzte Fortsetzung des
+        Verfahrens sichert.
+        Angenommen, wir hätten bereits zu <m>a_1, a_2, \ldots, a_n</m> passende Bilder
+        <m>b_1, b_2, \ldots, b_n</m> bestimmt.
+        Das nächste Element <m>a_{n+1}</m> liegt entweder zwischen zweien der Elemente
+        <m>a_1, a_2, \ldots, a_n</m> oder geht allen voraus oder folgt allen nach: in jedem Fall kann
+        man ein Element <m>b_{n+1}</m> in entsprechender Lage zu den <m>b_1, b_2, \ldots, b_n</m>
+        wählen, da <m>B</m> kein erstes und kein letztes Element und keine benachbarten Elemente hat.
+        Demnach ist es möglich, jedem Element <m>a_i</m> ein passendes <m>b_i</m> zuzuordnen:
+        <m>A</m> ist mit einer Teilmenge von <m>B</m> ähnlich
+        (<xref ref="ch4-thm-aehnliche-teilmenge" text="custom">I</xref>).
+    </p>
+
+    <p>
+        Um weiter <xref ref="ch4-thm-abzaehlbar-dicht-aehnlich" text="custom">II</xref> zu beweisen,
+        nehmen wir zwei offene, dichte, abzählbare Mengen
+        <md>
+            <!-- The commas after a_2 and b_1 are worn and look like a point and a colon (PDF 113). -->
+            <mrow>A \amp = \{a_1, a_2, a_3, \ldots\}</mrow>
+            <mrow>B \amp = \{b_1, b_2, b_3, \ldots\}</mrow>
+        </md>
+        (die Indices der <m>b</m> haben jetzt nicht dieselbe Bedeutung wie soeben) und wenden das
+        geschilderte Verfahren so an, daß wir <em>abwechselnd</em> einem <m>a_i</m> ein <m>b_k</m>
+        und einem <m>b_k</m> ein <m>a_i</m> zuordnen, dabei aber durch Vorgehen in der Reihenfolge
+        der Indices dafür sorgen, daß von beiden Mengen kein Element übergangen wird.
+        Wir ordnen also dem <m>a_1 = a'</m> irgend ein Element <m>b'</m> zu; sodann sei <m>b''</m>
+        unter den noch freien <m>b_k</m>, d. h. in der Menge <m>B - \{b'\}</m>, das mit niedrigstem
+        Index (z. B. wenn <m>b' = b_1</m> gewählt war, <m>b'' = b_2</m>; in jedem anderen
+        <!-- page 100 (PDF 114) -->Falle <m>b'' = b_1</m>), und ihm ordnen wir ein <m>a''</m> zu, das
+        zu <m>a'</m> dieselbe Ordnung hat wie <m>b''</m> zu <m>b'</m>.
+        Dann sei <m>a'''</m> unter den noch freien <m>a_i</m>, d. h. in der Menge
+        <m>A - \{a', a''\}</m>, das mit niedrigstem Index und <m>b'''</m> ein passendes Bild dazu,
+        danach wieder <m>b''''</m> das niedrigste noch unabgebildete <m>b_k</m> und <m>a''''</m> ein
+        passendes Bild usw.
+        Die Existenz passender
+        Bilder<!-- Original: footnote 1 --><fn xml:id="ch4-fn-niedrigster-index">Man kann auch für diese noch festsetzen, daß man unter den in Betracht kommenden <m>a_i</m>, <m>b_k</m> immer das mit niedrigstem Index wählen solle, und dadurch die Abbildung vollkommen fixieren.</fn>
+        ist durch die Offenheit und Dichtigkeit beider Mengen verbürgt, und die Wahl der niedrigsten
+        Indices schließt das Übergehen eines Elements aus; man sieht ja, daß nach den ersten
+        <m>2n</m> Schritten die Elemente <m>a_1, \ldots, a_n</m> und <m>b_1, \ldots, b_n</m> sicher
+        abgebildet sind.
+        Also ist <m>A</m> mit <m>B</m> ähnlich, womit
+        <xref ref="ch4-thm-abzaehlbar-dicht-aehnlich" text="custom">II</xref> bewiesen ist.
+    </p>
+
+    <p>
+        Da nun jede dichte Menge nach Abtrennung etwaiger Randelemente eine offene dichte Menge übrig
+        läßt, so gibt es nur die vier oben aufgeführten abzählbaren dichten Typen.
+    </p>
+
+    <p>
+        Daraus folgen Formeln wie diese:
+        <md>
+            <mrow>\eta \amp = \eta + \eta = \eta 2 = \eta n</mrow>
+            <mrow>\amp = \eta + \eta + \eta + \ldots = \eta\omega.</mrow>
+        </md>
+        Allgemein ist <m>\eta\alpha = \eta</m>, wenn <m>\alpha</m> ein <em>abzählbarer</em> Typus ist.
+        Denn alle diese Typen sind nach
+        <xref ref="ch4-sec-dichte-stetige-zerstreute" text="custom">§ 6</xref> dicht, ferner offen
+        und abzählbar.
+    </p>
+
+    <p>
+        Ebenso ist, wie wir schon wissen,
+        <md>
+            <mrow>\eta \amp = \eta + 1 + \eta,</mrow>
+            <mrow>1 + \eta \amp = (1 + \eta)2 = (1 + \eta)n = (1 + \eta)\omega;</mrow>
+        </md>
+        allgemein ist <m>(1 + \eta)\alpha = 1 + \eta</m> oder <m>= \eta</m>, je nachdem
+        <m>\alpha</m> ein erstes Element hat oder nicht.
+    </p>
+
+    <p>
+        <m>(1 + \eta + 1)n</m> ist nur für <m>n = 1</m> dicht; <m>(1 + \eta + 1)\alpha</m> nur, wenn
+        <m>\alpha</m> dicht ist, und zwar ist dann <m>(1 + \eta + 1)\alpha = \alpha</m>.
+    </p>
+
+    <p>
+        Wir werden später zu den Sätzen
+        <xref ref="ch4-thm-aehnliche-teilmenge" text="custom">I</xref>,
+        <xref ref="ch4-thm-abzaehlbar-dicht-aehnlich" text="custom">II</xref> zwar ein Analogon für
+        höhere Mächtigkeiten kennen lernen (Kap. VI, § 8<!-- XREF: ch6, § 8 -->), aber nur unter
+        Hinzufügung weiterer Forderungen außer der Dichtigkeit.
+        Daß es z. B. in der Typenklasse <m>T(\aleph)</m> sicher unendlich viele offene dichte Typen
+        gibt, lehren schon die Beispiele
+        <md>
+            <mrow>\lambda, \ \lambda 2 = \lambda + \lambda, \ \lambda 3 = \lambda + \lambda + \lambda, \ \ldots,</mrow>
+        </md>
+        von denen der erste Typus keine, der zweite eine, der dritte zwei <em>Lücken</em> enthält usw.
+    </p>
+
+    <p>
+        Abzählbare <em>stetige</em> Typen gibt es überhaupt nicht; denn stetige Typen sind ja dicht,
+        und die vier abzählbaren dichten Typen sind unstetig.
+    </p>
+
+    <p>
+        Wir können sogar noch mehr sagen.
+        Eine offene dichte <!-- page 101 (PDF 115) -->Menge <m>A</m> enthält nach
+        <xref ref="ch4-thm-aehnliche-teilmenge" text="custom">I</xref> eine Teilmenge <m>B</m>, die
+        mit der Menge der rationalen Zahlen ähnlich ist.
+        Ist <m>B = P + Q</m> eine Zerlegung von <m>B</m>, die eine Lücke definiert, so muß, wenn
+        <m>A</m> stetig sein soll, zwischen <m>P</m> und <m>Q</m> <em>mindestens</em> ein Element von
+        <m>A</m> liegen; denn wenn <m>P</m>, <m>Q</m> in <m>A</m> benachbart wären, würden sie auch
+        dort eine Lücke <m>A = A^Q + A_P</m> bestimmen.
+        <m>A</m> enthält also eine Teilmenge <m>C</m>, die aus <m>B</m> durch Ausfüllung der Lücken
+        entsteht, d. h. mit der Menge der reellen Zahlen ähnlich ist.
+        Andererseits sieht man noch: wenn <m>B</m> in <m>A</m> dicht ist, so kann zwischen <m>P</m>
+        und <m>Q</m> auch nur <em>höchstens</em> ein Element von <m>A</m> liegen.
+        Das gibt den Satz:
+    </p>
+
+    <!-- Original: III., statement in spaced type -->
+    <theorem xml:id="ch4-thm-stetig-reelle">
+        <title>III</title>
+        <statement>
+            <p>
+                <!-- A speck after "Zahlen" (PDF 115) is not a mark of the text. -->
+                Jede stetige Menge enthält eine Teilmenge, die mit der Menge der reellen Zahlen
+                ähnlich ist.
+                Jede offene stetige Menge, in der eine abzählbare Menge dicht ist, ist mit der Menge
+                der reellen Zahlen ähnlich.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Die Typen <m>\vartheta = 1 + \lambda + 1</m> und <m>\vartheta^2</m> sind, wie wir sahen
+        (<xref ref="ch4-p-theta-stetig" text="custom">S. 94</xref>), beide stetig, aber verschieden.
+        In <m>\vartheta</m> ist nämlich eine abzählbare Teilmenge dicht, in <m>\vartheta^2</m> gibt es
+        keine solche.
+        Denn <m>\vartheta^2</m> ist der Typus der lexikographisch geordneten Menge von reellen
+        Zahlenpaaren <m>(a, b)</m>; eine in dieser Menge dichte Teilmenge muß für jedes <m>a</m>
+        mindestens ein Paar enthalten (sogar eine solche Menge von Paaren, die in der Menge aller
+        Paare mit diesem bestimmten <m>a</m> dicht ist), ist also von der Mächtigkeit des
+        Kontinuums.
+        Der Beweis, daß alle Potenzen <m>\vartheta^n</m> verschiedene Typen sind, ist nicht ganz so
+        einfach.
+    </p>
+</section>
 </chapter>

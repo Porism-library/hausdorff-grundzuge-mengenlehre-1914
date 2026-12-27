@@ -1,0 +1,26 @@
+entry: ch4
+decisions:
+  - pdf_page: 86
+    where: "every \\simeq in the entry (first at the definition of 'gleichgeordnet oder ähnlich')"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed at 300 dpi: the sign is a tilde over a single bar, ≃, Hausdorff's sign for similarity of ordered sets, which he defines here. There is no other glyph it could be mistaken for, so \\simeq is right. A line for ≃ could be added to conventions.md by whoever keeps it, but the reading is not in doubt."
+  - pdf_page: 89
+    pdf_pages: [89, 99, 100, 113]
+    where: "§ 2, display 'a_i ≶ a_k in S, je nachdem i ≶ k in J'; also PDF 99 footnote, PDF 100, PDF 113"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed PDF 89 and PDF 113 at 300 dpi: both show two strokes, < over >, with no middle bar, so the sign is ≶ (\\lessgtr). It is not the three-line ⋚ that conventions.md leaves unsettled. The sense agrees: i ≠ k, so there are only two cases."
+  - pdf_page: 91
+    pdf_pages: [91, 92, 95, 107, 112]
+    where: "run-in heads 'Beispiele.' (PDF 91, 95, 107), 'Produkte endlich vieler Faktoren.' (PDF 92), 'Abzählbare dichte Typen.' (PDF 112)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "These heads are set in spaced (gesperrt) type, not bold. The pitfalls rule about bold run-in headings does not apply to them. scans.md says spaced run-in heads that are not a block's name ('Erklärung') stay words of the paragraph, and the book writes spaced type as em."
+summary: "Three findings, all rejected after checking the scan: ≃ and ≶ match the page (the ≶ is the two-line sign, not the unsettled ⋚), and the spaced run-in heads correctly stay emphasized words of their paragraphs. No change to ch4.ptx."
