@@ -1067,8 +1067,8 @@
             Nennt man zwei, nicht identisch verschwindende Funktionen <m>x(t)</m>, <m>y(t)</m>
             <em>orthogonal</em>, wenn <m>\int\limits_0^1 x(t)y(t)\,dt = 0</m>, so ist in diesem Falle
             <md>
-                <!-- The bar over xy (the distance, as in the note to S. 288) is printed as an arc here (PDF 477). -->
-                <mrow>\overline{xy}^2 \geqq \int\limits_0^1 x(t)^2\,dt \gt 0,</mrow>
+                <!-- The distance xy, written with a bar in the note to S. 288, is printed here with an arc (PDF 477); kept as printed. -->
+                <mrow>\overset{\frown}{xy}^2 \geqq \int\limits_0^1 x(t)^2\,dt \gt 0,</mrow>
             </md>
             <m>x</m> also nicht Häufungselement von Funktionen, die zu <m>x</m> orthogonal sind.
             Eine Menge paarweise orthogonaler Funktionen ist also isoliert, demnach höchstens abzählbar.
@@ -1210,7 +1210,7 @@
 
         <p xml:id="appendix-note-s320">
             S. 320<!-- XREF: ch8, § 9, page 320 (PDF 334), Young's theorem -->.
-            Die nächste Verschärfung des <em>Youngschen</em> Satzes,<!-- The mark after "Satzes" looks like a full stop on the page (PDF 479); read as a comma. -->
+            Die nächste Verschärfung des <em>Youngschen</em> Satzes.<!-- Misprint kept as printed: the page has a full stop after "Satzes" before lower-case "die" (PDF 479); a comma is meant. -->
             die sich noch mit denselben Hilfsmitteln beweisen läßt, lautet:
         </p>
 
@@ -1232,8 +1232,8 @@
             </md>
             wobei
             <md>
-                <!-- The mark after A_0 looks like a semicolon on the page (PDF 479); read as a comma. -->
-                <mrow>A \amp = \mathfrak{S}(A_0, A_1, A_2, \ldots), \quad B = \mathfrak{S}(B_0, B_1, B_2, \ldots), \quad \ldots</mrow>
+                <!-- Misprint kept as printed: the page has a semicolon after A_0 (PDF 479); a comma is meant. -->
+                <mrow>A \amp = \mathfrak{S}(A_0; A_1, A_2, \ldots), \quad B = \mathfrak{S}(B_0, B_1, B_2, \ldots), \quad \ldots</mrow>
                 <mrow>A_i \amp = \mathfrak{D}(A_{i1}, A_{i2}, \ldots), \quad B_k = \mathfrak{D}(B_{k1}, B_{k2}, \ldots), \quad \ldots</mrow>
             </md>
             und die Mengen <m>A_{in}, B_{kn}, \ldots</m> Gebiete sind.
@@ -1289,7 +1289,8 @@
             <m>\mathfrak{D}(\Sigma V_p, \Sigma V_{pq}, \Sigma V_{pqr}, \ldots)</m> Teilmenge des
             Durchschnitts
             <md>
-                <mrow>\mathfrak{D}(G_1, G_2, G_3, \ldots) = \mathfrak{D}(A_0, B_0, C_0, \ldots);</mrow>
+                <!-- A reviewer saw a semicolon-like mark after G_3 (PDF 480); at 150 dpi it reads as a comma, kept as a comma. -->
+                <mrow>\mathfrak{D}(G_1, G_2, G_3, \ldots) =\mathfrak{D}(A_0, B_0, C_0, \ldots);</mrow>
             </md>
             dieser Durchschnitt und die Menge
             <md>
@@ -1680,7 +1681,7 @@
             Produkt von <m>n + 1</m> Faktoren ist entweder <m>= \rho\varphi</m>, wo <m>\rho</m> ein mit
             <m>\psi</m> oder <m>\psi^2</m> endigendes <!-- page 472 (PDF 486) -->Produkt von <m>n</m>
             Faktoren ist, und werde, jenachdem <m>\rho</m> zur Klasse <m>A, B, C</m> gehört, der Klasse
-            <m>B, A, A</m><!-- The mark after the first A looks like a semicolon on the page (PDF 486); read as a comma. -->
+            <m>B, A; A</m><!-- Misprint kept as printed: the page has a semicolon after the first A (PDF 486); a comma is meant. -->
             zugewiesen, oder es ist <m>= \sigma\psi</m> oder <m>\sigma\psi^2</m>, wo <m>\sigma</m> ein mit
             <m>\varphi</m> endigendes Produkt von <m>n</m> Faktoren ist, und dann werde, jenachdem
             <m>\sigma</m> zu <m>A, B, C</m> gehört, <m>\sigma\psi</m> der Klasse <m>B, C, A</m> und
