@@ -13,6 +13,7 @@
             \newcommand{\Lim}{\mathop{\mathrm{Lim}}\limits}
             \newcommand{\UpInt}{\overline{\int}}
             \newcommand{\LoInt}{\underline{\int}}
+            \newcommand{\FP}{\mathop{\mathfrak{P}}\limits}
         </macros>
     </docinfo>
 

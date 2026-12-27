@@ -1,0 +1,31 @@
+entry: ch2
+decisions:
+  - pdf_page: 47
+    where: "every \\sim in the entry (first: § 1, 'A ~ B oder B ~ A')"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page plainly prints a tilde for equivalence (A ∼ B, B ∼ A); \\sim is the only reading and nothing in the conventions writes it otherwise, so no new rule is needed"
+  - pdf_page: 54
+    where: "§ 3, unnumbered display before (9)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the file already ends the line with a comma: '... = (A^N)^M,'"
+  - pdf_page: 57
+    where: "§ 4, first paragraph, '(nicht das Bild)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "at 300 dpi only 'das' is letter-spaced; 'nicht' and 'Bild' are set normally. Emphasis narrowed to '(nicht <em>das</em> Bild)'"
+  - pdf_page: 59
+    where: "§ 4, last paragraph, after 'D Φ(Y_i) = 0'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the page prints a colon, not a semicolon"
+summary: "Two real findings fixed: a colon on PDF 59 had been transcribed as a semicolon, and the letter-spaced emphasis on PDF 57 covers only 'das'. The missing comma (PDF 54) was already in the file, and \\sim is plainly the printed tilde."

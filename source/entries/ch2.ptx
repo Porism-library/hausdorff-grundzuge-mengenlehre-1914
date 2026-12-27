@@ -1,8 +1,748 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: II. Mengen und ihre Verknüpfungen: Funktion, Produkt, Potenz -->
+<!-- Original: Zweites Kapitel. Mengen und ihre Verknüpfungen: Funktion, Produkt, Potenz. -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Mengen und ihre Verknüpfungen: Funktion, Produkt, Potenz</title>
+
+<!-- page 32 (PDF 46) -->
+<!-- Original: § 1. Eindeutige Funktionen. -->
+<section xml:id="ch2-sec-eindeutige-funktionen">
+    <title>Eindeutige Funktionen</title>
+
     <p>
-        Not yet transcribed (printed pages 32-45).
+        Aus zwei verschiedenen Elementen <m>a, b</m> können wir die Menge oder das <em>Paar</em>
+        <m>\{a, b\} = \{b, a\}</m> zusammensetzen; beide Elemente treten darin symmetrisch,
+        gleichberechtigt auf.
+        Wir können sie aber auch zu einer unsymmetrischen, das eine Element vor dem anderen
+        bevorzugenden Verbindung zusammenfassen: wir können das <em>geordnete Paar</em>
+        <md>
+            <mrow>p = (a, b)</mrow>
+        </md>
+        bilden, das von dem umgekehrt geordneten
+        <md>
+            <mrow>p^* = (b, a)</mrow>
+        </md>
+        unterschieden werden soll.
+        Falls die beiden Elemente gleich sind, können wir sie einerseits zur Menge <m>\{a\}</m>,
+        andererseits zu dem geordneten Paar <m>(a, a)</m> zusammenfassen, das in diesem Fall mit seiner
+        Umkehrung identisch ist.
+        Zwei geordnete Paare <m>p = (a, b)</m> und <m>p' = (a', b')</m> gelten dann und nur dann als
+        gleich, wenn <m>a = a'</m>, <m>b = b'</m>.
     </p>
+
+    <p>
+        Die Doppelindices <m>(i, k)</m> an Elementen einer Determinante, die rechtwinkligen Koordinaten
+        <m>(x, y)</m> von Punkten der Ebene sind geordnete Zahlenpaare.
+        Dieser Begriff ist also in der Mathematik fundamental, und die Psychologie würde hinzufügen, daß
+        geordnete,<!-- The comma after "geordnete" is faint and could be taken for a full stop (PDF 46); read as a comma. -->
+        unsymmetrische, selektive Verknüpfung zweier Dinge sogar ursprünglicher ist als ungeordnete,
+        symmetrische, kollektive.
+        Denken, Sprechen, Lesen und Schreiben sind an zeitliche Reihenfolge gebunden, die sich uns
+        aufzwingt, bevor wir von ihr absehen können.
+        Das Wort ist früher da als die Menge seiner Buchstaben, das geordnete Paar <m>(a, b)</m> früher
+        als das Paar <m>\{a, b\}</m>.
+    </p>
+
+    <p>
+        Übrigens läßt sich, wenn man will, der Begriff des geordneten Paares auf den Mengenbegriff
+        zurückführen.
+        Sind 1, 2 zwei voneinander wie von <m>a</m> und <m>b</m> verschiedene Elemente, so hat das
+        <em>Paar von Paaren</em>
+        <md>
+            <mrow>\{\{a, 1\},\ \{b, 2\}\}</mrow>
+        </md>
+        genau die formalen Eigenschaften des geordneten Paares <m>(a, b)</m>, nämlich Unvertauschbarkeit
+        von <m>a</m> und <m>b</m> im Falle der Verschiedenheit beider Elemente.
+        Diese Unsymmetrie wird hier durch die Verknüpfung mit den Elementen 1, 2 erreicht und kann, da
+        wir nun <!-- page 33 (PDF 47) -->einmal sukzessiv und nicht simultan schreiben, durch die
+        Bezeichnung <m>(a, b)</m> ausgedrückt werden, indem wir das mit 1 gepaarte Element an die erste,
+        das mit 2 gepaarte an die zweite Stelle setzen.
+    </p>
+
+    <p>
+        Aus zwei nichtverschwindenden Mengen <m>A</m>, <m>B</m> können wir geordnete Paare
+        <m>p = (a, b)</m> bilden, deren erstes Element <m>a</m> ein Element von <m>A</m>, deren zweites
+        Element <m>b</m> ein Element von <m>B</m> ist.
+        Sind beide Mengen endlich und besteht <m>A</m> aus <m>m</m>, <m>B</m> aus <m>n</m> Elementen,
+        so gibt es <m>mn</m> solcher Paare<!-- Original: footnote 1 --><fn xml:id="ch2-fn-beiwort-geordnet">Wir lassen das Beiwort <q>geordnet</q> im folgenden wieder weg.</fn>;
+        das legt den Gedanken nahe, in dieser Weise allgemein die <em>Multiplikation</em> von Mengen zu
+        definieren (<xref ref="ch2-sec-summe-produkt-potenz" text="custom">§ 2</xref>).
+    </p>
+
+    <p>
+        Zuvor betrachten wir eine Menge <m>P</m> solcher Paare, und zwar von der Beschaffenheit, daß
+        jedes Element <m>a</m> von <m>A</m> in einem und nur einem Paare <m>p</m> von <m>P</m> als
+        erstes Element auftritt.
+        Jedes Element <m>a</m> bestimmt auf diese Weise ein und nur ein Element <m>b</m>, nämlich
+        dasjenige, mit dem es zu einem Paare <m>p = (a, b)</m> verbunden auftritt; dieses durch
+        <m>a</m> bestimmte, von <m>a</m> abhängige, dem <m>a</m> zugeordnete Element bezeichnen wir mit
+        <md>
+            <mrow>b = f(a)</mrow>
+        </md>
+        und sagen, daß hiermit in <m>A</m> (d. h. für alle Elemente von <m>A</m>) eine <em>eindeutige
+        Funktion</em> von <m>a</m> definiert sei.
+        Zwei solche Funktionen <m>f(a)</m>, <m>f'(a)</m> sehen wir dann und nur dann als gleich an,
+        wenn die zugehörigen Paarmengen <m>P</m>, <m>P'</m> gleich sind, wenn also, für
+        <em>jedes</em> <m>a</m>, <m>f(a) = f'(a)</m> ist.
+    </p>
+
+    <p>
+        Umgekehrt ist bei unseren Voraussetzungen ein Element <m>b</m> entweder mit keinem oder einem
+        oder mehreren (möglicherweise unendlich vielen) Elementen <m>a</m> zu einem Paare
+        <m>p = (a, b)</m> verbunden.
+        Ist die Menge <m>P</m> aber so beschaffen, daß auch jedes Element <m>b</m> in genau einem Paare
+        als zweites Element auftritt, so bestimmt auch <m>b</m> ein einziges mit ihm verbundenes Element
+        <md>
+            <mrow>a = \varphi(b)</mrow>
+        </md>
+        und wir haben eine zweite, in <m>B</m> definierte eindeutige Funktion.
+        Diese beiden Funktionen heißen zueinander <em>invers</em> oder jede die Umkehrung der anderen,
+        und solche Funktionen werden als <em>umkehrbar eindeutig</em> oder eineindeutig bezeichnet.
+        Zwischen endlichen Mengen ist diese Beziehung offenbar nur möglich, wenn beide Mengen gleichviel
+        Elemente haben, und das legt den Gedanken nahe, auch unendlichen Mengen in diesem Falle gleiche
+        Elementenanzahl zuzuschreiben (<xref ref="ch3" text="custom">Kap. III</xref>).
+        Wir nennen zwei Mengen, zwischen denen eine solche umkehrbar eindeutige Beziehung ihrer Elemente
+        möglich ist, <em>äquivalent</em>, in Zeichen:
+        <md>
+            <mrow>A \sim B \quad \text{oder} \quad B \sim A.</mrow>
+        </md>
+        <!-- page 34 (PDF 48) -->Jede Menge ist mit sich selbst äquivalent, wie aus der Zuordnung
+        jedes Elementes zu sich selbst <m>\bigl(a = f(a)\bigr)</m> hervorgeht.
+        Die Äquivalenz ist eine <em>transitive</em> Beziehung, d. h.
+        <md>
+            <mrow>\text{aus } A \sim B,\ B \sim C \text{ folgt } A \sim C;</mrow>
+        </md>
+        denn die umkehrbar eindeutige Beziehung zwischen <m>a</m> und <m>b</m>, <m>b</m> und
+        <m>c</m><!-- The c at the line end is half cut by the right margin of the scan (PDF 48). -->
+        vermittelt auch eine solche zwischen <m>a</m> und <m>c</m>.
+    </p>
+
+    <p>
+        Indem wir uns eine eingehendere Betrachtung äquivalenter Mengen für
+        <xref ref="ch3" text="custom">Kap. III</xref> vorbehalten, lenken wir die Aufmerksamkeit des
+        Lesers vor allem auf die Tatsache, daß <em>eine unendliche Menge <m>A</m> mit einer von ihr
+        verschiedenen Teilmenge <m>B</m> äquivalent sein kann</em> (und sogar immer mit einer solchen
+        äquivalent ist, wie wir sehen werden).
+        In der allerdings etwas provokanten Form ausgesprochen: <m>A</m> hat ebenso viele Elemente wie
+        <m>B</m>, ist dies eine jener <q>Paradoxien des Unendlichen</q>, an denen der unvorbereitete
+        Intellekt Anstoß nimmt.
+        Z. B. ist die Menge <em>aller</em> natürlichen Zahlen <m>a</m> mit der Menge der
+        <em>geraden</em> natürlichen Zahlen äquivalent, wie die umkehrbar eindeutige Beziehung
+        <md>
+            <mrow>b = 2a, \quad a = \tfrac{1}{2} b</mrow>
+        </md>
+        erkennen läßt, die der Menge der Paare
+        <md>
+            <mrow>(1, 2)\ (2, 4)\ (3, 6) \ldots</mrow>
+        </md>
+        entspricht.
+        Auch die Menge der durch 1000 teilbaren natürlichen Zahlen <m>(1000\, a)</m>, der Quadratzahlen
+        <m>(a^2)</m>, der <m>1000^{\text{ten}}</m> Potenzen <m>(a^{1000})</m>, der Potenzen von 1000
+        <m>(1000^a)</m>, der Zahlen <m>a^a</m>, der Primzahlen usw., so spärlich sie auch in der Menge
+        aller natürlichen Zahlen vertreten sein mögen, sind mit dieser Menge äquivalent.
+        Mengen, die mit der Menge der natürlichen Zahlen äquivalent sind, also in die Gestalt einer
+        <em>Folge</em> verschiedener Elemente
+        <md>
+            <mrow>f(1)\ f(2) \ldots f(a) \ldots</mrow>
+        </md>
+        gebracht werden können, heißen <em>abzählbar</em>.
+    </p>
+
+    <p>
+        Zwei Strecken können stets umkehrbar eindeutig, z. B. projektiv, aufeinander bezogen werden und
+        sind also äquivalent, wobei ihre Längen keine Rolle spielen.
+        Eine Strecke und eine beliebig kleine Teilstrecke, ein Kilometer und ein Millimeter, der
+        Sonnenball und ein Wassertropfen haben in diesem Sinn <q>gleichviel Punkte</q>.
+    </p>
+
+    <p>
+        Die Menge der Punkte <m>\mathfrak{x}</m> einer Geraden ist mit der Menge der reellen Zahlen
+        <m>x</m>, die Menge der Punkte <m>\mathfrak{p}</m> einer Ebene mit der Menge der geordneten
+        Zahlenpaare <m>p = (x, y)</m> äquivalent.
+        Eine eindeutige Funktion <m>y = f(x)</m> gehört zu einer Menge <m>P</m> von Paaren
+        <m>p</m>,<!-- The right margin of the scan is cut after p (PDF 48); the comma is supplied from the sense. -->
+        die entsprechende Menge <m>\mathfrak{P}</m> der Punkte <m>\mathfrak{p}</m> ist die <q>Kurve,
+        die durch die Gleichung <m>y = f(x)</m> dargestellt wird</q>.
+    </p>
+</section>
+
+<!-- page 35 (PDF 49) -->
+<!-- Original: § 2. Summe, Durchschnitt, Produkt, Potenz. -->
+<section xml:id="ch2-sec-summe-produkt-potenz">
+    <title>Summe, Durchschnitt, Produkt, Potenz</title>
+
+    <p>
+        Wir ordnen den Elementen <m>i</m> einer (nichtverschwindenden) Menge <m>J</m> vermöge einer
+        eindeutigen Funktion Elemente
+        <md>
+            <mrow>a_i = f(i)</mrow>
+        </md>
+        zu.
+        Da sich der Ausdruck Funktion für das Folgende gelegentlich weniger gut eignet, wollen wir diese
+        Zuordnung auch einen <em>Elementenkomplex</em><!-- Original: footnote 1 --><fn xml:id="ch2-fn-zahlenkomplex">Sind die <m>a_i</m> reelle Zahlen, so haben wir einen Zahlenkomplex, den man unter Umständen (nach Einführung geeigneter Rechnungsoperationen) auch eine komplexe Zahl nennt.</fn>
+        nennen; die Menge <m>J</m> heiße (in Anlehnung an die Sprache der Funktionentheorie) das
+        <em>Argument</em> des Komplexes oder der Funktion, und ihr einzelnes Element <m>i</m> der
+        <em>Index</em> des zugeordneten Elements <m>a_i</m>.
+    </p>
+
+    <p>
+        Wenn wir einzelne Indices andeuten wollen und demgemäß
+        <md>
+            <mrow>J = \{i, k, l, \ldots\}</mrow>
+        </md>
+        schreiben, so würde der Komplex unzweideutig durch die Menge der geordneten Paare
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch2-eq-2-1" number="yes">\{(i, a_i),\ (k, a_k),\ (l, a_l), \ldots\}</mrow>
+        </md>
+        zu bezeichnen sein; hierbei ist die Reihenfolge gleichgültig.
+        Wenn wir die weniger schleppende Schreibweise
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch2-eq-2-2" number="yes">(a_i, a_k, a_l, \ldots)</mrow>
+        </md>
+        anwenden wollen, so ist zu beachten, daß bei einem individuell gegebenen Komplex, dessen Elemente
+        auch ohne Indices oder mit abweichenden Nummern bezeichnet sein können (etwa
+        <m>a, b, c, \ldots</m> oder <m>a_1, a_2, a_3, \ldots</m>), die Zuordnung zu den Indices
+        unersichtlich werden kann; wir verabreden deshalb eine <em>geordnete Schreibweise</em>, wie wir
+        sie bei den geordneten Paaren und stillschweigend schon in
+        <xref ref="ch1" text="custom">Kap. I</xref> angewandt haben, indem wir festsetzen, daß die
+        Elemente, die wir angeben, in der Reihenfolge von links nach rechts bestimmten Indices
+        <m>i, k, l, \ldots</m> zugeordnet sein sollen.
+        In dieser geordneten Schreibweise <xref ref="ch2-eq-2-2"/> ist also die Reihenfolge nicht mehr
+        gleichgültig; die Komplexe
+        <md>
+            <mrow>\amp (a, b, c, \ldots) = \{(i, a),\ (k, b),\ (l, c), \ldots\}</mrow>
+            <mrow>\text{und} \qquad \amp (b, c, a, \ldots) = \{(i, b),\ (k, c),\ (l, a), \ldots\}</mrow>
+        </md>
+        sind verschieden.<!-- Original: footnote 2 --><fn xml:id="ch2-fn-geordnete-schreibweise">Die Theorie der geordneten Mengen (<xref ref="ch4" text="custom">Kap. IV</xref>) ist zur Definition einer geordneten Schreibweise noch nicht erforderlich. Wir ordnen nicht die Menge <m>J</m>, sondern nur die wenigen (zwei oder drei!), jedenfalls endlich vielen Elemente von ihr, die wir angeben, oder noch konkreter: wir ordnen eine Kombination von Schriftzeichen (Buchstaben, Klammern, Punkte, Kommata).</fn>
+    </p>
+
+    <p>
+        <!-- page 36 (PDF 50) -->Wenn wir den Indices <m>i</m> statt einfacher Elemente
+        <em>Mengen</em>
+        <md>
+            <mrow>A_i = F(i)</mrow>
+        </md>
+        zuordnen, so sprechen wir von einem <em>Mengenkomplex</em>
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="ch2-eq-2-3" number="yes">(A_i, A_k, A_l, \ldots).</mrow>
+        </md>
+        Solche Mengenkomplexe haben wir in <xref ref="ch1" text="custom">Kap. I</xref> bereits behandelt
+        für den Fall, daß <m>J</m> die Menge der natürlichen Zahlen <m>1, 2, \ldots, m</m> oder aller
+        natürlichen Zahlen ist.
+    </p>
+
+    <p>
+        Wir werden den <em>Elementenkomplex</em> <xref ref="ch2-eq-2-2"/> <em>in dem
+        Mengenkomplex</em> <xref ref="ch2-eq-2-3"/> (unter Voraussetzung desselben Arguments <m>J</m>)
+        <em>enthalten oder zu ihm gehörig</em> nennen, wenn, für jedes <m>i</m>, <m>a_i</m> ein Element
+        von <m>A_i</m> ist.
+        Ein Mengenkomplex enthält dann und nur dann Elementenkomplexe, wenn keine seiner Mengen die
+        Nullmenge ist.
+    </p>
+
+    <p>
+        Für einen Mengenkomplex ergibt sich unmittelbar die schon gelegentlich vorweggenommene Erklärung
+        von <em>Summe</em> und <em>Durchschnitt</em>.
+        Die Summe
+        <md>
+            <mrow>\FS_i^J A_i = \mathfrak{S}(A_i, A_k, A_l, \ldots)</mrow>
+        </md>
+        ist die Menge der Elemente, die in mindestens einem <m>A_i</m> (d. h. für mindestens einen Index
+        <m>i</m> in <m>A_i</m>) vorkommen; der Durchschnitt
+        <md>
+            <mrow>\FD_i^J A_i = \mathfrak{D}(A_i, A_k, A_l, \ldots)</mrow>
+        </md>
+        die Menge der Elemente, die zugleich in allen <m>A_i</m> vorkommen.
+        Sind die <m>A_i</m> <em>paarweise fremd</em>, d. h.
+        <md>
+            <mrow>\mathfrak{D}(A_i, A_k) = 0 \quad \text{für } i \neq k,</mrow>
+        </md>
+        so schreiben wir die Summe auch in der Gestalt
+        <md>
+            <mrow>\sum_i^J A_i = A_i + A_k + A_l + \ldots</mrow>
+        </md>
+    </p>
+
+    <p>
+        Beispiel: <m>i</m> sei eine reelle Zahl <m>(0 \leqq i \leqq 1)</m> und <m>A_i</m> die Menge der
+        reellen Zahlen <m>\geqq i</m>.
+        Die Summe ist <m>A_0</m>, der Durchschnitt <m>A_1</m>.
+    </p>
+
+    <p>
+        Jede Menge ist die Summe ihrer aus je einem Element bestehenden Teilmengen:
+        <md>
+            <mrow>J = \sum_i^J \{i\} = \{i\} + \{k\} + \{l\} + \ldots</mrow>
+        </md>
+        Die Angabe des Arguments über den Zeichen <m>\mathfrak{S}</m>, <m>\mathfrak{D}</m> (und nachher
+        <m>\mathfrak{P}</m>) gestattet, den Index unter diesen Zeichen durch ein beliebiges Symbol zu
+        ersetzen, z. B.
+        <md>
+            <mrow>\FS_i^J A_i = \FS_k^J A_k.</mrow>
+        </md>
+        <!-- page 37 (PDF 51) -->Indessen kann diese Angabe, wie auch die des Index gelegentlich
+        wegbleiben.
+    </p>
+
+    <p>
+        Als das <em>Produkt</em>
+        <md>
+            <!-- The index under the product sign is a broken mark in the scan (PDF 51); read as i, as in every other such display. -->
+            <mrow>\FP_i^J A_i = A_i A_k A_l \ldots</mrow>
+        </md>
+        definieren wir die Menge aller <em>Elementenkomplexe, die in dem Mengenkomplex enthalten
+        sind</em>, d. h. aller Elementenkomplexe <m>(a_i, a_k, a_l, \ldots)</m>, für die jedes
+        <m>a_i</m> ein Element von <m>A_i</m> ist; und falls alle Mengen <m>A_i</m> identisch sind,
+        <m>A_i = A</m>, so definieren wir das Produkt als die <em>Potenz</em>
+        <md>
+            <mrow>\FP_i^J A = A^J</mrow>
+        </md>
+        mit der Basis <m>A</m> und dem Exponenten <m>J</m>.
+        Oder also: das Produkt ist die Menge aller eindeutigen Funktionen <m>f(i)</m>, worin, für jedes
+        <m>i</m>, <m>f(i)</m> Element von <m>A_i</m> ist; die Potenz die Menge aller eindeutigen
+        Funktionen <m>f(i)</m>, worin, für jedes <m>i</m>, <m>f(i)</m> Element von <m>A</m> ist.
+        Bei der Schreibung des Produkts ohne das Zeichen <m>\mathfrak{P}</m> können auch
+        Multiplikationspunkte verwendet werden.
+    </p>
+
+    <p>
+        Ein wichtiges Beispiel für den Potenzbegriff ist das folgende.
+        Die Basis <m>A</m> bestehe aus zwei Elementen 1, 2.
+        Jeder Elementenkomplex oder jede eindeutige Funktion <m>f(i)</m>, die nur einen der beiden Werte
+        1, 2 annehmen darf, zerlegt <m>J</m> in zwei komplementäre Teilmengen
+        <md>
+            <mrow>J = J_1 + J_2,</mrow>
+        </md>
+        worin <m>J_1</m> die Menge derjenigen <m>i</m> ist, für die <m>f(i) = 1</m>, und <m>J_2</m> die
+        Menge derer, für die <m>f(i) = 2</m>.
+        Umgekehrt bestimmt jede Teilmenge <m>J_1</m> von <m>J</m> ihr Komplement <m>J_2</m> und damit die
+        Funktion <m>f(i)</m>.
+        Die Menge der Funktionen <m>f(i)</m> oder die Potenz <m>\{1, 2\}^J</m> ist also mit der Menge
+        aller Teilmengen von <m>J</m> äquivalent.<!-- Original: footnote 1 --><fn xml:id="ch2-fn-zwei-hoch-m">Eine endliche Menge aus <m>m</m> Elementen hat <m>2^m</m> Teilmengen (vgl. S. 4<!-- XREF: ch1, § 2, page 4 (PDF 18), the number 2^n of all subsets of a set of n elements -->).</fn>
+    </p>
+</section>
+
+<!-- Original: § 3. Die Verknüpfungsgesetze. -->
+<section xml:id="ch2-sec-verknuepfungsgesetze">
+    <title>Die Verknüpfungsgesetze</title>
+
+    <p>
+        Zunächst fragen wir, was geschieht, wenn wir das <em>Argument</em> durch eine äquivalente Menge
+        ersetzen.
+        Es sei <m>J \sim K</m>, jedem Element <m>k</m> von <m>K</m> entspreche umkehrbar eindeutig ein
+        Element <m>i = \varphi(k)</m> von <m>J</m>, und wir ordnen jetzt dem Element <m>k</m> die Menge
+        <m>B_k = A_i = A_{\varphi(k)}</m> zu, wodurch wir zwei Mengenkomplexe <m>(A_i, \ldots)</m> und
+        <m>(B_k, \ldots)</m> mit den Argumenten <m>J</m> und <m>K</m> erhalten.
+        Eine ganz einfache Überlegung lehrt, daß Summe und Durchschnitt unverändert bleiben und das
+        Produkt in ein äquivalentes übergeht:
+        <!-- page 38 (PDF 52) -->
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch2-eq-3-1" number="yes">\left\{\begin{aligned} \FS_k^K B_k \amp = \FS_i^J A_i, \\ \FD_k^K B_k \amp = \FD_i^J A_i, \\ \FP_k^K B_k \amp \sim \FP_i^J A_i. \end{aligned}\right.</mrow>
+        </md>
+        Vom Produkt ist nicht mehr zu verlangen, da ja Elementenkomplexe mit verschiedenem Argument
+        verschieden sind.
+    </p>
+
+    <p>
+        Wir können diese Formeln als die <em>kommutativen</em> Gesetze der drei Verknüpfungen bezeichnen
+        und so aussprechen: <em>zwei Mengenkomplexe mit denselben Mengen in derselben
+        Häufigkeit</em><!-- Original: footnote 1 --><fn xml:id="ch2-fn-haeufigkeit">D. h. die Menge der Indices <m>i</m>, für die <m>A_i = X</m>, ist äquivalent mit der Menge der Indizes <m>k</m>, für die <m>B_k = X</m>, für jede Menge <m>X</m>.</fn>
+        <em>geben dieselbe Summe, denselben Durchschnitt und äquivalente Produkte.</em>
+        Sie zeigen, daß Summe und Durchschnitt tatsächlich nur von den Mengen des Komplexes, nicht von
+        ihrer Zuordnung zu den Elementen des Arguments abhängen, wobei sogar auch die Häufigkeit keine
+        Rolle spielt; wir können demgemäß auch bei einer <em>Menge</em> von Mengen (wo von Hause aus eine
+        Zuordnung zu einem Argument gar nicht vorliegt) von Summe und Durchschnitt sprechen.
+        Das Produkt hingegen ist von der Zuordnung nicht nur formal, sondern tatsächlich abhängig, und
+        das Zeichen <m>A B C \ldots</m> stellt je nach der verabredeten Zuordnung zu irgendwelchen Indizes
+        im allgemeinen verschiedene, aber äquivalente Mengen dar.
+        Jedes Produkt <m>A B</m> ist mit der Menge der geordneten Paare <m>(a, b)</m> äquivalent, worin
+        <m>a</m> die Menge <m>A</m> und <m>b</m> die Menge <m>B</m> durchläuft.
+    </p>
+
+    <p>
+        Auch wenn <m>K = J</m> ist, also eine umkehrbar eindeutige Abbildung von <m>J</m> auf sich
+        selbst, eine <em>Permutation</em> von <m>J</m> vorliegt, sind die bezüglichen Produkte im
+        allgemeinen nur äquivalent, nicht identisch.
+    </p>
+
+    <p>
+        Prüfen wir zweitens, wie sich <m>\mathfrak{S}</m>, <m>\mathfrak{D}</m>, <m>\mathfrak{P}</m> bei
+        Ersetzung der Komplexmengen <m>A_i</m> durch <em>äquivalente</em> Mengen <m>B_i</m> (bei
+        ungeändertem Argument) verhalten.
+        Die einfachsten Beispiele zeigen, daß Summe und Durchschnitt hier nicht einmal in äquivalente
+        Mengen überzugehen brauchen<!-- Original: footnote 2 --><fn xml:id="ch2-fn-vier-drei-elemente">Eine Menge von 4 und eine Menge von 3 Elementen können einen Durchschnitt von 0, 1, 2, 3 Elementen und entsprechend eine Summe von 7, 6, 5, 4 Elementen haben.</fn>;
+        wenn indessen sowohl die <m>A_i</m> als die <m>B_i</m> <em>paarweise fremd</em> sind, so sind die
+        Summen äquivalent:
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch2-eq-3-2" number="yes">\sum_i^J A_i \sim \sum_i^J B_i.</mrow>
+        </md>
+        <!-- page 39 (PDF 53) -->Das Produkt geht in <em>jedem</em> Falle in ein äquivalentes über
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="ch2-eq-3-3" number="yes">\FP_i^J A_i \sim \FP_i^J B_i.</mrow>
+        </md>
+        Sind z. B. alle <m>A_i</m> mit derselben Menge <m>A</m> äquivalent, so ist ihr Produkt mit der
+        Potenz <m>A^J</m> äquivalent.
+    </p>
+
+    <p>
+        <em>Die assoziativen Gesetze.</em>
+        Das Argument sei jetzt selbst eine Summe paarweise fremder (nichtverschwindender) Summanden:
+        <md>
+            <!-- Original: (4) -->
+            <mrow xml:id="ch2-eq-3-4" number="yes">J = \sum_m^M J_m.</mrow>
+        </md>
+        Bevor wir die hieraus entspringenden assoziativen Gesetze angeben, bemerken wir, daß nach
+        <xref ref="ch2-eq-3-2"/> <m>J</m> mit einer Menge <m>P</m> von geordneten Paaren <m>(m, n)</m>
+        äquivalent ist, worin <m>m</m> die Menge <m>M</m> und, bei festem <m>m</m>, <m>n</m> eine mit
+        <m>J_m</m> äquivalente Menge <m>N_m</m> durchläuft.
+        Denn ist <m>P_m</m> die Menge der Paare mit festem <m>m</m>, so ist
+        <md>
+            <mrow>P = \sum_m^M P_m, \quad P_m \sim N_m \sim J_m,</mrow>
+        </md>
+        also <m>P \sim J</m>.
+        Sind insbesondere alle <m>J_m</m> einer und derselben Menge <m>N</m> äquivalent, so kann man
+        <m>N_m = N</m> setzen und erhält:
+        <md>
+            <!-- Original: (5) -->
+            <mrow xml:id="ch2-eq-3-5" number="yes">\sum_m^M J_m \sim M N \quad \text{für} \quad J_m \sim N.</mrow>
+        </md>
+        Eine Summe paarweise fremder, äquivalenter Summanden ist also einem Produkt äquivalent (wie ein
+        Produkt gleicher Faktoren eine Potenz ist).
+    </p>
+
+    <p>
+        Auf Grund der Voraussetzung <xref ref="ch2-eq-3-4"/> gelten nun die assoziativen Gesetze
+        <md>
+            <!-- Original: (6) -->
+            <mrow xml:id="ch2-eq-3-6" number="yes">\left\{\begin{aligned} \FS_i^J A_i \amp = \FS_m^M \FS_i^{J_m} A_i, \\ \FD_i^J A_i \amp = \FD_m^M \FD_i^{J_m} A_i, \\ \FP_i^J A_i \amp \sim \FP_m^M \FP_i^{J_m} A_i. \end{aligned}\right.</mrow>
+        </md>
+        Der Zerlegung des Arguments <m>J</m> in Teilargumente <m>J_m</m> entspricht nämlich die Zerlegung
+        des Komplexes <m>a = (a_i, \ldots)</m> in Teilkomplexe <m>b_m</m>, wo <m>b_m</m> nur die den
+        Elementen von <m>J_m</m> zugeordneten <m>a_i</m> zusammenfaßt, und eine Zusammenfassung dieser
+        Teilkomplexe zu einem Gesamtkomplex <m>b = (b_m, \ldots)</m>, der umkehrbar eindeutig dem
+        Komplex <m>a</m> entspricht.
+        Z. B. für
+        <md>
+            <mrow>\amp J = \{1, 2, 3, 4, 5\} = \{1, 2, 3\} + \{4, 5\} = J_1 + J_2</mrow>
+            <mrow>\text{ist} \qquad \amp a = (a_1, a_2, a_3, a_4, a_5),</mrow>
+            <mrow>\amp b_1 = (a_1, a_2, a_3), \quad b_2 = (a_4, a_5),</mrow>
+            <mrow>\amp b = (b_1, b_2) = \bigl((a_1, a_2, a_3),\ (a_4, a_5)\bigr).</mrow>
+        </md>
+        <!-- page 40 (PDF 54) -->Läßt man jedes <m>a_i</m> die Menge <m>A_i</m> durchlaufen (um nur die
+        Produktformel zu beweisen), so durchlaufen <m>a</m>, <m>b_m</m>, <m>b</m> resp. die Mengen
+        <md>
+            <mrow>\FP_i^J A_i,\ B_m = \FP_i^{J_m} A_i,\ \FP_m^M B_m,</mrow>
+        </md>
+        und wegen der umkehrbar eindeutigen Beziehung zwischen <m>a</m> und <m>b</m> sind die erste und
+        dritte Menge äquivalent.
+    </p>
+
+    <p>
+        Eine für manche Zwecke bequemere Schreibweise erhält man, wenn man <m>J</m> durch eine
+        äquivalente Menge <em>geordneter Paare</em> ersetzt (was ja nach <xref ref="ch2-eq-3-1"/> im
+        Sinne der Äquivalenz nichts ändert); wir dürfen annehmen, <m>J</m> sei selbst eine solche Menge
+        und bestehe aus den Paaren <m>(m, n)</m>, wo <m>m</m> die Menge <m>M</m> und, bei festem
+        <m>m</m>, <m>n</m> eine Menge <m>N_m</m> durchläuft; <m>J_m \sim N_m</m> ist die Menge der Paare
+        mit festem <m>m</m>.
+        Schreiben wir noch kürzer <m>mn</m> für <m>(m, n)</m> und bezeichnen die diesem Indexpaar oder
+        Doppelindex zugeordnete Menge mit <m>A_{mn}</m>, so ist
+        <md>
+            <!-- Original: (7) -->
+            <mrow xml:id="ch2-eq-3-7" number="yes">\left\{\begin{aligned} \FS_{mn}^J A_{mn} \amp = \FS_m^M \FS_n^{N_m} A_{mn}, \\ \FD_{mn}^J A_{mn} \amp = \FD_m^M \FD_n^{N_m} A_{mn}, \\ \FP_{mn}^J A_{mn} \amp \sim \FP_m^M \FP_n^{N_m} A_{mn}. \end{aligned}\right.</mrow>
+        </md>
+        Spezialfälle des assoziativen Produktgesetzes sind, nebst Formeln wie
+        <md>
+            <mrow>(A B) C \sim A (B C) \sim A B C,</mrow>
+        </md>
+        die <em>assoziativen Potenzgesetze</em>.
+        Nimmt man in <xref ref="ch2-eq-3-6"/> alle <m>A_i = A</m>,<!-- The comma at the line end is faint (PDF 54). -->
+        so wird
+        <md>
+            <!-- Original: (8) -->
+            <mrow xml:id="ch2-eq-3-8" number="yes">A^J \sim \FP_m^M A^{J_m}</mrow>
+        </md>
+        oder mit Andeutung einiger Elemente von <m>M</m> durch Ziffern
+        <md>
+            <mrow>A^{J_1 + J_2 + \ldots} \sim A^{J_1} A^{J_2} \ldots.</mrow>
+        </md>
+        Nimmt man hierin alle <m>J_m</m> äquivalent, <m>J_m \sim N</m>, so wird
+        <md>
+            <mrow>A^J \sim A^{MN},\ \FP_m^M A^{J_m} \sim \FP_m^M A^N = (A^N)^M,</mrow>
+            <!-- Original: (9) -->
+            <mrow xml:id="ch2-eq-3-9" number="yes">A^{MN} \sim (A^N)^M.</mrow>
+        </md>
+        Setzt man in <xref ref="ch2-eq-3-7"/> alle <m>N_m = N</m>, so wird
+        <md>
+            <mrow>\FP_{mn}^J A_{mn} \sim \FP_m^M \FP_n^N A_{mn}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Die linke Seite dieser Formel geht nach dem kommutativen Gesetz in eine äquivalente Menge über,
+        wenn man das Argument <m>J</m>, die Menge der Paare <m>i = (m, n)</m>, durch das äquivalente
+        Argument <m>J^*</m>, <!-- page 41 (PDF 55) -->die Menge der umgekehrten Paare
+        <m>i^* = (n, m)</m> ersetzt und diesem Paare jetzt die Menge <m>A_{mn}</m> zuordnet.
+        Man erhält auf diese Weise
+        <md>
+            <mrow>\FP_n^N \FP_m^M A_{mn} \sim \FP_m^M \FP_n^N A_{mn}</mrow>
+        </md>
+        und wenn man alle <m>A_{mn}</m> mit festem <m>m</m> gleich annimmt <m>(A_{mn} = A_m)</m>:
+        <md>
+            <!-- Original: (10) -->
+            <mrow xml:id="ch2-eq-3-10" number="yes">(\FP_m^M A_m)^N \sim \FP_m^M A_m^N</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>(A_1 A_2 \ldots)^N \sim A_1^N A_2^N \ldots</mrow>
+        </md>
+    </p>
+
+    <p>
+        <em>Die distributiven Gesetze.</em>
+        Während die assoziativen Gesetze sich auf Summen von Summen, Durchschnitte von Durchschnitten,
+        Produkte von Produkten beziehen und diese wieder als Summen, Durchschnitte, Produkte darstellen,
+        also die Form
+        <md>
+            <mrow>\mathfrak{S}\mathfrak{S} = \mathfrak{S}, \quad \mathfrak{D}\mathfrak{D} = \mathfrak{D}, \quad \mathfrak{P}\mathfrak{P} \sim \mathfrak{P}</mrow>
+        </md>
+        haben, verknüpfen die distributiven Gesetze je zwei dieser Operationen und gestatten eine Summe
+        von Durchschnitten als Durchschnitt von Summen und umgekehrt, eine Summe von Produkten als Produkt
+        von Summen und umgekehrt, einen Durchschnitt von Produkten als Produkt von Durchschnitten und
+        umgekehrt darzustellen (oder beide wenigstens in Beziehung zu bringen).
+        Wir haben also drei distributive Gesetze, eine Beziehung zwischen
+        <md>
+            <!-- A speck after the first "und" on the page (PDF 55) is not a mark of the text. -->
+            <mrow>\mathfrak{S}\mathfrak{D} \text{ und } \mathfrak{D}\mathfrak{S},</mrow>
+            <mrow>\mathfrak{S}\mathfrak{P} \text{ und } \mathfrak{P}\mathfrak{S},</mrow>
+            <mrow>\mathfrak{D}\mathfrak{P} \text{ und } \mathfrak{P}\mathfrak{D},</mrow>
+        </md>
+        und jedes zerfällt in zwei Gesetze, je nachdem wir z. B. <m>\mathfrak{S}\mathfrak{D}</m> in
+        <m>\mathfrak{D}\mathfrak{S}</m> umformen wollen oder umgekehrt.
+        Das distributive Gesetz zwischen <m>\mathfrak{S}</m> und <m>\mathfrak{D}</m> ist uns in den
+        einfachsten Fällen schon bekannt.
+    </p>
+
+    <p>
+        Wir legen die Bezeichnung mit Doppelindices wie in <xref ref="ch2-eq-3-7"/> zugrunde.
+        Der Durchschnitt der Mengen
+        <md>
+            <mrow>S_m = \FS_n^{N_m} A_{mn}</mrow>
+        </md>
+        besteht aus den Elementen, die für jedes <m>m</m> mindestens einer Menge <m>A_{mn}</m> angehören,
+        ist also die Summe aller Durchschnitte
+        <md>
+            <mrow>\FD_m^M A_{mn},</mrow>
+        </md>
+        wenn man darin für <m>n</m> irgend ein Element von <m>N_m</m> setzt.
+        Wir haben also, wenn wir wieder einige Elemente von <m>M</m> durch Ziffern andeuten, einen
+        beliebigen dem Mengenkomplex
+        <md>
+            <mrow>(N_1, N_2, \ldots, N_m, \ldots)</mrow>
+        </md>
+        <!-- page 42 (PDF 56) -->zugehörigen Elementenkomplex
+        <md>
+            <mrow>q = (n_1, n_2, \ldots, n_m, \ldots)</mrow>
+        </md>
+        zu nehmen, ihn die Menge
+        <md>
+            <!-- The index under the product sign is faint and broken in the scan (PDF 56); read as m. -->
+            <mrow>Q = \FP_m^M N_m</mrow>
+        </md>
+        durchlaufen zu lassen und mit dieser Menge als Argument die Summe über alle Durchschnitte
+        <md>
+            <mrow>\FD_m^M A_{m n_m}</mrow>
+        </md>
+        zu bilden.
+        Wir erhalten damit, und unter Anwendung der Dualität, die beiden distributiven Formeln
+        <md>
+            <!-- Original: (11) -->
+            <mrow xml:id="ch2-eq-3-11" number="yes">\FD_m^M \FS_n^{N_m} A_{mn} = \FS_q^Q \FD_m^M A_{m n_m},</mrow>
+            <!-- Original: (12) -->
+            <mrow xml:id="ch2-eq-3-12" number="yes">\FS_m^M \FD_n^{N_m} A_{mn} = \FD_q^Q \FS_m^M A_{m n_m}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Genau ebenso<!-- Original: footnote 1 --><fn xml:id="ch2-fn-distributive-kurz">Da die distributiven Gesetze zwischen <m>\mathfrak{P}</m> und <m>\mathfrak{S}</m>, <m>\mathfrak{P}</m> und <m>\mathfrak{D}</m> kaum eine Anwendung finden, beschränken wir uns auf eine kurze Angabe.</fn>
+        beweist man die Formeln
+        <md>
+            <!-- Original: (13) -->
+            <mrow xml:id="ch2-eq-3-13" number="yes">\FP_m^M \FS_n^{N_m} A_{mn} = \FS_q^Q \FP_m^M A_{m n_m},</mrow>
+            <!-- Original: (14) -->
+            <mrow xml:id="ch2-eq-3-14" number="yes">\FP_m^M \FD_n^{N_m} A_{mn} = \FD_q^Q \FP_m^M A_{m n_m}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Man bemerke, daß hierin rechts nur Produkte mit demselben Argument <m>M</m> wie links auftreten.
+        Wenn wir umgekehrt <m>\mathfrak{S}\mathfrak{P}</m> oder <m>\mathfrak{D}\mathfrak{P}</m> umformen
+        wollen, ist es ratsam, sich auf diesen einfachen Fall, daß alle Produkte dasselbe Argument
+        <m>M</m> haben, zu beschränken.
+        Man findet dann
+        <md>
+            <!-- Original: (15) -->
+            <mrow xml:id="ch2-eq-3-15" number="yes">\FS_n^N \FP_m^M A_{mn} \subseteq \FP_m^M \FS_n^N A_{mn},</mrow>
+            <!-- Original: (16) -->
+            <mrow xml:id="ch2-eq-3-16" number="yes">\FD_n^N \FP_m^M A_{mn} = \FP_m^M \FD_n^N A_{mn}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Das Ungleichungszeichen in <xref ref="ch2-eq-3-15"/> ist nicht vermeidbar; wir illustrieren die
+        Formeln <xref first="ch2-eq-3-13" last="ch2-eq-3-16"/> durch einfache Beispiele, deren
+        Interpretation wir dem Leser überlassen können.
+        <!-- The multiplication points between the products are printed as low dots (PDF 56); written \cdot. -->
+        <md>
+            <mrow>\mathfrak{S}(A, B) \cdot \mathfrak{S}(C, D) = \mathfrak{S}(AC, BC, AD, BD),</mrow>
+            <mrow>\mathfrak{D}(A, B) \cdot \mathfrak{D}(C, D) = \mathfrak{D}(AC, BC, AD, BD),</mrow>
+            <mrow>\mathfrak{S}(AC, BD) \subseteq \mathfrak{S}(A, B) \cdot \mathfrak{S}(C, D),</mrow>
+            <mrow>\mathfrak{D}(AC, BD) = \mathfrak{D}(A, B) \cdot \mathfrak{D}(C, D).</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- page 43 (PDF 57) -->Daß sich Durchschnitt und Summe gegenüber dem Produkt verschieden
+        verhalten, daß man also in einer Formel mit den Zeichen <m>\mathfrak{D}</m>,
+        <m>\mathfrak{S}</m>, <m>\mathfrak{P}</m> nicht <m>\mathfrak{D}</m> und <m>\mathfrak{S}</m>
+        vertauschen darf, ist keine Abweichung vom Gesetze der Dualität.
+        Denn dieses beruht auf Komplementbildung; aber das Komplement eines Produktes ist nicht das
+        Produkt der <em>Komplemente</em>, d. h. für
+        <md>
+            <mrow>\amp M = A_i + B_i</mrow>
+            <mrow>\text{ist} \qquad \amp M^J \supseteq \FP_i^J A_i + \FP_i^J B_i,</mrow>
+        </md>
+        im allgemeinen mit Ausschluß des Gleichheitszeichens.
+    </p>
+</section>
+
+<!-- Original: § 4. Nichteindeutige Funktionen. -->
+<section xml:id="ch2-sec-nichteindeutige-funktionen">
+    <title>Nichteindeutige Funktionen</title>
+
+    <p>
+        Wenn wir aus zwei Mengen <m>A</m>, <m>B</m> eine Menge geordneter Paare <m>p = (a, b)</m> bilden,
+        so erhalten wir eine eindeutige Funktion <m>f(a)</m>, falls jedes Element <m>a</m> in genau einem
+        Paare <m>p</m> als erstes Element auftritt.
+        Lassen wir diese Voraussetzung fallen und wählen die Menge <m>P</m> beliebig, so kann ein Element
+        <m>a</m> jetzt in einem Paare <m>p</m>, aber auch in mehreren oder keinem vorkommen; es kann, wie
+        wir uns ausdrückten, mit einem oder mehreren oder keinem Element <m>b</m> verbunden sein.
+        Bezeichnet <m>b = f(a)</m> ein mit <m>a</m> verbundenes Element oder <em>ein Bild</em> von
+        <m>a</m> (nicht <em>das</em> Bild), so kann <m>a</m> ein oder mehrere oder kein Bild <m>f(a)</m>
+        haben; diese Funktion ist also im allgemeinen nicht eindeutig, sie ist für gewisse Elemente
+        <m>a</m> nulldeutig (d. h. überhaupt nicht definiert) und für die übrigen ein- oder mehrdeutig.
+        Das gleiche ist über die inverse Funktion <m>a = \varphi(b)</m> zu sagen, die eins der mit
+        <m>b</m> verbundenen Elemente <m>a</m> oder ein <em>Urbild</em> von <m>b</m> bezeichnen soll.
+        Auch die zu einer eindeutigen Funktion inverse Funktion ist im allgemeinen nicht eindeutig.
+    </p>
+
+    <p>
+        Indessen bestimmt, bei gegebener Paarmenge <m>P</m>, jede Teilmenge <m>X</m> von <m>A</m>
+        eindeutig die Menge
+        <md>
+            <mrow>F(X)</mrow>
+        </md>
+        aller Bilder aller Elemente von <m>X</m>; wir nennen dies die <em>Bildmenge</em> von <m>X</m>.
+        Ebenso bestimmt jede Teilmenge <m>Y</m> von <m>B</m> eindeutig die Menge
+        <md>
+            <mrow>\Phi(Y)</mrow>
+        </md>
+        aller Urbilder aller Elemente von <m>Y</m>, die <em>Urbildmenge</em> von <m>Y</m>.
+        Insbesondere bestimmt ein einzelnes Element <m>a</m> die Menge <m>F(\{a\})</m> seiner
+        Bilder<!-- Original: footnote 1 --><fn xml:id="ch2-fn-kollisionen">Diese Menge einfach mit <m>F(a)</m> zu bezeichnen, könnte in dem Fall zu Kollisionen führen, daß ein Element von <m>A</m> zugleich eine Menge wäre, die ein anderes Element enthielte, z. B. wenn <m>A</m> die Menge der Elemente und Teilmengen einer anderen Menge ist. Man pflegt diesen in praxi allerdings ungewöhnlichen Fall stillschweigend zu ignorieren.</fn>
+        und ein einzelnes Element <m>b</m> die Menge <m>\Phi(\{b\})</m> seiner
+        <!-- page 44 (PDF 58) -->Urbilder.
+        Jede Menge <m>F(X)</m> ist eine Teilmenge von <m>B</m>, kann aber auch Null sein; ebenso ist
+        <m>0 \subseteq \Phi(Y) \subseteq A</m>.
+    </p>
+
+    <p>
+        Wir haben nicht vorausgesetzt, daß alle Elemente von <m>A</m> Bilder haben; die Menge derer, die
+        Bilder haben, sei <m>A_0</m>, und ebenso sei für <m>X \subseteq A</m>
+        <md>
+            <mrow>X_0 = \mathfrak{D}(X, A_0)</mrow>
+        </md>
+        die Menge der Elemente von <m>X</m>, die Bilder haben.
+        Es ist also <m>F(X) = F(X_0)</m>.
+        Desgleichen sei <m>B_0</m> und <m>Y_0 = \mathfrak{D}(Y, B_0)</m> die Menge der Elemente von
+        <m>B</m> und <m>Y</m>, die Urbilder haben, also <m>\Phi(Y) = \Phi(Y_0)</m>.
+    </p>
+
+    <p>
+        Offenbar ist
+        <md>
+            <mrow>X_0 \amp \subseteq \Phi\bigl(F(X_0)\bigr),</mrow>
+            <mrow>Y_0 \amp \subseteq F\bigl(\Phi(Y_0)\bigr).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Um z. B. die zweite Formel zu beweisen: ein Element <m>b</m> von <m>Y_0</m> hat ein Urbild
+        <m>a</m> in <m>\Phi(Y_0)</m>, also ist <m>b</m> ein Bild von <m>a</m> und gehört zu
+        <m>F\bigl(\Phi(Y_0)\bigr)</m>.
+        Umgekehrt läßt sich nichts schließen: ein Element <m>b</m> von <m>F\bigl(\Phi(Y_0)\bigr)</m> hat
+        ein Urbild <m>a</m> in <m>\Phi(Y_0)</m>, <m>a</m> hat ein Bild <m>b'</m> in <m>Y_0</m>, aber
+        <m>b</m> kann von <m>b'</m> verschieden sein und braucht nicht zu <m>Y_0</m> zu gehören.
+        Wenn aber die Funktion <m>f(a)</m> in <m>A_0</m> <em>eindeutig</em> ist, so ist <m>b = b'</m>;
+        dann tritt also in der zweiten Formel das Gleichheitszeichen ein:
+        <md>
+            <mrow>Y_0 = F\bigl(\Phi(Y_0)\bigr).</mrow>
+        </md>
+        Wir können die obigen Formeln in der Gestalt
+        <md>
+            <mrow>\mathfrak{D}(X, A_0) \amp \subseteq \Phi\bigl(F(X)\bigr),</mrow>
+            <mrow>\mathfrak{D}(Y, B_0) \amp \subseteq F\bigl(\Phi(Y)\bigr)</mrow>
+        </md>
+        schreiben; in der zweiten tritt das Gleichheitszeichen ein, wenn <m>f(a)</m> in <m>A</m>
+        <em>nicht mehrdeutig</em> (d. h. wenn sie null- oder eindeutig) ist.
+    </p>
+
+    <p>
+        Haben wir ein System oder einen Komplex von Mengen <m>X_1, X_2, \ldots</m> (Teilmengen von
+        <m>A</m>), und ist
+        <md>
+            <mrow>X = \mathfrak{S}(X_1, X_2, \ldots), \quad X' = \mathfrak{D}(X_1, X_2, \ldots)</mrow>
+        </md>
+        ihre Summe und ihr Durchschnitt, so ist
+        <md>
+            <mrow>F(X) \amp = \mathfrak{S}\bigl(F(X_1),\ F(X_2), \ldots\bigr),</mrow>
+            <mrow>F(X') \amp \subseteq \mathfrak{D}\bigl(F(X_1),\ F(X_2), \ldots\bigr).</mrow>
+        </md>
+        Ebenso ist für
+        <md>
+            <mrow>Y = \mathfrak{S}(Y_1, Y_2, \ldots), \quad Y' = \mathfrak{D}(Y_1, Y_2, \ldots)</mrow>
+            <mrow>\Phi(Y) = \mathfrak{S}\bigl(\Phi(Y_1), \Phi(Y_2), \ldots\bigr),</mrow>
+            <mrow>\Phi(Y') \subseteq \mathfrak{D}\bigl(\Phi(Y_1),\ \Phi(Y_2), \ldots\bigr).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Wir beweisen wieder die zweite Formelgruppe; die Summengleichung ist evident.
+        Ist <m>a</m> ein Element von <m>\Phi(Y')</m>, so hat <m>a</m> ein Bild <m>b</m> in <m>Y'</m>,
+        <m>b</m> gehört zu allen <m>Y_i</m> und <m>a</m> zu allen <m>\Phi(Y_i)</m>.
+        Umgekehrt läßt sich wiederum nichts schließen: ist <m>a</m> ein Element des rechterhand stehenden
+        Durchschnitts, also ein Element von jedem <m>\Phi(Y_i)</m>, <!-- page 45 (PDF 59) -->so hat
+        <m>a</m> ein Bild <m>b_i</m> in <m>Y_i</m>, aber diese Bilder können verschieden sein und
+        brauchen nicht zu <m>Y'</m> zu gehören.
+        Ist jedoch wieder die Funktion <m>f(a)</m> in <m>A_0</m> eindeutig, so sind alle <m>b_i</m>
+        identisch, <m>b_i = b</m>, und <m>b</m> gehört zu <m>Y'</m>, also <m>a</m> zu
+        <m>\Phi(Y')</m>.
+        Es gilt also die Formel
+        <md>
+            <mrow>\Phi(Y') = \mathfrak{D}\bigl(\Phi(Y_1), \Phi(Y_2), \ldots\bigr),</mrow>
+        </md>
+        wenn die Funktion <m>f(a)</m> in <m>A_0</m> <em>eindeutig</em> oder in <m>A</m> <em>nicht
+        mehrdeutig</em> ist.
+        In diesem Fall ist für <m>\mathfrak{D}\, Y_i = 0</m> also auch
+        <m>\mathfrak{D}\, \Phi(Y_i) = 0</m>: sind insbesondere die <m>Y_i</m> paarweise fremd, so sind es
+        auch die <m>\Phi(Y_i)</m> und die Summenformel lautet dann
+        <md>
+            <mrow>\Phi(Y_1 + Y_2 + \ldots) = \Phi(Y_1) + \Phi(Y_2) + \ldots</mrow>
+        </md>
+    </p>
+</section>
 </chapter>
