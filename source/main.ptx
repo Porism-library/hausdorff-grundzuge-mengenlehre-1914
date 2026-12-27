@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Felix Hausdorff, Grundzüge der Mengenlehre, Leipzig, Veit &amp; Comp., 1914. -->
+<!-- Catalog record: books/hausdorff-grundzuge-mengenlehre-1914.yml.  Scan: internet-archive grundzgedermen00hausuoft. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-hausdorff-grundzuge-mengenlehre-1914">
+        <title>Grundzüge der Mengenlehre</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Vorwort, printed pages V-VI -->
+            <xi:include href="entries/preface.ptx"/>
+            <!-- Original: Register, printed pages 474-476 -->
+            <xi:include href="entries/index.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. Mengen und ihre Verknüpfungen: Summe, Durchschnitt, Differenz, printed pages 1-31 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. Mengen und ihre Verknüpfungen: Funktion, Produkt, Potenz, printed pages 32-45 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. Kardinalzahlen oder Mächtigkeiten, printed pages 45-69 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. Geordnete Mengen. Ordnungstypen, printed pages 69-101 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: V. Wohlgeordnete Mengen. Ordnungszahlen, printed pages 101-139 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: VI. Beziehungen zwischen geordneten und wohlgeordneten Mengen, printed pages 139-209 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: VII. Punktmengen in allgemeinen Räumen, printed pages 209-260 -->
+        <xi:include href="entries/ch7.ptx"/>
+        <!-- Original: VIII. Punktmengen in speziellen Räumen, printed pages 260-358 -->
+        <xi:include href="entries/ch8.ptx"/>
+        <!-- Original: IX. Abbildungen oder Funktionen, printed pages 358-399 -->
+        <xi:include href="entries/ch9.ptx"/>
+        <!-- Original: X. Inhalte von Punktmengen, printed pages 399-448 -->
+        <xi:include href="entries/ch10.ptx"/>
+
+        <backmatter>
+            <!-- Original: Nachträge und Anmerkungen, printed pages 449-473 -->
+            <xi:include href="entries/appendix.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
