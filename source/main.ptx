@@ -11,6 +11,8 @@
             \newcommand{\FS}{\mathop{\mathfrak{S}}\limits}
             \newcommand{\FD}{\mathop{\mathfrak{D}}\limits}
             \newcommand{\Lim}{\mathop{\mathrm{Lim}}\limits}
+            \newcommand{\UpInt}{\overline{\int}}
+            \newcommand{\LoInt}{\underline{\int}}
         </macros>
     </docinfo>
 
