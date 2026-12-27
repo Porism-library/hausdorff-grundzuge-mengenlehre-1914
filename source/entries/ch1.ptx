@@ -1,8 +1,1950 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: I. Mengen und ihre Verknüpfungen: Summe, Durchschnitt, Differenz -->
+<!-- Original: Erstes Kapitel. Mengen und ihre Verknüpfungen: Summe, Durchschnitt, Differenz. -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Mengen und ihre Verknüpfungen: Summe, Durchschnitt, Differenz</title>
+
+<!-- page 1 (PDF 15) -->
+<!-- Original: § 1. Der Mengenbegriff. -->
+<section xml:id="ch1-sec-mengenbegriff">
+    <title>Der Mengenbegriff</title>
+
     <p>
-        Not yet transcribed (printed pages 1-31).
+        Eine Menge ist eine Zusammenfassung von Dingen zu einem Ganzen, d. h. zu einem neuen Ding.
+        Man wird dies allerdings schwerlich als Definition, sondern nur als anschauliche Demonstration
+        des Mengenbegriffs gelten lassen, die auf einfache Beispiele verweist: wie etwa die Menge der
+        Einwohner einer Stadt, die Menge der Wasserstoffatome in der Sonne.
+        Diese beiden Mengen sind <em>endlich</em>, sie bestehen aus einer endlichen, die zweite freilich
+        aus einer ungeheuer großen Anzahl von Gegenständen.
+        Es ist das Verdienst <em>Georg Cantors</em>, auch <em>unendliche</em>, d. h. nicht endliche Mengen
+        in den Kreis der Betrachtung gezogen und damit, über populäre Vorurteile und philosophische
+        Machtsprüche hinwegschreitend, eine neue Wissenschaft, die Mengenlehre, begründet zu haben;
+        denn eine bloße Theorie der endlichen Mengen wäre ja nichts weiter als Arithmetik und Kombinatorik.
+        Die Menge der natürlichen Zahlen, die Menge der Punkte des Raumes sind die nächstliegenden
+        Beispiele unendlicher Mengen.
     </p>
+
+    <p>
+        Die Mengenlehre ist das Fundament der gesamten Mathematik; Differential- und Integralrechnung,
+        Analysis und Geometrie arbeiten in Wirklichkeit, wenn auch vielleicht in verschleiernder
+        Ausdrucksweise, beständig mit unendlichen Mengen.
+        Über das Fundament dieses Fundamentes, also über eine einwandfreie Grundlegung der Mengenlehre
+        selbst ist eine vollkommene Einigung noch nicht erzielt worden.
+        Die nächstliegenden Schwierigkeiten und Vorurteile dürfen zwar als erledigt gelten: viele
+        anscheinende <q>Paradoxien des Unendlichen</q> sind nur so lange paradox, wie man an der
+        unberechtigten Forderung festhält, daß für endliche und für unendliche Mengen unterschiedslos
+        dieselben Gesetze gelten sollen.
+        Die naturgemäßen Abweichungen zwischen beiden Gebieten bedingen keinen Widerspruch innerhalb
+        des Unendlichen.
+        Dagegen ist eine wirkliche Paradoxie noch nicht befriedigend aufgeklärt, auf die der naive
+        Mengenbegriff,<!-- page 2 (PDF 16) --> mit seiner Zusammenfassung beliebig vieler Elemente zu
+        einer Menge, letzten Endes hinausführt.
+        In einer typischen Form, die allerdings noch der mathematischen Bestimmtheit entbehrt, lautet
+        dies Paradoxon folgendermaßen: wenn es zu jeder Menge von Dingen noch ein weiteres, von ihnen
+        allen verschiedenes Ding gibt, so ist die Gesamtheit aller Dinge offenbar selbst keine Menge.
+        Ein solches System von Dingen, das nicht als Menge aufgefaßt werden kann, bilden, wie wir sehen
+        werden, die (endlichen und unendlichen) Kardinalzahlen oder auch die Ordnungszahlen.
+        Den hiernach notwendigen Versuch, den Prozeß der uferlosen Mengenbildung durch geeignete
+        Forderungen einzuschränken, hat <em>E. Zermelo</em> unternommen.
+        Da indessen diese äußerst scharfsinnigen Untersuchungen noch nicht als abgeschlossen gelten
+        können und da eine Einführung des Anfängers in die Mengenlehre auf diesem Wege mit großen
+        Schwierigkeiten verbunden sein dürfte, so wollen wir hier den naiven Mengenbegriff zulassen,
+        dabei aber tatsächlich die Beschränkungen innehalten, die den Weg zu jenem Paradoxon abschneiden.
+    </p>
+
+    <p>
+        Wir fassen also irgendwelche Dinge <m>a, b, \ldots</m>, endlich oder unendlich viele, zu einer
+        Menge <m>A</m> zusammen; diese Dinge heißen die <em>Elemente</em> der Menge <m>A</m>.
+        Wir sagen auch, <m>a</m> gehört zu <m>A</m>, <m>a</m> liegt in <m>A</m>, <m>a</m> ist in
+        <m>A</m> enthalten, oder <m>A</m> hat das Element <m>a</m>, <m>A</m> enthält <m>a</m>.
+        Von der Beschaffenheit dieser Elemente sieht die <em>reine</em> Mengenlehre gänzlich ab;
+        indessen empfehlen wir dem Leser, sich nach Möglichkeit mathematische Objekte (Punkte, Figuren,
+        Zahlen, Funktionen u. dgl.) darunter vorzustellen.
+    </p>
+
+    <p>
+        Zwei Mengen <m>A</m>, <m>B</m> werden dann und nur dann als gleich betrachtet (<m>A = B</m>),
+        wenn sie genau dieselben Elemente enthalten, wenn also jedes Element der einen auch Element der
+        andern ist.
+        Eine solche Gleichung <m>A = B</m> kann, wenn sie zwei formal verschieden definierte Mengen
+        identifiziert, recht wohl bedeutenden Erkenntniswert besitzen: wenn man will, könnte man jede
+        noch so tief liegende mathematische Wahrheit in das Gewand einer Mengengleichung kleiden.
+        Z. B. läßt sich der berühmte letzte <em>Fermatsche</em> Satz.<!-- As printed: a full stop after "Satz", where a comma is expected (PDF 16). -->
+        mag er richtig sein oder nicht, jedenfalls durch die Behauptung ersetzen: die Menge der
+        Primzahlen <m>p</m>, für welche die Gleichung <m>x^p + y^p = z^p</m> in natürlichen Zahlen
+        <m>x</m>, <m>y</m>, <m>z</m> auflösbar ist, ist identisch mit der Menge der geraden Primzahlen
+        (beide Mengen bestehen aus der einzigen Zahl 2).
+    </p>
+
+    <p>
+        Die aus den Elementen <m>a</m>, <m>b</m>, <m>\ldots</m> bestehende Menge wird mit
+        <md>
+            <mrow>A = \{a,\ b,\ \ldots\}</mrow>
+        </md>
+        bezeichnet; die Punkte deuten das Vorhandensein weiterer Elemente an.
+        Die Menge <m>\{a,\ b\}</m> besteht aus den zwei Elementen <m>a</m>, <m>b</m>.
+        Die Menge <m>\{a\}</m>, die aus dem einzigen Element <m>a</m> besteht, ist von diesem
+        <!-- page 3 (PDF 17) -->Element selber zunächst sorgfältig zu unterscheiden, schon aus dem Grunde,
+        weil wir auch Mengen (Systeme) zulassen wollen und müssen, deren Elemente selbst wieder Mengen sind.
+        Die Menge <m>a = \{1,\ 2\}</m> besteht aus den zwei Elementen 1, 2, die Menge <m>\{a\}</m> aus
+        dem einzigen Element <m>a</m>.
+        In vielen Fällen ist allerdings die Verschmelzung beider Dinge ganz unbedenklich.
+    </p>
+
+    <p>
+        Außer den Mengen, die Elemente haben, lassen wir auch eine Menge 0, die <em>Nullmenge</em>, zu,
+        die kein Element hat; die Gleichung <m>A = 0</m> bedeutet also, daß auch die Menge <m>A</m> kein
+        Element hat, <em>verschwindet</em>, leer ist.<!-- Original: footnote 1 --><fn xml:id="ch1-fn-existiert-nicht">Die Ausdrucksweise: <q>die Menge <m>A</m> existiert nicht</q>, können wir nicht akzeptieren. Sie existiert, aber es existieren keine Elemente von ihr.</fn>
+        Auch hierzu ist die analoge Bemerkung zu machen, wie zum allgemeinen Fall: die Gleichung
+        <m>A = 0</m> kann eine bedeutungsvolle Aussage sein, wenn nämlich die Definition der Menge
+        <m>A</m> ihr Verschwinden nicht unmittelbar erkennen läßt.
+        Der <em>Fermatsche</em> Satz behauptet: die Menge der natürlichen Zahlen <m>n > 2</m>, für welche
+        die Gleichung <m>x^n + y^n = z^n</m> in natürlichen Zahlen <m>x</m>, <m>y</m>, <m>z</m> lösbar ist,
+        ist die Nullmenge.
+    </p>
+</section>
+
+<!-- Original: § 2. Teilmengen, Differenzen. -->
+<section xml:id="ch1-sec-teilmengen">
+    <title>Teilmengen, Differenzen</title>
+
+    <p>
+        Wenn alle Elemente der Menge <m>A</m> auch Elemente der Menge <m>B</m> sind, so sagen wir:
+        <m>A</m> ist in <m>B</m> enthalten<!-- Original: footnote 2 --><fn xml:id="ch1-fn-fesselung">Es ist die Forderung erhoben worden, die Beziehung einer Menge zu ihren Teilmengen und zu ihren Elementen verschieden auszudrücken, z. B. eine Menge <em>enthält</em> ihre Teilmengen, <em>besitzt</em> ihre Elemente, oder sie <em>umfaßt</em> ihre Teilmengen, <em>enthält</em> ihre Elemente. Wir halten eine solche Fesselung der Sprache für schwer durchführbar und für überflüssig.</fn>,
+        <m>A</m> ist eine <em>Teilmenge</em> von <m>B</m>, eine Menge <em>unter</em> <m>B</m>, oder
+        <m>B</m> enthält <m>A</m>, <m>B</m> ist eine Menge <em>über</em> <m>A</m>.
+        Wir bringen dies durch eine der beiden Formeln
+        <!-- Set inclusion with a double bar, written \subseteq / \supseteq by the book's conventions (rule not yet settled; see notes). -->
+        <md>
+            <mrow>A \subseteq B \quad \text{oder} \quad B \supseteq A</mrow>
+        </md>
+        zum Ausdruck; wobei die Zeichen <m>\subset</m> <m>\supset</m> an die üblichen Zeichen
+        <m>\lt</m> <m>\gt</m> für kleiner und größer erinnern, aber doch von ihnen unterschieden werden
+        sollen.
+        Zu den <em>Teilmengen</em> von <m>B</m> rechnen wir auch die <em>Menge</em> <m>B</m>
+        <em>selbst</em> und die <em>Nullmenge</em>: eine wichtige Verabredung, deren Zweckmäßigkeit sich
+        vielfach bewähren wird.
+    </p>
+
+    <p>
+        Die Teilmengen der aus 4 Elementen bestehenden Menge <m>\{a,\ b,\ c,\ d\}</m> sind:
+        <md>
+            <mrow>0</mrow>
+            <mrow>\{a\} \quad \{b\} \quad \{c\} \quad \{d\}</mrow>
+            <mrow>\{a,\ b\} \quad \{a,\ c\} \quad \{a,\ d\} \quad \{b,\ c\} \quad \{b,\ d\} \quad \{c,\ d\}</mrow>
+            <mrow>\{a,\ b,\ c\} \quad \{a,\ b,\ d\} \quad \{a,\ c,\ d\} \quad \{b,\ c,\ d\}</mrow>
+            <mrow>\{a,\ b,\ c,\ d\}</mrow>
+        </md>
+        Ihre Anzahl ist <m>1 + 4 + 6 + 4 + 1 = 16 = 2^4</m>.
+    </p>
+
+    <p>
+        <!-- page 4 (PDF 18) -->Die Anzahl der Teilmengen mit <m>m</m> Elementen einer Menge mit
+        <m>n</m> Elementen ist der Binomialkoeffizient
+        <md>
+            <mrow>\binom{n}{m} = \frac{n(n-1)(n-2)\ldots(n+1-m)}{1.\;\; 2.\;\; 3.\;\; \ldots\;\; m}, \quad \left(\binom{n}{0} = 1\right)</mrow>
+        </md>
+        und die Anzahl aller Teilmengen einer Menge mit <m>n</m> Elementen ist
+        <md>
+            <mrow>\binom{n}{0} + \binom{n}{1} + \binom{n}{2} + \cdots + \binom{n}{n} = (1+1)^n = 2^n.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Wenn zwei Mengen gleichzeitig Teilmengen voneinander sind, so sind sie identisch, d. h. aus
+        <md>
+            <mrow>A \subseteq B, \quad B \subseteq A</mrow>
+        </md>
+        folgt
+        <md>
+            <mrow>A = B.</mrow>
+        </md>
+        In dieser Gestalt wird sehr häufig die Identität zweier Mengen bewiesen werden.
+    </p>
+
+    <p>
+        Wenn <m>A</m> Teilmenge von <m>B</m>, nicht aber <m>B</m> Teilmenge von <m>A</m>, die Gleichheit
+        beider Mengen also ausgeschlossen ist, so schreiben wir auch
+        <md>
+            <mrow>A \subset B \quad \text{oder} \quad B \supset A;</mrow>
+        </md>
+        in diesem Falle wird <m>A</m> gelegentlich als <em>echte</em> Teilmenge von <m>B</m> bezeichnet
+        werden.
+        <m>B</m> enthält dann also mindestens ein Element, das nicht auch Element von <m>A</m> ist.
+        Diese Bezeichnung erlaubt auch den Tatbestand auszudrücken, daß eine Menge <m>B</m> nicht Null
+        sein, also mindestens ein Element besitzen soll, nämlich durch
+        <md>
+            <mrow>0 \subset B \quad \text{oder} \quad B \supset 0.</mrow>
+        </md>
+        Wenn <m>A \subseteq B</m>, so ist entweder <m>A \subset B</m> oder <m>A = B</m>.
+    </p>
+
+    <p>
+        Wenn <m>A \subset B</m>, <m>B \subset C</m>, so ist auch <m>A \subset C</m>; man sagt, daß die
+        durch das Zeichen <m>\subset</m> ausgedrückte Relation das <em>transitive</em> Gesetz befolge.
+        Gleiches gilt von dem Zeichen <m>\supset</m>.
+        Wenn <m>A \subseteq B \subseteq C</m>, so nennen wir <m>B</m> gelegentlich eine Menge
+        <em>zwischen</em> <m>A</m> und <m>C</m>.
+    </p>
+
+    <p>
+        Wenn <m>A</m> Teilmenge von <m>B</m> ist, so verstehen wir unter
+        <md>
+            <mrow>B - A</mrow>
+        </md>
+        die Menge derjenigen Elemente von <m>B</m>, die nicht Elemente von <m>A</m> sind; wir nennen
+        diese Menge das <em>Komplement</em> von <m>A</m> in <m>B</m> und haben damit also die
+        <em>Differenz</em> zweier Mengen definiert, unter der Voraussetzung, daß der Subtrahend
+        Teilmenge des Minuenden ist.
+        Diese Menge <m>B - A</m> ist ihrerseits eine Teilmenge von <m>B</m>, die in den extremen Fällen
+        0 oder <m>B</m> sein kann, wenn nämlich <m>A</m> mit <m>B</m> oder 0 identisch war, und ihr
+        Komplement ist wieder die ursprüngliche Menge <m>A</m>:
+        <md>
+            <mrow>B - (B - A) = A.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Bei wiederholter Differenzbildung wird stets der Subtrahend als
+        <!-- page 5 (PDF 19) -->Teilmenge des Minuenden angenommen.
+        Z. B. bedeutet
+        <md>
+            <mrow>C - (B - A)</mrow>
+        </md>
+        die Menge der Elemente von <m>C</m>, die nicht zu <m>B - A</m> gehören, wobei also
+        <md>
+            <mrow>A \subseteq B, \quad B - A \subseteq C</mrow>
+        </md>
+        vorausgesetzt ist.
+    </p>
+</section>
+
+<!-- Original: § 3. Summe und Durchschnitt. -->
+<section xml:id="ch1-sec-summe-durchschnitt">
+    <title>Summe und Durchschnitt</title>
+
+    <p>
+        <m>A</m> und <m>B</m> seien zwei beliebige Mengen.
+        Unter ihrer <em>Summe</em>
+        <md>
+            <mrow>S = \mathfrak{S}(A, B)</mrow>
+        </md>
+        verstehen wir die Menge der Elemente, die mindestens einer der beiden Mengen angehören; unter
+        ihrem <em>Durchschnitt</em>
+        <md>
+            <mrow>D = \mathfrak{D}(A, B)</mrow>
+        </md>
+        die Menge der Elemente, die beiden Mengen zugleich angehören.<!-- Original: footnote 1 --><fn xml:id="ch1-fn-entweder-oder">Die Summe entspricht einem Entweder-oder, der Durchschnitt einem Sowohl-als-auch. In der mathematischen Logik pflegt man Durchschnittsbildung als eine Art Multiplikation aufzufassen.</fn>
+    </p>
+
+    <!-- Original: Fig. 1., set beside the following paragraph -->
+    <figure xml:id="ch1-fig-1">
+        <caption/>
+        <image source="ch1-figure-1" width="30%">
+            <description>
+                <p>
+                    Two overlapping rectangles forming a T. The upper rectangle is wide and flat, with
+                    corners labelled a (lower left), b (lower right), c (upper right) and d (upper left).
+                    The lower rectangle is tall and narrow, with corners p (lower left), q (lower right),
+                    r (upper right) and s (upper left); its top edge sr lies inside the upper rectangle.
+                    The points g and h mark where the sides of the narrow rectangle cross the lower edge
+                    ab, so that the small rectangle ghrs is the overlap of the two.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Ist z. B. (<xref ref="ch1-fig-1" text="custom">Fig. 1</xref>) <m>A</m> die Menge der Punkte des
+        Rechtecks <m>abcd</m>, d. h. aller im Innern und auf dem Rande dieses Rechtecks liegenden Punkte
+        der Zeichnungsebene, ebenso <m>B</m> die Rechtecksfläche <m>pqrs</m>, so ist ihre Summe die
+        T-förmige von <m>agpqhbcda</m> umgrenzte Fläche, ihr Durchschnitt die Fläche des kleinen
+        Rechtecks <m>ghrs</m>.
+    </p>
+
+    <p>
+        Wenn die Mengen <m>A</m>, <m>B</m> kein Element gemein haben, also ihr Durchschnitt die Nullmenge
+        ist (<m>D = 0</m>), so nennen wir beide Mengen zueinander <em>fremd</em>; in diesem und nur in
+        diesem Falle schreiben wir ihre Summe auch in der Form
+        <md>
+            <mrow>S = A + B.</mrow>
+        </md>
+        Wenn <m>S = A + B</m>, so ist <m>A = S - B</m>, und umgekehrt.
+        Sind <m>A</m>, <m>B</m> endliche Mengen, <m>A</m> aus <m>m</m>, <m>B</m> aus <m>n</m> Elementen
+        bestehend, so besteht <m>A + B</m> aus <m>m + n</m> Elementen.
+    </p>
+
+    <p>
+        Im allgemeinen Falle ist <m>D</m> Teilmenge von <m>A</m> und von <m>B</m>, und diese beiden
+        Mengen Teilmengen von <m>S</m> (<m>D \subseteq A \subseteq S</m>, <m>D \subseteq B \subseteq S</m>).
+        Wenn <m>A</m> Teilmenge von <m>B</m> ist, so ist <m>D = A</m>, <m>S = B</m>, und umgekehrt
+        zieht eine dieser beiden Gleichungen die andere und die Ungleichung <m>A \subseteq B</m> nach sich.
+    </p>
+
+    <p>
+        Es ist evident, wie man Summen- und Durchschnittsbildung auf mehr als zwei, selbst auf unendlich
+        viele Mengen zu übertragen hat.
+        Beschränken wir uns zunächst auf den Fall eines Systems <!-- page 6 (PDF 20) -->von endlich
+        vielen Mengen <m>A_1, A_2, \ldots, A_m</m> (die nicht paarweise verschieden zu sein brauchen).
+    </p>
+
+    <p>
+        Die Summe
+        <md>
+            <mrow>S = \mathfrak{S}(A_1, A_2, \ldots, A_m) = \FS_i A_i \qquad (i = 1, 2, \ldots, m)</mrow>
+        </md>
+        ist die Menge der Elemente, die mindestens einer Menge <m>A_i</m> angehören; der Durchschnitt
+        <md>
+            <mrow>D = \mathfrak{D}(A_1, A_2, \ldots, A_m) = \FD_i A_i</mrow>
+        </md>
+        die Menge der Elemente, die allen Mengen <m>A_i</m> zugleich angehören.
+        Nur in dem Falle, daß die Mengen <m>A_i</m> <em>paarweise fremd</em> sind, d. h.
+        <md>
+            <mrow>\mathfrak{D}(A_i, A_k) = 0 \quad \text{für} \quad i \neq k,</mrow>
+        </md>
+        schreiben wir die Summe auch in der Gestalt
+        <md>
+            <mrow>S = A_1 + A_2 + \cdots + A_m = \sum\limits_i A_i</mrow>
+        </md>
+        (unter Verwendung des griechischen Summenzeichens <m>\Sigma</m> statt des deutschen
+        <m>\mathfrak{S}</m>).<!-- Original: footnote 1 --><fn xml:id="ch1-fn-index-weg">Der Index <m>i</m> unter den Zeichen <m>\mathfrak{S}</m>, <m>\mathfrak{D}</m>, <m>\Sigma</m> wird gelegentlich auch wegbleiben können.</fn>
+    </p>
+
+    <p>
+        Jede der beiden Verknüpfungen <m>\mathfrak{S}</m>, <m>\mathfrak{D}</m> befolgt das
+        <em>kommutative</em> Gesetz, d. h. die Reihenfolge der Mengen <m>A_i</m> ist gleichgültig.
+        Sie befolgt ferner das <em>assoziative</em> Gesetz, das eine Summe von Summen als Summe, einen
+        Durchschnitt von Durchschnitten als Durchschnitt darzustellen erlaubt und in der Formel
+        <md>
+            <mrow>\amp \mathfrak{S}[\mathfrak{S}(A_1, A_2, \ldots, A_m),\ \mathfrak{S}(B_1, B_2, \ldots, B_n),\ \mathfrak{S}(C_1, C_2, \ldots, C_p), \ldots]</mrow>
+            <mrow>\amp = \mathfrak{S}(A_1, A_2, \ldots, A_m, B_1, B_2, \ldots, B_n, C_1, C_2, \ldots, C_p, \ldots)</mrow>
+        </md>
+        sowie einer entsprechenden für Durchschnitte seinen Ausdruck findet.
+        Der Beweis dieser Formeln kann dem Leser überlassen werden.
+        Endlich befolgt <em>jede</em> der beiden Verknüpfungen <m>\mathfrak{S}</m>, <m>\mathfrak{D}</m>
+        <em>gegenüber der andern</em> das <em>distributive</em> Gesetz, d. h. eine Summe von
+        Durchschnitten ist als Durchschnitt von Summen darstellbar und umgekehrt.
+        Die Formeln dafür sind:
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch1-eq-3-1" number="yes">\amp \mathfrak{D}[\mathfrak{S}(A_1, A_2, \ldots, A_m),\ \mathfrak{S}(B_1, B_2, \ldots, B_n),\ \mathfrak{S}(C_1, C_2, \ldots, C_p), \ldots]</mrow>
+            <mrow>\amp = \FS_{ikl\ldots}[\mathfrak{D}(A_i, B_k, C_l, \ldots)],</mrow>
+        </md>
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch1-eq-3-2" number="yes">\amp \mathfrak{S}[\mathfrak{D}(A_1, A_2, \ldots, A_m),\ \mathfrak{D}(B_1, B_2, \ldots, B_n),\ \mathfrak{D}(C_1, C_2, \ldots, C_p), \ldots]</mrow>
+            <mrow>\amp = \FD_{ikl\ldots}[\mathfrak{S}(A_i, B_k, C_l, \ldots)],</mrow>
+        </md>
+        wobei in den Ausdrücken rechterhand <m>i</m> die Zahlen <m>1 \ldots m</m>, <m>k</m> die Zahlen
+        <m>1 \ldots n</m>, <m>l</m> die Zahlen <m>1 \ldots p</m> usw. zu durchlaufen hat, die Anzahl
+        der unter dem Summen- resp. Durchschnittszeichen stehenden Mengen also das Produkt der Zahlen
+        <m>m, n, p, \ldots</m> ist.
+    </p>
+
+    <p>
+        <!-- page 7 (PDF 21) -->Wir geben den Beweis der ersten Formel an, deren linke Seite wir zur
+        Abkürzung mit
+        <md>
+            <mrow>L = \mathfrak{D}(\mathfrak{S}_A,\ \mathfrak{S}_B,\ \mathfrak{S}_C,\ \ldots)</mrow>
+        </md>
+        und deren rechte Seite wir mit <m>R</m> bezeichnen.
+        Ein Element von <m>L</m> gehört gleichzeitig zu <m>\mathfrak{S}_A</m>, zu <m>\mathfrak{S}_B</m>,
+        zu <m>\mathfrak{S}_C</m> usw., also zu mindestens einem <m>A_i</m>, einem <m>B_k</m>, einem
+        <m>C_l</m> usw., also zu mindestens einem <m>\mathfrak{D}(A_i, B_k, C_l, \ldots)</m>, also zu
+        <m>R</m>; folglich ist <m>L \subseteq R</m>.
+        Umgekehrt: ein Element von <m>R</m> gehört zu mindestens einem
+        <m>\mathfrak{D}(A_i, B_k, C_l, \ldots)</m>, also gleichzeitig zu <m>A_i</m>, <m>B_k</m>,
+        <m>C_l</m> usw., also gleichzeitig zu <m>\mathfrak{S}_A</m>, <m>\mathfrak{S}_B</m>,
+        <m>\mathfrak{S}_C</m> usw., also zu <m>L</m>; folglich ist <m>R \subseteq L</m> und demnach
+        <m>L = R</m>.
+    </p>
+
+    <p>
+        Die zweite Formel wäre durch ähnliche Überlegungen zu beweisen, folgt aber auch aus dem in
+        <xref ref="ch1-sec-dualitaet" text="custom">§ 4</xref> zu besprechenden Prinzip der Dualität.
+    </p>
+
+    <p>
+        Einige Spezialfälle des distributiven Gesetzes mögen noch angegeben werden.
+        So ist
+        <md>
+            <mrow>\mathfrak{D}[\mathfrak{S}(A_1, A_2, \ldots, A_m), B] = \mathfrak{S}[\mathfrak{D}(A_1, B), \mathfrak{D}(A_2, B), \ldots, \mathfrak{D}(A_m, B)]</mrow>
+        </md>
+        und
+        <md>
+            <mrow>\mathfrak{S}[\mathfrak{D}(A_1, A_2, \ldots, A_m), B] = \mathfrak{D}[\mathfrak{S}(A_1, B), \mathfrak{S}(A_2, B), \ldots, \mathfrak{S}(A_m, B)].</mrow>
+        </md>
+        Sind die Mengen <m>A_i</m> paarweise fremd, so sind es auch die Mengen
+        <m>\mathfrak{D}(A_i, B)</m>; in diesem Falle also wird aus der ersten Gleichung
+        <md>
+            <mrow xml:id="ch1-eq-distributiv-fremd">\mathfrak{D}(A_1 + A_2 + \cdots + A_m, B) = \mathfrak{D}(A_1, B) + \mathfrak{D}(A_2, B) + \cdots + \mathfrak{D}(A_m, B).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Ist <m>A_1 \subseteq B_1, A_2 \subseteq B_2, \ldots, A_m \subseteq B_m</m>, so ist
+        <md>
+            <mrow>\FS_i A_i \subseteq \FS_i B_i, \quad \FD_i A_i \subseteq \FD_i B_i.</mrow>
+        </md>
+    </p>
+</section>
+
+<!-- Original: § 4. Prinzip der Dualität. -->
+<section xml:id="ch1-sec-dualitaet">
+    <title>Prinzip der Dualität</title>
+
+    <p>
+        Sind die Mengen <m>A_1, A_2, \ldots, A_m</m> Teilmengen einer Menge <m>M</m> und
+        <m>\bar{A}_1, \bar{A}_2, \ldots, \bar{A}_m</m> ihre Komplemente in <m>M</m>, also
+        <md>
+            <mrow>M = A_i + \bar{A}_i,</mrow>
+        </md>
+        so ist
+        <md>
+            <mrow>M \amp = \mathfrak{S}(A_1, A_2, \ldots, A_m) + \mathfrak{D}(\bar{A}_1, \bar{A}_2, \ldots, \bar{A}_m)</mrow>
+            <mrow>\amp = \mathfrak{D}(A_1, A_2, \ldots, A_m) + \mathfrak{S}(\bar{A}_1, \bar{A}_2, \ldots, \bar{A}_m);</mrow>
+        </md>
+        denn die Elemente von <m>M</m> gehören entweder mindestens einem <m>A_i</m> oder keinem, d. h.
+        entweder der Summe der <m>A_i</m> oder dem Durchschnitt der <m>\bar{A}_i</m> an, und das gleiche
+        gilt, wenn man die <m>A_i</m> mit den <m>\bar{A}_i</m> vertauscht.
+        Wir können diese Formeln kurz so aussprechen: das Komplement einer Summe ist der Durchschnitt
+        der Komplemente, das Komplement eines Durchschnitts die Summe der Komplemente.
+        Ist also <m>P</m> eine Menge, die aus den Mengen <m>A_i</m> durch wiederholte Summen- und
+        Durchschnittsbildung entsteht, so erhält man ihr Komplement <m>\bar{P}</m>, indem man die
+        <m>A_i</m> durch ihre Komplemente <m>\bar{A}_i</m>, das Zeichen <m>\mathfrak{S}</m> durch
+        <m>\mathfrak{D}</m> und das Zeichen <m>\mathfrak{D}</m> durch <m>\mathfrak{S}</m> ersetzt.
+        Da ferner <!-- page 8 (PDF 22) -->aus <m>P = Q</m>, <m>P \subset Q</m>, <m>P \supset Q</m> resp.
+        <m>\bar{P} = \bar{Q}</m>, <m>\bar{P} \supset \bar{Q}</m>, <m>\bar{P} \subset \bar{Q}</m> folgt, so
+        bleibt jede Gleichung zwischen Mengen richtig, wenn man alle Mengen durch ihre Komplemente
+        ersetzt und die Zeichen <m>\mathfrak{S}</m>, <m>\mathfrak{D}</m> vertauscht; jede Ungleichung
+        bleibt richtig, wenn man außerdem noch die Zeichen <m>\subset</m> <m>\supset</m> vertauscht.
+        Diesen Sachverhalt, der aus jeder Relation zwischen Mengen eine zweite<!-- Original: footnote 1 --><fn xml:id="ch1-fn-unendlich-viele">oder eigentlich unendlich viele, da die Komplemente von der Wahl der Menge <m>M</m> abhängen.</fn>
+        abzuleiten gestattet, kann man als <em>Dualitätsprinzip</em> bezeichnen, nach dem bekannten
+        Analogon in der Geometrie.
+        Eine identisch, d. h. für <em>beliebige</em> Mengen richtige Relation liefert eine zweite solche
+        auch ohne Übergang zu den Komplementen, also durch bloße Vertauschung der Zeichen
+        <m>\mathfrak{S}</m>, <m>\mathfrak{D}</m> und eventuell der beiden Ungleichheitszeichen.
+        Z. B. folgt auf diese Weise die zweite Formel des assoziativen oder distributiven Gesetzes
+        unmittelbar aus der ersten.
+        Als Beispiel für eine Ungleichung zitieren wir die einfache <m>A \subseteq \mathfrak{S}(A, B)</m>,
+        aus der durch Dualität <m>A \supseteq \mathfrak{D}(A, B)</m> folgt.
+    </p>
+</section>
+
+<!-- Original: § 5. Differenzenketten. -->
+<section xml:id="ch1-sec-differenzenketten">
+    <title>Differenzenketten</title>
+
+    <p>
+        Die schon in <xref ref="ch1-sec-teilmengen" text="custom">§ 2</xref> erwähnten, durch
+        wiederholte Differenzbildung entstehenden Mengen bezeichnen wir jetzt unter Weglassung der
+        Klammern in folgender Weise:
+        <md>
+            <mrow>A_1 - (A_2 - A_3) = A_1 - A_2 + A_3</mrow>
+            <mrow>A_1 - (A_2 - A_3 + A_4) = A_1 - A_2 + A_3 - A_4</mrow>
+        </md>
+        usw., definieren also durch Rekursion eine <m>m</m>-gliedrige <em>Differenzenkette</em> vermöge
+        der Formel
+        <md>
+            <mrow>A_1 - A_2 + A_3 - \cdots \pm A_m = A_1 - (A_2 - A_3 + \cdots \mp A_m).</mrow>
+        </md>
+        Die Voraussetzung bleibt bestehen, daß der jedesmalige Subtrahend im Minuenden enthalten sein
+        soll.
+        Setzt man
+        <md>
+            <mrow>A_i - A_{i+1} + \cdots \pm A_m = B_i,</mrow>
+        </md>
+        so sind die Mengen <m>B_i</m> durch das Gleichungssystem
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch1-eq-5-1" number="yes">\left\{\begin{aligned} A_1 \amp = B_1 + B_2 \\ A_2 \amp = B_2 + B_3 \\ \amp \cdots\cdots \\ A_{m-1} \amp = B_{m-1} + B_m \\ A_m \amp = B_m \end{aligned}\right.</mrow>
+        </md>
+        in der Reihenfolge <m>B_m, B_{m-1}, \ldots, B_2, B_1</m> definiert, vorausgesetzt, daß die
+        Auflösung dieses Systems möglich, d. h. daß <m>B_i \subseteq A_{i-1}</m> ist.
+        Ist <m>C</m> eine weitere Menge und setzt man
+        <md>
+            <mrow>\mathfrak{D}(A_i, C) = A_i', \quad \mathfrak{D}(B_i, C) = B_i',</mrow>
+        </md>
+        <!-- page 9 (PDF 23) -->so folgt aus der am Schlusse von
+        <xref ref="ch1-sec-summe-durchschnitt" text="custom">§ 3</xref> angegebenen speziellen Formel
+        des distributiven Gesetzes, daß das Gleichungssystem <xref ref="ch1-eq-5-1"/>
+        auch für die Mengen <m>A_i'</m>, <m>B_i'</m> gilt; demnach ist wieder
+        <md>
+            <mrow>B_1' = A_1' - A_2' + A_3' - \cdots \pm A_m'</mrow>
+        </md>
+        oder
+        <!-- The comma in D(A_3, C) does not show in the scan (PDF 23); supplied. -->
+        <md>
+            <mrow>\amp \mathfrak{D}(A_1 - A_2 + A_3 - \cdots \pm A_m, C) =</mrow>
+            <mrow>\amp \qquad \mathfrak{D}(A_1, C) - \mathfrak{D}(A_2, C) + \mathfrak{D}(A_3, C) - \cdots \pm \mathfrak{D}(A_m, C),</mrow>
+        </md>
+        das distributive Gesetz für Differenzenketten.
+    </p>
+
+    <p>
+        Gewisse spezielle Differenzenketten befolgen auch das <em>assoziative</em> Gesetz.
+        Ist nämlich
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch1-eq-5-2" number="yes">A_1 \supseteq A_2 \supseteq A_3 \supseteq \cdots \supseteq A_m,</mrow>
+        </md>
+        so ist das System <xref ref="ch1-eq-5-1"/> sicher auflösbar, da ja
+        <m>B_i \subseteq A_i \subseteq A_{i-1}</m>.
+        In diesem Fall ist auch das System
+        <md>
+            <mrow>A_1 \amp = C_1 + C_2</mrow>
+            <mrow>A_2 \amp = C_2 + C_3</mrow>
+            <mrow>\amp \cdots\cdots</mrow>
+            <mrow>A_{i-2} \amp = C_{i-2} + C_{i-1}</mrow>
+            <mrow>A_{i-1} \amp = C_{i-1} + C_i</mrow>
+            <mrow>A_i \amp = C_i</mrow>
+        </md>
+        auflösbar und definiert die <m>i</m>-gliedrige Differenzenkette
+        <md>
+            <mrow>C_1 = A_1 - A_2 + A_3 - \cdots \pm A_i.</mrow>
+        </md>
+        Durch Vergleichung mit <xref ref="ch1-eq-5-1"/> findet man der Reihe nach
+        (<m>i \lt m</m> vorausgesetzt):
+        <md>
+            <mrow>C_i \amp = B_i + B_{i+1},</mrow>
+            <mrow>C_{i-1} + C_i \amp = B_{i-1} + B_i \quad \text{oder}</mrow>
+            <mrow>C_{i-1} + B_i + B_{i+1} \amp = B_{i-1} + B_i \quad \text{oder}</mrow>
+            <mrow>C_{i-1} + B_{i+1} \amp = B_{i-1},</mrow>
+            <mrow>C_{i-2} + C_{i-1} \amp = B_{i-2} + B_{i-1} \quad \text{oder}</mrow>
+            <mrow>C_{i-2} + C_{i-1} \amp = B_{i-2} + C_{i-1} + B_{i+1} \quad \text{oder}</mrow>
+            <mrow>C_{i-2} \amp = B_{i-2} + B_{i+1} \quad \text{usw.,}</mrow>
+        </md>
+        also
+        <md>
+            <mrow>B_{i+1} = C_i - B_i = B_{i-1} - C_{i-1} = C_{i-2} - B_{i-2} = \cdots</mrow>
+        </md>
+        Schließlich folgt für gerades <m>i</m>
+        <md>
+            <mrow>B_{i+1} = B_1 - C_1, \quad B_1 = C_1 + B_{i+1},</mrow>
+        </md>
+        für ungerades <m>i</m>
+        <!-- The mark after the first B_1 is faint in the scan (PDF 23); read as a comma, as in the line above. -->
+        <md>
+            <mrow>B_{i+1} = C_1 - B_1, \quad B_1 = C_1 - B_{i+1},</mrow>
+        </md>
+        also in jedem Falle
+        <md>
+            <mrow>\amp A_1 - A_2 + A_3 - \cdots \pm A_m =</mrow>
+            <mrow>\amp = (A_1 - A_2 + \cdots \pm A_i) \mp (A_{i+1} - A_{i+2} + \cdots \pm A_m).</mrow>
+        </md>
+        Es ist also die Zerlegung der Glieder der Differenzenkette in zwei Gruppen erlaubt, falls die
+        <m>A_i</m> der Bedingung <xref ref="ch1-eq-5-2"/> genügen.
+        Durch <!-- page 10 (PDF 24) -->wiederholte Anwendung findet man
+        <md>
+            <mrow>A_1 - A_2 + \cdots \pm A_m \amp = (A_1 - A_2) + (A_3 - A_4) + \cdots + (A_{m-1} - A_m)</mrow>
+            <mrow>\text{oder } \amp = (A_1 - A_2) + (A_3 - A_4) + \cdots + A_m,</mrow>
+        </md>
+        je nachdem <m>m</m> gerade oder ungerade ist; wobei auch das assoziative Gesetz für Summen zur
+        Anwendung gelangt.
+    </p>
+
+    <p>
+        Eine einfache Anwendung der Differenzenketten zeigt, daß man <em>Durchschnittsbildung auf
+        Summen- und Differenzenbildung zurückführen kann</em>.
+        Denn ist
+        <md>
+            <mrow>S = \mathfrak{S}(A, B), \quad D = \mathfrak{D}(A, B)</mrow>
+        </md>
+        und setzt man
+        <md>
+            <mrow>A' = A - D, \quad B' = B - D,</mrow>
+        </md>
+        so ist <m>A'</m> die Menge der Elemente, die zu <m>A</m> und nicht zu <m>B</m> gehören, und
+        analog <m>B'</m>.
+        Dann ist aber offenbar
+        <md>
+            <mrow>S \amp = A' + B' + D = A + B' = A' + B,</mrow>
+            <mrow>D \amp = A - A' = A - (S - B)</mrow>
+            <mrow>\text{oder} \qquad D \amp = A - S + B = B - S + A.</mrow>
+        </md>
+        Dieselben Formeln geben die Bestimmung derjenigen Menge <m>A</m>, die mit einer bekannten Menge
+        <m>B</m> einen bekannten Durchschnitt und eine bekannte Summe hat, nämlich
+        <md>
+            <mrow>A = S - B + D;</mrow>
+        </md>
+        hier ist die rechte Seite eine spezielle Differenzenkette mit assoziativem Gesetz.
+    </p>
+</section>
+
+<!-- Original: § 6. Symmetrische Mengen. -->
+<section xml:id="ch1-sec-symmetrische-mengen">
+    <title>Symmetrische Mengen</title>
+
+    <p>
+        Es seien <m>X_1, X_2, \ldots, X_m</m> <m>m</m> beliebige Mengen.
+        Wir kennen bereits Mengen, nämlich Summe und Durchschnitt der <m>X_i</m>, die in kommutativer
+        Weise von den <m>X_i</m> abhängen, d. h. so, daß sie bei einer beliebigen Änderung der
+        Reihenfolge dieser Mengen ungeändert bleiben.
+        Solche Mengen können nach dem Vorbild der Algebra als <em>symmetrische Funktionen</em> von
+        <m>X_1, X_2, \ldots, X_m</m> bezeichnet werden, und genau wie dort spielen gewisse einfachste
+        unter ihnen eine besondere Rolle, die wir <em>symmetrische Grundmengen</em> nennen und
+        folgendermaßen definieren.
+        Es sei (für <m>i = 1, 2, \ldots, m</m>) <m>U_i</m> die Menge derjenigen Elemente, die in genau
+        <m>i</m> Mengen des Systems <m>X_1, X_2, \ldots, X_m</m> vorkommen, und
+        <md>
+            <mrow>A_i = U_i + U_{i+1} + \cdots + U_m</mrow>
+        </md>
+        die Menge derjenigen Elemente, die in mindestens <m>i</m> Mengen <m>X</m> vorkommen; diese
+        Mengen <m>A_1, A_2, \ldots, A_m</m> sollen die symmetrischen Grundmengen der <m>X</m> heißen.
+        Offenbar ist <m>A_1 \supseteq A_2 \supseteq \cdots \supseteq A_m</m>, und <m>A_1</m> ist die
+        Summe, <m>A_m</m> der Durchschnitt der Mengen <m>X</m>.
+    </p>
+
+    <p>
+        <!-- page 11 (PDF 25) -->Die wesentliche Eigenschaft der symmetrischen Grundmengen ist, daß sie
+        aus den <m>X</m> durch bloße <em>Summen- und Durchschnittsbildung</em>
+        entstehen.<!-- Original: footnote 1 --><fn xml:id="ch1-fn-ui-differenz">Dagegen erfordern die <m>U_i</m> Differenzbildung.</fn>
+        Bedeuten nämlich <m>i, k, l, \ldots</m> <em>verschiedene</em> Zahlen aus der Reihe
+        <m>1, 2, \ldots, m</m> und setzt man
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch1-eq-6-1" number="yes">D_i = X_i, \quad D_{ik} = \mathfrak{D}(X_i, X_k), \quad D_{ikl} = \mathfrak{D}(X_i, X_k, X_l), \ldots,</mrow>
+        </md>
+        so folgt unmittelbar aus der Definition die Darstellung der symmetrischen Grundmengen als
+        <em>Durchschnittssummen</em>
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch1-eq-6-2" number="yes">\left\{\begin{aligned} A_1 \amp = \FS_i D_i \amp\amp = \mathfrak{S}(D_1,\ D_2,\ D_3,\ \ldots), \\ A_2 \amp = \FS_{ik} D_{ik} \amp\amp = \mathfrak{S}(D_{12}, D_{13}, D_{23}, \ldots), \\ A_3 \amp = \FS_{ikl} D_{ikl} \amp\amp = \mathfrak{S}(D_{123}, D_{124}, \ldots), \\ \amp \cdots\cdots\cdots\cdots \\ A_m \amp = D_{12\ldots m}. \end{aligned}\right.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Eine zweite Darstellung ergibt sich vermöge des Prinzips der Dualität.
+        Es sei <m>M</m> eine alle <m>X_i</m> enthaltende Menge, <m>\bar{X}_i = M - X_i</m> das
+        Komplement von <m>X_i</m> in <m>M</m>, ferner <m>U_0</m> die Menge der Punkte von <m>M</m>, die
+        keinem <m>X_i</m> angehören, also
+        <md>
+            <mrow>M = U_0 + U_1 + \cdots + U_m;</mrow>
+        </md>
+        denn für <m>i = 1, 2, \ldots, m</m> ist <m>U_i</m> auch die Menge derjenigen <em>Elemente</em>
+        von <m>M</m>, die in genau <m>i</m> Mengen <m>X</m> vorkommen.
+    </p>
+
+    <p>
+        Dann ist <m>U_{m-i}</m> die Menge der Elemente von <m>M</m>, die in genau <m>m - i</m> Mengen
+        <m>X</m>, also in genau <m>i</m> Komplementen <m>\bar{X}</m> enthalten sind, und
+        <md>
+            <mrow>U_0 + U_1 + \cdots + U_{m-i} = \bar{A}_{m-i+1} \quad (i = 1, 2, \ldots, m)</mrow>
+        </md>
+        die Menge der Elemente, die in mindestens <m>i</m> Mengen <m>\bar{X}</m> enthalten sind, also
+        sind <m>\bar{A}_m, \bar{A}_{m-1}, \ldots, \bar{A}_1</m> in dieser Reihenfolge die symmetrischen
+        Grundmengen der Komplemente.
+        Wendet man auf sie die Darstellung <xref ref="ch1-eq-6-2"/> an und nimmt
+        davon die Komplemente, so erhält man für die <m>A_i</m> folgende Darstellung als
+        <em>Summendurchschnitte</em>:
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="ch1-eq-6-3" number="yes">S_i = X_i, \quad S_{ik} = \mathfrak{S}(X_i, X_k), \quad S_{ikl} = \mathfrak{S}(X_i, X_k, X_l), \ldots</mrow>
+        </md>
+        <md>
+            <!-- Original: (4) -->
+            <mrow xml:id="ch1-eq-6-4" number="yes">\left\{\begin{aligned} A_m \amp = \FD_i S_i \amp\amp = \mathfrak{D}(S_1,\ S_2,\ S_3,\ \ldots), \\ A_{m-1} \amp = \FD_{ik} S_{ik} \amp\amp = \mathfrak{D}(S_{12}, S_{13}, S_{23}, \ldots), \\ A_{m-2} \amp = \FD_{ikl} S_{ikl} \amp\amp = \mathfrak{D}(S_{123}, S_{124}, \ldots), \\ \amp \cdots\cdots\cdots\cdots \\ A_1 \amp = S_{12\ldots m} \end{aligned}\right.</mrow>
+        </md>
+    </p>
+
+    <!-- PDF 26 has its right margin cut off in the scan: the last letters of several lines are missing -->
+    <!-- and are supplied here from the sense (wir, dieses, aus, diesem, Grundmengen, rück-, Menge, -->
+    <!-- Element, in, Um-, ent-, enthalten, aber, der, Y, sind, Mengen). -->
+    <p>
+        Ist <m>X_1, X_2, \ldots, X_m</m> ein System von Mengen mit den symmetrischen Grundmengen
+        <m>A_1, A_2, \ldots, A_m</m>, ferner <m>Y_1, Y_2, \ldots, Y_n</m> ein zweites
+        <!-- page 12 (PDF 26) -->mit den symmetrischen Grundmengen <m>B_1, B_2, \ldots, B_n</m>, so
+        können wir beide Systeme zu einem System
+        <md>
+            <mrow>Z_1,\ Z_2,\ \ldots,\ Z_{m+n} = X_1,\ X_2,\ \ldots,\ X_m,\ Y_1,\ Y_2,\ \ldots,\ Y_n</mrow>
+        </md>
+        vereinigen.
+        Die symmetrischen Grundmengen <m>C_1, C_2, \ldots, C_{m+n}</m> dieses Systems lassen sich durch
+        Summen- und Durchschnittsbildung aus den <m>A</m>, <m>B</m> darstellen (wiederum der Algebra
+        analog).
+        Zu diesem Zweck empfiehlt es sich, die Reihe der symmetrischen Grundmengen nach vorwärts mit
+        Null (<m>A_{m+1} = A_{m+2} = \cdots = 0</m>) und nach rückwärts mit
+        <md>
+            <mrow>A_0 = B_0 = C_0 = M</mrow>
+        </md>
+        fortzusetzen, wo <m>M</m> irgend eine die Mengen <m>X</m>, <m>Y</m> umfassende Menge ist.
+        Hiernach besteht die Gleichung (<m>i = 0, 1, 2, \ldots</m>)
+        <md>
+            <!-- Original: (5) -->
+            <mrow xml:id="ch1-eq-6-5" number="yes">\left\{\begin{aligned} C_i = \mathfrak{S}[\amp \mathfrak{D}(A_i, B_0),\ \mathfrak{D}(A_{i-1}, B_1),\ \mathfrak{D}(A_{i-2}, B_2), \ldots, \\ \amp \qquad \mathfrak{D}(A_1, B_{i-1}),\ \mathfrak{D}(A_0, B_i)], \end{aligned}\right.</mrow>
+        </md>
+        deren Richtigkeit durch leichte Überlegung einleuchtet.
+        Ein Element der Menge rechts ist nämlich gewiß in einem <m>\mathfrak{D}(A_{i-k}, B_k)</m>, also
+        in mindestens <m>i - k</m> Mengen <m>X</m> und mindestens <m>k</m> Mengen <m>Y</m>, also in
+        mindestens <m>i</m> Mengen <m>Z</m> enthalten und gehört demnach zu <m>C_i</m>.
+        Umgekehrt, ein Element von <m>C_i</m> ist in mindestens <m>i</m> Mengen <m>Z</m> enthalten.
+        Es sei genau in <m>p</m> Mengen <m>X</m> und <m>q</m> Mengen <m>Y</m> enthalten, so ist
+        <m>p + q \geqq i</m>.
+        Ist <m>q \leqq i</m>, so ist <m>p \geqq i - q</m>, und das Element ist in
+        <m>\mathfrak{D}(A_{i-q}, B_q)</m> enthalten; ist <m>q > i</m>, so ist es in
+        <m>\mathfrak{D}(A_0, B_i)</m> enthalten, gehört also jedenfalls zu der Menge rechterhand in
+        <xref ref="ch1-eq-6-5"/>.
+    </p>
+
+    <p>
+        Umgekehrt lassen sich die <m>A</m> durch die <m>B</m>, <m>C</m> ausdrücken, aber mit Verwendung
+        von Differenzen.
+        Ist nämlich <m>A_{ik}</m> die Menge der Elemente, die in mindestens <m>i</m> Mengen <m>X</m> und
+        in genau <m>k</m> Mengen <m>Y</m> enthalten sind, so ist
+        <md>
+            <mrow>A_i = A_{i0} + A_{i1} + A_{i2} + \cdots.</mrow>
+        </md>
+        Andererseits ist
+        <md>
+            <mrow>A_{ik} = \mathfrak{D}(C_{i+k},\ B_k - B_{k+1});</mrow>
+        </md>
+        denn die rechte Seite stellt die Menge der Elemente dar, die in mindestens <m>i + k</m> Mengen
+        <m>Z</m> und in genau <m>k</m> Mengen <m>Y</m> enthalten sind, und das sind zugleich die Elemente
+        von <m>A_{ik}</m>.
+        Also hat man
+        <md>
+            <mrow>A_i = \mathfrak{D}(C_i, B_0 - B_1) + \mathfrak{D}(C_{i+1}, B_1 - B_2) + \cdots,</mrow>
+        </md>
+        oder
+        <md>
+            <!-- Original: (6) -->
+            <mrow xml:id="ch1-eq-6-6" number="yes">\left\{\begin{aligned} A_i = \amp C_i - \mathfrak{D}(C_i, B_1) + \mathfrak{D}(C_{i+1}, B_1) - \mathfrak{D}(C_{i+1}, B_2) + \cdots \\ \amp + \mathfrak{D}(C_{i+n-1}, B_{n-1}) - \mathfrak{D}(C_{i+n-1}, B_n) + \mathfrak{D}(C_{i+n}, B_n), \end{aligned}\right.</mrow>
+        </md>
+        wo wir die Klammern weggelassen haben, weil jede der Mengen
+        <!-- page 13 (PDF 27) --><!-- PDF 27 has its left margin cut off in the scan: the first letters of several lines, and the labels (α), (β), (γ), (8), are partly missing and are supplied from the sense. -->rechterhand
+        die folgende als Teilmenge enthält, also eine spezielle Differenzenkette mit assoziativem Gesetz
+        vorliegt.<!-- Original: footnote 1 --><fn xml:id="ch1-fn-spezialfall-6">Ein Spezialfall von <xref ref="ch1-eq-6-6"/> ist die Bestimmung einer Menge aus ihrer Summe und ihrem Durchschnitt mit einer bekannten Menge (<xref ref="ch1-sec-differenzenketten" text="custom">§ 5</xref> am Ende).</fn>
+    </p>
+
+    <p>
+        Wir wollen zwei Systeme von Mengen <m>X_1, X_2, \ldots, X_m</m> und <m>U_1, U_2, \ldots, U_p</m>
+        mit denselben symmetrischen Grundmengen <m>A_1, A_2, \ldots</m> (wobei wir uns der Verabredung
+        für die <m>A</m> mit Indices <m>> m, p</m> zu erinnern haben) für den Augenblick
+        <em>kongruent</em> nennen und dies durch das Zeichen
+        <md>
+            <!-- Original: (α) -->
+            <mrow xml:id="ch1-eq-6-alpha">X_1,\ X_2,\ \ldots,\ X_m \equiv U_1,\ U_2,\ \ldots,\ U_p \tag{\alpha}</mrow>
+        </md>
+        andeuten.
+        Aus <xref ref="ch1-eq-6-alpha" text="custom">(<m>\alpha</m>)</xref> und
+        <md>
+            <!-- Original: (β) -->
+            <mrow xml:id="ch1-eq-6-beta">Y_1,\ Y_2,\ \ldots,\ Y_n \equiv V_1,\ V_2,\ \ldots,\ V_q \tag{\beta}</mrow>
+        </md>
+        folgt dann wegen <xref ref="ch1-eq-6-5"/>
+        <md>
+            <!-- Original: (γ) -->
+            <mrow xml:id="ch1-eq-6-gamma">X_1, \ldots, X_m,\ Y_1, \ldots, Y_n \equiv U_1, \ldots, U_p,\ V_1, \ldots, V_q, \tag{\gamma}</mrow>
+        </md>
+        umgekehrt aber wegen <xref ref="ch1-eq-6-6"/> aus
+        <xref ref="ch1-eq-6-beta" text="custom">(<m>\beta</m>)</xref> und
+        <xref ref="ch1-eq-6-gamma" text="custom">(<m>\gamma</m>)</xref> wieder
+        <xref ref="ch1-eq-6-alpha" text="custom">(<m>\alpha</m>)</xref>.
+    </p>
+
+    <p>
+        Also: kongruente Systeme zu kongruenten Systemen hinzugefügt geben kongruente Systeme;
+        kongruente Systeme aus kongruenten Systemen weggelassen geben kongruente Systeme.
+    </p>
+
+    <p>
+        Die einfachste Kongruenz ist
+        <md>
+            <mrow>X + Y \equiv X,\ Y</mrow>
+        </md>
+        für den Fall, daß <m>X</m> und <m>Y</m> fremd sind; denn sowohl das aus der einen Menge
+        <m>X + Y</m> bestehende System wie das aus den beiden Mengen <m>X</m>, <m>Y</m> bestehende hat
+        die symmetrischen Grundmengen <m>X + Y, 0, 0, \ldots</m> (bei zwei Mengen besteht das System der
+        symmetrischen Grundmengen aus Summe, Durchschnitt und Nullen).
+        Durch wiederholte Anwendung dieser einfachsten Kongruenz ergibt sich, daß aus den Gleichungen
+        <md>
+            <!-- Original: (7) -->
+            <mrow xml:id="ch1-eq-6-7" number="yes">Z_1 = X_1 + Y_1, \quad Z_2 = X_2 + Y_2, \ldots, \quad Z_n = X_n + Y_n</mrow>
+        </md>
+        die Kongruenz
+        <md>
+            <mrow>Z_1,\ Z_2,\ \ldots,\ Z_n \equiv X_1,\ X_2,\ \ldots,\ X_n,\ Y_1,\ Y_2,\ \ldots,\ Y_n</mrow>
+        </md>
+        folgt.
+        Zwischen den symmetrischen Grundmengen <m>A</m>, <m>B</m>, <m>C</m> der <m>X</m>, <m>Y</m>,
+        <m>Z</m> bestehen dann die Gleichungen <xref ref="ch1-eq-6-5"/>,
+        <xref ref="ch1-eq-6-6"/>; z. B. drückt sich <m>A_1</m> durch die
+        symmetrischen Mengen <m>B</m>, <m>C</m> der <m>Y</m>, <m>Z</m> folgendermaßen aus (mit Beachtung
+        von <m>B_i \subseteq C_i</m>):
+        <md>
+            <!-- Original: (8); the label is cut off at the left margin of the scan (PDF 27), and is read as (8) from the sequence and from the citation "(8), § 6" in § 7. -->
+            <mrow xml:id="ch1-eq-6-8" number="yes">\left\{\begin{aligned} \amp \mathfrak{S}(Z_1 - Y_1, Z_2 - Y_2, \ldots, Z_n - Y_n) = \\ \amp \quad = C_1 - \mathfrak{D}(C_1, B_1) + \mathfrak{D}(C_2, B_1) - \mathfrak{D}(C_2, B_2) + \cdots \\ \amp \quad\quad + \mathfrak{D}(C_n, B_{n-1}) - \mathfrak{D}(C_n, B_n) \\ \amp \quad = C_1 - B_1 + \mathfrak{D}(C_2, B_1) - B_2 + \cdots + \mathfrak{D}(C_n, B_{n-1}) - B_n. \end{aligned}\right.</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- page 14 (PDF 28) -->Endlich machen wir noch folgende Anwendung: wenn
+        <md>
+            <!-- Original: (9) -->
+            <mrow xml:id="ch1-eq-6-9" number="yes">\left\{\begin{aligned} \amp (Z_1 - Y_1) + (Z_2 - Y_2) + \cdots + (Z_n - Y_n) \\ \amp \qquad = (W_1 - V_1) + (W_2 - V_2) + \cdots + (W_p - V_p), \end{aligned}\right.</mrow>
+        </md>
+        so ist
+        <md>
+            <!-- Original: (10) -->
+            <mrow xml:id="ch1-eq-6-10" number="yes">Z_1,\ \ldots,\ Z_n,\ V_1,\ \ldots,\ V_p \equiv W_1,\ \ldots,\ W_p,\ Y_1,\ \ldots,\ Y_n.</mrow>
+        </md>
+        Setzt man nämlich
+        <md>
+            <mrow>Z_i = X_i + Y_i, \quad W_k = U_k + V_k,</mrow>
+            <mrow>P = X_1 + X_2 + \cdots + X_n = U_1 + U_2 + \cdots + U_p,</mrow>
+        </md>
+        so ist
+        <md>
+            <mrow>Z_1,\ \ldots,\ Z_n \amp \equiv X_1,\ \ldots,\ X_n,\ Y_1,\ \ldots,\ Y_n</mrow>
+            <mrow>\amp \equiv P,\ Y_1,\ \ldots,\ Y_n,</mrow>
+        </md>
+        ebenso
+        <md>
+            <mrow>W_1,\ \ldots,\ W_p \equiv P,\ V_1,\ \ldots,\ V_p,</mrow>
+        </md>
+        also durch Vereinigung
+        <md>
+            <mrow>Z_1,\ \ldots,\ Z_n,\ P,\ V_1,\ \ldots,\ V_p \equiv W_1,\ \ldots,\ W_p,\ P,\ Y_1,\ \ldots,\ Y_n</mrow>
+        </md>
+        und daraus durch Weglassung von <m>P</m> (Schluß von
+        <xref ref="ch1-eq-6-beta" text="custom">(<m>\beta</m>)</xref>,
+        <xref ref="ch1-eq-6-gamma" text="custom">(<m>\gamma</m>)</xref> auf
+        <xref ref="ch1-eq-6-alpha" text="custom">(<m>\alpha</m>)</xref>) die Formel
+        <xref ref="ch1-eq-6-10"/>.
+    </p>
+
+    <p>
+        Diese Betrachtungen über symmetrische Mengen werden in der Theorie des <em>Inhalts</em> von
+        Punktmengen eine Rolle spielen.
+    </p>
+</section>
+
+<!-- Original: § 7. Ringe und Körper. -->
+<section xml:id="ch1-sec-ringe-koerper">
+    <title>Ringe und Körper</title>
+
+    <!-- PDF 28 and PDF 30 have their right margins cut off in the scan; the last letters of -->
+    <!-- several lines are supplied from the sense (on PDF 28: Elemente, Deutlichkeit, diese, -->
+    <!-- gehörigen, von, nur, wenn, Systems, Summe, dem, interessante, System, Leser, beschränkten, -->
+    <!-- algebraischen, nicht; on PDF 30: also, falls, Dann, als, Grund-, daher, ist, und, an-, -->
+    <!-- bilden, assoziativen, K, ist, Außerdem, Differenzen-, den). -->
+    <p>
+        Wir haben im folgenden Mengen zu betrachten, deren Elemente selbst wieder Mengen sind, oder wie
+        wir der Deutlichkeit wegen sagen wollen, <em>Systeme</em> von Mengen.
+        Wir bezeichnen diese Systeme mit großen deutschen Buchstaben, die zu ihnen gehörigen Mengen wie
+        bisher mit großen lateinischen; dabei sehen wir von den trivialen Fällen ab, daß das System gar
+        keine Menge oder nur die Nullmenge enthält, schließen also die Systeme 0 und <m>\{0\}</m> aus.
+    </p>
+
+    <!-- Original: unnumbered definition, set in spaced type within the paragraph, PDF 28 -->
+    <definition xml:id="ch1-def-ring">
+        <statement>
+            <p>
+                Ein System von Mengen soll ein <term>Ring</term><!-- Original: footnote 1 --><fn xml:id="ch1-fn-ring-koerper">Die Ausdrücke Ring und Körper sind der Theorie der algebraischen Zahlen entnommen, auf Grund einer ungefähren Analogie, an die man nicht zu weitgehende Ansprüche stellen möge.</fn>
+                heißen, wenn Summe und Durchschnitt je zweier Mengen des Systems wieder dem System
+                angehört.
+            </p>
+        </statement>
+    </definition>
+
+    <p>
+        Es gehört dann auch Summe und Durchschnitt endlich vieler Mengen des Systems wieder dem System an.
+    </p>
+
+    <p>
+        Wir sind jetzt noch nicht in der Lage, besonders interessante Beispiele geben zu können: als
+        nächstliegendes genüge das System aller Teilmengen einer gegebenen Menge <m>M</m>.
+        Weitere findet der Leser in der Theorie der Punktmengen, z. B. das System aller beschränkten
+        Punktmengen, aller abgeschlossenen Mengen, aller Gebiete.
+    </p>
+
+    <p>
+        <!-- page 15 (PDF 29) -->Ist <m>\mathfrak{M}</m> ein beliebiges System von Mengen, so gibt es
+        sicherlich Ringe über <m>\mathfrak{M}</m> (d. h. die <m>\mathfrak{M}</m> als Teilsystem
+        enthalten) und unter diesen einen kleinsten, der nämlich in jedem andern als Teilsystem
+        enthalten ist.
+        Um dies einzusehen, betrachte man, unter evidenter Ausdehnung der Summen- und
+        Durchschnittsbildung auf Systeme von beliebig vielen Mengen, die Summe <m>N</m> aller Mengen von
+        <m>\mathfrak{M}</m>; das System <m>\mathfrak{N}</m> aller Teilmengen von <m>N</m> ist dann ein
+        Ring über <m>\mathfrak{M}</m>.
+        Nun ist, wie aus der Definition folgt, der Durchschnitt beliebig vieler Ringe wieder ein Ring.
+        Der Durchschnitt aller Ringe zwischen<!-- Original: footnote 1 --><fn xml:id="ch1-fn-ringe-zwischen">Die anscheinend einfachere Definition: Durchschnitt aller Ringe über <m>\mathfrak{M}</m>, vermeiden wir, weil die Gesamtheit aller dieser Ringe nicht als Menge aufzufassen ist (<xref ref="ch1-sec-mengenbegriff" text="custom">§ 1</xref>).<!-- The comma after M is faint in the scan (PDF 29); it could be read as a full stop. --></fn>
+        <m>\mathfrak{M}</m> und <m>\mathfrak{N}</m> (d. h. aller Ringe <m>\supseteq \mathfrak{M}</m> und
+        <m>\subseteq \mathfrak{N}</m>) ist also wieder ein Ring über <m>\mathfrak{M}</m>, den wir mit
+        <m>\mathfrak{R} = \mathfrak{M}_\rho</m> bezeichnen wollen.
+        Er ist in jedem Ringe <m>\mathfrak{R}'</m> über <m>\mathfrak{M}</m> als Teilsystem enthalten;
+        denn der Durchschnitt <m>\mathfrak{D}(\mathfrak{R}', \mathfrak{N})</m> ist ein Ring zwischen
+        <m>\mathfrak{M}</m> und <m>\mathfrak{N}</m>, also
+        <m>\mathfrak{R} \subseteq \mathfrak{D}(\mathfrak{R}', \mathfrak{N}) \subseteq \mathfrak{R}'</m>.
+        <m>\mathfrak{R}</m> ist also im oben erklärten Sinne <em>der kleinste Ring über dem System</em>
+        <m>\mathfrak{M}</m>.
+    </p>
+
+    <p>
+        Dieser kleinste Ring <m>\mathfrak{R}</m> wird erhalten, indem man alle
+        <em>Durchschnittssummen</em>
+        <md>
+            <mrow>\mathfrak{S}(D_1, D_2, \ldots, D_n)</mrow>
+        </md>
+        bildet, wo <m>D_i</m> den Durchschnitt aus endlich vielen Mengen des Systems <m>\mathfrak{M}</m>
+        bedeutet.
+        Diese Mengen müssen offenbar jedem Ringe über <m>\mathfrak{M}</m>, also auch dem kleinsten Ring
+        angehören; andererseits bilden sie aber selbst schon einen Ring, da nach dem assoziativen Gesetz
+        die Summe, nach dem distributiven der Durchschnitt zweier solcher Mengen wieder von dieser Form
+        ist.
+    </p>
+
+    <p>
+        Derselbe Ring wird auch von den <em>Summendurchschnitten</em>
+        <md>
+            <mrow>\mathfrak{D}(S_1, S_2, \ldots, S_n)</mrow>
+        </md>
+        gebildet, wo <m>S_i</m> die Summe endlich vieler Mengen von <m>\mathfrak{M}</m> ist.
+    </p>
+
+    <!-- Original: unnumbered definition, set in spaced type, PDF 29 -->
+    <definition xml:id="ch1-def-koerper">
+        <statement>
+            <p>
+                Ein System von Mengen heiße ein <term>Körper</term>, wenn Summe und Differenz von zwei
+                Mengen des Systems wieder dem System angehört.
+            </p>
+        </statement>
+    </definition>
+
+    <p>
+        Es gehört dann auch der Durchschnitt je zweier Mengen des Systems dem System an; denn setzt man
+        <md>
+            <mrow>S = \mathfrak{S}(A, B), \quad D = \mathfrak{D}(A, B),</mrow>
+        </md>
+        so ist (<xref ref="ch1-sec-differenzenketten" text="custom">§ 5</xref>)
+        <md>
+            <mrow>D = B - (S - A).</mrow>
+        </md>
+        Ein Körper ist also jedenfalls ein Ring, aber nicht umgekehrt.<!-- The comma after "Ring" is faint in the scan (PDF 29) and looks like a full stop. -->
+    </p>
+
+    <p>
+        Wie oben erkennt man, daß es über einem gegebenen System <m>\mathfrak{M}</m> von Mengen einen
+        kleinsten Körper <m>\mathfrak{K} = \mathfrak{M}_\kappa</m> gibt, der offenbar
+        <!-- page 16 (PDF 30) -->den kleinsten Ring <m>\mathfrak{R} = \mathfrak{M}_\rho</m> enthält und mit
+        <m>\mathfrak{R}_\kappa = \mathfrak{M}_{\rho\kappa}</m>, dem kleinsten Körper über
+        <m>\mathfrak{R}</m>, identisch ist.
+        Um ihn zu bilden, setzen wir also das gegebene System bereits als Ring voraus und fügen ihm,
+        falls sie noch nicht in ihm enthalten ist, die Nullmenge hinzu.
+    </p>
+
+    <p>
+        Hier werden wir auf Grund der Betrachtungen über symmetrische Mengen leicht zum Ziele gelangen.
+        Betrachten wir einerseits die <em>Differenzensummen</em>
+        <md>
+            <mrow>S = \mathfrak{S}(X_1 - Y_1, X_2 - Y_2, \ldots, X_m - Y_m)</mrow>
+        </md>
+        aus Mengen des Ringes <m>\mathfrak{R}</m>, wo also <m>X_i</m> und <m>Y_i</m>
+        (<m>\subseteq X_i</m>) dem Ringe <m>\mathfrak{R}</m> angehören sollen, andererseits die
+        <em>speziellen Differenzenketten</em>
+        <md>
+            <mrow>K = A_1 - A_2 + A_3 - \cdots \pm A_n,</mrow>
+        </md>
+        wo <m>A_1 \supseteq A_2 \supseteq \cdots \supseteq A_n</m> und diese Mengen zu
+        <m>\mathfrak{R}</m> gehören sollen.
+        Dann ist jedes <m>K</m> ein <m>S</m>, denn nach dem assoziativen Gesetz ist
+        <md>
+            <mrow>K = (A_1 - A_2) + (A_3 - A_4) + \cdots;</mrow>
+        </md>
+        umgekehrt ist jedes <m>S</m> ein <m>K</m>, denn die Formel
+        <xref ref="ch1-eq-6-8"/>, <xref ref="ch1-sec-symmetrische-mengen" text="custom">§ 6</xref> stellt <m>S</m> als eine solche
+        Differenzenkette dar, deren Glieder symmetrische Grundmengen der <m>X</m>, <m>Y</m> oder
+        Durchschnitte aus solchen sind und daher wie die Mengen <m>X</m>, <m>Y</m> selbst dem Ringe
+        <m>\mathfrak{R}</m> angehören.
+        Dabei ist wesentlich, daß die symmetrischen Grundmengen nur Summen- und Durchschnitts-, keine
+        Differenzbildung verlangen (<xref ref="ch1-sec-symmetrische-mengen" text="custom">§ 6</xref>).
+    </p>
+
+    <p>
+        Die Mengen <m>S</m> oder <m>K</m> müssen dem kleinsten Körper <m>\mathfrak{K}</m> angehören; wir
+        zeigen jetzt, daß sie selbst schon einen Körper bilden.
+        Die Summe zweier <m>S</m> ist ein <m>S</m>; das folgt aus dem assoziativen Gesetz.
+        Ferner ist aber die Differenz <m>K - K_1</m> zweier <m>K</m> wieder ein <m>K</m>.
+        Setzen wir nämlich
+        <md>
+            <mrow>K \amp = A_1 - (A_2 - A_3 + \cdots \mp A_n) = A_1 - K_2,</mrow>
+            <mrow>K_2 \amp = A_2 - A_3 + \cdots \mp A_n,</mrow>
+        </md>
+        so ist
+        <md>
+            <mrow>K - K_1 = (A_1 - K_2) - K_1 = A_1 - (K_1 + K_2) = A_1 - K_3,</mrow>
+        </md>
+        da wir ja schon wissen, daß die Summe zweier <m>K</m> ein <m>K</m> ist.
+        Hierbei ist
+        <md>
+            <mrow>K_3 = B_2 - B_3 + \cdots \mp B_p,</mrow>
+        </md>
+        wo <m>B_2 \supseteq B_3 \supseteq \cdots \supseteq B_p</m> und diese Mengen zu
+        <m>\mathfrak{R}</m> gehören.
+        Außerdem können wir <m>B_2 \subseteq A_1</m> annehmen, indem wir andernfalls <m>K_3</m> durch
+        <md>
+            <mrow>K_3 = \mathfrak{D}(K_3, A_1) = \mathfrak{D}(B_2, A_1) - \mathfrak{D}(B_3, A_1) + \cdots \mp \mathfrak{D}(B_p, A_1)</mrow>
+        </md>
+        ersetzen, und erhalten demnach <m>K - K_1</m> wieder als spezielle Differenzenkette
+        <md>
+            <mrow>K - K_1 = A_1 - B_2 + B_3 - \cdots \pm B_p.</mrow>
+        </md>
+        Die Mengen <m>S</m> oder <m>K</m> bilden also einen Körper und folglich den kleinsten Körper
+        <m>\mathfrak{R}_\kappa</m>.
+    </p>
+</section>
+
+<!-- page 17 (PDF 31) -->
+<!-- Original: § 8. Folgen. -->
+<section xml:id="ch1-sec-folgen">
+    <title>Folgen</title>
+
+    <p>
+        Ein System von Dingen
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch1-eq-8-1" number="yes">a_1,\ a_2,\ a_3,\ \ldots,\ a_n,\ \ldots,</mrow>
+        </md>
+        worin also jeder natürlichen Zahl <m>1, 2, 3, \ldots, n, \ldots</m> ein Ding entspricht, heißt eine
+        <em>Folge</em>.
+        Die Elemente <m>a_n</m> der Folge brauchen nicht sämtlich verschieden zu sein.
+        Eine Folge ist also keine Menge; sie bestimmt allerdings eine Menge, nämlich die Menge der
+        verschiedenen in ihr auftretenden Elemente, aber diese Elemente treten in der Folge eventuell
+        mehrfach, vielleicht unendlich oft, und überdies in einer bestimmten Anordnung auf.
+        Eine Folge ist eine <em>Zuordnung</em> von Elementen einer Menge zu den natürlichen Zahlen, eine
+        in der Menge der natürlichen Zahlen definierte <em>Funktion</em> (vgl.
+        <xref ref="ch2" text="custom">Kap. II</xref>).
+        Die Zahl <m>n</m> heißt der Index oder die Nummer des Elements <m>a_n</m>.
+    </p>
+
+    <p>
+        Aus einer Folge erhalten wir durch Permutation andere Folgen mit denselben Elementen in derselben
+        Häufigkeit.
+        Ist nämlich
+        <md>
+            <mrow>m_1,\ m_2,\ m_3,\ \ldots,\ m_n,\ \ldots</mrow>
+        </md>
+        eine Folge natürlicher Zahlen, worin jede natürliche Zahl genau einmal auftritt, so ist
+        <md>
+            <mrow>a_{m_1},\ a_{m_2},\ a_{m_3},\ \ldots,\ a_{m_n},\ \ldots</mrow>
+        </md>
+        eine <em>Permutation</em> der Folge <xref ref="ch1-eq-8-1"/>.
+        Lassen wir z. B. jede ungerade Zahl mit der folgenden geraden ihren Platz tauschen, so entsteht
+        die permutierte Folge
+        <md>
+            <mrow>a_2,\ a_1,\ a_4,\ a_3,\ \ldots,\ a_{2n},\ a_{2n-1},\ a_{2n+2},\ a_{2n+1},\ \ldots</mrow>
+        </md>
+    </p>
+
+    <p>
+        Ist
+        <md>
+            <mrow>p_1,\ p_2,\ \ldots,\ p_n,\ \ldots</mrow>
+        </md>
+        eine Folge wachsender natürlicher Zahlen (<m>p_1 \lt p_2 \lt \cdots</m>), so nennen wir die Folge
+        <md>
+            <mrow>a_{p_1},\ a_{p_2},\ \ldots,\ a_{p_n},\ \ldots</mrow>
+        </md>
+        eine <em>Teilfolge</em> der Folge <xref ref="ch1-eq-8-1"/>.
+        Eine Teilfolge der speziellen Gestalt
+        <md>
+            <mrow>a_p,\ a_{p+1},\ a_{p+2},\ \ldots,</mrow>
+        </md>
+        worin also die Indices alle natürlichen Zahlen von einer gewissen Zahl <m>p</m> an sind, heiße ein
+        <em>Rest</em> der Folge <xref ref="ch1-eq-8-1"/>.
+        Z. B. ist
+        <md>
+            <mrow>\amp a_2,\ a_4,\ a_6,\ \ldots,\ a_{2n},\ \ldots</mrow>
+            <mrow>\text{oder} \qquad \amp a_1,\ a_4,\ a_9,\ \ldots,\ a_{nn},\ \ldots</mrow>
+        </md>
+        eine Teilfolge,
+        <md>
+            <mrow>a_7,\ a_8,\ a_9,\ \ldots,\ a_{n+6},\ \ldots</mrow>
+        </md>
+        ein Rest der Folge <xref ref="ch1-eq-8-1"/>.
+    </p>
+
+    <p>
+        Wenn die Elemente einer Teilfolge von <xref ref="ch1-eq-8-1"/> eine
+        gewisse Eigenschaft haben, so sagen wir: <em>unendlich viele</em> <m>a_n</m> haben diese
+        Eigenschaft, oder <m>a_n</m> hat diese Eigenschaft <em>unendlich oft</em>.
+        Wenn die Elemente eines Restes von <xref ref="ch1-eq-8-1"/> eine gewisse
+        Eigenschaft haben, so <!-- page 18 (PDF 32) -->sagen wir: <em>fast alle</em> <m>a_n</m> haben
+        diese Eigenschaft, oder <m>a_n</m> hat <em>schließlich</em> diese Eigenschaft.
+    </p>
+
+    <p>
+        Z. B. ist in der Folge
+        <md>
+            <mrow>1,\ 1,\ 2,\ \frac{1}{2},\ 3,\ \frac{1}{3},\ \ldots,\ n,\ \frac{1}{n},\ \ldots</mrow>
+        </md>
+        unendlich oft <m>a_n \lt \frac{1}{100}</m>, in der Folge
+        <md>
+            <mrow>1,\ \frac{1}{2},\ \frac{1}{3},\ \ldots,\ \frac{1}{n},\ \ldots</mrow>
+        </md>
+        ist schließlich <m>a_n \lt \frac{1}{100}</m>.
+    </p>
+
+    <p>
+        Eine Folge <m>a_1, a_2, \ldots, a_n, \ldots</m> und eine zweite Folge
+        <m>b_1, b_2, \ldots, b_n, \ldots</m> können wir zu einer einzigen Gesamtfolge vereinigen, z. B. so:
+        <md>
+            <mrow>a_1,\ b_1,\ a_2,\ b_2,\ \ldots,\ a_n,\ b_n,\ \ldots</mrow>
+        </md>
+    </p>
+
+    <p>
+        Dasselbe gilt offenbar, wenn an Stelle der einen Folge ein endliches System tritt.
+        Ebenso können drei, vier und beliebig viele Folgen zu einer einzigen Folge vereinigt werden.
+        Ja sogar eine <em>Folge von Folgen</em> kann zu einer einzigen Folge vereinigt werden.
+        Man denke sich nämlich diese Folgen zunächst untereinander geschrieben:
+        <!-- The comma after a_2 in the first row does not show in the scan (PDF 32); supplied. -->
+        <md>
+            <mrow>a_1,\ a_2,\ a_3,\ a_4,\ \ldots</mrow>
+            <mrow>b_1,\ b_2,\ b_3,\ b_4,\ \ldots</mrow>
+            <mrow>c_1,\ c_2,\ c_3,\ c_4,\ \ldots</mrow>
+            <mrow>d_1,\ d_2,\ d_3,\ d_4,\ \ldots</mrow>
+            <mrow>\cdots\cdots\cdots</mrow>
+        </md>
+        und lese dieses Tableau <em>diagonal</em> vom oberen zum linken Rande:
+        <md>
+            <mrow>a_1;\quad a_2,\ b_1;\quad a_3,\ b_2,\ c_1;\quad a_4,\ b_3,\ c_2,\ d_1;\ \ldots</mrow>
+        </md>
+        (hier sind diese Diagonalen durch Semikolons getrennt), womit man eine Gesamtfolge erhält, in
+        der jedes Element der einzelnen Folgen genau einmal auftritt.
+        Man schreibt eine solche Folge von Folgen oder Doppelfolge häufig mit Doppelindices:
+        <md>
+            <mrow>a_{11},\ a_{12},\ a_{13},\ a_{14},\ \ldots</mrow>
+            <mrow>a_{21},\ a_{22},\ a_{23},\ a_{24},\ \ldots</mrow>
+            <mrow>a_{31},\ a_{32},\ a_{33},\ a_{34},\ \ldots</mrow>
+            <mrow>a_{41},\ a_{42},\ a_{43},\ a_{44},\ \ldots</mrow>
+            <mrow>\cdots\cdots\cdots</mrow>
+        </md>
+        und die diagonale Anordnung zu einer einzigen Folge
+        <md>
+            <mrow>a_{11};\quad a_{12},\ a_{21};\quad a_{13},\ a_{22},\ a_{31};\quad a_{14},\ a_{23},\ a_{32},\ a_{41};\ \ldots</mrow>
+        </md>
+        besteht dann darin, daß man die <m>a_{mn}</m> in erster Linie nach der Summe der Indices
+        <m>m + n</m>, in zweiter Linie nach dem ersten Index <m>m</m> ordnet; d. h. <m>a_{mn}</m> steht
+        vor <m>a_{pq}</m>, falls <m>m + n \lt p + q</m> oder falls <m>m + n = p + q</m>,
+        <m>m \lt p</m>.
+        Es ist klar, daß man eine Folge von Doppelfolgen <!-- page 19 (PDF 33) -->oder eine dreifache
+        Folge, deren Elemente mit drei Indices numeriert sind, und ebenso eine Folge von höherer
+        Vielfachheit in gleicher Weise zu einer einfachen Folge anordnen kann.
+    </p>
+</section>
+
+<!-- Original: § 9. Folgen von Mengen. -->
+<section xml:id="ch1-sec-folgen-von-mengen">
+    <title>Folgen von Mengen</title>
+
+    <p>
+        Wenn die Elemente einer Folge
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch1-eq-9-1" number="yes">X_1,\ X_2,\ \ldots,\ X_i,\ \ldots</mrow>
+        </md>
+        Mengen sind, so lassen sich auf eine solche Folge von Mengen die Verknüpfungen übertragen, die
+        wir für ein endliches System von Mengen entwickelt haben.
+        Die Summe
+        <md>
+            <mrow>\FS_i X_i = \mathfrak{S}(X_1, X_2, \ldots) \qquad (i = 1, 2, \ldots)</mrow>
+        </md>
+        ist die Menge der Elemente, die in mindestens einem <m>X_i</m> vorkommen, der Durchschnitt
+        <md>
+            <mrow>\FD_i X_i = \mathfrak{D}(X_1, X_2, \ldots)</mrow>
+        </md>
+        die Menge der Elemente, die zugleich in allen <m>X_i</m> vorkommen.
+        Wenn die <m>X_i</m> paarweise fremd sind, schreiben wir die Summe auch in der Gestalt
+        <md>
+            <mrow>\sum\limits_i X_i = X_1 + X_2 + \cdots</mrow>
+        </md>
+    </p>
+
+    <p>
+        Das assoziative Gesetz besagt, daß
+        <md>
+            <mrow>\mathfrak{S}[\FS_i X_i, \FS_i Y_i, \ldots] \amp = \FS_i U_i,</mrow>
+            <mrow>\mathfrak{D}[\FD_i X_i, \FD_i Y_i, \ldots] \amp = \FD_i U_i,</mrow>
+        </md>
+        wenn <m>U_1, U_2, \ldots</m> eine Gesamtfolge ist, die aus den Folgen
+        <m>X_1, X_2, \ldots;</m> <m>Y_1, Y_2, \ldots;</m> <m>\ldots</m> nach Anleitung des
+        <xref ref="ch1-sec-folgen" text="custom">§ 8</xref> hergestellt wird; diese Folgen können selbst
+        ein endliches System oder eine Folge bilden, auch können statt ihrer endliche Systeme zugelassen
+        werden.<!-- The mark after the first "X_1, X_2, ..." is faint in the scan (PDF 33) and could be a colon; read as a semicolon, like the one after "Y_1, Y_2, ...". -->
+        Wenn es sich nur um endliche Systeme in endlicher Anzahl handelt, so ist das Gesamtsystem
+        <m>U_1, U_2, \ldots</m> auch nur endlich, und wir kommen auf den früheren Fall
+        (<xref ref="ch1-sec-summe-durchschnitt" text="custom">§ 3</xref>) zurück.
+        Von dem distributiven Gesetz begnügen wir uns, einen speziellen Fall anzuführen:
+        <md>
+            <mrow>\mathfrak{D}[\FS_i X_i, \FS_k Y_k] \amp = \FS_{ik} \mathfrak{D}(X_i, Y_k)</mrow>
+            <mrow>\amp = \mathfrak{S}[\mathfrak{D}(X_1, Y_1),\ \mathfrak{D}(X_1, Y_2),\ \mathfrak{D}(X_2, Y_1), \ldots]</mrow>
+        </md>
+        nebst der entsprechenden Formel, die durch Vertauschung von <m>\mathfrak{S}</m> mit
+        <m>\mathfrak{D}</m> entsteht.
+        Der Durchschnitt aus zwei Summen von Folgen ist also wieder als eine solche Summe darstellbar, da
+        die Doppelfolge der Durchschnitte <m>\mathfrak{D}(X_i, Y_k)</m> sich zu einer einfachen Folge
+        anordnen läßt.
+        Ebenso verhält es sich mit dem Durchschnitt aus drei oder einer endlichen Anzahl solcher Summen;
+        nicht hingegen, wenn <!-- page 20 (PDF 34) -->es sich um eine Folge dieser Summen handelt.
+        In diesem Fall würde das distributive Gesetz die Form annehmen
+        <md>
+            <mrow>\mathfrak{D}[\FS_i X_i, \FS_k Y_k, \FS_l Z_l, \ldots] = \FS_{ikl\ldots} \mathfrak{D}(X_i, Y_k, Z_l, \ldots),</mrow>
+        </md>
+        wobei rechterhand aber die Summe über alle <em>Folgen</em> natürlicher Zahlen
+        <m>i, k, l, \ldots</m> zu erstrecken ist; die Menge dieser Folgen aber läßt sich nicht zu einer
+        einfachen Folge anordnen (Kap. III, § 5<!-- XREF: ch3, § 5 -->).
+        Die zweite Formel des distributiven Gesetzes entspringt auch in diesem Falle aus der ersten durch
+        Dualität (Vertauschung von <m>\mathfrak{S}</m> und <m>\mathfrak{D}</m>).
+    </p>
+
+    <p>
+        Summe und Durchschnitt genügen außerdem dem kommutativen Gesetz, d. h. bleiben bei Permutation
+        der Folge ungeändert, oder sind <em>symmetrische Funktionen</em> der Mengen <m>X_i</m>.
+        Neben ihnen wären wiederum andere Mengen dieser Art und insbesondere die <em>symmetrischen
+        Grundmengen</em> der Folge zu betrachten.
+        Nehmen wir eine die sämtlichen Mengen <m>X_i</m> enthaltende Menge <m>M</m> zu Hülfe;
+        <m>\bar{X}_i</m> sei das Komplement von <m>X_i</m> in <m>M</m>.
+        Für <m>p = 0, 1, 2, \ldots</m> sei dann <m>U_p</m> die Menge der Elemente von <m>M</m>, die genau
+        in <m>p</m> Mengen <m>X</m> (also in unendlich vielen Komplementen <m>\bar{X}</m>) vorkommen;
+        <m>V_p</m> die Menge der Elemente von <m>M</m>, die genau in <m>p</m> Komplementen
+        <m>\bar{X}</m> (also in unendlich vielen Mengen <m>X</m>) vorkommen, und <m>W</m> die Menge der
+        Elemente, die in unendlich vielen Mengen <m>X</m> und in unendlich vielen Komplementen
+        <m>\bar{X}</m> vorkommen.
+        Es ist dann
+        <md>
+            <mrow>M = U_0 + U_1 + U_2 + \cdots + W + V_0 + V_1 + V_2 + \cdots.</mrow>
+        </md>
+        Weiter ist
+        <md>
+            <mrow>A_p = U_p + U_{p+1} + \cdots + W + V_0 + V_1 + V_2 + \cdots</mrow>
+        </md>
+        die Menge der Elemente von <m>M</m>, die in mindestens <m>p</m> Mengen <m>X</m> vorkommen;
+        <md>
+            <mrow>A_\infty = W + V_0 + V_1 + V_2 + \cdots</mrow>
+        </md>
+        die Menge derer, die in unendlich vielen <m>X</m> vorkommen;
+        <md>
+            <mrow>B_\infty = V_0 + V_1 + V_2 + \cdots</mrow>
+        </md>
+        die Menge derer, die in fast allen <m>X</m>
+        (<xref ref="ch1-sec-folgen" text="custom">§ 8</xref>) vorkommen, und endlich
+        <md>
+            <mrow>B_p = V_0 + V_1 + \cdots + V_{p-1} \qquad (B_0 = 0)</mrow>
+        </md>
+        die Menge derer, die in fast allen <m>X</m> bis auf höchstens <m>p - 1</m> Ausnahmen vorkommen.
+        Die Mengen <m>A_1, A_2, \ldots, A_\infty, B_1, B_2, \ldots, B_\infty</m>, die von der Wahl der
+        Menge <m>M</m> übrigens unabhängig sind (während <m>A_0 = M</m>), wollen wir die symmetrischen
+        Grundmengen der <m>X</m> nennen und in der Reihenfolge
+        <md>
+            <mrow>A_1, A_2, \ldots, A_\infty, B_\infty, \ldots, B_2, B_1</mrow>
+        </md>
+        geschrieben denken, in der jede alle folgenden als Teilmengen enthält: <m>A_1</m> ist die Summe,
+        <m>B_1</m> der Durchschnitt aller <m>X</m>.
+        Man erkennt sofort, daß
+        <!-- The comma after the second B does not show in the scan (PDF 34); supplied. -->
+        <md>
+            <mrow>\bar{B}_1, \bar{B}_2, \ldots, \bar{B}_\infty, \bar{A}_\infty, \ldots, \bar{A}_2, \bar{A}_1</mrow>
+        </md>
+        die symmetrischen Grundmengen der Komplemente <m>\bar{X}</m> sind.
+    </p>
+
+    <p>
+        <!-- page 21 (PDF 35) -->Auch hier lassen sich die symmetrischen Grundmengen durch bloße Summen-
+        und Durchschnittsbildung aus den <m>X</m> darstellen.
+        Setzt man wieder für <em>verschiedene</em> natürliche Zahlen <m>i, k, l, \ldots</m>
+        <md>
+            <mrow>D_i = X_i, \quad D_{ik} = \mathfrak{D}(X_i, X_k), \quad D_{ikl} = \mathfrak{D}(X_i, X_k, X_l), \ldots</mrow>
+            <mrow>S_i = X_i, \quad S_{ik} = \mathfrak{S}(X_i, X_k), \quad S_{ikl} = \mathfrak{S}(X_i, X_k, X_l), \ldots</mrow>
+        </md>
+        so ergibt sich unmittelbar aus der Definition, analog zu
+        <xref ref="ch1-sec-symmetrische-mengen" text="custom">§ 6</xref>, <xref ref="ch1-eq-6-2"/>
+        <md>
+            <mrow>A_1 \amp = \FS_i D_i \amp\amp = \mathfrak{S}(D_1,\ D_2,\ D_3, \ldots)</mrow>
+            <mrow>A_2 \amp = \FS_{ik} D_{ik} \amp\amp = \mathfrak{S}(D_{12},\ D_{13},\ D_{23}, \ldots)</mrow>
+            <mrow>A_3 \amp = \FS_{ikl} D_{ikl} \amp\amp = \mathfrak{S}(D_{123}, D_{124}, \ldots)</mrow>
+            <mrow>\amp \cdots\cdots\cdots\cdots</mrow>
+        </md>
+        Wendet man diese Darstellung auf die <m>\bar{B}_p</m> als symmetrische Grundmengen der
+        <m>\bar{X}_i</m> an und nimmt davon die Komplemente, so folgt
+        <md>
+            <mrow>B_1 \amp = \FD_i S_i \amp\amp = \mathfrak{D}(S_1,\ S_2,\ S_3,\ \ldots)</mrow>
+            <mrow>B_2 \amp = \FD_{ik} S_{ik} \amp\amp = \mathfrak{D}(S_{12},\ S_{13},\ S_{23},\ \ldots)</mrow>
+            <mrow>B_3 \amp = \FD_{ikl} S_{ikl} \amp\amp = \mathfrak{D}(S_{123}, S_{124}, \ldots)</mrow>
+            <mrow>\amp \cdots\cdots\cdots\cdots</mrow>
+        </md>
+    </p>
+
+    <p>
+        Es bleiben noch die beiden Mengen <m>A_\infty</m>, <m>B_\infty</m> darzustellen, die gerade die
+        wichtigsten sind.
+        <m>A_\infty</m> war die Menge der Elemente, die <em>unendlich vielen</em> <m>X</m> angehören,
+        <m>B_\infty</m> die Menge derer, die <em>fast allen</em> <m>X</m> (allen bis auf höchstens
+        endlich viele Ausnahmen) angehören.
+        Nach dem Vorbilde der Analysis (vgl. dazu
+        <xref ref="ch1-sec-folgen-reeller-zahlen" text="custom">§ 11</xref>) erscheint es nicht
+        unzweckmäßig, <m>A_\infty</m> als den <em>oberen Limes</em> (limes superior), <m>B_\infty</m>
+        als den <em>unteren Limes</em> (limes inferior) und im Falle der Gleichheit beide als den
+        <em>Limes</em> der Mengenfolge zu bezeichnen.<!-- Original: footnote 1 --><fn xml:id="ch1-fn-limesbegriffe">Diese Limesbegriffe beruhen nur auf der Zugehörigkeit von Elementen zu Mengen; wir werden später andere kennen lernen, die auf gegenseitiger Lage der Elemente beruhen.</fn>
+        Wir schreiben
+        <!-- The mark after the first X_i is faint in the scan (PDF 35); read as a comma. -->
+        <md>
+            <mrow>A_\infty \amp = \Lim_i \sup X_i,</mrow>
+            <mrow>B_\infty \amp = \Lim_i \inf X_i</mrow>
+        </md>
+        und im Falle der Gleichheit beider Mengen (im allgemeinen ist
+        <m>A_\infty \supseteq B_\infty</m>)
+        <md>
+            <mrow>A_\infty = B_\infty = \Lim_i X_i;</mrow>
+        </md>
+        im letzteren Falle heiße die Mengenfolge
+        <em>konvergent</em>.<!-- Original: footnote 2 --><fn xml:id="ch1-fn-index-limes">Der Index <m>i</m> unter dem Limeszeichen kann gelegentlich wegbleiben.</fn>
+    </p>
+
+    <p>
+        <!-- page 22 (PDF 36) -->Zunächst würde sich <m>A_\infty</m> definitionsgemäß als Summe aller
+        Durchschnitte aus unendlich vielen <m>X_i</m>, <m>B_\infty</m> dualistisch als Durchschnitt aller
+        Summen aus unendlich vielen <m>X_i</m> darstellen; auf diese Formeln wollen wir verzichten, da es
+        sich in beiden um ein System von Mengen handelt, das keine Folge bildet.
+        Andererseits ist <m>B_\infty</m> definitionsgemäß die Summe aller Durchschnitte aus fast allen
+        <m>X_i</m>, <m>A_\infty</m> dualistisch der Durchschnitt aller Summen aus fast allen
+        <m>X_i</m>; diese Formeln bevorzugen wir und können dabei noch die Vereinfachung hinzufügen, nur
+        <em>Restfolgen</em> von <xref ref="ch1-eq-9-1"/> in Betracht zu ziehen.
+        Setzt man nämlich
+        <md>
+            <mrow>\Sigma_i \amp = \mathfrak{S}(X_i, X_{i+1}, X_{i+2}, \ldots),</mrow>
+            <mrow>\Delta_i \amp = \mathfrak{D}(X_i, X_{i+1}, X_{i+2}, \ldots),</mrow>
+        </md>
+        so ist
+        <md>
+            <mrow>A_\infty \amp = \FD_i \Sigma_i = \mathfrak{D}(\Sigma_1, \Sigma_2, \Sigma_3, \ldots),</mrow>
+            <mrow>B_\infty \amp = \FS_i \Delta_i = \mathfrak{S}(\Delta_1, \Delta_2, \Delta_3, \ldots).</mrow>
+        </md>
+        In der Tat: ein Element, das fast allen <m>X_i</m> angehört, gehört für ein gewisses <m>i</m> zu
+        <m>\Delta_i</m>, also zu <m>\FS_i \Delta_i</m>; und ein Element von <m>\FS_i \Delta_i</m> gehört
+        zu einem <m>\Delta_i</m>, also zu fast allen <m>X_i</m>.
+        Damit ist die Formel für <m>B_\infty</m> bewiesen, aus der die andere dualistisch folgt.
+    </p>
+
+    <p>
+        Wie aus der Definition folgt, bleiben die beiden Mengen <m>\Lim\sup X_i</m>,
+        <m>\Lim\inf X_i</m> bei Permutation der <m>X_i</m>, außerdem aber auch dann noch unverändert,
+        wenn man eine endliche Anzahl von Mengen hinzufügt, wegläßt oder durch andere Mengen ersetzt.
+    </p>
+
+    <p>
+        Ist ferner <m>Y_1, Y_2, \ldots</m> eine Teilfolge von <m>X_1, X_2, \ldots</m>, so ergibt sich
+        <md>
+            <mrow>\Lim\sup X_i \supseteq \Lim\sup Y_i \supseteq \Lim\inf Y_i \supseteq \Lim\inf X_i.</mrow>
+        </md>
+        Denn ein Element, das unendlich vielen <m>Y_i</m> angehört, gehört auch unendlich vielen
+        <m>X_i</m> an, und ein Element, das fast allen <m>X_i</m> angehört, gehört auch fast allen
+        <m>Y_i</m> an.
+        Wenn insbesondere <m>\Lim X_i</m> existiert, also die beiden äußeren Mengen der letzten Formel
+        übereinstimmen, so tun es auch die inneren, also existiert auch <m>\Lim Y_i</m> und zwar
+        <m>= \Lim X_i</m>.
+        Jede Teilfolge einer konvergenten Mengenfolge ist wieder konvergent und hat denselben Limes.
+    </p>
+
+    <p>
+        Wir geben einige Beispiele von konvergenten Folgen.
+        Wenn die <m>X_i</m> eine aufsteigende Folge bilden, d. h.
+        <md>
+            <mrow>X_1 \subseteq X_2 \subseteq \cdots,</mrow>
+        </md>
+        so ist
+        <md>
+            <mrow>\Delta_i = X_i, \quad \Sigma_i \subseteq \Sigma_{i+1},</mrow>
+        </md>
+        andererseits allgemein <m>\Sigma_i \supseteq \Sigma_{i+1}</m>, also
+        <m>\Sigma_i = \Sigma_{i+1} = \Sigma_1</m>.
+        Also ist
+        <md>
+            <mrow>A_\infty = \Sigma_1 = \mathfrak{S}(X_1, X_2, \ldots) = B_\infty,</mrow>
+            <mrow>\Lim X_i = \mathfrak{S}(X_1, X_2, \ldots).</mrow>
+        </md>
+        <!-- page 23 (PDF 37) -->Bilden die <m>X_i</m> eine absteigende Folge
+        (<m>X_1 \supseteq X_2 \supseteq \cdots</m>), so findet man ähnlich
+        <md>
+            <mrow>\Lim X_i = \mathfrak{D}(X_1, X_2, \ldots).</mrow>
+        </md>
+        Sind die <m>X_i</m> paarweise fremd, so ist <m>\Lim X_i = 0</m>.
+    </p>
+</section>
+
+<!-- Original: § 10. σ-Systeme und δ-Systeme. -->
+<section xml:id="ch1-sec-sigma-delta-systeme">
+    <title><m>\sigma</m>-Systeme und <m>\delta</m>-Systeme</title>
+
+    <p>
+        Wir nannten (<xref ref="ch1-sec-ringe-koerper" text="custom">§ 7</xref>) ein System von Mengen
+        einen Ring, wenn die Summe und der Durchschnitt zweier (also auch endlich vieler) Mengen des
+        Systems wieder dem System angehört.
+        Wir stellen jetzt die gleiche Forderung für eine <em>Folge</em> von Mengen des Systems; aber hier
+        ist es zweckmäßig, sie in zwei einzelne Forderungen für Summe und Durchschnitt zu trennen.
+    </p>
+
+    <!-- Original: unnumbered definition, set in spaced type, PDF 37 -->
+    <definition xml:id="ch1-def-sigma-delta-system">
+        <statement>
+            <p>
+                Ein System von Mengen heiße ein <term><m>\sigma</m>-System</term>, wenn die Summe jeder
+                Folge von Mengen des Systems wieder dem System angehört; ein
+                <term><m>\delta</m>-System</term>, wenn der Durchschnitt jeder Folge von Mengen des
+                Systems wieder dem System angehört.
+            </p>
+        </statement>
+    </definition>
+
+    <p>
+        In einem <m>\sigma</m>-System gehört auch die Summe zweier oder endlich vieler Mengen des
+        Systems dem System an, da man ja
+        <md>
+            <mrow>\mathfrak{S}(A, B) = \mathfrak{S}(A, B, A, B, A, B, \ldots)</mrow>
+        </md>
+        schreiben kann; ebenso in einem <m>\delta</m>-System der Durchschnitt.
+    </p>
+
+    <p>
+        Ein Ring oder Körper, der zugleich ein <m>\sigma</m>-System ist, heiße ein <m>\sigma</m>-Ring
+        oder <m>\sigma</m>-Körper, und entsprechend.
+    </p>
+
+    <p>
+        Wie in <xref ref="ch1-sec-ringe-koerper" text="custom">§ 7</xref> überzeugt man sich, daß es zu
+        einem gegebenen Mengensystem <m>\mathfrak{M}</m> ein kleinstes <m>\sigma</m>-System resp.
+        <m>\delta</m>-System gibt, in dem <m>\mathfrak{M}</m> enthalten ist; wir nennen es
+        <m>\mathfrak{M}_\sigma</m> resp. <m>\mathfrak{M}_\delta</m>.
+    </p>
+
+    <p>
+        Das System <m>\mathfrak{M}_\sigma</m> wird von den Mengen
+        <md>
+            <mrow>M_\sigma = \FS_i M_i = \mathfrak{S}(M_1, M_2, \ldots)</mrow>
+        </md>
+        gebildet, wo die <m>M_i</m> Mengen des Systems <m>\mathfrak{M}</m> sind.
+        In der Tat müssen diese Mengen jedem <m>\sigma</m>-System über <m>\mathfrak{M}</m> angehören;
+        andererseits bilden sie schon selbst ein <m>\sigma</m>-System, da nach dem assoziativen Gesetz die
+        Summe einer Folge von Mengen <m>M_\sigma</m> die Summe einer Doppelfolge von Mengen <m>M</m>, also
+        wieder ein <m>M_\sigma</m> ist.
+    </p>
+
+    <p>
+        Das System <m>\mathfrak{M}_\delta</m> besteht ebenso aus den Durchschnitten
+        <md>
+            <mrow>M_\delta = \FD_i M_i = \mathfrak{D}(M_1, M_2, \ldots)</mrow>
+        </md>
+        aus Folgen von Mengen des Systems <m>\mathfrak{M}</m>.
+    </p>
+
+    <!-- Original: unnumbered theorem, set in spaced type, PDF 37 -->
+    <theorem xml:id="ch1-thm-ring-sigma">
+        <statement>
+            <p>
+                Ist <m>\mathfrak{R}</m> ein Ring, so ist <m>\mathfrak{R}_\sigma</m> ebenfalls ein Ring
+                (also ein <m>\sigma</m>-Ring).
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Da wir bereits wissen, daß die Summe zweier Mengen aus <m>\mathfrak{R}_\sigma</m> wieder zu
+        <m>\mathfrak{R}_\sigma</m> gehört, so ist nur zu zeigen, daß für den Durchschnitt dasselbe gilt.
+        Sind
+        <md>
+            <mrow>A = \FS_i A_i, \quad B = \FS_k B_k</mrow>
+        </md>
+        <!-- page 24 (PDF 38) -->zwei Mengen aus <m>\mathfrak{R}_\sigma</m>, so ist nach dem distributiven
+        Gesetz
+        <md>
+            <mrow>\mathfrak{D}(A, B) = \FS_{ik} \mathfrak{D}(A_i, B_k)</mrow>
+        </md>
+        wieder eine Menge aus <m>\mathfrak{R}_\sigma</m>, da die Durchschnitte
+        <m>\mathfrak{D}(A_i, B_k)</m> dem Ringe <m>\mathfrak{R}</m> angehören und eine Doppelfolge
+        bilden.
+    </p>
+
+    <p>
+        Die Mengen von <m>\mathfrak{R}_\sigma</m> können, einfacher als im allgemeinen Falle, als Summen
+        <em>aufsteigender</em> Folgen von Mengen aus <m>\mathfrak{R}</m> dargestellt werden.
+        Denn statt <m>\FS_i A_i</m> kann man <m>\FS_i B_i</m> schreiben, wo
+        <md>
+            <mrow>B_i = \mathfrak{S}(A_1, A_2, \ldots, A_i)</mrow>
+        </md>
+        wieder dem Ringe <m>\mathfrak{R}</m> angehört und
+        <m>B_1 \subseteq B_2 \subseteq B_3 \subseteq \cdots</m> ist.
+    </p>
+
+    <p>
+        Ebenso ist <m>\mathfrak{R}_\delta</m> ein <m>\delta</m>-Ring und seine Mengen sind die
+        Durchschnitte absteigender Folgen von Mengen aus <m>\mathfrak{R}</m>.
+    </p>
+
+    <p>
+        Dagegen braucht, wenn <m>\mathfrak{K}</m> ein Körper ist, <m>\mathfrak{K}_\sigma</m> und
+        <m>\mathfrak{K}_\delta</m> kein Körper zu sein; in der Theorie der Punktmengen werden uns
+        Beispiele dafür begegnen.
+    </p>
+
+    <!-- Original: unnumbered theorem, set in spaced type, PDF 38 -->
+    <theorem xml:id="ch1-thm-sigma-koerper">
+        <statement>
+            <p>
+                Ein <m>\sigma</m>-Körper ist zugleich ein <m>\delta</m>-Körper, aber nicht umgekehrt.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        In der Tat, sei <m>\mathfrak{K}</m> ein <m>\sigma</m>-Körper; wir haben zu zeigen, daß der
+        Durchschnitt jeder Folge von Mengen <m>B_i</m> des Systems <m>\mathfrak{K}</m> wieder zu
+        <m>\mathfrak{K}</m> gehört.
+        Es ist erlaubt, diese Folge absteigend anzunehmen (<m>B_1 \supseteq B_2 \supseteq \cdots</m>).
+        Nun sei <m>M</m> eine zu <m>\mathfrak{K}</m> gehörige Menge über allen <m>B_i</m> (z. B.
+        <m>B_1</m> selbst).
+        Setzen wir
+        <md>
+            <mrow>M = A_i + B_i,</mrow>
+        </md>
+        so ist (<xref ref="ch1-sec-dualitaet" text="custom">§ 4</xref>)
+        <md>
+            <mrow>M \amp = A + B,</mrow>
+            <mrow>A = \mathfrak{S}(A_1, A_2, \ldots), \amp \quad B = \mathfrak{D}(B_1, B_2, \ldots).</mrow>
+        </md>
+        Auf Grund der Körpereigenschaft gehören nebst den <m>B_i</m> auch die <m>A_i</m> unserem System
+        an, auf Grund der <m>\sigma</m>-Eigenschaft auch <m>A</m> und auf Grund der Körpereigenschaft
+        wieder <m>B</m>.
+    </p>
+
+    <p>
+        Daß ein <m>\delta</m>-Körper nicht notwendig ein <m>\sigma</m>-Körper zu sein braucht, zeigt das
+        Beispiel aller beschränkten Mengen des Raumes.
+        Der obige Beweis kann in umgekehrter Richtung versagen, weil es zwar zu jeder absteigenden, nicht
+        aber zu jeder aufsteigenden Folge von Mengen eines Systems eine sie alle enthaltende Menge
+        <m>M</m> des Systems geben muß.<!-- Original: footnote 1 --><fn xml:id="ch1-fn-koerper-dualitaet">Die Körpereigenschaft ist dem Prinzip der Dualität gegenüber nicht invariant, da der in ihre Definition eingehende Begriff der Differenz die Summe vor dem Durchschnitt bevorzugt. Die Komplemente der Mengen eines Körpers bilden im allgemeinen keinen Körper.</fn>
+        Wenn aber ein <m>\delta</m>-Körper über jeder aufsteigenden Folge von Mengen eine sie alle
+        umfassende Menge, z. B. wenn er eine größte Menge enthält, so ist er auch ein
+        <m>\sigma</m>-Körper.<!-- As printed: the clause "über jeder aufsteigenden Folge ... Menge" has no verb of its own (PDF 38). -->
+    </p>
+
+    <p>
+        <!-- page 25 (PDF 39) -->Wir haben in diesem Paragraphen <m>\sigma</m>-Systeme und
+        <m>\delta</m>-Systeme, in <xref ref="ch1-sec-ringe-koerper" text="custom">§ 7</xref> Ringe
+        (<m>\rho</m>-Systeme) und Körper (<m>\kappa</m>-Systeme) erklärt; ein System kann nun mehrere
+        dieser Eigenschaften zugleich haben.
+        Wenn ein System z. B. gleichzeitig <m>\sigma</m>-System und <m>\delta</m>-System ist, so möge es
+        ein (<m>\sigma\delta</m>)-System oder (<m>\delta\sigma</m>)-System genannt werden.
+        Ein (<m>\rho\sigma</m>)-System ist ein <m>\sigma</m>-Ring, ein (<m>\kappa\sigma</m>)-System ein
+        <m>\sigma</m>-Körper.
+        Eine einfache explizite Darstellung der Mengen solcher Systeme, wie wir sie für Ringe, Körper,
+        <m>\sigma</m>-Systeme und <m>\delta</m>-Systeme angaben, scheint beim Zusammentreffen zweier von
+        den Eigenschaften <m>\kappa</m>, <m>\sigma</m>, <m>\delta</m> nicht vorhanden zu sein.
+        Betrachten wir z. B. das kleinste (<m>\sigma\delta</m>)-System über einem gegebenen System
+        <m>\mathfrak{M}</m>.
+        In dieses System, das wir <m>\mathfrak{M}_{(\sigma\delta)} = \mathfrak{M}_{(\delta\sigma)}</m>
+        nennen wollen, sind folgende Mengen aufzunehmen: die Mengen <m>M_\sigma</m>, Summen aus Folgen von
+        Mengen <m>M</m> (des Systems <m>\mathfrak{M}</m>); die Mengen <m>M_{\sigma\delta}</m>,
+        Durchschnitte aus Folgen von Mengen <m>M_\sigma</m>; die Mengen <m>M_{\sigma\delta\sigma}</m>,
+        Summen aus Folgen von Mengen <m>M_{\sigma\delta}</m> usw.
+        Diese Mengen bilden der Reihe nach das kleinste <m>\sigma</m>-System <m>\mathfrak{M}_\sigma</m>
+        über <m>\mathfrak{M}</m>, das kleinste <m>\delta</m>-System <m>\mathfrak{M}_{\sigma\delta}</m>
+        über <m>\mathfrak{M}_\sigma</m>, das kleinste <m>\sigma</m>-System
+        <m>\mathfrak{M}_{\sigma\delta\sigma}</m> über <m>\mathfrak{M}_{\sigma\delta}</m> usw.
+        Aber der Prozeß ist damit nicht beendigt: das ganze System
+        <md>
+            <mrow>\mathfrak{N} = \mathfrak{S}(\mathfrak{M}, \mathfrak{M}_\sigma, \mathfrak{M}_{\sigma\delta}, \mathfrak{M}_{\sigma\delta\sigma}, \ldots)</mrow>
+        </md>
+        ist in dem gesuchten System enthalten, weiter aber wieder <m>\mathfrak{N}_\sigma</m>,
+        <m>\mathfrak{N}_{\sigma\delta}</m>, <m>\mathfrak{N}_{\sigma\delta\sigma}, \ldots</m>, die Summe
+        <m>\mathfrak{P}</m> aller dieser Systeme, sodann <m>\mathfrak{P}_\sigma</m>,
+        <m>\mathfrak{P}_{\sigma\delta}</m>, <m>\mathfrak{P}_{\sigma\delta\sigma}, \ldots</m>, deren Summe
+        <m>\mathfrak{Q}</m>, schließlich die Summe
+        <md>
+            <mrow>\mathfrak{S}(\mathfrak{M}, \mathfrak{N}, \mathfrak{P}, \mathfrak{Q}, \ldots),</mrow>
+        </md>
+        darüber abermals das kleinste <m>\sigma</m>-System usw.
+        Wir erhalten damit nach einem Bildungsgesetz, das wir später als das der <em>wohlgeordneten
+        Mengen</em> kennen lernen werden, eine Menge von Systemen, die im allgemeinen keine Folge bilden,
+        und deren Gesamtsumme erst das uns vorschwebende System <m>\mathfrak{M}_{(\sigma\delta)}</m>
+        ergeben würde.
+    </p>
+
+    <p>
+        Wie aus <xref ref="ch1-sec-folgen-von-mengen" text="custom">§ 9</xref> hervorgeht, ist der
+        <em>obere Limes</em> einer Folge von Mengen <m>M</m> eine Menge <m>M_{\sigma\delta}</m>, der
+        <em>untere</em> eine Menge <m>M_{\delta\sigma}</m>.
+    </p>
+</section>
+
+<!-- Original: § 11. Folgen reeller Zahlen und Funktionen. -->
+<section xml:id="ch1-sec-folgen-reeller-zahlen">
+    <title>Folgen reeller Zahlen und Funktionen</title>
+
+    <p>
+        Jede reelle Zahl <m>x</m> bestimmt die beiden Mengen:<!-- Original: footnote 1 --><fn xml:id="ch1-fn-deutsche-buchstaben">Die deutschen Buchstaben bedeuten im folgenden Mengen, nicht Mengensysteme.</fn>
+        <md>
+            <mrow>X \amp = \text{Menge der reellen Zahlen} \lt x,</mrow>
+            <mrow>\mathfrak{X} \amp = \text{Menge der reellen Zahlen} \leqq x.</mrow>
+        </md>
+        Wenn die Menge <m>W</m> der reellen Zahlen in zwei (nichtverschwindende) Teilmengen derart zerlegt
+        ist (<m>W = U + V</m>), daß jede Zahl von <m>U</m> kleiner als jede Zahl von <m>V</m> ist, so hat
+        bekanntlich entweder die Menge <m>U</m> eine größte oder die Menge <m>V</m> eine kleinste Zahl
+        <m>x</m>; <m>U</m> ist <!-- page 26 (PDF 40) -->also entweder ein <m>\mathfrak{X}</m> oder ein
+        <m>X</m>.
+        Diese Eigenschaft, eine Folge der Einführung der irrationalen Zahlen, wird als
+        <em>Stetigkeit</em> (im <em>Dedekind</em>schen Sinne) der Menge <m>W</m> bezeichnet; wir werden in
+        der Theorie der geordneten Mengen darauf zurückzukommen haben.
+    </p>
+
+    <p>
+        Die Summe beliebig vieler <m>U</m> ist ein <m>U</m> oder die ganze Zahlenmenge <m>W</m>, der
+        Durchschnitt beliebig vieler <m>U</m> ist ein <m>U</m> oder Null.
+        Die Summe beliebig vieler <m>X</m> ist ein <m>X</m> oder <m>W</m>, der Durchschnitt endlich
+        vieler <m>X</m> ist ein <m>X</m>; der Durchschnitt beliebig vieler <m>\mathfrak{X}</m> ist ein
+        <m>\mathfrak{X}</m> oder Null, die Summe endlich vieler <m>\mathfrak{X}</m> ist ein
+        <m>\mathfrak{X}</m>.
+    </p>
+
+    <p>
+        Von den Zahlen <m>x_1, x_2, \ldots, x_m</m> sei <m>y = \min x_i</m> die kleinste,
+        <m>z = \max x_i</m> die größte.
+        Für die zugehörigen Mengen gilt dann offenbar
+        <md>
+            <mrow>Y \amp = \mathfrak{D} X_i, \amp \mathfrak{Y} \amp = \mathfrak{D} \mathfrak{X}_i,</mrow>
+            <mrow>Z \amp = \mathfrak{S} X_i, \amp \mathfrak{Z} \amp = \mathfrak{S} \mathfrak{X}_i.</mrow>
+        </md>
+        Betrachten wir sodann eine <em>Zahlenfolge</em> <m>x_1, x_2, \ldots, x_i, \ldots</m>
+        Wenn sie <em>nach unten beschränkt</em> ist, d. h., wenn es Zahlen <m>u</m> gibt, die kein
+        <m>x_i</m> übertreffen (<m>u \leqq x_i</m> für jedes <m>i</m>), so verschwindet
+        <m>\mathfrak{D} \mathfrak{X}_i</m> nicht und es gibt eine Zahl <m>y_1</m>, die größte dieser
+        Zahlen <m>u</m>, für welche
+        <md>
+            <mrow>\mathfrak{Y}_1 = \mathfrak{D} \mathfrak{X}_i.</mrow>
+        </md>
+        Diese Zahl <m>y_1</m>, die zu einer Zahlenfolge in derselben Beziehung steht wie das Minimum zu
+        endlich vielen Zahlen, heißt die <em>untere
+        Schranke</em><!-- Original: footnote 1 --><fn xml:id="ch1-fn-pasch">Die Bezeichnungsweise ist die von <em>M. Pasch</em>; vgl. auch Kap. VII, § 9<!-- XREF: ch7, § 9 -->.</fn>
+        der Zahlenfolge <m>x_1, x_2, \ldots</m>
+        Überdies ist
+        <md>
+            <mrow>Y_1 \subseteq \mathfrak{D} X_i \subseteq \mathfrak{D} \mathfrak{X}_i = \mathfrak{Y}_1,</mrow>
+        </md>
+        der Durchschnitt der Mengen <m>X_i</m> kann <m>Y_1</m> oder <m>\mathfrak{Y}_1</m> sein.
+    </p>
+
+    <p>
+        Entsprechend ist für eine nach oben beschränkte Zahlenfolge die obere Schranke <m>z_1</m> durch
+        <md>
+            <mrow>Z_1 = \mathfrak{S} X_i \subseteq \mathfrak{S} \mathfrak{X}_i \subseteq \mathfrak{Z}_1</mrow>
+        </md>
+        definiert.
+    </p>
+
+    <p>
+        Für eine nach unten beschränkte Zahlenfolge sei <m>y_i</m> die untere Schranke der Restfolge
+        <m>x_i, x_{i+1}, x_{i+2}, \ldots</m>
+        Wenn die <m>y_i</m> eine nach oben beschränkte Folge bilden, so sei <m>y</m> ihre obere Schranke;
+        <m>y</m> heißt die <em>untere Grenze</em> der Zahlenfolge <m>x_1, x_2, \ldots</m> und man schreibt
+        <md>
+            <mrow>y = \liminf x_i.</mrow>
+        </md>
+        Auf Grund der Formeln für die Schranken hat man
+        <md>
+            <mrow>Y_i \amp \subseteq \mathfrak{D}(X_i, X_{i+1}, \ldots) \subseteq \mathfrak{D}(\mathfrak{X}_i, \mathfrak{X}_{i+1}, \ldots) = \mathfrak{Y}_i,</mrow>
+            <mrow>Y \amp = \mathfrak{S} Y_i \subseteq \mathfrak{S} \mathfrak{Y}_i \subseteq \mathfrak{Y},</mrow>
+        </md>
+        also
+        <md>
+            <mrow>Y \subseteq \FS_i \mathfrak{D}(X_i, X_{i+1}, \ldots) \subseteq \FS_i \mathfrak{D}(\mathfrak{X}_i, \mathfrak{X}_{i+1}, \ldots) \subseteq \mathfrak{Y}</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>Y \subseteq \Lim\inf X_i \subseteq \Lim\inf \mathfrak{X}_i \subseteq \mathfrak{Y}.</mrow>
+        </md>
+        <!-- page 27 (PDF 41) -->Der untere Limes der Mengenfolge <m>X_i</m> oder <m>\mathfrak{X}_i</m>
+        bestimmt also die Zahl <m>y = \liminf x_i</m> in der Weise, daß er mit einer der beiden Mengen
+        <m>Y</m> oder <m>\mathfrak{Y}</m> identisch ist.
+    </p>
+
+    <p>
+        In gleicher Weise wird für
+        <md>
+            <mrow>z = \limsup x_i:</mrow>
+            <mrow>Z \subseteq \Lim\sup X_i \subseteq \Lim\sup \mathfrak{X}_i \subseteq \mathfrak{Z}.</mrow>
+        </md>
+        Dieser Zusammenhang rechtfertigt auch die Namen, die wir den betreffenden Mengen gegeben haben.
+    </p>
+
+    <p>
+        Ist die Zahlenfolge <em>beschränkt</em> (nach unten und nach oben), so existieren beide Zahlen
+        <m>y</m>, <m>z</m>.
+        Wenn beide gleich sind, ist die Zahlenfolge konvergent, <m>y = z = \lim x_i</m>; die Folge der
+        Mengen <m>X_i</m> oder <m>\mathfrak{X}_i</m> braucht zwar dann nicht konvergent zu sein, aber ihr
+        oberer und unterer Limes können sich höchstens um das eine Element <m>y</m> unterscheiden.
+        Dagegen folgt aus der Existenz von <m>\Lim X_i</m> oder <m>\Lim \mathfrak{X}_i</m> die Konvergenz
+        der Zahlenfolge.
+    </p>
+
+    <p>
+        Betrachten wir nunmehr eine in der beliebigen Menge <m>T</m> definierte <em>reelle
+        Funktion</em>, d. h. jedem Element <m>t</m> von <m>T</m> sei eine reelle Zahl <m>x = x(t)</m>
+        zugeordnet (vgl. <xref ref="ch2" text="custom">Kap. II</xref>).
+        Eine solche Funktion bestimmt<!-- Original: footnote 1 --><fn xml:id="ch1-fn-fuer-jedes-t">Sie bestimmt natürlich auch, für jedes <m>t</m>, die Menge der reellen Zahlen <m>\lt x(t)</m> und <m>\leqq x(t)</m>; aber deren Betrachtung würde gegenüber der vorigen durchaus nichts Neues ergeben. Statt also, bei festem <m>t</m>, alle <m>u</m> zu sammeln, die der Bedingung <m>u \lt x(t)</m> oder <m>u \leqq x(t)</m> genügen, sammeln wir bei festem <m>u</m> alle <m>t</m>.</fn>,
+        für jede reelle Zahl <m>u</m>, die beiden Mengen:
+        <md>
+            <mrow>X(u) \amp = \text{Menge derjenigen Elemente } t, \text{ für die } x(t) > u,</mrow>
+            <mrow>\mathfrak{X}(u) \amp = \text{Menge derjenigen Elemente } t, \text{ für die } x(t) \geqq u.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Fig. 2., set beside the following paragraph -->
+    <figure xml:id="ch1-fig-2">
+        <caption/>
+        <image source="ch1-figure-2" width="40%">
+            <description>
+                <p>
+                    A pair of axes: a horizontal axis with an arrow labelled t and a vertical axis with
+                    an arrow labelled x. A horizontal line at height u crosses a wavy curve, which rises
+                    to a high maximum, falls below the line to a minimum, rises above it again to a lower
+                    maximum and falls once more. Dotted vertical lines drop from the four crossing points
+                    to the t-axis, and the two stretches of the t-axis beneath the arcs that lie above
+                    the line are drawn thick.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Zur Veranschaulichung möge man etwa <m>T</m> als Menge der reellen Zahlen annehmen und die
+        Funktion <m>x = x(t)</m> in bekannter Weise mittels rechtwinkliger Koordinaten (<m>t</m>
+        Abszisse, <m>x</m> Ordinate) als Punktmenge (<q>Kurve</q>) in der Ebene repräsentieren.<!-- The text prints no reference to Fig. 2; the figure stands beside this paragraph. -->
+        Jeder reellen Zahl <m>u</m> entspricht eine der Abszissenachse parallele Gerade <m>x = u</m>; die
+        oberhalb dieser Geraden liegenden Punkte der Kurve geben, auf die Abszissenachse projiziert, die
+        Menge <m>X(u)</m> oder <m>\mathfrak{X}(u)</m>, je nachdem man die Schnittpunkte der Kurve mit
+        der Geraden ausschließt oder mitzählt.
+    </p>
+
+    <p>
+        Das System der Mengen <m>X(u)</m> und <m>\mathfrak{X}(u)</m>, für jedes <m>u</m>, bestimmt
+        seinerseits die Funktion, denn <m>\mathfrak{X}(u) - X(u)</m> ist die Menge derjenigen <m>t</m>,
+        für die <m>x(t) = u</m>.
+        Übrigens lassen sich die <m>X</m> durch die <m>\mathfrak{X}</m> ausdrücken
+        <!-- page 28 (PDF 42) -->und umgekehrt, so daß schon die Kenntnis des einen von beiden
+        Mengensystemen die Funktion bestimmt.<!-- Original: footnote 1 --><fn xml:id="ch1-fn-bedingungen">Die <m>X(u)</m> oder <m>\mathfrak{X}(u)</m> können nicht ganz beliebig angenommen werden: wir laden den Leser ein, die notwendigen und hinreichenden Bedingungen aufzustellen.</fn>
+        Wenn nämlich <m>k</m> alle natürlichen Zahlen durchläuft, so ist
+        <md>
+            <mrow>X(u) \amp = \FS_k X\left(u + \frac{1}{k}\right) = \FS_k \mathfrak{X}\left(u + \frac{1}{k}\right),</mrow>
+            <mrow>\mathfrak{X}(u) \amp = \FD_k X\left(u - \frac{1}{k}\right) = \FD_k \mathfrak{X}\left(u - \frac{1}{k}\right).</mrow>
+        </md>
+        Jedes <m>\mathfrak{X}</m> ist also Durchschnitt einer Folge von Mengen <m>X</m> oder ein
+        <m>X_\delta</m>, jedes <m>X</m> Summe einer Folge von Mengen <m>\mathfrak{X}</m> oder ein
+        <m>\mathfrak{X}_\sigma</m>.
+        Die Summe beliebig vieler <m>X</m> (bei festgehaltener Funktion <m>x(t)</m>) ist ein <m>X</m> oder
+        die ganze Menge <m>T</m>, der Durchschnitt endlich vieler <m>X</m> ist ein <m>X</m>; der
+        Durchschnitt beliebig vieler <m>\mathfrak{X}</m> ist ein <m>\mathfrak{X}</m> oder Null, die Summe
+        endlich vieler <m>\mathfrak{X}</m> ist ein <m>\mathfrak{X}</m>.<!-- The mark after the second "ein X" is faint in the scan (PDF 42); read as a semicolon, as in the same sentence on PDF 40. -->
+    </p>
+
+    <!-- PDF 42 has its right margin partly cut off in the scan; the last letter of "x_i(t) > u" is supplied. -->
+    <p>
+        Betrachten wir nun mehrere, in derselben Menge <m>T</m> definierte, reelle Funktionen
+        <m>x_i(t)</m> und zwar sogleich eine Folge solcher Funktionen, von der wir voraussetzen, daß die
+        Zahlen <m>x_i(t)</m> für jedes <m>t</m> eine beschränkte Zahlenfolge bilden.
+        Von dieser Zahlenfolge sei <m>y_1(t)</m> die untere, <m>z_1(t)</m> die obere Schranke, ferner
+        <md>
+            <mrow>y(t) = \liminf x_i(t), \quad z(t) = \limsup x_i(t).</mrow>
+        </md>
+        Die diesen Funktionen entsprechenden Mengen seien <m>Y_1(u)</m>, <m>\mathfrak{Y}_1(u)</m> usw.
+        Wiederum ist
+        <md>
+            <mrow>Y_1(u) \amp \subseteq \mathfrak{D} X_i(u) \subseteq \mathfrak{D} \mathfrak{X}_i(u) = \mathfrak{Y}_1(u),</mrow>
+            <mrow>Z_1(u) \amp = \mathfrak{S} X_i(u) \subseteq \mathfrak{S} \mathfrak{X}_i(u) \subseteq \mathfrak{Z}_1(u).</mrow>
+        </md>
+        Denn wenn <m>y_1(t) > u</m>, so ist, für alle <m>i</m>, <m>x_i(t) > u</m> (aber nicht umgekehrt);
+        wenn aber <m>y_1(t) \geqq u</m>, so ist, für alle <m>i</m>, <m>x_i(t) \geqq u</m> und umgekehrt.
+        Wenn ferner <m>z_1(t) > u</m>, so ist, für mindestens ein <m>i</m>, <m>x_i(t) > u</m> und
+        umgekehrt; ist hingegen, für mindestens ein <m>i</m>, <m>x_i(t) \geqq u</m>, so ist auch
+        <m>z_1(t) \geqq u</m> (aber nicht umgekehrt).
+    </p>
+
+    <p>
+        Auf Grund dieser Gleichungen gelangt man genau wie zuvor zu den folgenden
+        <md>
+            <mrow>Y(u) \amp \subseteq \Lim\inf X_i(u) \subseteq \Lim\inf \mathfrak{X}_i(u) \subseteq \mathfrak{Y}(u),</mrow>
+            <mrow>Z(u) \amp \subseteq \Lim\sup X_i(u) \subseteq \Lim\sup \mathfrak{X}_i(u) \subseteq \mathfrak{Z}(u).</mrow>
+        </md>
+        Hiermit sind allerdings die Mengen <m>Y(u)</m> usw. noch nicht bestimmt.
+        Läßt man aber <m>k</m> wieder alle natürlichen Zahlen durchlaufen, so ist
+        <md>
+            <mrow>Y(u) = \FS_k Y\left(u + \frac{1}{k}\right) \amp \subseteq \FS_k \Lim_i \inf X_i\left(u + \frac{1}{k}\right)</mrow>
+            <mrow>\amp \subseteq \FS_k \Lim_i \inf \mathfrak{X}_i\left(u + \frac{1}{k}\right) \subseteq \FS_k \mathfrak{Y}\left(u + \frac{1}{k}\right) = Y(u),</mrow>
+        </md>
+        <!-- page 29 (PDF 43) -->also
+        <md>
+            <mrow>Y(u) \amp = \FS_k \Lim_i \inf X_i\left(u + \frac{1}{k}\right) = \FS_k \Lim_i \inf \mathfrak{X}_i\left(u + \frac{1}{k}\right),</mrow>
+            <mrow>\mathfrak{Y}(u) \amp = \FD_k \Lim_i \inf X_i\left(u - \frac{1}{k}\right) = \FD_k \Lim_i \inf \mathfrak{X}_i\left(u - \frac{1}{k}\right),</mrow>
+            <mrow>Z(u) \amp = \FS_k \Lim_i \sup X_i\left(u + \frac{1}{k}\right) = \FS_k \Lim_i \sup \mathfrak{X}_i\left(u + \frac{1}{k}\right),</mrow>
+            <mrow>\mathfrak{Z}(u) \amp = \FD_k \Lim_i \sup X_i\left(u - \frac{1}{k}\right) = \FD_k \Lim_i \sup \mathfrak{X}_i\left(u - \frac{1}{k}\right).</mrow>
+        </md>
+        Um den Aufbau dieser Mengen festzustellen, bezeichnen wir alle <m>X_i(u)</m> mit <m>X</m>, alle
+        <m>\mathfrak{X}_i(u)</m> mit <m>\mathfrak{X}</m> und erinnern uns, daß der obere Limes einer
+        Folge von Mengen <m>M</m> ein <m>M_{\sigma\delta}</m>, der untere ein <m>M_{\delta\sigma}</m> ist
+        (<xref ref="ch1-sec-sigma-delta-systeme" text="custom">§ 10</xref>).
+        Danach sind
+        <md>
+            <mrow>Y(u), \quad \mathfrak{Y}(u), \quad Z(u), \quad \mathfrak{Z}(u)</mrow>
+        </md>
+        Mengen der Form
+        <md>
+            <mrow>X_{\delta\sigma}, \quad X_{\delta\sigma\delta}, \quad X_{\sigma\delta\sigma}, \quad X_{\sigma\delta}</mrow>
+        </md>
+        oder
+        <!-- The first comma in this line is faint in the scan (PDF 43) and looks like a full stop. -->
+        <md>
+            <mrow>\mathfrak{X}_{\delta\sigma}, \quad \mathfrak{X}_{\delta\sigma\delta}, \quad \mathfrak{X}_{\sigma\delta\sigma}, \quad \mathfrak{X}_{\sigma\delta}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Wir wollen noch für eine Summe zweier Funktionen
+        <md>
+            <mrow>x_{12}(t) = x_1(t) + x_2(t)</mrow>
+        </md>
+        die zugehörigen Mengen ermitteln.
+        Die Ungleichung <m>x_{12}(t) > u</m> ist, für jedes einzelne <m>t</m>, mit der Existenz zweier
+        rationaler Zahlen <m>r_1, r_2</m> gleichwertig, die den Bedingungen
+        <md>
+            <mrow>x_1(t) > r_1, \quad x_2(t) > r_2, \quad r_1 + r_2 > u</mrow>
+        </md>
+        genügen (man wähle, wenn <m>x_1 + x_2 > u</m>, erst <m>r_1</m> und dann <m>r_2</m> den
+        Ungleichungen <m>x_1 > r_1 > u - x_2</m> und <m>x_2 > r_2 > u - r_1</m> entsprechend; wenn
+        umgekehrt zwei solche rationalen Zahlen existieren, so ist <m>x_1 + x_2 > u</m>).
+        Demnach ist
+        <md>
+            <mrow>X_{12}(u) = \mathfrak{S}\mathfrak{D}[X_1(r_1), X_2(r_2)],</mrow>
+        </md>
+        die Summe über alle rationalen Zahlen <m>r_1, r_2</m> erstreckt, deren Summe <m>> u</m>; man sieht
+        leicht, daß auch
+        <md>
+            <mrow>X_{12}(u) = \mathfrak{S}\mathfrak{D}[\mathfrak{X}_1(r_1), \mathfrak{X}_2(r_2)].</mrow>
+        </md>
+        Die Menge <m>\mathfrak{X}_{12}(u)</m> erhält man am einfachsten durch Betrachtung ihres
+        Komplements <m>T - \mathfrak{X}_{12}(u)</m>, der Menge derjenigen <m>t</m>, wo
+        <m>x_{12}(t) \lt u</m>; diese Ungleichung ist mit der Existenz zweier rationaler Zahlen
+        gleichwertig, für die
+        <md>
+            <mrow>x_1(t) \lt \rho_1, \quad x_2(t) \lt \rho_2, \quad \rho_1 + \rho_2 \lt u.</mrow>
+        </md>
+        Man erhält demgemäß
+        <md>
+            <mrow>T - \mathfrak{X}_{12}(u) = \mathfrak{S}\mathfrak{D}[T - \mathfrak{X}_1(\rho_1), T - \mathfrak{X}_2(\rho_2)]</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>\mathfrak{X}_{12}(u) = \mathfrak{D}\mathfrak{S}[\mathfrak{X}_1(\rho_1), \mathfrak{X}_2(\rho_2)]</mrow>
+        </md>
+        <!-- page 30 (PDF 44) -->und ebenso
+        <md>
+            <mrow>\mathfrak{X}_{12}(u) = \mathfrak{D}\mathfrak{S}[X_1(\rho_1), X_2(\rho_2)],</mrow>
+        </md>
+        die Durchschnitte über alle rationalen Zahlen <m>\rho_1</m>, <m>\rho_2</m> mit einer Summe
+        <m>\lt u</m> erstreckt.
+    </p>
+
+    <p>
+        Wenn wir für den Augenblick die Summe und den Durchschnitt <em>endlich</em> vieler Mengen
+        <m>M</m> mit <m>M_s</m>, <m>M_d</m> bezeichnen, und wenn wir beachten, daß die genannten
+        rationalen Zahlenpaare in eine Folge angeordnet werden können
+        (Kap. III, § 5<!-- XREF: ch3, § 5 -->), so ist also <m>X_{12}</m> ein <m>X_{d\sigma}</m> oder
+        <m>\mathfrak{X}_{d\sigma}</m>, <m>\mathfrak{X}_{12}</m> ein <m>X_{s\delta}</m> oder
+        <m>\mathfrak{X}_{s\delta}</m>.
+    </p>
+
+    <p>
+        Wir wollen diese Resultate noch etwas vereinfachen.
+        Sagen wir kurz, eine Funktion <m>x(t)</m> ist von der Klasse <m>(M, \mathfrak{M})</m>, wenn jedes
+        <m>X(u)</m> ein <m>M</m> und jedes <m>\mathfrak{X}(u)</m> ein <m>\mathfrak{M}</m> ist, wobei
+        <m>M</m> und <m>\mathfrak{M}</m>, die natürlich Teilmengen von <m>T</m> bedeuten, gewisse
+        Mengensysteme durchlaufen sollen.
+        Nehmen wir jetzt insbesondere an, daß <em>die <m>M</m> einen <m>\sigma</m>-Ring und die
+        <m>\mathfrak{M}</m> einen <m>\delta</m>-Ring bilden</em>.<!-- Original: footnote 1 --><fn xml:id="ch1-fn-stetige-funktionen">Beispielsweise, unter Bezugnahme auf spätere Betrachtungen (<xref ref="ch9" text="custom">Kap. IX</xref>): die <m>M</m> seien mit den Relativgebieten in <m>T</m>, die <m>\mathfrak{M}</m> mit den in <m>T</m> abgeschlossenen Mengen identisch; die Funktionen der Klasse <m>(M, \mathfrak{M})</m> sind dann die stetigen Funktionen. Hier ist auch die nachherige Annahme erfüllt, daß die <m>M</m> und <m>\mathfrak{M}</m> Komplemente von einander sein sollen.</fn>
+        Suchen wir dann für die bisher abgeleiteten Mengen die einfachste Darstellung: z. B. ist
+        <m>Y(u)</m> ein <m>M_{\delta\sigma}</m> oder <m>\mathfrak{M}_{\delta\sigma}</m>, da aber
+        <m>\mathfrak{M}_\delta</m> ein <m>\mathfrak{M}</m> ist, auch ein <m>\mathfrak{M}_\sigma</m>;
+        <m>X_{12}(u)</m> ist ein <m>M_{d\sigma} = M_\sigma = M</m>.
+        Man erkennt auf diese Weise: die Summe zweier Funktionen der Klasse <m>(M, \mathfrak{M})</m> ist
+        von derselben Klasse; der untere Limes <m>y(t)</m> einer Folge von Funktionen der Klasse
+        <m>(M, \mathfrak{M})</m> ist von der Klasse <m>(\mathfrak{M}_\sigma, \mathfrak{M}_{\sigma\delta})</m>,
+        der obere Limes <m>z(t)</m> von der Klasse <m>(M_{\delta\sigma}, M_\delta)</m>.
+        Die Summe zweier unterer Limites ist wieder von der Klasse
+        <m>(\mathfrak{M}_\sigma, \mathfrak{M}_{\sigma\delta})</m>, da ja auch die
+        <m>\mathfrak{M}_\sigma</m> einen <m>\sigma</m>-Ring, die <m>\mathfrak{M}_{\sigma\delta}</m> einen
+        <m>\delta</m>-Ring bilden.
+        Der Limes <m>x'(t)</m> einer konvergenten Folge von Funktionen <m>x(t)</m> der Klasse
+        <m>(M, \mathfrak{M})</m> ist, da er sowohl ein <m>y(t)</m> wie ein <m>z(t)</m> ist, von der Klasse
+        <m>(\mathfrak{M}_\sigma, M_\delta)</m>; der Limes <m>x''(t)</m> einer konvergenten Folge von
+        Funktionen <m>x'(t)</m> ist von der Klasse <m>(M_{\delta\sigma}, \mathfrak{M}_{\sigma\delta})</m>
+        usw.
+    </p>
+
+    <p>
+        Nehmen wir noch weiter an, daß <em>die <m>M</m> und <m>\mathfrak{M}</m> Komplemente
+        voneinander seien</em> (jedes <m>T - M</m> ist ein <m>\mathfrak{M}</m>, jedes
+        <m>T - \mathfrak{M}</m> ein <m>M</m>).
+        Dann ist <m>-x(t)</m> von der Klasse <m>(T - \mathfrak{M}, T - M) = (M, \mathfrak{M})</m>, also von
+        derselben Klasse wie <m>x(t)</m>; auch die Differenz zweier solcher Funktionen <m>x(t)</m> ist von
+        derselben Klasse.
+        Der negative untere Limes <m>-y(t)</m> ist von derselben Klasse
+        <m>(T - \mathfrak{M}_{\sigma\delta}, T - \mathfrak{M}_\sigma) = (M_{\delta\sigma}, M_\delta)</m> wie
+        ein oberer Limes; was auch aus der Formel <m>-y(t) = \limsup\left(-x_i(t)\right)</m> hervorgeht.
+        Die Summe zweier Funktionen <m>z(t)</m>, oder die Differenz <m>z(t) - y(t)</m> ist von derselben
+        Klasse <m>(M_{\delta\sigma}, M_\delta)</m>; insbesondere ist die Menge der Elemente <m>t</m>, wo
+        <m>z(t) - y(t) > 0</m>, eine Menge <m>M_{\delta\sigma}</m>.
+        Das heißt <!-- page 31 (PDF 45) -->aber: <em>die Menge der Elemente <m>t</m>, wo eine Folge von
+        Funktionen der Klasse <m>(M, \mathfrak{M})</m> nicht konvergiert, ist ein
+        <m>M_{\delta\sigma}</m>, also die Menge derer, wo sie konvergiert, ein
+        <m>\mathfrak{M}_{\sigma\delta}</m></em>.
+    </p>
+
+    <p>
+        Wir hatten dabei allerdings vorausgesetzt, daß die <m>x_i(t)</m> für jedes <m>t</m> eine
+        beschränkte Zahlenfolge bilden; diese Einschränkung läßt sich durch eine Abbildung der Menge aller
+        reellen Zahlen auf ein endliches Intervall leicht beseitigen.
+        Ordnen wir z. B. jeder Funktion <m>x(t)</m> die Funktion
+        <md>
+            <mrow>\xi(t) = \frac{2}{\pi} \operatorname{arctg} x(t) \qquad (-1 \lt \xi(t) \lt 1)</mrow>
+        </md>
+        zu.
+        Die Menge der Elemente <m>t</m>, wo <m>\xi(t) > v</m>, ist ein <m>X(u)</m> oder <m>T</m> oder 0;
+        ebenso die Menge der <m>t</m>, wo <m>\xi(t) \geqq v</m>, ein <m>\mathfrak{X}(u)</m> oder <m>T</m>
+        oder 0.
+        Wenn wir also den Mengen <m>M</m>, <m>\mathfrak{M}</m> nötigenfalls die beiden Mengen <m>T</m> und
+        0 hinzufügen, so ist mit <m>x(t)</m> auch <m>\xi(t)</m> von der Klasse <m>(M, \mathfrak{M})</m>.
+        Ist dann <m>x_i(t)</m> eine beliebige Folge von Funktionen, so braucht
+        <m>y(t) = \liminf x_i(t)</m> nicht für jedes <m>t</m> zu existieren oder es kann, wie man in
+        bekannter Weise zu definieren pflegt, einen der Werte <m>\pm\infty</m> haben, während
+        <m>\eta(t) = \liminf \xi_i(t)</m> immer existiert und entweder gleich
+        <m>\frac{2}{\pi} \operatorname{arctg} y(t)</m> oder aber gleich <m>\pm 1</m> ist.<!-- The comma after "es kann" is faint in the scan (PDF 45) and looks like a full stop. -->
+        Entsprechendes gilt für <m>z(t)</m> und <m>\zeta(t)</m>.
+        Die Konvergenzmenge der <m>x_i(t)</m> ist also die Konvergenzmenge der <m>\xi_i(t)</m> mit
+        Ausschluß derjenigen <m>t</m>, wo <m>\eta(t) = \zeta(t) = \pm 1</m> ist, oder der Durchschnitt der
+        Konvergenzmenge der <m>\xi_i(t)</m> mit der Menge derjenigen <m>t</m>, wo gleichzeitig
+        <m>\eta(t) > -1</m> und <m>\zeta(t) \lt 1</m>.
+        Die Ungleichung <m>\eta(t) > -1</m> ist für eine Menge <m>\mathfrak{M}_\sigma</m> erfüllt, weil
+        <m>\eta(t)</m> wie <m>y(t)</m> von der Klasse
+        <m>(\mathfrak{M}_\sigma, \mathfrak{M}_{\sigma\delta})</m> ist; <m>\zeta(t) \lt 1</m> für eine Menge
+        <m>T - M_\delta = \mathfrak{M}_\sigma</m>; also ist die Konvergenzmenge der Folge <m>x_i(t)</m>
+        eine Menge
+        <m>\mathfrak{D}(\mathfrak{M}_{\sigma\delta}, \mathfrak{M}_\sigma, \mathfrak{M}_\sigma) = \mathfrak{M}_{\sigma\delta}</m>.
+    </p>
+
+    <p>
+        Wenn die Mengen <m>N</m> ein (<m>\sigma\delta</m>)-System bilden und ihre eigenen Komplemente
+        sind<!-- Original: footnote 1 --><fn xml:id="ch1-fn-messbar">Diese Voraussetzung trifft auf die im <em>Lebesgue</em>schen Sinne meßbaren Mengen zu (<xref ref="ch10" text="custom">Kap. X</xref>); die Funktionen der Klasse <m>(N, N)</m> sind die <q>meßbaren</q> Funktionen.</fn>
+        (<m>T - N</m> ist wieder ein <m>N</m>), so hat eine Folge von Funktionen der Klasse
+        <m>(N, N)</m> als oberen und unteren Limes wieder eine Funktion der Klasse <m>(N, N)</m>; im
+        Konvergenzfalle ist der Limes wieder eine solche Funktion; die Menge der Konvergenzstellen ist
+        eine Menge <m>N</m>.
+    </p>
+</section>
 </chapter>
