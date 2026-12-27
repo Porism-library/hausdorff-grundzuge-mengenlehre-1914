@@ -1,0 +1,19 @@
+# Transcription conventions: Grundzüge der Mengenlehre
+
+One reading of every glyph for the whole book, so that entries transcribed separately agree.
+Started from the survey's glyph census; reviewers add rules and settle open ones here.
+
+The places in the scan these rules were read from are pictured in the catalog: `surveys/hausdorff-grundzuge-mengenlehre-1914-glyphs.png`.
+
+## Glyphs
+
+- **set inclusion ⊂ / order <**: The set-inclusion sign is flatter and wider with a rounded vertex (like a squashed ⊂); the ordinary order sign < has straight arms meeting in a sharp point. Hausdorff says (PDF 17) the set signs only resemble < > and are to be kept distinct. Write the set sign \subset / \supset, and the order sign < / >. Context agrees: the set sign stands between sets, the order sign between numbers, types or elements of an ordered set. Write: `\subset, \supset; <, >`. (see PDF 17, 18, 84)
+- **set inclusion ⊆ / ≦**: With the double bar under it, the set sign (A ≦ B, 'A ist Teilmenge von B') cannot be told from the numeric ≦ at 150 dpi: both show an angle over two bars. Decide by meaning: between sets write \subseteq / \supseteq; between numbers, order types, ordinals or elements of an ordered set write \leqq / \geqq (double bar, as printed). A reviewer should confirm that the double-barred set sign is really a separate glyph. Write: `\subseteq, \supseteq; \leqq, \geqq`. (see PDF 17, 40) **Not settled: a reviewer decides; until then, flag each occurrence.**
+- **a / α**: Italic a has a straight right stem and leans; α is rounder, nearly upright, with the right side open and a small tail ending to the right. α is an ordinal or order type, a an element. Write: `a, \alpha`. (see PDF 118)
+- **o / σ**: σ has a horizontal tail out to the upper right; o (and the digit 0) is a closed oval with no tail. Write: `o, \sigma`. (see PDF 37)
+- **w / ω**: ω is round with two bowls and no serifs, sitting on the line like a wide w with curved strokes; it is always the ordinal ω (also ω_1, ω_α, ω*). Lower-case italic w is not used as a variable in the passages seen; capital italic W is the set W(α). Write: `w, \omega`. (see PDF 118)
+- **Fraktur small letters (cardinals)**: Cardinal numbers are Fraktur 𝔞, 𝔟, 𝔠, 𝔡 ..., heavier and more angular than italic a, b. Write \mathfrak{a}, \mathfrak{b}. Not to be read as italic letters. Write: `\mathfrak{a}, \mathfrak{b}, \mathfrak{c}`. (see PDF 61)
+- **Fraktur capitals 𝔖 𝔇 𝔛 𝔜**: Sum and intersection are Fraktur 𝔖 and 𝔇; systems and limit sets use Fraktur 𝔛, 𝔜, 𝔐, 𝔅 ... Write \mathfrak{S}, \mathfrak{D}, \mathfrak{X}, \mathfrak{Y}. The plain Greek Σ is used only for a sum of disjoint sets and for numeric sums. Write: `\mathfrak{S}, \mathfrak{D}, \mathfrak{X}, \mathfrak{Y}`. (see PDF 40, 20)
+- **⋚ (stacked less-equal-greater)**: A three-line sign: < over = over >, meaning 'according as less, equal or greater'. Write \lesseqgtr (and \gtreqless for the inverted form). Write: `\lesseqgtr`. (see PDF 118) **Not settled: a reviewer decides; until then, flag each occurrence.**
+- **η / n**: η (order type of the rationals) has a long descender on its right stroke below the baseline; italic n (a finite type or natural number) sits entirely on the baseline. Both occur side by side in 'η = η + η = η2 = ηn' (PDF 114). The OCR reads η as n throughout; always read from the image. Write: `\eta, n`. (see PDF 114, 118)
+- **ℵ (aleph)**: Hebrew aleph, 'Alef', for infinite cardinals: ℵ_0, ℵ_1, ℵ_α, 2^{ℵ_0}; ℵ without subscript is the power of the continuum. Write \aleph. Write: `\aleph_0`. (see PDF 13, 73)
