@@ -1,0 +1,46 @@
+entry: appendix
+decisions:
+  - pdf_page: 467
+    where: "the whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the page (S. 453: Kap. I § 8, § 9, Kap. II § 1, Kap. III § 1, § 2) prints no display formula; the inline formulas are inline on the page too"
+  - pdf_page: 477
+    where: "Kap. VIII § 5, note to S. 290, display after 'so ist in diesem Falle'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\overline{xy}", "\\overset{\\frown}{xy}"]
+    note: "the page prints an arc over xy here, not the bar used for the distance in the note to S. 288; now kept as printed (\\overset{\\frown}{xy}^2), and the comment says so"
+  - pdf_page: 479
+    where: "Kap. VIII § 9, note to S. 320, first sentence, after 'Youngschen Satzes'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints a full stop before lower-case 'die'. Under the misprinted-punctuation rule it is kept as printed, with a comment, where the file had put in a comma"
+  - pdf_page: 479
+    where: "Kap. VIII § 9, display after 'wobei', A = S(A_0; A_1, A_2, ...)"
+    reviewers: [codex, claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints a semicolon after A_0, and the file's own comment said so. Now kept as printed with a comment, where the file had put in a comma"
+  - pdf_page: 480
+    where: "Kap. VIII § 9, display D(G_1, G_2, G_3, ...) = D(A_0, B_0, C_0, ...);"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "at 150 dpi the mark after G_3 looks like the other commas, so the comma stays. A comment now records that a reviewer saw a semicolon-like mark there. A higher zoom could not be made, because shell commands (./scan zoom) were blocked in this session"
+  - pdf_page: 486
+    where: "Kap. X § 1, class assignment 'der Klasse B, A; A zugewiesen'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page plainly prints a semicolon after the first A. Now kept as printed with a comment, where the file had put in a comma"
+summary: "Six findings. The display check for PDF 467 was a false alarm. Four fixes keep printed misprints and the arc accent as printed, where the file had normalised them. One comment was added at G_3 on PDF 480. Shell commands were blocked, so the marks were judged on the 150 dpi page images without ./scan zoom; the G_3 mark could not be zoomed."
