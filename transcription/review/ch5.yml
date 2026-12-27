@@ -1,0 +1,54 @@
+entry: ch5
+decisions:
+  - pdf_page: 118
+    where: "§ 2, display 'α ⋛ β'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints > over = over <; \\gtreqless is what conventions.md prescribes. Flagged only because the ⋚ rule is still marked unsettled; the reading itself agrees with the scan."
+  - pdf_page: 118
+    where: "§ 2, '(a_ξ ⋚ a_η für ξ ⋚ η)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Both signs are order signs < over = over >, written \\lesseqgtr as the conventions say; flagged only because the rule is unsettled."
+  - pdf_page: 136
+    where: "§ 5, 'jede der drei Relationen α ⋚ β möglich ist'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Order sign < over = over >, written \\lesseqgtr; matches the page."
+  - pdf_page: 137
+    where: "§ 5, 'so folgt aus 𝔞 ⋚ 𝔟 auch α ⋚ β'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Both are order signs between cardinals and ordinals, written \\lesseqgtr; matches the page."
+  - pdf_page: 144
+    where: "§ 6, proof of Satz I, 'a_η ein ausgezeichnetes Element'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "Zoomed at 300 dpi: the word is in ordinary type, not letterspaced. Removed the <em>."
+  - pdf_page: 144
+    where: "§ 6, proof of Satz I, 'für ξ < η, a_ξ ⋚ a_η sein'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Order sign between elements, written \\lesseqgtr; matches the page."
+  - pdf_page: 150
+    pdf_pages: [150, 151]
+    where: "§ 7, Zermelo's proof: after IV '⋛ A', VI '⋛ A′', proof of VII 'B ⋛ A_i', VIII 'A ⋚ B', and the second sign of 'A ⋚ B für A ⋛ B'"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\gtreqless", "\\mathrel{\\substack{\\supset\\\\=\\\\\\subset}}"]
+    note: "These are stacked set-inclusion signs (⊃ over = over ⊂; ⊂ over = over ⊃ in VIII), as the transcriber's own comments said and the context needs (sets of the chain 𝔎). They had been written with order-sign macros, which conventions.md forbids (set signs kept apart from < >) and which in the definition after VIII turned 'reverse inclusion' into 'reverse order'. Now stacked from \\supset, =, \\subset with \\mathrel{\\substack{...}}; the first sign of 'A ⋚ B für ...' is an order sign and stays \\lesseqgtr. A person settling the open ⋚ rule in conventions.md may want to fix this set form book-wide (or add a macro for it)."
+summary: "Two real errors fixed: an added emphasis on 'ausgezeichnetes' (PDF 144) and five stacked set-inclusion signs in Zermelo's proof (PDF 150–151) that had been written with order-sign macros. They are now stacked from \\supset, =, \\subset. The other ⋚/⋛ flags are order signs that already match the page. The book-wide ⋚ rule (and how to write its set form) is still open in conventions.md for a person to settle."

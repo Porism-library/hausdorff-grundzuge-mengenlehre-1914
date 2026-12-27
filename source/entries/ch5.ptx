@@ -1,8 +1,2669 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: V. Wohlgeordnete Mengen. Ordnungszahlen -->
+<!-- Original: Fünftes Kapitel. Wohlgeordnete Mengen. Ordnungszahlen. -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Wohlgeordnete Mengen. Ordnungszahlen</title>
+
+<!-- page 101 (PDF 115): the chapter begins in mid-page, below the end of Chapter IV -->
+<!-- Original: § 1. Wohlordnung. -->
+<section xml:id="ch5-sec-wohlordnung">
+    <title>Wohlordnung</title>
+
     <p>
-        Not yet transcribed (printed pages 101-139).
+        Bei dem Versuch (<xref ref="ch4-sec-ordnung" text="custom">Kap. IV, § 1</xref>), die
+        Eigenschaften der natürlichen Zahlenreihe auf unendliche Mengen zu übertragen, haben wir
+        zunächst das Moment der <em>Ordnung</em> berücksichtigt.
+        Die Zahlenreihe ist aber eine sehr spezielle geordnete Menge, und ihre Funktion als
+        Instrument zum Zählen knüpft sich gerade an eine solche spezielle Eigenschaft, daß nämlich,
+        wenn man bis <m>n</m> gezählt hat, nunmehr eine nächstfolgende Zahl <m>n + 1</m> an die
+        Reihe kommt.
+        Anders ausgedrückt: wir haben hier eine geordnete Menge <m>A</m> von der Beschaffenheit, daß
+        bei jeder Zerlegung <m>A = P + Q</m> das Endstück <m>Q</m> (falls es Elemente enthält) ein
+        <em>erstes</em> Element hat.
+        Diese Eigenschaft übertragen wir auf beliebige Mengen.
+        Eine geordnete Menge <m>A</m>
+        <!-- page 102 (PDF 116) -->heiße <em>wohlgeordnet</em> und ihr Ordnungstypus eine
+        <em>Ordnungszahl</em>, <em>wenn jedes von Null verschiedene Endstück ein erstes Element
+        hat</em>.
     </p>
+
+    <p>
+        Wir können auch sagen: <m>A</m> <em>ist wohlgeordnet, wenn jede von Null verschiedene
+        Teilmenge</em> <m>A'</m> <em>ein erstes Element hat</em>.
+        Diese Bedingung ist ja offenbar hinreichend, aber auch notwendig; denn
+        (<xref ref="ch4-sec-stuecke" text="custom">Kap. IV, § 4</xref>) <m>A'</m> bestimmt das mit ihm
+        koinitiale Endstück, dessen erstes Element auch das erste Element von <m>A'</m> ist.
+        Es ist in der Definition eingeschlossen, daß auch <m>A</m> selbst ein erstes Element haben
+        muß.
+        <em>Jedes Anfangsstück der wohlgeordneten Menge ist, wenn nicht</em> <m>A</m>
+        <em>selbst, eine Anfangsstrecke</em>, denn dann hat <m>A - A'</m> ein erstes Element
+        <m>a</m> und es ist <m>A' = A^a</m>.
+    </p>
+
+    <p>
+        Jede endliche Menge ist wohlgeordnet; wir betrachten auch die Nullmenge als wohlgeordnet.
+        <m>0, 1, 2, \ldots</m> sind also Ordnungszahlen.
+    </p>
+
+    <p>
+        Die natürliche Zahlenreihe ist wohlgeordnet, also auch <m>\omega</m> ist eine Ordnungszahl.
+        Das Gleiche gilt von <m>\omega + n</m>, <m>\omega + \omega</m> u. dgl., während die Typen
+        <m>\omega^*, \eta, \lambda</m> keine Ordnungszahlen sind.
+        In einer wohlgeordneten Menge gibt es keine Teilmenge vom Typus <m>\omega^*</m> (auch dies
+        könnte als Definition genommen werden).
+    </p>
+
+    <p>
+        Jede Teilmenge einer wohlgeordneten Menge ist wohlgeordnet.
+    </p>
+
+    <p>
+        <em>Eine Summe wohlgeordneter Mengen über ein wohlgeordnetes Argument ist
+        wohlgeordnet.</em>
+        Denn ist
+        <md>
+            <mrow>A = \sum_i^J A_i,</mrow>
+        </md>
+        wo <m>J</m> und die <m>A_i</m> wohlgeordnet sind, so hat <m>A</m>, falls <m>\supset 0</m>, ein
+        erstes Element.
+        Ist nämlich <m>K</m> die Menge der Indices <m>i</m>, für die <m>A_i \supset 0</m>, so ist
+        <md>
+            <mrow>A = \sum_k^K A_k;</mrow>
+        </md>
+        nun hat <m>K</m> ein erstes Element <m>k_0</m> (als Teilmenge von <m>J</m>) und
+        <m>A_{k_0}</m> ein erstes Element, das denn auch das erste Element von <m>A</m> ist.
+        Jede Teilmenge <m>A'</m> von <m>A</m> ist wieder eine solche Summe
+        <md>
+            <mrow>A' = \sum_i^J \mathfrak{D}(A_i, A') = \sum_i^J A_i',</mrow>
+        </md>
+        wo <m>J</m> und die <m>A_i' (\subseteq A_i)</m> wohlgeordnet sind, und hat also, falls
+        <m>\supset 0</m>, ein erstes Element; demnach ist <m>A</m> wohlgeordnet.
+    </p>
+
+    <p>
+        Läßt man die Summanden ähnlich werden, so folgt: <em>ein Produkt wohlgeordneter Mengen ist
+        wohlgeordnet.</em>
+    </p>
+
+    <p>
+        Eine Summe von Ordnungszahlen mit wohlgeordnetem Argument und ein Produkt von Ordnungszahlen
+        ist also wieder eine Ordnungszahl.
+        Beispiele: <m>\omega + n</m>, <m>\omega + \omega</m>, <m>\omega n</m>,
+        <m>\omega\omega = \omega^2</m>, <m>\omega^n</m>,
+        <md>
+            <mrow>\sum_n \omega^n = \omega + \omega^2 + \omega^3 + \ldots \text{ usw.}</mrow>
+        </md>
+    </p>
+</section>
+
+<!-- page 103 (PDF 117) -->
+<!-- Original: § 2. Die Vergleichbarkeit der Ordnungszahlen. -->
+<section xml:id="ch5-sec-vergleichbarkeit">
+    <title>Die Vergleichbarkeit der Ordnungszahlen</title>
+
+    <p xml:id="ch5-p-abschnitt-rest">
+        Jedes Element <m>x</m> einer von <m>0</m> verschiedenen wohlgeordneten Menge <m>A</m>
+        bestimmt die Anfangsstrecke
+        <md>
+            <mrow>X = A^x</mrow>
+        </md>
+        der Elemente <m>\lt x</m> und das Endintervall
+        <md>
+            <mrow>A - X = \{x\} + A_x</mrow>
+        </md>
+        der Elemente <m>\geqq x</m>; wir nennen hier (im Anschluß an die <em>Cantor</em>schen
+        Bezeichnungen) <m>X</m> auch den durch <m>x</m> bestimmten <em>Abschnitt</em>,
+        <m>A - X</m> den durch <m>x</m> bestimmten <em>Rest</em> von <m>A</m>.
+        Es ist stets <m>A \supset X</m>.
+        Ist <m>x</m> das erste Element von <m>A</m>, so ist <m>X = 0</m>, <m>A - X = A</m>.
+    </p>
+
+    <!-- Original: I., statement in spaced type -->
+    <theorem xml:id="ch5-thm-2-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Eine wohlgeordnete Menge ist niemals einem ihrer Abschnitte ähnlich.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Dieser Satz ist ein Spezialfall des folgenden:
+    </p>
+
+    <!-- Original: II., statement in spaced type -->
+    <theorem xml:id="ch5-thm-2-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Ist <m>a' = f(a)</m> eine ähnliche Abbildung der wohlgeordneten Menge <m>A</m> auf eine
+                ihrer Teilmengen <m>A'</m>, so kann kein Element auf ein früheres abgebildet werden,
+                d. h. niemals <m>f(a) \lt a</m> sein.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Gäbe es nämlich solche Elemente, für die <m>f(a) \lt a</m> wäre, so würde die Menge dieser
+        Elemente, als von <m>0</m> verschiedene Teilmenge von <m>A</m>, ein erstes Element <m>a</m>
+        haben.
+        Danach wäre
+        <md>
+            <mrow>a' = f(a) \lt a, \quad a' \lt a,</mrow>
+        </md>
+        wegen der Ähnlichkeit der Abbildung also
+        <md>
+            <mrow>f(a') \lt f(a), \quad f(a') \lt a'</mrow>
+        </md>
+        und im Widerspruch zur Annahme gäbe es vor <m>a</m> ein noch früheres Element <m>a'</m> von
+        der genannten Eigenschaft.
+    </p>
+
+    <p>
+        Aus dem hiermit bewiesenen Satz <xref ref="ch5-thm-2-II" text="custom">II</xref> folgt
+        <xref ref="ch5-thm-2-I" text="custom">I</xref> unmittelbar; denn sollte <m>a' = f(a)</m> eine
+        ähnliche Abbildung von <m>A</m> auf <m>A' = A^x</m> sein, so müßte ja <m>f(x)</m> zu
+        <m>A'</m> gehören, also <m>f(x) \lt x</m> sein.
+    </p>
+
+    <p>
+        Wir definieren jetzt für zwei Ordnungszahlen <m>\alpha, \beta</m> die Beziehung
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch5-eq-2-1" number="yes">\alpha \lt \beta \quad \text{oder} \quad \beta \gt \alpha</mrow>
+        </md>
+        (<m>\alpha</m> ist kleiner als <m>\beta</m>, <m>\beta</m> ist größer als <m>\alpha</m>), wenn
+        die Menge <m>A</m> vom Typus <m>\alpha</m> einem Abschnitt der Menge <m>B</m> vom Typus
+        <m>\beta</m> ähnlich ist.
+        Offenbar kommt es auf die Mengen <m>A, B</m> selber nicht an: sie können durch ähnliche
+        ersetzt werden.
+    </p>
+
+    <p>
+        Aus <m>\alpha \lt \beta</m>, <m>\beta \lt \gamma</m> folgt <m>\alpha \lt \gamma</m>; denn ist
+        <m>A</m> einem Abschnitt von <m>B</m>, <m>B</m> einem Abschnitt von <m>C</m> ähnlich, so ist
+        <m>A</m> einem Abschnitt eines Abschnittes von <m>C</m>, also einem Abschnitt von <m>C</m>
+        ähnlich.
+        Das Zeichen <m>\lt</m> (und ebenso <m>\gt</m>) befolgt das transitive Gesetz.
+    </p>
+
+    <p>
+        Aus <xref ref="ch5-thm-2-I" text="custom">I</xref> folgt nun sofort, daß niemals
+        <m>\alpha \lt \alpha</m> ist, d. h. die Relationen <m>\alpha \lt \beta</m> und
+        <m>\alpha = \beta</m> schließen einander aus.
+        Ebenso schließen einander die Relationen <m>\alpha \gt \beta</m> und <m>\alpha = \beta</m>
+        aus.
+    </p>
+
+    <p>
+        <!-- page 104 (PDF 118) -->Ferner schließen die Relationen <m>\alpha \lt \beta</m> und
+        <m>\alpha \gt \beta</m> einander aus; denn aus <m>\alpha \lt \beta</m>,
+        <m>\beta \lt \alpha</m> würde <m>\alpha \lt \alpha</m> folgen (nach dem transitiven Gesetz).
+    </p>
+
+    <p>
+        Von den drei Relationen zwischen Ordnungszahlen
+        <md>
+            <!-- The sign is > over = over < (zoomed at 600 dpi, PDF 118): \gtreqless. -->
+            <mrow>\alpha \gtreqless \beta</mrow>
+        </md>
+        kann also höchstens eine eintreten.
+        Wir zeigen jetzt, daß auch eine davon eintreten muß, daß also zwei Ordnungszahlen stets
+        vergleichbar sind.
+    </p>
+
+    <p>
+        Wir führen hier eine im folgenden durchweg festgehaltene Bezeichnung ein:
+        <md>
+            <mrow>W(\alpha) = \text{Menge der Ordnungszahlen } {\lt \alpha}.</mrow>
+        </md>
+        Zunächst zeigen wir, daß jede wohlgeordnete (von Null verschiedene) Menge <m>A</m> vom
+        Typus <m>\alpha</m> mit <m>W(\alpha)</m> ähnlich ist.
+        Jedem Element <m>x</m> von <m>A</m> entspricht ein Abschnitt <m>X</m> und eine Ordnungszahl
+        <m>\xi \lt \alpha</m>, wobei, für <m>x \lt x'</m>, <m>x</m> ein Element von <m>X'</m>, also
+        <m>X</m> ein Abschnitt von <m>X'</m> und <m>\xi \lt \xi'</m> ist.
+        Andererseits entspricht jeder Ordnungszahl <m>\xi</m>, die kleiner als <m>\alpha</m> ist,
+        mindestens ein Abschnitt <m>X</m> von <m>A</m>, und nach dem soeben Festgestellten auch nicht
+        mehr als einer.
+        Durch die Zuordnung zwischen <m>x</m> und dem Typus <m>\xi</m> des zugehörigen Abschnitts
+        wird also die Menge <m>A</m> auf die Menge <m>W(\alpha)</m> aller Ordnungszahlen
+        <m>\lt \alpha</m> ähnlich abgebildet, d. h. <m>W(\alpha)</m> ist wohlgeordnet und vom Typus
+        <m>\alpha</m>.
+        Zu beachten ist, daß zu <m>W(\alpha)</m> die Zahl <m>0</m>, als Typus des zum ersten Element
+        von <m>A</m> gehörigen Abschnitts, mitzurechnen ist.
+        Diese Zuordnung berechtigt uns, die Menge <m>A</m> mit Hilfe von Indices in der Gestalt
+        <md>
+            <mrow>A = \{a_0, a_1, \ldots, a_\xi, \ldots\}</mrow>
+        </md>
+        zu schreiben, wobei jeder Zahl <m>\xi (\lt \alpha)</m> eindeutig umkehrbar ein Element
+        <m>a_\xi</m> entspricht und die Ordnung der Elemente in <m>A</m> mit der Größenordnung ihrer
+        Indices identisch ist
+        <!-- The sign is < over = over >, slanted (zoomed at 600 dpi, PDF 118): \lesseqgtr. -->
+        (<m>a_\xi \lesseqgtr a_\eta</m> für <m>\xi \lesseqgtr \eta</m>).
+    </p>
+
+    <p>
+        Für eine natürliche Zahl <m>n</m> ist <m>W(n) = \{0, 1, \ldots, n - 1\}</m>, denn dem
+        <m>p^{\text{ten}}</m> Element der Menge <m>A</m> (<m>p = 1, 2, \ldots, n</m>) entspricht als
+        Abschnitt die Menge der <m>p - 1</m> vorhergehenden Elemente, also die Ordnungszahl
+        <m>p - 1</m>.
+        <m>W(n)</m> ist vom Typus <m>n</m>.
+        Ebenso ist
+        <md>
+            <mrow>W(\omega) = \{0, 1, 2, \ldots\},</mrow>
+        </md>
+        denn ist <m>A</m> vom Typus <m>\omega</m>, etwa die natürliche Zahlenreihe, so entspricht
+        ihrem <m>p^{\text{ten}}</m> Element wieder die Ordnungszahl <m>p - 1</m>.
+        <m>W(\omega)</m> ist vom Typus <m>\omega</m>.
+    </p>
+
+    <p>
+        <m>W(0)</m> ist <m>= 0</m> zu setzen, d. h. die Nullmenge, während <m>W(1)</m> die aus der
+        einen Zahl <m>0</m> bestehende Menge <m>\{0\}</m> ist.
+    </p>
+
+    <p>
+        Mit Hilfe der Mengen <m>W(\alpha)</m> ist nun der Vergleichbarkeitsbeweis einfach zu führen.
+        Jeder Abschnitt von <m>W(\alpha)</m> ist durch ein Element <m>\xi</m> von <m>W(\alpha)</m>
+        bestimmt, besteht also aus allen Zahlen <m>\lt \alpha</m>, die zugleich
+        <!-- page 105 (PDF 119) --><m>\lt \xi</m> sind, also wegen <m>\xi \lt \alpha</m> aus allen
+        Zahlen <m>\lt \xi</m>, und ist folglich mit <m>W(\xi)</m> identisch.
+        Jedes Anfangsstück von <m>W(\alpha)</m> ist <m>W(\alpha)</m> selbst oder ein Abschnitt,
+        d. h. ist ein <m>W(\xi)</m> mit <m>\xi \leqq \alpha</m>.
+        Dies vorausgeschickt, seien <m>\alpha</m> und <m>\beta</m> zwei Ordnungszahlen.
+        Der Durchschnitt <m>D = \mathfrak{D}(W(\alpha), W(\beta))</m> ist ein Anfangsstück beider
+        Mengen, da zugleich mit einer Zahl <m>\xi</m> auch jede Zahl <m>\lt \xi</m> zu <m>D</m>
+        gehört.
+        Demnach ist <m>D = W(\delta)</m> mit <m>\delta \leqq \alpha</m>, <m>\delta \leqq \beta</m>.
+        Das gibt die vier Fälle:
+        <md>
+            <mrow>\delta = \alpha, \amp \quad \delta = \beta : \alpha = \beta,</mrow>
+            <mrow>\delta \lt \alpha, \amp \quad \delta = \beta : \alpha \gt \beta,</mrow>
+            <mrow>\delta = \alpha, \amp \quad \delta \lt \beta : \alpha \lt \beta,</mrow>
+            <mrow>\delta \lt \alpha, \amp \quad \delta \lt \beta.</mrow>
+        </md>
+        Aber der vierte Fall ist ausgeschlossen, weil dann <m>\delta</m> zugleich zu
+        <m>W(\alpha)</m> und <m>W(\beta)</m>, also zu <m>D = W(\delta)</m> gehören würde, während diese
+        Menge nur die Zahlen <m>\lt \delta</m> umfaßt.
+    </p>
+
+    <p>
+        Damit ist der Vergleichbarkeitssatz bewiesen:
+    </p>
+
+    <!-- Original: III., statement in spaced type -->
+    <theorem xml:id="ch5-thm-2-III">
+        <title>III</title>
+        <statement>
+            <p>
+                Zwei Ordnungszahlen <m>\alpha, \beta</m> sind stets vergleichbar, d. h. es besteht
+                zwischen ihnen eine und nur eine der drei Relationen
+                <md>
+                    <mrow>\alpha \lt \beta, \quad \alpha = \beta, \quad \alpha \gt \beta.</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Ist insbesondere <m>A \subseteq B</m>, so ist <m>\alpha \leqq \beta</m>.
+        Dann wäre <m>\alpha \gt \beta</m>, <m>B</m> also einem Abschnitt <m>B'</m> von <m>A</m>
+        ähnlich, der durch das Element <m>x</m> bestimmt ist, so würde bei der ähnlichen Abbildung
+        <m>b' = f(b)</m> von <m>B</m> auf <m>B'</m> im Widerspruch zu
+        <xref ref="ch5-thm-2-II" text="custom">II</xref> <m>f(x) \lt x</m> sein.
+    </p>
+
+    <p>
+        Natürlich kann <m>A \subset B</m> und dennoch <m>\alpha = \beta</m> sein, da <m>A</m> keinem
+        Abschnitt von <m>B</m> ähnlich zu sein braucht.
+        Z. B. haben die unendlichen Teilmengen der natürlichen Zahlenreihe alle den Typus
+        <m>\omega</m>.
+    </p>
+
+    <!-- Original: IV., statement in spaced type -->
+    <theorem xml:id="ch5-thm-2-IV">
+        <title>IV</title>
+        <statement>
+            <p>
+                Jede Menge von Ordnungszahlen ist, wenn diese Zahlen der Größe nach geordnet werden,
+                eine wohlgeordnete Menge.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Eine nichtverschwindende Menge <m>W</m> von Ordnungszahlen hat ein erstes Element; denn ist
+        <m>\alpha</m> eine zu <m>W</m> gehörige Zahl und noch nicht die kleinste, so hat
+        <m>\mathfrak{D}(W, W(\alpha))</m> als von Null verschiedene Teilmenge der wohlgeordneten Menge
+        <m>W(\alpha)</m> eine kleinste Zahl, und diese ist die kleinste Zahl von <m>W</m>.
+        Da von jeder Teilmenge von <m>W</m> das Gleiche gilt, so ist <m>W</m> wohlgeordnet und kann,
+        falls sie vom Typus <m>\beta</m> ist, in der Gestalt
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch5-eq-2-2" number="yes">W = \{\alpha_0, \alpha_1, \ldots, \alpha_\eta, \ldots\} \quad (\eta \lt \beta)</mrow>
+        </md>
+        geschrieben werden, wobei die Größenordnung der Zahlen <m>\alpha_\eta</m> zugleich die ihrer
+        Indices ist.
+    </p>
+
+    <p>
+        Zu jeder Ordnungszahl gibt es größere.
+        Sind <m>A, C</m> wohlgeordnet <!-- page 106 (PDF 120) -->und fremd, <m>C</m> von Null
+        verschieden, so ist <m>A</m> ein Abschnitt von <m>A + C</m>, also
+        <md>
+            <mrow>\alpha + \gamma \gt \alpha \quad \text{für} \quad \gamma \gt 0;</mrow>
+        </md>
+        umgekehrt ist jede Zahl <m>\beta \gt \alpha</m> in dieser Form
+        <m>\beta = \alpha + \gamma</m> darstellbar, denn ist <m>A</m> einem Abschnitt <m>A'</m> von
+        <m>B</m> ähnlich, so ist <m>B = A' + C</m>.
+        Da <m>C</m> mindestens ein Element haben muß, so ist <m>\alpha + 1</m> die
+        <em>nächstgrößere</em> Zahl über <m>\alpha</m>.
+    </p>
+
+    <p xml:id="ch5-p-naechstgroessere-zahl">
+        Auch zu jeder Menge <m>W</m> von Ordnungszahlen gibt es größere
+        Ordnungszahlen.<!-- Original: footnote 1 --><fn xml:id="ch5-fn-gesamtheit">Die Gesamtheit <em>aller</em> Ordnungszahlen ist also keine Menge (<xref ref="ch1-sec-mengenbegriff" text="custom">Kap. I, § 1</xref>).</fn>
+        Für die Menge <xref ref="ch5-eq-2-2"/> ist z. B.
+        <md>
+            <mrow>\alpha = \sum_\eta (\alpha_\eta + 1)</mrow>
+        </md>
+        eine Zahl <m>\gt W</m>; denn es ist, für jedes <m>\eta</m>,
+        <m>\alpha \geqq \alpha_\eta + 1 \gt \alpha_\eta</m>.
+        Unter den Zahlen <m>\gt W</m> gibt es eine kleinste, denn wenn <m>\alpha</m> noch nicht die
+        kleinste ist, so hat die Menge der Zahlen von <m>W(\alpha)</m>, die <m>\gt W</m> sind, eine
+        kleinste Zahl, und diese ist die gesuchte.
+        Der Leser wird übrigens leicht feststellen können, daß die kleinste Zahl
+        <m>\sigma \gt W</m> der Typus der Menge ist
+        <md>
+            <mrow>W(\sigma) = \FS_\eta W(\alpha_\eta + 1).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Eine Ordnungszahl <m>\lambda \gt 0</m> ohne unmittelbaren Vorgänger nennt man eine
+        <em>Limeszahl</em>; sie ist der Typus einer nichtverschwindenden Menge <m>W(\lambda)</m> ohne
+        letztes Element.
+        Die kleinste Limeszahl ist <m>\omega</m>.
+        Hat die nichtverschwindende Menge <m>W</m> von Ordnungszahlen kein letztes Element, so ist
+        die nächstgrößere Zahl eine Limeszahl, die man
+        mit<!-- Original: footnote 2 --><fn xml:id="ch5-fn-lim-sup">Im Sinne von <xref ref="ch4-sec-stuecke" text="custom">Kap. IV, § 4</xref> sollte <m>\limsup W</m> geschrieben werden; indessen sind bei wohlgeordneten Mengen untere Limites nie vorhanden.</fn>
+        <md>
+            <mrow>\lambda = \lim W</mrow>
+        </md>
+        oder bei der Schreibart <xref ref="ch5-eq-2-2"/> auch mit
+        <md>
+            <mrow>\lambda = \lim_\eta \alpha_\eta = \lim_\eta^{W(\beta)} \alpha_\eta</mrow>
+        </md>
+        bezeichnet (wobei auch <m>\beta</m> eine Limeszahl ist).
+        Jede Limeszahl <m>\lambda</m> ist Limes von <m>W(\lambda)</m> und denjenigen Mengen, mit denen
+        <m>W(\lambda)</m> <em>konfinal</em> ist.
+        Z. B. ist <m>\omega</m> Limes der Menge <m>W(\omega)</m> aller endlichen Zahlen
+        <m>0, 1, 2, \ldots, \nu, \ldots</m>, aber auch jeder unendlichen Menge von endlichen Zahlen
+        <m>\alpha_0 \lt \alpha_1 \lt \alpha_2 \lt \ldots</m>, also
+        <m>\omega = \lim \nu = \lim \alpha_\nu</m>.
+    </p>
+
+    <p>
+        Zwischen <em>Summe</em> und <em>Limes</em> besteht folgende Beziehung.
+        Ist jeder Zahl <m>\eta \lt \beta</m> eine Ordnungszahl <m>\delta_\eta</m> zugeordnet, so
+        betrachte man die Summen (<m>\alpha_0 = 0</m>)
+        <md>
+            <mrow>\alpha_\eta = \sum_\xi^{W(\eta)} \delta_\xi, \quad \alpha_\beta = \sum_\eta^{W(\beta)} \delta_\eta,</mrow>
+        </md>
+        <!-- page 107 (PDF 121) -->also
+        <md>
+            <mrow>\alpha_1 = \delta_0, \quad \alpha_2 = \delta_0 + \delta_1, \quad \alpha_3 = \delta_0 + \delta_1 + \delta_2, \ldots</mrow>
+            <mrow>\alpha_\omega = \delta_0 + \delta_1 + \delta_2 + \ldots, \quad \alpha_{\omega + 1} = \delta_0 + \delta_1 + \delta_2 + \ldots + \delta_\omega, \ldots</mrow>
+        </md>
+        Allgemein ist dann <m>\alpha_\beta</m> die kleinste Zahl, die <m>\geqq \alpha_{\eta + 1}</m> für
+        jedes <m>\eta</m>.
+        Daß in der Tat <m>\alpha_\beta \geqq \alpha_{\eta + 1}</m>, ist evident, und daß
+        <m>\alpha_\beta</m> die kleinste dieser Zahlen ist, folgt aus der in
+        <xref ref="ch4-sec-strecken" text="custom">Kap. IV, § 3</xref> gegebenen Formel für die
+        Abschnitte (Anfangsstrecken) einer Summe, wonach jede Zahl <m>\lt \alpha_\beta</m> von der
+        Form <m>\alpha_\eta + \delta_\eta'</m> ist (<m>\delta_\eta'</m> ein Abschnitt von
+        <m>\delta_\eta</m>), also ein Abschnitt von <m>\alpha_\eta + \delta_\eta = \alpha_{\eta + 1}</m>
+        und demgemäß <m>\lt \alpha_{\eta + 1}</m> für ein bestimmtes <m>\eta</m>.
+    </p>
+
+    <p xml:id="ch5-p-partialsummen">
+        Ist insbesondere jedes <m>\delta_\eta \gt 0</m>, so ist <m>\alpha_\xi \lt \alpha_\eta</m> für
+        <m>\xi \lt \eta</m>; ist außerdem <m>\beta</m> eine Limeszahl, so ist eine Zahl
+        <m>\geqq \alpha_{\eta + 1}</m> auch <m>\gt \alpha_\eta</m> (für jedes <m>\eta</m>) und
+        umgekehrt, also ist in diesem Fall
+        <md>
+            <mrow>\alpha_\beta = \lim \alpha_\eta,</mrow>
+        </md>
+        die ganze Summe Limes der Menge ihrer <q>Partialsummen</q>.
+        Z. B. gilt für <m>\beta = \omega</m> die Formel
+        <md>
+            <mrow>\delta_0 + \delta_1 + \delta_2 + \ldots = \lim_\nu (\delta_0 + \delta_1 + \ldots + \delta_\nu),</mrow>
+        </md>
+        die der Definition der Summe einer konvergenten Reihe in der Analysis ähnlich ist.
+        Beispielsweise erhält man für <m>\delta_\nu = \omega^\nu</m> (<m>\delta_0 = 1</m>)
+        <md>
+            <mrow>\delta_0 + \delta_1 = 1 + \omega = \omega,</mrow>
+            <mrow>\delta_0 + \delta_1 + \delta_2 = \omega + \omega^2 = \omega(1 + \omega) = \omega^2 \text{ usw.},</mrow>
+            <mrow>1 + \omega + \omega^2 + \omega^3 + \ldots = \lim_\nu \omega^\nu.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Wir stellen hier noch einige für die Rechnung mit Ordnungszahlen wichtige Formeln zusammen.
+    </p>
+
+    <p xml:id="ch5-p-A-ungleichungen">
+        (A) <em>Ungleichungen.</em>
+        Aus <m>\alpha \lt \beta</m> folgt:
+        <md>
+            <mrow>\mu + \alpha \amp \lt \mu + \beta,</mrow>
+            <mrow>\alpha + \mu \amp \leqq \beta + \mu,</mrow>
+            <mrow>\mu\alpha \amp \lt \mu\beta \quad \text{für} \quad \mu \gt 0,</mrow>
+            <mrow>\alpha\mu \amp \leqq \beta\mu.</mrow>
+        </md>
+        Denn wenn <m>\alpha \lt \beta</m>, so ist <m>\beta = \alpha + \gamma</m>
+        (<m>\gamma \gt 0</m>) und vice versa, wie wir schon gesehen haben; folglich
+        <md>
+            <mrow>\mu + \beta = \mu + \alpha + \gamma \gt \mu + \alpha,</mrow>
+            <mrow>\mu\beta = \mu\alpha + \mu\gamma \gt \mu\alpha,</mrow>
+        </md>
+        letzteres nur, wenn <m>\mu\gamma \gt 0</m>, also <m>\mu \gt 0</m>.
+        Zu einer Ungleichung darf also <em>links</em> ein Summand resp. ein von Null verschiedener
+        Faktor gesetzt werden.
+        Bei Anbringung eines rechten Summanden oder Faktors kann auf Grund der
+        Teilmengeneigenschaft nur auf <m>\leqq</m> geschlossen werden, nicht auf <m>\lt</m>; als
+        Beispiele dienen
+        <md>
+            <mrow>1 + \omega = 2 + \omega, \quad 1\omega = 2\omega.</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- page 108 (PDF 122) -->Die Umkehrung dieser Aussagen liefert:
+        <md>
+            <mrow>\amp \text{Aus } \mu + \alpha \lt \mu + \beta \amp \amp \text{oder } \alpha + \mu \lt \beta + \mu \amp \amp \text{folgt } \alpha \lt \beta.</mrow>
+            <mrow>\amp \text{Aus } \mu + \alpha = \mu + \beta \amp \amp \amp \amp \text{folgt } \alpha = \beta.</mrow>
+            <mrow>\amp \text{Aus } \mu\alpha \lt \mu\beta \amp \amp \text{oder } \alpha\mu \lt \beta\mu \amp \amp \text{folgt } \alpha \lt \beta.</mrow>
+            <mrow>\amp \text{Aus } \mu\alpha = \mu\beta \amp \amp \text{und } \mu \gt 0 \amp \amp \text{folgt } \alpha = \beta.</mrow>
+        </md>
+        Aus <m>\alpha + \mu = \beta + \mu</m> folgt <m>\alpha = \beta</m> nur für endliches
+        <m>\mu</m> (durch wiederholten Schluß von <m>\alpha + 1 = \beta + 1</m> auf
+        <m>\alpha = \beta</m>); für unendliches <m>\mu \geqq \omega</m> ist
+        <m>\alpha + \mu = \alpha + 1 + \mu = \alpha + 2 + \mu = \ldots</m>.
+        Aus <m>\alpha\mu = \beta\mu</m> folgt <m>\alpha = \beta</m> nur, wenn <m>\mu = \nu + 1</m>
+        weder <m>0</m> noch eine Limeszahl ist; denn nehmen wir <m>\alpha \leqq \beta</m> an, so ist
+        <m>\alpha\nu + \alpha = \beta\nu + \beta \geqq \alpha\nu + \beta</m>, also
+        <m>\alpha \geqq \beta</m> und demnach <m>\alpha = \beta</m>.
+        Für <m>\mu = 0</m> hingegen ist immer <m>\alpha\mu = \beta\mu</m> und für eine Limeszahl
+        <m>\mu = \omega\pi</m> (vgl. <xref ref="ch5-p-limeszahl-omega-eta" text="custom">S. 109</xref>)
+        <m>\alpha\mu = \alpha 2\mu = \alpha 3\mu = \ldots</m>.
+    </p>
+
+    <p>
+        (B) <em>Subtraktion.</em>
+        Ist <m>\beta \gt \alpha</m>, so kann man, wie wir gesehen haben, <m>\beta = \alpha + \xi</m>
+        setzen, und die Zahl <m>\xi</m> ist dadurch eindeutig definiert (aus
+        <m>\alpha + \xi = \alpha + \xi'</m> folgt <m>\xi = \xi'</m>).
+        Diese eindeutige Auflösung der Gleichung
+        <md>
+            <mrow>\alpha + \xi = \beta</mrow>
+        </md>
+        für <m>\beta \gt \alpha</m> bezeichnen wir mit
+        <md>
+            <mrow>\xi = -\alpha + \beta</mrow>
+        </md>
+        (nicht <m>\beta - \alpha</m>), so daß
+        <md>
+            <mrow>\alpha + (-\alpha + \beta) = \beta;</mrow>
+        </md>
+        wir dehnen dies auch auf den Fall <m>\beta = \alpha</m> aus und haben dann <m>\xi = 0</m> zu
+        setzen.
+        <m>\xi</m> ist der Typus der Menge <m>W(\beta) - W(\alpha)</m>.
+    </p>
+
+    <p>
+        Dagegen hat die Gleichung
+        <md>
+            <mrow>\eta + \alpha = \beta</mrow>
+        </md>
+        selbst unter der jedenfalls notwendigen Voraussetzung <m>\beta \geqq \alpha</m> nicht immer
+        eine Auflösung <m>\eta</m>; z. B. ist die Gleichung <m>\eta + 1 = \omega</m> unlösbar, da
+        <m>\omega</m> der Typus einer Menge ohne letztes Element ist.
+        Wenn sie auflösbar ist, so folgt aus dem oben Gesagten, daß sie für endliches <m>\alpha</m>
+        eine einzige, für unendliches <m>\alpha</m> unendlich viele Lösungen hat, nämlich neben
+        <m>\eta</m> jedenfalls auch <m>\eta + 1, \eta + 2, \ldots</m>
+        Falls die Gleichung lösbar ist, so bezeichnen wir ihre <em>kleinste</em> Lösung mit
+        <md>
+            <mrow>\eta = \beta - \alpha,</mrow>
+        </md>
+        so daß
+        <md>
+            <mrow>(\beta - \alpha) + \alpha = \beta.</mrow>
+        </md>
+        Insbesondere ist der unmittelbare Vorgänger einer Zahl <m>\beta</m>, wenn sie einen hat, mit
+        <m>\beta - 1</m>, der etwaige unmittelbare Vorgänger dieser Zahl mit <m>\beta - 2</m> zu
+        bezeichnen usw.
+    </p>
+
+    <p xml:id="ch5-p-C-division">
+        (C) <em>Division.</em>
+        Ist <m>\alpha \gt 0</m>, <m>\beta \gt 0</m>, so ist jede Zahl <m>\zeta \lt \alpha\beta</m> in
+        der Form
+        <md>
+            <mrow>\zeta = \alpha\eta + \xi \quad (\xi \lt \alpha,\ \eta \lt \beta)</mrow>
+        </md>
+        <!-- page 109 (PDF 123) -->darstellbar.
+        Das folgt aus der in <xref ref="ch4-sec-strecken" text="custom">Kap. IV, § 3</xref>
+        angegebenen Darstellung für die Abschnitte (Anfangsstrecken) eines Produkts.
+    </p>
+
+    <p>
+        Ist <m>\alpha \gt 0</m>, so ist jede Ordnungszahl <m>\zeta</m> in der Form
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="ch5-eq-2-3" number="yes">\zeta = \alpha\eta + \xi \quad (\xi \lt \alpha)</mrow>
+        </md>
+        darstellbar.
+        Denn ist <m>\beta</m> irgend eine Zahl <m>\gt \zeta</m>, also
+        <m>\zeta \lt \beta = 1 \cdot \beta \leqq \alpha\beta</m>, so tritt der ebengenannte Fall ein.
+    </p>
+
+    <p>
+        Es kommt noch hinzu, daß <m>\xi, \eta</m> durch <m>\alpha, \zeta</m> eindeutig bestimmt sind.
+        Denn wenn
+        <md>
+            <mrow>\alpha\eta + \xi = \alpha\eta' + \xi' \quad (\xi \lt \alpha,\ \xi' \lt \alpha),</mrow>
+        </md>
+        so muß zunächst <m>\eta = \eta'</m> sein, denn wäre etwa <m>\eta \lt \eta'</m>, so wäre
+        <md>
+            <mrow>\alpha\eta + \xi \lt \alpha\eta + \alpha = \alpha(\eta + 1) \leqq \alpha\eta' \leqq \alpha\eta' + \xi'.</mrow>
+        </md>
+        Aus <m>\alpha\eta + \xi = \alpha\eta + \xi'</m> folgt dann <m>\xi = \xi'</m>.
+    </p>
+
+    <p xml:id="ch5-p-limeszahl-omega-eta">
+        Die Formel <xref ref="ch5-eq-2-3"/> ist der entsprechenden bei endlichen Zahlen ganz analog;
+        gewissermaßen ist <m>\eta</m> der Quotient, <m>\xi</m> der Rest der Division von <m>\zeta</m>
+        durch <m>\alpha</m>.
+        Z. B. ist (<m>\alpha = 2</m>) jede Zahl in einer der beiden Formen <m>2\eta</m>,
+        <m>2\eta + 1</m> darstellbar, also <q>gerade</q> oder <q>ungerade</q>; oder
+        (<m>\alpha = \omega</m>) jede Zahl ist in der Form <m>\omega\eta + \nu</m>
+        (<m>\nu = 0, 1, 2, \ldots</m>) darstellbar, eine Limeszahl folglich in der Form
+        <m>\omega\eta</m>.
+    </p>
+
+    <p>
+        Man kann dieses Verfahren fortsetzen und erhält so eine dem <em>Euklidischen
+        Algorithmus</em> oder der Kettenbruchentwicklung für rationale Zahlen analoge Formelkette.
+        Zwei Zahlen <m>\alpha_0, \alpha_1</m> (<m>\alpha_1 \gt 0</m>) bestimmen nach dem Obigen zwei
+        Zahlen <m>\eta_1, \alpha_2</m> so, daß
+        <md>
+            <mrow>\alpha_0 = \alpha_1 \eta_1 + \alpha_2 \quad (\alpha_1 \gt \alpha_2).</mrow>
+        </md>
+        Ist noch <m>\alpha_2 \gt 0</m>, so bestimmen <m>\alpha_1, \alpha_2</m> wieder zwei Zahlen
+        <m>\eta_2, \alpha_3</m> so, daß
+        <md>
+            <mrow>\alpha_1 = \alpha_2 \eta_2 + \alpha_3 \quad (\alpha_2 \gt \alpha_3).</mrow>
+        </md>
+        Ist auch noch <m>\alpha_3 \gt 0</m>, so erhält man wieder
+        <md>
+            <mrow>\alpha_2 = \alpha_3 \eta_3 + \alpha_4 \quad (\alpha_3 \gt \alpha_4) \text{ usw.}</mrow>
+        </md>
+        Wegen <m>\alpha_1 \gt \alpha_2 \gt \alpha_3 \gt \ldots</m> muß der Prozeß nach einer endlichen
+        Anzahl von Schritten zu Ende kommen, da es keine Menge von Ordnungszahlen gibt, die den
+        Typus <m>\omega^*</m> hat (jede Menge von Ordnungszahlen ist wohlgeordnet).
+        Es muß also für eine natürliche Zahl <m>n</m> sich ergeben
+        <md>
+            <mrow>\alpha_{n-2} \amp = \alpha_{n-1} \eta_{n-1} + \alpha_n \quad (\alpha_{n-1} \gt \alpha_n \gt 0),</mrow>
+            <mrow>\alpha_{n-1} \amp = \alpha_n \eta_n.</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- page 110 (PDF 124) -->Beispiel: für <m>\alpha_0 = \omega 3 + 7</m>,
+        <m>\alpha_1 = \omega 2 + 5</m> findet man:
+        <md>
+            <mrow>\omega 3 + 7 \amp = (\omega 2 + 5) \cdot 1 + (\omega + 7),</mrow>
+            <mrow>\omega 2 + 5 \amp = (\omega + 7) \cdot 1 \quad + (\omega + 5),</mrow>
+            <mrow>\omega + 7 \amp = (\omega + 5) \cdot 1 \quad + 2,</mrow>
+            <mrow>\omega + 5 \amp = 2 \cdot (\omega + 2) \quad + 1,</mrow>
+            <mrow>2 \amp = 1 \cdot 2.</mrow>
+        </md>
+        Wir kommen auf diesen Kettenbruchprozeß später zurück (Kap. VI, § 9<!-- XREF: ch6, § 9 -->).
+    </p>
+
+    <p xml:id="ch5-p-D-limesformeln">
+        (D) <em>Limesformeln.</em>
+        Ist <m>W = \{\alpha_0, \alpha_1, \ldots, \alpha_\eta, \ldots\}</m> eine der Größe nach
+        geordnete Menge von Ordnungszahlen ohne letztes Glied, ihr Typus <m>\beta</m> also eine
+        Limeszahl, so ist
+        <md>
+            <!-- Original: (4) -->
+            <mrow xml:id="ch5-eq-2-4" number="yes">\lim_\eta (\mu + \alpha_\eta) = \mu + \lim_\eta \alpha_\eta,</mrow>
+            <!-- Original: (5) -->
+            <mrow xml:id="ch5-eq-2-5" number="yes">\lim_\eta \mu\alpha_\eta = \mu \cdot \lim_\eta \alpha_\eta \quad (\mu \gt 0).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Beweis.
+        Es sei <m>\alpha_\beta = \lim \alpha_\eta</m>, also die erste auf alle Zahlen von <m>W</m>
+        folgende Zahl.
+        Zunächst ist, wenn <m>\xi \lt \eta \lt \beta</m>, <m>\alpha_\xi \lt \alpha_\eta</m>, also
+        <md>
+            <mrow>\mu + \alpha_\xi \amp \lt \mu + \alpha_\eta,</mrow>
+            <mrow>\mu\alpha_\xi \amp \lt \mu\alpha_\eta \quad (\text{für } \mu \gt 0);</mrow>
+        </md>
+        die Zahlen <m>\mu + \alpha_\eta</m> und, für <m>\mu \gt 0</m>, die Zahlen
+        <m>\mu\alpha_\eta</m> bilden also wieder eine Menge (vom Typus <m>\beta</m>) von
+        Ordnungszahlen.
+        Ferner ist
+        <md>
+            <mrow>\mu + \alpha_\beta \gt \mu + \alpha_\eta;</mrow>
+        </md>
+        die Zahl <m>\mu + \alpha_\beta</m> ist also größer als alle Zahlen <m>\mu + \alpha_\eta</m>.
+        Sie ist aber die kleinste Zahl dieser Eigenschaft, denn soll eine Zahl
+        <m>\gt \mu + \alpha_\eta</m> sein, für jedes <m>\eta</m>, also jedenfalls <m>\gt \mu</m>, so
+        können wir sie in der Form <m>\mu + \alpha</m> annehmen, und dann folgt aus
+        <m>\mu + \alpha \gt \mu + \alpha_\eta</m>, daß <m>\alpha \gt \alpha_\eta</m>, also
+        <m>\alpha \geqq \alpha_\beta</m>, demnach <m>\mu + \alpha \geqq \mu + \alpha_\beta</m>.
+    </p>
+
+    <p>
+        Ebenso ist, für <m>\mu \gt 0</m>,
+        <md>
+            <mrow>\mu\alpha_\beta \gt \mu\alpha_\eta.</mrow>
+        </md>
+        Daß <m>\mu\alpha_\beta</m> wieder die kleinste Zahl dieser Art ist, folgt so: jede Zahl
+        <m>\zeta</m> kann nach <xref ref="ch5-eq-2-3"/> in der Form
+        <md>
+            <mrow>\zeta = \mu\alpha + \nu \quad (\nu \lt \mu)</mrow>
+        </md>
+        angenommen werden.
+        Soll <m>\zeta \gt \mu\alpha_\eta</m> sein, so folgt
+        <md>
+            <mrow>\mu\alpha_\eta \lt \mu\alpha + \nu \lt \mu(\alpha + 1),</mrow>
+        </md>
+        also <m>\alpha + 1 \gt \alpha_\eta</m>, folglich <m>\alpha + 1 \geqq \alpha_\beta</m>.
+        Da <m>\alpha_\beta</m> Limeszahl ist, so ist hier das Gleichheitszeichen ausgeschlossen, also
+        <m>\alpha + 1 \gt \alpha_\beta</m>, <m>\alpha \geqq \alpha_\beta</m> und
+        <md>
+            <mrow>\zeta \geqq \mu\alpha \geqq \mu\alpha_\beta.</mrow>
+        </md>
+        Damit sind die fraglichen Formeln bewiesen.
+    </p>
+
+    <p>
+        Die Nachsetzung des Summanden resp. Faktors <m>\mu</m> in diesen
+        <!-- page 111 (PDF 125) -->Formeln ist schon aus dem Grunde unzulässig, weil die Zahlen
+        <m>\alpha_\eta + \mu</m> und <m>\alpha_\eta \mu</m> gar nicht mehr eine wohlgeordnete Menge
+        ohne letztes Glied zu bilden brauchen.
+    </p>
+
+    <p>
+        Beispiele: durchläuft <m>\nu</m> die endlichen Ordnungszahlen <m>0, 1, 2, \ldots</m>, so ist
+        <md>
+            <mrow>\lim \nu = \omega,</mrow>
+        </md>
+        also
+        <md>
+            <mrow>\lim (\omega + \nu) = \omega + \omega = \omega 2,</mrow>
+            <mrow>\lim (\omega 2 + \nu) = \omega 2 + \omega = \omega 3,</mrow>
+            <mrow>\lim \omega\nu = \omega\omega = \omega^2 \text{ usw.}</mrow>
+        </md>
+    </p>
+
+    <p>
+        Wir schließen diesen Paragraphen mit einer Darstellung des <em>Anfangs der
+        Zahlenreihe</em>, d. h. der Menge <m>W(\alpha)</m> für hinlänglich großes <m>\alpha</m>.
+        Zunächst kommen die endlichen Zahlen
+        <md>
+            <mrow>0, 1, 2, \ldots</mrow>
+        </md>
+        Auf diese folgt, als Typus der Menge dieser Zahlen, die Zahl <m>\omega</m>, der dann
+        <m>\omega + 1</m>, <m>\omega + 2</m> usw. folgen, also
+        <md>
+            <mrow>\omega, \ \omega + 1, \ \omega + 2, \ \ldots</mrow>
+        </md>
+        Auf diese Zahlen folgt, als Typus der Menge
+        <md>
+            <mrow>\{0, 1, 2, \ldots, \omega, \omega + 1, \omega + 2, \ldots\},</mrow>
+        </md>
+        die aus zwei Folgen besteht, die Zahl <m>\omega + \omega = \omega 2</m> und demnach
+        <md>
+            <mrow>\omega 2, \ \omega 2 + 1, \ \omega 2 + 2, \ldots</mrow>
+        </md>
+        Auf diese wieder folgt, als Typus einer aus drei Folgen bestehenden Menge, die Zahl
+        <m>\omega 3</m>, also
+        <md>
+            <mrow>\omega 3, \ \omega 3 + 1, \ \omega 3 + 2, \ \ldots \text{ usw.}</mrow>
+        </md>
+        Die Menge aller dieser Folgen, eine Folge von Folgen, hat den Typus
+        <md>
+            <mrow>\omega + \omega + \omega + \ldots = \omega\omega = \omega^2,</mrow>
+        </md>
+        und dies ist die erste auf alle Zahlen <m>\omega\nu_1 + \nu_0</m> (<m>\nu_0, \nu_1</m>
+        endlich) folgende Zahl, aber auch die erste auf alle Zahlen <m>\omega\nu</m> folgende Zahl.
+    </p>
+
+    <p>
+        Der weitere Fortgang in der Reihe der Ordnungszahlen vollzieht sich immer nach dem Prinzip,
+        daß <m>\alpha</m> der Typus der Menge <m>W(\alpha)</m> aller vorangehenden Zahlen ist.
+        Wir deuten noch die nächsten Schritte an.
+        Auf <m>\omega^2</m> folgen unmittelbar
+        <m>\omega^2 + 1, \omega^2 + 2, \ldots, \omega^2 + \omega</m> usw., also die Zahlen
+        <md>
+            <mrow>\omega^2 + \omega\nu_1 + \nu_0</mrow>
+        </md>
+        in derselben Reihenfolge wie vor <m>\omega^2</m> die Zahlen <m>\omega\nu_1 + \nu_0</m>.
+        Die Menge aller dieser Zahlen und der vorhergehenden besteht jetzt aus zwei Doppelfolgen vom
+        Typus <m>\omega^2</m>, hat also den Typus <m>\omega^2 + \omega^2 = \omega^2 2</m>.
+        Es folgen also nunmehr die Zahlen
+        <md>
+            <mrow>\omega^2 2 + \omega\nu_1 + \nu_0,</mrow>
+        </md>
+        <!-- page 112 (PDF 126) -->dann die Zahlen
+        <md>
+            <mrow>\omega^2 3 + \omega\nu_1 + \nu_0 \text{ usw.},</mrow>
+        </md>
+        und auf alle bisherigen Zahlen
+        <md>
+            <mrow>\omega^2 \nu_2 + \omega\nu_1 + \nu_0 \quad (\nu_0, \nu_1, \nu_2 \text{ endlich})</mrow>
+        </md>
+        folgt als Limes der Typus einer Folge von Doppelfolgen, also
+        <md>
+            <mrow>\omega^2 + \omega^2 + \omega^2 + \ldots = \omega^2 \omega = \omega^3,</mrow>
+        </md>
+        der Typus einer dreifachen Folge und zugleich, beispielsweise, die erste auf alle Zahlen
+        <m>\omega^2 \nu</m> folgende Zahl (<m>\lim \omega^2 \nu = \omega^2 \omega = \omega^3</m>).
+    </p>
+
+    <p>
+        Den Anfang von <m>W(\alpha)</m> bei hinreichend großem <m>\alpha</m> machen also die
+        <em>Polynome</em> in <m>\omega</m>
+        <md>
+            <mrow>\omega^m \nu_m + \omega^{m-1} \nu_{m-1} + \ldots + \omega^2 \nu_2 + \omega\nu_1 + \nu_0</mrow>
+        </md>
+        <!-- The coefficients are printed without commas between them (PDF 126). -->
+        mit endlichen Koeffizienten <m>\nu_0 \nu_1 \ldots \nu_m</m>.
+        Die nächste auf alle diese folgende Zahl, oder der Limes der Menge
+        <m>\{\omega, \omega^2, \omega^3, \ldots\}</m> ist in der bisherigen Form nicht ausdrückbar
+        und verlangt, wenn man nicht bei einer Darstellung wie
+        <md>
+            <mrow>\omega + \omega^2 + \omega^3 + \ldots</mrow>
+        </md>
+        bleiben will, die Einführung eines neuen Zeichens.
+        Durch die in <xref ref="ch5-sec-potenzen-produkte" text="custom">§ 4</xref> zu besprechende
+        Definition von <em>Produkten</em> und <em>Potenzen</em> kann diese Einführung an eine
+        spätere Stelle verschoben und für die jetzt in Betracht kommende Zahl noch das Zeichen
+        <m>\omega^\omega</m> verwandt werden.
+    </p>
+</section>
+
+<!-- Original: § 3. Transfinite Induktion. -->
+<section xml:id="ch5-sec-transfinite-induktion">
+    <title>Transfinite Induktion</title>
+
+    <p>
+        Der Leser wird an dieser Stelle gern einen kurzen Blick rückwärts tun und der genialen
+        Schöpfung G. <em>Cantors</em>, dem System der Ordnungszahlen, seine Bewunderung nicht
+        versagen.
+        Die letzten Betrachtungen über den Anfang dieses Systems zeigen, daß die paradox scheinende
+        Idee, über die endliche Zahlenreihe hinaus den Zählprozeß fortzusetzen, wirklich ausführbar
+        ist, und zwar nicht in einer nebelhaften Weise mit fragwürdigen Unendlichkeitssymbolen wie
+        <m>\infty</m>, sondern nach einem präzisen Gesetz, das an jeder Stelle des Zahlensystems die
+        nunmehr folgende Zahl als Typus der Menge aller vorangehenden Zahlen eindeutig bestimmt.
+        Für die wohlgeordneten Mengen ist damit auch das Postulat erfüllt, daß der Zählprozeß nicht
+        nur die ganze Menge, sondern auch ihre Elemente <q>zählen</q>, ihnen nämlich bestimmte
+        Zahlzeichen als Nummern oder Indices zuordnen solle; denn die Elemente einer wohlgeordneten
+        Menge <m>A</m> vom Typus <m>\alpha</m> werden eben durch die Zahlen der Menge
+        <m>W(\alpha)</m> in diesem Sinne gezählt, d. h. umkehrbar eindeutig repräsentiert.
+    </p>
+
+    <p>
+        Die Tragweite dieser Theorie der Ordnungszahlen werden wir noch an vielen Stellen kennen zu
+        lernen haben.
+        Hier muß zunächst auf eine weitgehende Analogie mit der Reihe der endlichen Zahlen
+        <!-- page 113 (PDF 127) -->(als die wir, der formalen Übereinstimmung wegen, die der
+        natürlichen Zahlen einschließlich <m>0</m>, also die Reihe <m>\nu = 0, 1, 2, \ldots</m>
+        betrachten) hingewiesen werden, nämlich auf die Anwendbarkeit des sogenannten
+        <em>vollständigen Induktionsschlusses</em>.
+        Der Leser kennt aus zahllosen Beispielen den <em>Schluß von</em> <m>\nu</m> <em>auf</em>
+        <m>\nu + 1</m>, der besagt: eine Aussage <m>f(\nu)</m> bezüglich der endlichen Zahl
+        <m>\nu</m> ist für jedes <m>\nu</m> richtig, falls <m>f(0)</m> richtig ist und falls aus der
+        Richtigkeit von <m>f(\nu)</m> auf die von <m>f(\nu + 1)</m> geschlossen werden kann.
+        Im Gebiete der endlichen und unendlichen Ordnungszahlen gilt nun ein ähnliches
+        Schlußverfahren,
+        nämlich:<!-- Original: footnote 1 --><fn xml:id="ch5-fn-aussage-jede">Eine Aussage (z. B. <m>\alpha + 1 \gt \alpha</m>) kann sich auf <em>jede</em> Ordnungszahl beziehen, obwohl die Gesamtheit aller Ordnungszahlen keine widerspruchfreie Menge ist; dasselbe gilt von einer Funktion von <m>\alpha</m>.</fn>
+    </p>
+
+    <!-- Original: unnumbered statement in spaced type -->
+    <theorem xml:id="ch5-thm-transfinite-induktion">
+        <statement>
+            <p>
+                Eine Aussage <m>f(\alpha)</m> bezüglich der Ordnungszahl <m>\alpha</m> ist für jedes
+                <m>\alpha</m> richtig, sobald <m>f(0)</m> richtig ist und sobald aus der Richtigkeit
+                aller <m>f(\xi)</m> für <m>\xi \lt \alpha</m> auf die Richtigkeit von <m>f(\alpha)</m>
+                geschlossen werden kann.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        In der Tat, wäre etwa <m>f(\beta)</m> unrichtig, so ist die Menge derjenigen Zahlen von
+        <m>W(\beta + 1)</m> (d. h. der Zahlen <m>\leqq \beta</m>), für die <m>f(\alpha)</m> unrichtig
+        ist, von Null verschieden und hat als Menge von Ordnungszahlen ein erstes Element
+        <m>\alpha</m>; es wäre also <m>\alpha</m> die kleinste Zahl, für die <m>f(\alpha)</m>
+        unrichtig ist.
+        Hier ist <m>\alpha \gt 0</m>, da <m>f(0)</m> als richtig angenommen war.
+        Für alle Zahlen <m>\xi \lt \alpha</m> ist <m>f(\xi)</m> richtig, daraus sollte aber
+        vorausgesetztermaßen die Richtigkeit von <m>f(\alpha)</m> folgen, und die Annahme,
+        <m>f(\alpha)</m> sei unrichtig, ist also zu verwerfen.
+    </p>
+
+    <p>
+        Wir werden diesen vollständigen Induktionsschluß im Gebiete der endlichen und unendlichen
+        Ordnungszahlen (transfinite Induktion) häufig anzuwenden haben.
+    </p>
+
+    <p>
+        Wir können aber nicht nur induktiv <em>schließen</em>, sondern auch induktiv
+        <em>definieren</em>.
+        Bedeutet <m>f(\alpha)</m> jetzt nicht eine Aussage hinsichtlich <m>\alpha</m>, sondern ein der
+        Zahl <m>\alpha</m> zugeordnetes Ding, eine <em>Funktion</em> von <m>\alpha</m> (z. B. kann
+        <m>f(\alpha)</m> wieder eine durch <m>\alpha</m> bestimmte Ordnungszahl sein, etwa
+        <m>f(\alpha) = \alpha^2</m>, oder eine durch <m>\alpha</m> bestimmte Menge wie etwa
+        <m>f(\alpha) = W(\alpha)</m> u. dgl.), so lautet das induktive Definitionsverfahren:
+    </p>
+
+    <!-- Original: unnumbered statement in spaced type -->
+    <principle xml:id="ch5-principle-induktive-definition">
+        <statement>
+            <p>
+                <!-- A faint dot follows the first α (PDF 127); not a mark of the text. -->
+                <m>f(\alpha)</m> ist für jedes <m>\alpha</m> definiert, sobald <m>f(0)</m> definiert
+                ist und sobald vermöge der Definition aller <m>f(\xi)</m> für <m>\xi \lt \alpha</m>
+                auch <m>f(\alpha)</m> definiert ist.
+            </p>
+        </statement>
+    </principle>
+
+    <p>
+        Es ist evident, wie man den Wortlaut dieser Sätze abzuändern hat, wenn man die Behauptung
+        <m>f(\alpha)</m> oder die Funktion <m>f(\alpha)</m> nur für die Zahlen
+        <m>\alpha \geqq \beta</m> (statt <m>\alpha \geqq 0</m>) beweisen resp. definieren will; man
+        hat dann <m>f(\beta)</m>, statt <m>f(0)</m>, als richtig resp. definiert anzunehmen.
+    </p>
+
+    <p xml:id="ch5-p-normalfunktion">
+        Wir wollen von der transfiniten Induktion eine Anwendung <!-- page 114 (PDF 128) -->machen,
+        von der im folgenden mehrfach besondere Fälle auftreten werden.
+        Jeder Ordnungszahl <m>\alpha</m> sei bereits eine zweite Ordnungszahl <m>f(\alpha)</m>
+        zugeordnet.
+        Die hiermit definierte Funktion <m>f(\alpha)</m> heiße eine
+        <em>Normalfunktion</em><!-- Original: footnote 1 --><fn xml:id="ch5-fn-stetige-funktion">Man könnte sie auch eine monotone <em>stetige</em> Funktion nennen, nach Analogie der Stetigkeitsbedingung <m>f(\lim x) = \lim f(x)</m> für reelle Funktionen einer reellen Variablen.</fn>,
+        wenn sie <em>monoton wächst</em>, d. h.
+        <md>
+            <mrow>f(\alpha) \lt f(\beta) \quad \text{für} \quad \alpha \lt \beta,</mrow>
+        </md>
+        und wenn sie der <em>Limesbedingung</em> genügt
+        <md>
+            <mrow>f(\alpha) = \lim f(\xi) \quad \text{für} \quad \alpha = \lim \xi,</mrow>
+        </md>
+        wobei <m>\xi</m> die Menge <m>W(\alpha)</m> oder eine Teilmenge, mit der <m>W(\alpha)</m>
+        konfinal ist, zu durchlaufen hat.
+        Nach <xref ref="ch5-sec-vergleichbarkeit" text="custom">§ 2</xref>,
+        <xref ref="ch5-p-A-ungleichungen" text="custom">(A)</xref><xref ref="ch5-p-D-limesformeln" text="custom">(D)</xref>
+        sind z. B. <m>f(\alpha) = \mu + \alpha</m> und <m>f(\alpha) = \mu\alpha</m> (letztere für
+        <m>\mu \gt 0</m>) Normalfunktionen.
+    </p>
+
+    <p>
+        Auf Grund der Monotonie ist stets
+        <md>
+            <mrow>f(\alpha) \geqq \alpha;</mrow>
+        </md>
+        denn gäbe es ein <m>f(\alpha) \lt \alpha</m>, so würde vermöge der Funktion
+        <m>\xi' = f(\xi)</m> die Menge <m>W(\alpha + 1)</m> auf eine Teilmenge von <m>W(\alpha)</m>
+        ähnlich abgebildet werden, im Widerspruch gegen den Satz
+        <xref ref="ch5-thm-2-II" text="custom">§ 2, II</xref>.
+    </p>
+
+    <p>
+        Andererseits folgt aber auf Grund der Limeseigenschaft, daß nicht durchweg
+        <m>f(\alpha) \gt \alpha</m> sein kann, sondern daß es Zahlen <m>\alpha</m> geben muß, und
+        sogar unendlich viele, für die <m>f(\alpha) = \alpha</m>.
+        Wir wollen diese Zahlen <em>kritische</em> Zahlen für die Normalfunktion <m>f(\alpha)</m>
+        nennen; diejenigen, wo <m>f(\alpha) \gt \alpha</m>, <em>gewöhnliche</em> Zahlen.
+        Ist nämlich <m>\alpha_0</m> eine gewöhnliche Zahl, so bilden wir
+        <md>
+            <mrow>\alpha_1 = f(\alpha_0), \quad \alpha_2 = f(\alpha_1), \quad \alpha_3 = f(\alpha_2), \quad \ldots</mrow>
+        </md>
+        Es ist dann, weil <m>f(\alpha)</m> monoton wächst und <m>\alpha_0</m> eine gewöhnliche Zahl
+        ist:
+        <md>
+            <mrow>\alpha_0 \lt \alpha_1, \quad f(\alpha_0) \lt f(\alpha_1),</mrow>
+            <mrow>\alpha_1 \lt \alpha_2, \quad f(\alpha_1) \lt f(\alpha_2),</mrow>
+            <mrow>\alpha_2 \lt \alpha_3, \quad f(\alpha_2) \lt f(\alpha_3) \quad \text{usw.}</mrow>
+        </md>
+        Bilden wir jetzt den Limes
+        <md>
+            <mrow>\alpha = \lim \alpha_\nu = \lim \alpha_{\nu + 1},</mrow>
+        </md>
+        so folgt auf Grund der Limeseigenschaft der Normalfunktionen
+        <md>
+            <mrow>f(\alpha) = \lim f(\alpha_\nu) = \lim \alpha_{\nu + 1} = \alpha.</mrow>
+        </md>
+        Demnach ist <m>\alpha</m> eine kritische Zahl, übrigens die kleinste kritische Zahl
+        <m>\gt \alpha_0</m>; denn soll <m>\beta = f(\beta)</m> und <m>\beta \gt \alpha_0</m> sein, so
+        folgt <m>f(\beta) \gt f(\alpha_0)</m>, also <m>\beta \gt \alpha_1</m>, dann
+        <m>f(\beta) \gt f(\alpha_1)</m>, also <m>\beta \gt \alpha_2</m> usw., also
+        <m>\beta \geqq \lim \alpha_\nu</m>.
+    </p>
+
+    <p>
+        Dieses Raisonnement zeigt überdies, daß es über jeder Menge von kritischen Zahlen eine
+        größere kritische Zahl gibt; denn ist <m>K</m> <!-- page 115 (PDF 129) -->eine Menge
+        kritischer Zahlen und <m>\alpha_0</m> eine Zahl, die allen Zahlen von <m>K</m> folgt, so ist
+        <m>\alpha_0</m> entweder selbst kritisch oder, wenn es eine gewöhnliche Zahl ist, so liefert
+        das obige Verfahren eine kritische Zahl <m>\alpha \gt \alpha_0</m>.
+    </p>
+
+    <p>
+        Der Limes einer Menge kritischer Zahlen ist wieder eine kritische Zahl; denn ist
+        <m>\alpha_\beta = \lim\limits_\eta \alpha_\eta</m> (<m>\eta \lt \beta</m>) und sind die
+        <m>\alpha_\eta</m> kritische Zahlen, so ist
+        <md>
+            <mrow>f(\alpha_\beta) = \lim_\eta f(\alpha_\eta) = \lim_\eta \alpha_\eta = \alpha_\beta.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Wir definieren nunmehr durch transfinite Induktion eine Funktion
+        <m>\kappa_\alpha = g(\alpha)</m> auf folgende Weise: <m>\kappa_0</m> sei die kleinste
+        kritische Zahl für die Normalfunktion <m>f(\alpha)</m>, und für <m>\alpha \gt 0</m> sei
+        <m>\kappa_\alpha</m> die kleinste kritische Zahl, die auf alle kritischen Zahlen
+        <m>\kappa_\xi</m> (für <m>\xi \lt \alpha</m>) folgt.
+        Jede kritische Zahl erhält damit einen Index, nämlich den Typus der Menge aller
+        vorhergehenden kritischen Zahlen.
+        Es ist evident, daß die Funktion <m>g(\alpha)</m> wieder eine Normalfunktion ist; ihr
+        Wachstum mit wachsendem Index folgt aus der Definition, und für <m>\alpha = \lim \xi</m> ist
+        <m>\kappa_\alpha = \lim \kappa_\xi</m>, denn die rechte Seite ist eine kritische Zahl und die
+        kleinste Zahl <m>\gt \kappa_\xi</m>, also die kleinste kritische Zahl <m>\gt \kappa_\xi</m>.
+        Also ist wieder <m>g(\alpha) \geqq \alpha</m>, es gibt abermals für diese Normalfunktion
+        kritische Zahlen <m>\alpha = g(\alpha)</m>, und daraus entspringt eine dritte Normalfunktion
+        <m>h(\alpha)</m> usw.
+    </p>
+
+    <p>
+        <em>Beispiele.</em>
+        Ist <m>\mu</m> eine feste Ordnungszahl, so ist <m>f(\alpha) = \mu + \alpha</m> eine
+        Normalfunktion.
+        Nehmen wir <m>\mu \gt 0</m> an (für <m>\mu = 0</m>, <m>f(\alpha) = \alpha</m> sind alle Zahlen
+        kritisch), so ist <m>f(0) \gt 0</m>, die Zahl <m>0</m> also gewöhnlich.
+        Die kleinste kritische Zahl ist der Limes von
+        <md>
+            <mrow>f(0) = \mu, \quad f(\mu) = \mu 2, \quad f(\mu 2) = \mu 3, \quad \ldots,</mrow>
+        </md>
+        d. h. die Zahl <m>\mu\omega</m>; in der Tat ist
+        <md>
+            <mrow>f(\mu\omega) = \mu + \mu\omega = \mu(1 + \omega) = \mu\omega.</mrow>
+        </md>
+        Von da an sind alle Zahlen kritisch, wie man leicht sieht, also
+        <md>
+            <!-- The opening parenthesis after g is broken in the print and looks like a prime with a parenthesis (PDF 129, zoomed at 600 dpi); read as g(α). -->
+            <mrow>\kappa_\alpha = g(\alpha) = \mu\omega + \alpha.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Die Funktion <m>f(\alpha) = \alpha + \mu</m>, <m>\mu \gt 0</m> vorausgesetzt, gibt stets
+        <m>f(\alpha) \gt \alpha</m>; woraus zu schließen ist, daß sie keine Normalfunktion ist.
+        In der Tat braucht <m>f(\alpha)</m> weder monoton zu wachsen noch ist die Limeseigenschaft
+        vorhanden (z. B. für <m>\mu = 1</m> ist <m>f(\omega) = \omega + 1</m> nicht der Limes der
+        Zahlen <m>f(0), f(1), f(2), \ldots = 1, 2, 3, \ldots</m>).
+    </p>
+
+    <p>
+        Ist <m>\mu \gt 0</m>, so ist auch <m>f(\alpha) = \mu\alpha</m> eine Normalfunktion.
+        Lassen wir den trivalen Fall <m>\mu = 1</m> beiseite, wo alle Zahlen kritisch sind, und
+        nehmen <m>\mu \gt 1</m> an, so ist die Zahl <m>0</m> kritisch, weil <m>f(0) = 0</m>; die
+        <!-- page 116 (PDF 130) -->Zahl <m>1</m> ist gewöhnlich, weil <m>f(1) = \mu \gt 1</m>, und die
+        erste kritische Zahl <m>\gt 1</m> erhält man also als
+        Limes<!-- Original: footnote 1 --><fn xml:id="ch5-fn-mu-omega">Unter Vorwegnahme der Potenzdefinition des nächsten Paragraphen würde dieser Limes mit <m>\mu^\omega</m> zu bezeichnen sein, wonach sich tatsächlich ergibt <!-- Set as a display on its own line in the footnote (PDF 130); a footnote holds no display in PreTeXt. --><m>f(\mu^\omega) = \mu \cdot \mu^\omega = \mu^{1 + \omega} = \mu^\omega</m>.</fn>
+        der Folge
+        <md>
+            <mrow>1, \quad f(1) = \mu, \quad f(\mu) = \mu^2, \quad f(\mu^2) = \mu^3, \quad \ldots</mrow>
+        </md>
+        Nennen wir diese erste von <m>0</m> verschiedene kritische Zahl <m>\kappa</m> (also
+        <m>\kappa_0 = 0</m>, <m>\kappa_1 = \kappa</m>), so können wir alle kritischen Zahlen leicht
+        bestimmen.
+        Nach <xref ref="ch5-p-C-division" text="custom">§ 2 (C)</xref> ist jede Zahl <m>\alpha</m> in
+        der Form
+        <md>
+            <mrow>\alpha = \kappa\eta + \xi \qquad (\xi \lt \kappa)</mrow>
+        </md>
+        darstellbar.
+        Daraus folgt
+        <md>
+            <mrow>f(\alpha) = \mu(\kappa\eta + \xi) = \mu\kappa\eta + \mu\xi = \kappa\eta + \mu\xi.</mrow>
+        </md>
+        Nun ist für <m>0 \lt \xi \lt \kappa</m> die Zahl <m>\xi</m> gewöhnlich, also
+        <m>\mu\xi \gt \xi</m>, folglich
+        <md>
+            <mrow>f(\alpha) \gt \kappa\eta + \xi = \alpha.</mrow>
+        </md>
+        Also kann <m>\alpha</m> nur für <m>\xi = 0</m> kritisch sein, d. h. die kritischen Zahlen
+        müssen von der Form <m>\kappa\eta</m> sein, welche Bedingung auch hinreicht.
+        Also ist
+        <md>
+            <mrow>\kappa_\alpha = g(\alpha) = \kappa\alpha,</mrow>
+        </md>
+        die kritischen Zahlen sind <m>0, \kappa, \kappa 2, \kappa 3, \ldots</m>
+    </p>
+
+    <p>
+        Die Funktion <m>f(\alpha) = \alpha\mu</m>, <m>\mu \gt 1</m>, ist keine Normalfunktion, da für
+        <m>\alpha \gt 0</m> stets <m>f(\alpha) \gt \alpha</m> ist.
+    </p>
+
+    <p>
+        Die Funktion <m>f(\alpha) = \alpha^2</m> ist ebenfalls keine, da für <m>\alpha \gt 1</m> stets
+        <m>f(\alpha) \gt \alpha</m> ist.
+    </p>
+
+    <p>
+        Allgemeinere Normalfunktionen erhalten wir durch <em>Iteration</em> einer Funktion, die
+        selbst keine Normalfunktion ist.
+        Sei jeder Ordnungszahl <m>\alpha</m> eine zweite Ordnungszahl
+        <m>\varphi(\alpha) \gt \alpha</m> zugeordnet.
+        Wir definieren dann durch Induktion die Funktion <m>f(\alpha)</m> folgendermaßen:
+        <em><m>f(0)</m> sei eine beliebig gegebene Ordnungszahl, und für <m>\alpha \gt 0</m> sei
+        <m>f(\alpha)</m> die kleinste Zahl, die <m>\geqq \varphi(f(\xi))</m> für jedes
+        <m>\xi \lt \alpha</m>.</em>
+    </p>
+
+    <p>
+        Für <m>\alpha \lt \beta</m> hat man
+        <md>
+            <mrow>\varphi(f(\beta)) \gt f(\beta) \geqq \varphi(f(\alpha)) \gt f(\alpha);</mrow>
+        </md>
+        <m>f(\alpha)</m> und <m>\varphi(f(\alpha))</m> sind also monoton wachsende Funktionen.
+        Danach ist für eine Zahl <m>\alpha + 1</m> mit unmittelbarem Vorgänger
+        <md>
+            <mrow>f(\alpha + 1) = \varphi(f(\alpha));</mrow>
+        </md>
+        denn für <m>\xi \lt \alpha + 1</m> (d. h. <m>\xi \leqq \alpha</m>) ist
+        <m>\varphi(f(\xi)) \leqq \varphi(f(\alpha))</m>.
+        Dagegen ist für eine Limeszahl <m>\alpha</m>
+        <md>
+            <mrow>f(\alpha) = \lim_\xi f(\xi) \qquad (\xi \lt \alpha),</mrow>
+        </md>
+        <m>f(\alpha)</m> also eine Normalfunktion.
+        Denn nach Definition soll
+        <md>
+            <mrow>f(\alpha) \geqq \varphi(f(\xi)) = f(\xi + 1) \gt f(\xi)</mrow>
+        </md>
+        <!-- page 117 (PDF 131) -->sein, <m>f(\alpha)</m> muß also alle <m>f(\xi)</m> übertreffen.
+        Umgekehrt, eine Zahl, die alle <m>f(\xi)</m> übertrifft, übertrifft auch alle
+        <m>f(\xi + 1)</m> (da <m>\xi + 1</m> mit <m>\xi</m> zu <m>W(\alpha)</m> gehört), ist also
+        sicher <m>\geqq \varphi(f(\xi))</m>.
+        Unter diesen Zahlen ist <m>\lim f(\xi)</m> die kleinste, also stimmt <m>f(\alpha)</m> mit
+        diesem Limes überein.
+    </p>
+
+    <p>
+        Den Anfang der <m>f(\alpha)</m> bilden, wenn wir kürzer <m>f(\alpha) = \beta_\alpha</m>
+        schreiben, die Zahlen
+        <md>
+            <mrow>\beta_0, \quad \beta_1 = \varphi(\beta_0), \quad \beta_2 = \varphi(\beta_1), \quad \beta_3 = \varphi(\beta_2), \quad \ldots</mrow>
+            <mrow>\beta_\omega = \lim \beta_\nu, \quad \beta_{\omega + 1} = \varphi(\beta_\omega), \quad \ldots</mrow>
+        </md>
+    </p>
+
+    <p>
+        Wenn die erzeugende Funktion <m>\varphi(\alpha)</m> die Ungleichung
+        <m>\varphi(\alpha) \gt \alpha</m> nicht durchweg, sondern erst für
+        <m>\alpha \geqq \alpha_0</m> erfüllt, so muß man auch <m>f(0) \geqq \alpha_0</m> wählen; im
+        übrigen bleibt alles unverändert.
+    </p>
+
+    <p>
+        Wählen wir z. B. als erzeugende Funktion <m>\varphi(\alpha) = \alpha + \mu</m> für
+        <m>\mu \gt 0</m> und <m>f(0) = 0</m>, so wird
+        <md>
+            <mrow>\beta_0 = 0, \quad \beta_1 = \mu, \quad \beta_2 = \mu 2, \ldots, \quad \beta_\omega = \mu\omega, \quad \beta_{\omega + 1} = \mu(\omega + 1), \ldots</mrow>
+        </md>
+        allgemein <m>f(\alpha) = \mu\alpha</m>; Multiplikation ist hier also durch iterierte Addition
+        gewonnen.
+        Dies zeigt den Weg, Potenzierung durch iterierte Multiplikation zu definieren.
+    </p>
+</section>
+
+<!-- Original: § 4. Potenzen und Produkte. -->
+<section xml:id="ch5-sec-potenzen-produkte">
+    <title>Potenzen und Produkte</title>
+
+    <p>
+        Wir haben, für den Fall ungeordneter Mengen, Potenzen und Produkte als Mengen von
+        Elementkomplexen definiert; für den Fall geordneter Mengen beschränkten wir uns, um diese
+        Mengen von Elementkomplexen lexikographisch anordnen zu können, auf den Fall von Produkten
+        aus endlich vielen Faktoren.
+        Im nächsten Kapitel werden wir auch geordnete Produkte unendlich vieler Faktoren definieren,
+        als lexikographisch geordnete <em>Teilmengen</em> jener Komplexmengen (die sich als ganzes
+        im allgemeinen nicht lexikographisch ordnen lassen).
+        Anscheinend ganz selbständig und isoliert steht die in diesem Paragraphen zu gebende
+        Erklärung von Produkten und Potenzen von Ordnungszahlen; im nächsten Kapitel werden wir sie
+        aber als Spezialfall in das allgemeine System einreihen.
+        Wir haben diese Bemerkung vorausgeschickt, um den Leser von vornherein vor einem Fehlschluß
+        bezüglich der <em>Mächtigkeiten</em> zu warnen: während nach unseren Definitionen der Typus
+        <m>\alpha + \beta</m> die Mächtigkeit <m>\mathfrak{a} + \mathfrak{b}</m>, der Typus
+        <m>\alpha\beta</m> die Mächtigkeit <m>\mathfrak{a}\mathfrak{b}</m> hat (falls
+        <m>\alpha, \beta</m> die Mächtigkeiten <m>\mathfrak{a}, \mathfrak{b}</m> haben), wird die
+        Potenz <m>\alpha^\beta</m>, die wir jetzt definieren, keineswegs die Mächtigkeit
+        <m>\mathfrak{a}^\mathfrak{b}</m> haben <mdash/> was sich auf dem jetzigen Standpunkt so
+        erklärt, daß wir augenblicklich mit jenen Komplexmengen überhaupt nicht operieren, und im
+        nächsten Kapitel dahin erklären wird, daß die Menge vom Typus <m>\alpha^\beta</m> nur ein
+        Teil jener Komplexmenge von der Mächtigkeit <m>\mathfrak{a}^\mathfrak{b}</m> ist.
+        Z. B. werden wir <m>2^\omega = \omega</m> haben, während <m>2^{\aleph_0} \gt \aleph_0</m>
+        ist.
+    </p>
+
+    <p>
+        <!-- page 118 (PDF 132) -->Wir definieren zunächst die <em>Potenz</em> <m>\mu^\alpha</m>,
+        indem wir sie bei fester Basis <m>\mu</m> als Funktion des Exponenten <m>\alpha</m> ansehen,
+        durch Induktion, indem wir <m>\mu^\alpha</m> durch die sämtlichen <m>\mu^\xi</m> für
+        <m>\xi \lt \alpha</m> ausdrücken.
+        Mit Ausschließung trivialer Fälle nehmen wir die Basis <m>\gt 1</m>
+        an.<!-- Original: footnote 1 --><fn xml:id="ch5-fn-trivial">
+        <m>1^\alpha</m> wäre <m>= 1</m>, <m>0^\alpha</m> für <m>\alpha \gt 0</m> jedenfalls <m>= 0</m> zu definieren; bezüglich <m>0^0</m> scheint jeder der beiden Werte <m>0</m> und <m>1</m> zulässig. Diese Definitionen haben natürlich nur den Zweck, die unten folgenden Potenzformeln allgemeingültig zu machen.</fn>
+        Wir definieren dann <m>\mu^0 = 1</m> und, für <m>\alpha \gt 0</m>, <m>\mu^\alpha</m>
+        <em>als die kleinste Zahl</em> <m>\geqq \mu^\xi \cdot \mu</m>.
+    </p>
+
+    <p>
+        Dies ist also (vgl. den Schluß von
+        <xref ref="ch5-sec-transfinite-induktion" text="custom">§ 3</xref>) ein Spezialfall der
+        Erzeugung einer Normalfunktion <m>f(\alpha)</m> durch Iteration einer Funktion
+        <m>\varphi(\alpha) \gt \alpha</m>.
+        Setzen wir nämlich <m>\varphi(\alpha) = \alpha\mu</m>, mit <m>\mu \gt 1</m>, so ist
+        <m>\varphi(\alpha) \gt \alpha</m> wenigstens für <m>\alpha \geqq 1</m>; definieren wir also
+        <m>f(0) = 1</m> und <m>f(\alpha)</m> als kleinste Zahl <m>\geqq f(\xi) \cdot \mu</m>, so
+        stimmt <m>f(\alpha)</m> mit dem soeben erklärten <m>\mu^\alpha</m> überein.
+        Die Potenzierung wird durch iterierte Multiplikation erklärt.
+    </p>
+
+    <p>
+        Da <m>\mu^\alpha</m> eine Normalfunktion ist, so haben wir
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch5-eq-4-1" number="yes">\mu^\alpha \lt \mu^\beta \quad \text{für} \quad \alpha \lt \beta,</mrow>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch5-eq-4-2" number="yes">\mu^\alpha = \lim \mu^\xi \quad \text{für} \quad \alpha = \lim \xi,</mrow>
+        </md>
+        wobei <m>\xi</m> die Menge <m>W(\alpha)</m> oder eine Teilmenge, mit der <m>W(\alpha)</m>
+        konfinal ist, zu durchlaufen hat; wir schreiben ausführlicher
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="ch5-eq-4-3" number="yes">\mu^{\alpha_\beta} = \lim_\eta \mu^{\alpha_\eta} \quad \text{für} \quad \alpha_\beta = \lim_\eta \alpha_\eta.</mrow>
+        </md>
+        Endlich ist für eine Zahl mit Vorgänger
+        <md>
+            <!-- Original: (4) -->
+            <mrow xml:id="ch5-eq-4-4" number="yes">\mu^{\alpha + 1} = \mu^\alpha \cdot \mu.</mrow>
+        </md>
+    </p>
+
+    <p>
+        <em>Beispiele.</em>
+        Es ist stets
+        <md>
+            <mrow>\mu^1 = \mu^0 \cdot \mu = \mu, \quad \mu^2 = \mu^1 \cdot \mu = \mu \cdot \mu, \quad \mu^3 = \mu^2 \cdot \mu = \mu \cdot \mu \cdot \mu, \quad \ldots,</mrow>
+        </md>
+        wovon wir ja schon Gebrauch gemacht haben.
+        <m>\mu^\omega</m> ist der Limes über der Menge dieser Zahlen, z. B.
+        <md>
+            <mrow>2^\omega = \lim 2^\nu = \omega, \quad \text{ebenso} \quad \omega = 3^\omega = 4^\omega = \ldots;</mrow>
+            <mrow>\omega^\omega = \lim \omega^\nu = \omega + \omega^2 + \omega^3 + \ldots</mrow>
+        </md>
+        Weiter ist <m>\mu^{\omega + 1} = \mu^\omega \cdot \mu</m>, z. B.
+        <md>
+            <mrow>2^{\omega + 1} = 2^\omega \cdot 2 = \omega \cdot 2 = \omega + \omega,</mrow>
+            <mrow>\omega^{\omega + 1} = \omega^\omega \cdot \omega = \omega^\omega + \omega^\omega + \omega^\omega + \ldots</mrow>
+        </md>
+    </p>
+
+    <p>
+        Es gelten die <em>Potenzregeln</em>
+        <md>
+            <!-- Original: (5) -->
+            <mrow xml:id="ch5-eq-4-5" number="yes">\mu^\alpha \cdot \mu^\beta = \mu^{\alpha + \beta}, \quad (\mu^\alpha)^\beta = \mu^{\alpha\beta},</mrow>
+        </md>
+        die sich als Spezialfälle des assoziativen Gesetzes der Multiplikation auffassen lassen; da
+        das kommutative Gesetz nicht gilt, so ist die bei endlichen Zahlen giltige Regel
+        <md>
+            <mrow>\mu^\alpha \cdot \nu^\alpha = (\mu\nu)^\alpha</mrow>
+        </md>
+        <!-- page 119 (PDF 133) -->hier nicht richtig (z. B. sind schon
+        <m>\mu^2 \nu^2 = \mu\mu\nu\nu</m> und <m>(\mu\nu)^2 = \mu\nu\mu\nu</m> im allgemeinen
+        verschieden).
+    </p>
+
+    <p>
+        Wir beweisen die Potenzregeln wieder durch Induktion, indem wir zeigen, daß sie für
+        <m>\beta \gt 0</m> richtig sind, falls sie für jedes <m>\eta \lt \beta</m> richtig sind (für
+        <m>\beta = 0</m> sind sie richtig).
+        Statt dabei auf die allgemeine Definition der Potenz zurückzugreifen, können wir auch die
+        Formeln <xref ref="ch5-eq-4-2"/>, <xref ref="ch5-eq-4-3"/> und <xref ref="ch5-eq-4-4"/>
+        benutzen.
+    </p>
+
+    <p>
+        Hat <m>\beta = \gamma + 1</m> einen unmittelbaren Vorgänger <m>\gamma = \beta - 1</m>, so ist
+        <md>
+            <mrow>\mu^\alpha \cdot \mu^\beta = \mu^\alpha \cdot \mu^{\gamma + 1} = \mu^\alpha \cdot \mu^\gamma \cdot \mu = \mu^{\alpha + \gamma} \cdot \mu = \mu^{\alpha + \gamma + 1} = \mu^{\alpha + \beta},</mrow>
+            <mrow>(\mu^\alpha)^\beta = (\mu^\alpha)^{\gamma + 1} = (\mu^\alpha)^\gamma \cdot \mu^\alpha = \mu^{\alpha\gamma} \cdot \mu^\alpha = \mu^{\alpha\gamma + \alpha} = \mu^{\alpha(\gamma + 1)} = \mu^{\alpha\beta};</mrow>
+        </md>
+        bei dem Beweis der zweiten Formel wird schon die erste benutzt.
+    </p>
+
+    <p>
+        Ist <m>\beta</m> Limeszahl, <m>\beta = \lim \eta</m>, so ist
+        <md>
+            <mrow>\mu^\alpha \cdot \mu^\beta \amp = \mu^\alpha \cdot \lim \mu^\eta = \lim \mu^\alpha \cdot \mu^\eta = \lim \mu^{\alpha + \eta}</mrow>
+            <mrow>\amp = \mu^{\lim(\alpha + \eta)} = \mu^{\alpha + \lim \eta} = \mu^{\alpha + \beta};</mrow>
+        </md>
+        und für <m>\alpha \gt 0</m> (die Potenzregeln sind für <m>\alpha = 0</m> trivial)
+        <md>
+            <mrow>(\mu^\alpha)^\beta = \lim (\mu^\alpha)^\eta = \lim \mu^{\alpha\eta} = \mu^{\lim \alpha\eta} = \mu^{\alpha \cdot \lim \eta} = \mu^{\alpha\beta}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Um ein <em>Produkt</em> von Ordnungszahlen zu definieren, denken wir uns jeder Ordnungszahl
+        <m>\alpha</m> wieder eine Ordnungszahl <m>\mu_\alpha</m> zugeordnet und sehen das zu
+        definierende Produkt
+        <md>
+            <mrow>\prod_\xi^{W(\alpha)} \mu_\xi = \mu_0 \mu_1 \cdots \mu_\xi \cdots</mrow>
+        </md>
+        als eine Funktion von <m>\alpha</m> an, welche Zahl wir auch den Exponenten des Produkts
+        nennen (nicht das Argument).
+        Diese Funktion <m>f(\alpha)</m>, für die ersten Zahlen also
+        <md>
+            <mrow>f(1) = \mu_0, \quad f(2) = \mu_0 \mu_1, \quad f(3) = \mu_0 \mu_1 \mu_2, \quad \ldots</mrow>
+        </md>
+        definieren wir durch Induktion als erste Zahl <m>\geqq f(\xi) \cdot \mu_\xi</m> für alle
+        <m>\xi \lt \alpha</m>.
+        Der Leser wird sich leicht überzeugen, daß, analog zu <xref ref="ch5-eq-4-2"/> und
+        <xref ref="ch5-eq-4-4"/>,
+        <md>
+            <mrow>f(\alpha + 1) = f(\alpha) \cdot \mu_\alpha</mrow>
+        </md>
+        und, falls alle Faktoren <m>\gt 1</m> sind, für eine Limeszahl <m>\alpha</m>
+        <md>
+            <mrow>f(\alpha) = \lim_\xi f(\xi)</mrow>
+        </md>
+        ist.
+        Das assoziative Gesetz für diese Multiplikation zu entwickeln verzichten wir, da wir es
+        später allgemein zu beweisen haben werden (Kap. VI, § 4<!-- XREF: ch6, § 4 -->).
+    </p>
+
+    <p>
+        <em>Beispiele:</em>
+        <md>
+            <mrow>2 \cdot 2 \cdot 2 \ldots = \lim 2^\nu = 2^\omega = \omega,</mrow>
+            <mrow>1 \cdot 2 \cdot 3 \cdot 4 \ldots = \lim \nu! = \omega,</mrow>
+            <mrow>\omega \cdot \omega \cdot \omega \ldots = \lim \omega^\nu = \omega^\omega,</mrow>
+            <mrow>\omega\omega\omega \ldots \omega\omega\omega \ldots = \omega^{\omega + \omega} = \omega^{\omega 2} = \omega^\omega \cdot \omega^\omega = (\omega^\omega)^2,</mrow>
+            <mrow>\omega^\omega \cdot \omega^\omega \cdot \omega^\omega \ldots = (\omega^\omega)^\omega = \omega^{\omega\omega} = \omega^{\omega^2} \text{ usw.}</mrow>
+        </md>
+    </p>
+
+    <p xml:id="ch5-p-einschaltung">
+        <!-- page 120 (PDF 134) -->Mit Hilfe der Potenzen einer Basis <m>\beta \gt 1</m> läßt sich
+        jede Ordnungszahl in ähnlicher Weise ausdrücken wie etwa bei der üblichen dezimalen
+        Darstellung jede endliche Zahl durch die Potenzen von <m>10</m>.
+        Unter den Potenzen von <m>\beta</m> sei <m>\beta^\alpha</m> die erste, die <m>\gt \zeta</m>
+        (solche gibt es, da <m>f(\alpha) = \beta^\alpha</m> eine Normalfunktion, also
+        <m>\beta^\alpha \geqq \alpha</m> und demnach z. B.
+        <m>\beta^{\zeta + 1} \geqq \zeta + 1 \gt \zeta</m> ist).
+        Hierbei kann <m>\alpha</m> keine Limeszahl sein, sonst wäre für <m>\xi \lt \alpha</m> auch
+        <m>\xi + 1 \lt \alpha</m>, also
+        <md>
+            <mrow>\beta^\xi \lt \beta^{\xi + 1} \leqq \zeta \lt \beta^\alpha,</mrow>
+        </md>
+        <m>\zeta</m> also eine Zahl zwischen <m>\beta^\xi</m> und <m>\beta^\alpha</m> (für jedes
+        <m>\xi</m>), während doch <m>\beta^\alpha = \lim \beta^\xi</m> die erste Zahl nach allen
+        <m>\beta^\xi</m> ist.
+        Also ist, wenn wir den Fall <m>\alpha = 0</m>, <m>\zeta = 0</m> ausschließen, <m>\alpha</m>
+        eine Zahl mit unmittelbarem Vorgänger.
+        Ersetzen wir sie durch <m>\alpha + 1</m>, so ist demgemäß durch <m>\zeta \gt 0</m> eine Zahl
+        <m>\alpha</m> eindeutig bestimmt derart, daß
+        <md>
+            <mrow>\beta^\alpha \leqq \zeta \lt \beta^{\alpha + 1}.</mrow>
+        </md>
+        Als Zahl <m>\lt \beta^\alpha \cdot \beta</m> läßt sich <m>\zeta</m>
+        (<xref ref="ch5-p-C-division" text="custom">§ 2, (C)</xref>) in der Gestalt
+        <md>
+            <mrow>\zeta = \beta^\alpha \eta + \zeta_1 \qquad (\eta \lt \beta,\ \zeta_1 \lt \beta^\alpha)</mrow>
+        </md>
+        ausdrücken, wobei <m>\eta</m> und <m>\zeta_1</m> ebenfalls durch <m>\zeta</m> eindeutig
+        bestimmt sind.
+        Ist <m>\zeta_1 = 0</m>, so ist die Entwicklung beendet; ist <m>\zeta_1 \gt 0</m>, so bestimmt
+        <m>\zeta_1</m> wieder drei Zahlen <m>\alpha_1, \eta_1, \zeta_2</m> derart, daß
+        <md>
+            <mrow>\beta^{\alpha_1} \amp \leqq \zeta_1 \lt \beta^{\alpha_1 + 1},</mrow>
+            <mrow>\zeta_1 \amp = \beta^{\alpha_1} \eta_1 + \zeta_2 \quad (\eta_1 \lt \beta,\ \zeta_2 \lt \beta^{\alpha_1});</mrow>
+        </md>
+        ist noch <m>\zeta_2 \gt 0</m>, so erhält man weiter
+        <md>
+            <mrow>\beta^{\alpha_2} \amp \leqq \zeta_2 \lt \beta^{\alpha_2 + 1},</mrow>
+            <mrow>\zeta_2 \amp = \beta^{\alpha_2} \eta_2 + \zeta_3 \quad (\eta_2 \lt \beta,\ \zeta_3 \lt \beta^{\alpha_2}) \text{ usw.}</mrow>
+        </md>
+        Dabei ist
+        <md>
+            <mrow>\zeta \geqq \beta^\alpha \gt \zeta_1 \geqq \beta^{\alpha_1} \gt \zeta_2 \geqq \beta^{\alpha_2} \gt \ldots,</mrow>
+        </md>
+        also
+        <md>
+            <mrow>\zeta \gt \zeta_1 \gt \zeta_2 \gt \ldots,</mrow>
+            <mrow>\alpha \gt \alpha_1 \gt \alpha_2 \gt \ldots</mrow>
+        </md>
+        und <m>\eta, \eta_1, \eta_2, \ldots</m> sind <m>\gt 0</m>.
+        Da es keine Ordnungszahlenmenge vom Typus <m>\omega^*</m> gibt, so muß das Verfahren nach
+        einer endlichen Reihe von Schritten zu einem letzten von <m>0</m> verschiedenen
+        <md>
+            <mrow>\zeta_n = \beta^{\alpha_n} \eta_n</mrow>
+        </md>
+        führen, und wir haben damit für <m>\zeta</m> die Darstellung gewonnen
+        <md>
+            <mrow>\zeta = \beta^\alpha \eta + \beta^{\alpha_1} \eta_1 + \beta^{\alpha_2} \eta_2 + \ldots + \beta^{\alpha_n} \eta_n,</mrow>
+        </md>
+        wobei
+        <md>
+            <mrow>\alpha \gt \alpha_1 \gt \alpha_2 \gt \ldots \gt \alpha_n (\geqq 0)</mrow>
+        </md>
+        und
+        <md>
+            <mrow>0 \lt \eta, \eta_1, \eta_2, \ldots, \eta_n \lt \beta;</mrow>
+        </md>
+        <!-- page 121 (PDF 135) -->die Koeffizienten <m>\eta</m> wie die Exponenten <m>\alpha</m> sind
+        durch <m>\zeta</m> eindeutig bestimmt.
+        So ist z. B. mit der Basis <m>\beta = 2</m> jede Zahl <m>\gt 0</m> in der Gestalt
+        <md>
+            <mrow>\zeta = 2^\alpha + 2^{\alpha_1} + 2^{\alpha_2} + \ldots + 2^{\alpha_n},</mrow>
+        </md>
+        mit der Basis <m>\omega</m> in der Gestalt
+        <md>
+            <mrow>\zeta = \omega^\alpha \nu + \omega^{\alpha_1} \nu_1 + \omega^{\alpha_2} \nu_2 + \ldots + \omega^{\alpha_n} \nu_n</mrow>
+        </md>
+        mit <em>natürlichen</em> Koeffizienten (<m>= 1, 2, 3, \ldots</m>) darstellbar.
+    </p>
+
+    <p>
+        Indessen kann der Fall eintreten, daß man bei dieser Darstellung die Zahl <m>\zeta</m> gar
+        nicht durch kleinere Zahlen ausdrücken kann, sondern daß der erste Exponent wieder
+        <m>\zeta</m> selbst wird: <m>\zeta = \beta^\zeta</m>.
+        Das geschieht, wenn <m>\zeta</m> eine <em>kritische</em> Zahl für die <em>Normalfunktion</em>
+        <m>f(\alpha) = \beta^\alpha</m> ist (immer <m>\beta \gt 1</m> vorausgesetzt).
+        Da <m>f(0) = 1 \gt 0</m> ist, für jedes <m>\beta</m>, so ist die Zahl <m>0</m> immer
+        gewöhnlich, und die erste kritische Zahl ist der Limes der Folge
+        <md>
+            <mrow>f(0) = 1, \quad f(1) = \beta, \quad f(\beta) = \beta^\beta, \quad f(\beta^\beta) = \beta^{\beta^\beta}, \quad \ldots</mrow>
+        </md>
+        Für <m>\beta = 2</m> ist die erste kritische Zahl demnach <m>\omega = 2^\omega</m>; ebenso für
+        <m>\beta = 3, 4, \ldots</m>.
+        Für <m>\beta = \omega</m> ist sie der Limes von
+        <md>
+            <mrow>1, \ \omega, \ \omega^\omega, \ \omega^{\omega^\omega}, \ \ldots</mrow>
+        </md>
+        und für diese Zahl <m>\kappa</m> würde <m>\kappa = \omega^\kappa</m> die Darstellung mit der
+        Basis <m>\omega</m> sein, wobei also der Exponent wieder <m>\kappa</m> selbst
+        ist.<!-- Original: footnote 1 --><fn xml:id="ch5-fn-epsilonzahlen">Diese kritischen Zahlen für die Normalfunktion <m>f(\alpha) = \omega^\alpha</m> nennt G. <em>Cantor</em> <em>Epsilonzahlen</em>.</fn>
+        Diese Zahl macht als erste nach <m>\omega</m> die Einführung eines neuen Zeichens notwendig,
+        während sich alle früheren mit Hilfe der Verknüpfungsgesetze, Potenzierung eingeschlossen,
+        durch <m>\omega</m> ausdrücken lassen; wir sahen früher, daß ohne Potenzierung bereits
+        <m>\omega^\omega</m> ein neues Zeichen verlangen würde.
+        Im übrigen wissen wir, daß durch Bildung <em>endlicher Komplexe</em> von Zeichen eines
+        endlichen oder abzählbaren Zeichensystems immer nur eine abzählbare Menge von Dingen
+        bezeichnet werden kann, selbst wenn man mehrere Alphabete, Ziffern auf, über und unter der
+        Zeile (Exponenten und Indices), Punkte, Kommata, Klammern, Striche, Spatien usw. als Zeichen
+        zuläßt; hat man also mit einem gegebenen Zeichensystem alle bezeichenbaren Ordnungszahlen
+        gebildet, so verlangt die erste nichtbezeichnete, z. B. größere Ordnungszahl die Einführung
+        eines neuen Zeichens.
+    </p>
+
+    <p>
+        Man beachte, daß wir hier nur von endlichen Komplexen der Zeichen des Systems gesprochen
+        haben.
+        Sobald wir Folgen und deren Limeselemente, Summen unendlich vieler Summanden u. dgl.
+        einführen, braucht die Menge der bezeichneten Dinge nicht mehr abzählbar zu sein; die
+        Tatsache aber, daß im Fall einer so bezeichneten Zahlenmenge die nächstgrößere Ordnungszahl
+        ein neues Zeichen fordert, bleibt natürlich bestehen.
+    </p>
+</section>
+
+<!-- page 122 (PDF 136) -->
+<!-- Original: § 5. Alefs und Zahlenklassen. -->
+<section xml:id="ch5-sec-alefs-zahlenklassen">
+    <title>Alefs und Zahlenklassen</title>
+
+    <p>
+        Unter einer <em>Kardinalzahl</em> wollen wir jetzt, vorübergehend, nur die Mächtigkeit einer
+        wohlgeordneten Menge
+        verstehen.<!-- Original: footnote 1 --><fn xml:id="ch5-fn-synonyma">Wir haben früher Kardinalzahl und Mächtigkeit als Synonyma behandelt, und der Unterschied, den wir augenblicklich machen, wird nach dem Beweis des Wohlordnungssatzes (<xref ref="ch5-sec-wohlordnungssatz" text="custom">§ 7</xref>) auch wieder verschwinden.</fn>
+        Zu den Kardinalzahlen gehören die natürlichen Zahlen (und Null) als Mächtigkeiten endlicher
+        Mengen; die Mächtigkeiten unendlicher wohlgeordneter Mengen werden nach dem ersten Buchstaben
+        des hebräischen Alphabets als <em>Alefs</em> bezeichnet.
+        Ein solches Alef ist uns bereits bekannt, nämlich die Mächtigkeit <m>\aleph_0</m> der Menge
+        der natürlichen Zahlen, und wir wissen, daß dies die kleinste unendliche Mächtigkeit
+        überhaupt, um so mehr also das kleinste Alef ist.
+    </p>
+
+    <p>
+        Es seien <m>A, B</m> zwei wohlgeordnete Mengen mit den Typen <m>\alpha, \beta</m> und den
+        Mächtigkeiten <m>\mathfrak{a}, \mathfrak{b}</m>.
+        Auf Grund der Vergleichbarkeit der Ordnungszahlen sind drei Fälle möglich:
+    </p>
+
+    <p>
+        <em>entweder</em> ist <m>\alpha = \beta</m>, <m>A</m> mit <m>B</m> ähnlich; dann ist auch
+        <m>A</m> mit <m>B</m> äquivalent, also <m>\mathfrak{a} = \mathfrak{b}</m>.
+    </p>
+
+    <p>
+        <em>oder</em> es ist <m>\alpha \lt \beta</m>, <m>A</m> einem Abschnitt von <m>B</m> ähnlich,
+        also <m>A</m> einer Teilmenge von <m>B</m> äquivalent, folglich
+        <m>\mathfrak{a} \leqq \mathfrak{b}</m>.
+    </p>
+
+    <p>
+        <em>oder</em> es ist <m>\alpha \gt \beta</m>, <m>B</m> einem Abschnitt von <m>A</m> ähnlich,
+        <m>B</m> einer Teilmenge von <m>A</m> äquivalent, folglich
+        <m>\mathfrak{a} \geqq \mathfrak{b}</m>.
+    </p>
+
+    <p>
+        In jedem Falle sind also die beiden Kardinalzahlen <m>\mathfrak{a}</m> und <m>\mathfrak{b}</m>
+        <em>vergleichbar</em> (<xref ref="ch3-sec-vergleichung" text="custom">Kap. III, § 2</xref>).
+        Wir haben ja die Vergleichbarkeit irgend zweier beliebiger Mächtigkeiten bisher nicht
+        beweisen können; jetzt ist uns der Weg dazu gezeigt: sobald wir
+        (<xref ref="ch5-sec-wohlordnungssatz" text="custom">§ 7</xref>) bewiesen haben, daß jede Menge
+        wohlgeordnet werden kann, daß also jede Mächtigkeit eine Kardinalzahl ist, wird diese Lücke
+        ausgefüllt sein.
+    </p>
+
+    <p>
+        Die Zusammenstellung:
+        <md>
+            <mrow>\text{aus} \amp \quad \alpha \lt \beta, \quad \alpha = \beta, \quad \alpha \gt \beta</mrow>
+            <mrow>\text{folgt} \amp \quad \mathfrak{a} \leqq \mathfrak{b}, \quad \mathfrak{a} = \mathfrak{b}, \quad \mathfrak{a} \geqq \mathfrak{b}</mrow>
+        </md>
+        liefert umgekehrt:
+        <md>
+            <mrow>\text{aus} \amp \quad \mathfrak{a} \lt \mathfrak{b}, \quad \mathfrak{a} \gt \mathfrak{b}</mrow>
+            <mrow>\text{folgt} \amp \quad \alpha \lt \beta, \quad \alpha \gt \beta,</mrow>
+        </md>
+        während aus <m>\mathfrak{a} = \mathfrak{b}</m> nichts folgt, d. h. in diesem Falle immer noch
+        jede der drei Relationen
+        <!-- The sign is < over = over > (zoomed at 600 dpi, PDF 136): \lesseqgtr. -->
+        <m>\alpha \lesseqgtr \beta</m> möglich ist.
+        Z. B. kennen wir bereits eine große Menge verschiedener Ordnungszahlen
+        <md>
+            <mrow>\omega, \ \omega + 1, \ \omega + 2, \ldots, \ \omega 2, \ \omega 3, \ldots, \ \omega^2, \ \omega^3, \ldots,</mrow>
+        </md>
+        die allesamt die gleiche Mächtigkeit <m>\aleph_0</m> haben.
+    </p>
+
+    <p>
+        Die Menge aller verschiedenen Ordnungszahlen von einer gegebenen Mächtigkeit
+        <m>\mathfrak{a}</m> bezeichnen wir mit <m>Z(\mathfrak{a})</m> und nennen sie eine
+        <!-- page 123 (PDF 137) --><em>Zahlenklasse</em>; es ist dies also eine Teilmenge der
+        <em>Typenklasse</em> <m>T(\mathfrak{a})</m>, die ihrerseits alle verschiedenen Ordnungstypen
+        dieser Mächtigkeit <m>\mathfrak{a}</m> umfaßt
+        (<xref ref="ch4-sec-abzaehlbare-typen" text="custom">Kap. IV, § 7</xref>).
+        Z. B. gehören die soeben genannten Ordnungszahlen der Zahlenklasse <m>Z(\aleph_0)</m> an,
+        während die Typenklasse <m>T(\aleph_0)</m> auch noch die Typen nicht wohlgeordneter Mengen,
+        z. B. <m>\omega^*</m> und <m>\eta</m> enthält.
+        Sollte etwa (was aber nachher ausgeschlossen werden wird) <m>\mathfrak{a}</m> keine
+        Kardinalzahl, also die Mächtigkeit einer Menge sein, die auf keine Weise wohlgeordnet werden
+        kann, so wäre <m>Z(\mathfrak{a})</m> die Nullmenge.
+    </p>
+
+    <p>
+        <em>Jede Menge</em> <m>K</m> <em>von Kardinalzahlen ist, der Größe nach geordnet, eine
+        wohlgeordnete Menge.</em>
+        Denn sind <m>\mathfrak{a}, \mathfrak{b}, \ldots</m> die Elemente von <m>K</m>, ferner
+        <m>A, B, \ldots</m> irgendwelche wohlgeordnete Mengen dieser Mächtigkeiten und
+        <m>\alpha, \beta, \ldots</m> deren Typen, so folgt aus
+        <!-- Both signs are a slanted < over = over > (zoomed at 600 dpi, PDF 137): \lesseqgtr. -->
+        <m>\mathfrak{a} \lesseqgtr \mathfrak{b}</m> auch <m>\alpha \lesseqgtr \beta</m>; die Menge
+        <m>K</m> ist also der Menge der Ordnungszahlen <m>\alpha, \beta, \ldots</m> ähnlich und nach
+        <xref ref="ch5-sec-vergleichbarkeit" text="custom">§ 2</xref> wohlgeordnet.
+        Insbesondere gibt es in <m>K</m> eine kleinste Kardinalzahl.
+    </p>
+
+    <p>
+        Zu jeder Kardinalzahl <m>\mathfrak{a}</m> gibt es eine größere, insbesondere eine
+        nächstgrößere.
+        Bei dem Beweis dieser Behauptung dürfen wir nicht einfach auf das frühere Resultat
+        <m>2^\mathfrak{a} \gt \mathfrak{a}</m> verweisen, solange wir noch nicht wissen, daß auch
+        <m>2^\mathfrak{a}</m> eine Kardinalzahl ist.
+        Wir schließen daher so: es sei <m>\beta</m> die nächstgrößere Ordnungszahl
+        (<xref ref="ch5-p-naechstgroessere-zahl" text="custom">S. 106</xref>) über der Zahlenklasse
+        <m>Z(\mathfrak{a})</m>; <m>\mathfrak{b}</m> sei die Mächtigkeit von <m>\beta</m>, und
+        <m>\alpha</m> irgend eine Ordnungszahl von der Mächtigkeit <m>\mathfrak{a}</m>.
+        Aus <m>\beta \gt \alpha</m> folgt dann <m>\mathfrak{b} \geqq \mathfrak{a}</m>; da aber nicht
+        <m>\mathfrak{b} = \mathfrak{a}</m> sein kann, weil sonst <m>\beta</m> noch zu
+        <m>Z(\mathfrak{a})</m> gehören würde, so ist <m>\mathfrak{b} \gt \mathfrak{a}</m>.
+        Damit ist <m>\mathfrak{b}</m> als eine Kardinalzahl von der gewünschten Eigenschaft
+        erwiesen; überdies ist es die kleinste.
+        Denn soll <m>\mathfrak{c}</m> Kardinalzahl einer wohlgeordneten Menge (vom Typus
+        <m>\gamma</m>) und <m>\gt \mathfrak{a}</m> sein, so folgt <m>\gamma \gt \alpha</m> für jedes
+        <m>\alpha</m>, also <m>\gamma \geqq \beta</m> und demnach
+        <m>\mathfrak{c} \geqq \mathfrak{b}</m>.
+    </p>
+
+    <p>
+        Über jeder Menge <m>K</m> von Kardinalzahlen gibt es eine größere, insbesondere eine
+        nächstgrößere.
+        Wir können <m>K</m>, als der Größe nach wohlgeordnete Menge vom Typus <m>\beta</m>, in der
+        Gestalt
+        <md>
+            <mrow>K = \{\mathfrak{a}_0, \mathfrak{a}_1, \ldots, \mathfrak{a}_\eta, \ldots\} \qquad (\eta \lt \beta)</mrow>
+        </md>
+        schreiben.
+        Gibt es in <m>K</m> eine größte Kardinalzahl <m>\mathfrak{a}_{\beta - 1}</m>, so ist die
+        nächste hierauf folgende Kardinalzahl auch die kleinste Kardinalzahl über <m>K</m>.
+        Hat <m>K</m> kein letztes Element und ist <m>\alpha_\eta</m> eine Ordnungszahl von der
+        Mächtigkeit <m>\mathfrak{a}_\eta</m>, so bilden die Ordnungszahlen <m>\alpha_\eta</m>
+        ihrerseits eine Menge vom Typus <m>\beta</m>.
+        Der Limes dieser Zahlen sei
+        <md>
+            <mrow>\alpha_\beta = \lim_\eta \alpha_\eta</mrow>
+        </md>
+        und <m>\mathfrak{a}_\beta</m> die zugehörige Mächtigkeit.
+        Dann ist, für jedes <m>\eta \lt \beta</m>,
+        <md>
+            <mrow>\alpha_\beta \gt \alpha_{\eta + 1}, \quad \mathfrak{a}_\beta \geqq \mathfrak{a}_{\eta + 1} \gt \mathfrak{a}_\eta,</mrow>
+        </md>
+        also <m>\mathfrak{a}_\beta</m> wirklich größer als alle Elemente von <m>K</m>.
+        Zugleich ist <m>\mathfrak{a}_\beta</m> die <!-- page 124 (PDF 138) -->kleinste Kardinalzahl
+        dieser Art, denn soll <m>\mathfrak{a}</m> Kardinalzahl einer wohlgeordneten Menge vom Typus
+        <m>\alpha</m> und <m>\mathfrak{a} \gt \mathfrak{a}_\eta</m> sein für jedes <m>\eta</m>, so ist
+        auch <m>\alpha \gt \alpha_\eta</m>, also <m>\alpha \geqq \alpha_\beta</m> und
+        <m>\mathfrak{a} \geqq \mathfrak{a}_\beta</m>.
+        Wir schreiben auch hier, wie bei den Ordnungszahlen,
+        <md>
+            <mrow>\mathfrak{a}_\beta = \lim \mathfrak{a}_\eta.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Wir weisen nunmehr jeder Ordnungszahl ein Alef zu, d. h. definieren durch transfinite
+        Induktion eine Funktion <m>f(\alpha) = \aleph_\alpha</m> folgendermaßen: <m>\aleph_0</m> sei
+        das uns längst bekannte kleinste Alef, die Mächtigkeit der abzählbaren Mengen, und, für
+        <m>\alpha \gt 0</m>, <m>\aleph_\alpha</m> das kleinste Alef über allen <m>\aleph_\xi</m>
+        (<m>\xi \lt \alpha</m>).
+        Jedes Alef erhält auf diese Weise einen Index, nämlich den Typus der Menge aller
+        vorangehenden Alefs.
+        Es ist
+        <md>
+            <mrow>\aleph_\alpha \lt \aleph_\beta \quad \text{für} \quad \alpha \lt \beta</mrow>
+        </md>
+        und
+        <md>
+            <mrow>\aleph_\alpha = \lim \aleph_\xi \quad \text{für} \quad \alpha = \lim \xi,</mrow>
+        </md>
+        wobei <m>\xi</m> die Menge <m>W(\alpha)</m> oder eine Teilmenge, mit der <m>W(\alpha)</m>
+        konfinal ist, zu durchlaufen hat.
+        Die Funktion <m>\aleph_\alpha</m> hat also die beiden analogen Eigenschaften wie eine
+        <em>Normalfunktion</em>.
+        Auf das erste Alef <m>\aleph_0</m> folgt als nächstgrößeres <m>\aleph_1</m>, dann als
+        nächstgrößeres <m>\aleph_2</m> usw., auf alle Alefs mit endlichen Indices als nächstgrößeres
+        <m>\aleph_\omega = \lim \aleph_\nu</m>, dann
+        <m>\aleph_{\omega + 1}, \aleph_{\omega + 2}, \ldots, \aleph_{\omega 2}</m> usw.
+    </p>
+
+    <p>
+        Jede Mächtigkeit, die kleiner als eine Kardinalzahl ist, ist selbst eine Kardinalzahl; denn
+        eine wohlgeordnete Menge erteilt auch allen ihren Teilmengen eine Wohlordnung.
+        Auf Grund dieser Bemerkung können wir sagen, daß <m>\aleph_\alpha</m> nicht nur <em>das</em>
+        auf alle <m>\aleph_\xi</m> (<m>\xi \lt \alpha</m>) nächstfolgende <em>Alef</em>, sondern
+        <em>eine</em> auf alle <m>\aleph_\xi</m> nächstfolgende <em>Mächtigkeit</em> ist in dem
+        Sinne, daß es keine Mächtigkeit zwischen allen <m>\aleph_\xi</m> und <m>\aleph_\alpha</m>
+        gibt; denn eine solche Mächtigkeit wäre ja wieder ein Alef.
+        Solange wir die Vergleichbarkeit aller Mächtigkeiten noch nicht bewiesen haben, dürfen wir
+        allerdings nicht <m>\aleph_\alpha</m> <em>die</em> auf alle <m>\aleph_\xi</m> nächstfolgende
+        Mächtigkeit nennen, da es von solchen mehrere, untereinander unvergleichbare geben könnte.
+    </p>
+
+    <p>
+        Insbesondere ist <m>\aleph_{\alpha + 1}</m> eine auf <m>\aleph_\alpha</m> unmittelbar folgende
+        Mächtigkeit; im Gegensatz dazu ließ uns die früher gefundene Ungleichung
+        <m>2^\mathfrak{a} \gt \mathfrak{a}</m> völlig im Ungewissen, ob zwischen diesen beiden
+        Mächtigkeiten noch eine weitere existiert.
+        Im einfachsten Fall ist die Frage, ob es eine Mächtigkeit zwischen <m>\aleph_0</m> und
+        <m>2^{\aleph_0}</m> gibt, ja nichts anderes als das Kontinuumproblem
+        (<xref ref="ch3-sec-maechtigkeiten" text="custom">Kap. III, § 5</xref>).
+    </p>
+
+    <p>
+        Die Zahlenklasse <m>Z(\aleph_\alpha)</m> der Ordnungszahlen von der Mächtigkeit
+        <m>\aleph_\alpha</m> hat eine kleinste Zahl <m>\omega_\alpha</m>, die wir die
+        <em>Anfangszahl</em> dieser Zahlenklasse oder die zu <m>\aleph_\alpha</m> gehörige
+        Anfangszahl nennen; der Index <m>\alpha</m> der Anfangszahl <m>\omega_\alpha</m> gibt zugleich
+        den Typus der Menge <!-- page 125 (PDF 139) -->aller vorhergehenden Anfangszahlen.
+        Die kleinste unendliche Ordnungszahl <m>\omega</m> ist die Anfangszahl der Zahlenklasse
+        <m>Z(\aleph_0)</m>, wäre also auch mit <m>\omega_0</m> zu bezeichnen; dann folgen die
+        Anfangszahlen
+        <md>
+            <mrow>\omega_1, \ \omega_2, \ \ldots, \ \omega_\omega, \ \omega_{\omega + 1} \text{ usw.}</mrow>
+        </md>
+    </p>
+
+    <p xml:id="ch5-p-omega-alpha-normalfunktion">
+        Es ist leicht einzusehen, daß der Limes einer Menge von Anfangszahlen wieder eine
+        Anfangszahl, die Funktion <m>f(\alpha) = \omega_\alpha</m> also eine <em>Normalfunktion</em>
+        ist.
+        Die Zahlenklasse <m>Z(\aleph_\alpha)</m> besteht aus den Zahlen <m>\mu</m>, für welche
+        <md>
+            <mrow>\omega_\alpha \leqq \mu \lt \omega_{\alpha + 1};</mrow>
+        </md>
+        mit Benutzung unserer durchgängigen Bezeichnung <m>W(\alpha)</m> für die Menge der
+        Ordnungszahlen <m>\lt \alpha</m> haben wir
+        <md>
+            <mrow>Z(\aleph_\alpha) = W(\omega_{\alpha + 1}) - W(\omega_\alpha),</mrow>
+        </md>
+        woraus umgekehrt im Sinne der Addition geordneter Mengen folgt:
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch5-eq-5-1" number="yes">W(\omega_{\alpha + 1}) = W(\omega_\alpha) + Z(\aleph_\alpha).</mrow>
+        </md>
+        Ferner ist
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch5-eq-5-2" number="yes">W(\omega_\alpha) = W(\omega_0) + \sum_\xi^{W(\alpha)} Z(\aleph_\xi),</mrow>
+        </md>
+        denn alle Zahlen von <m>W(\omega_\alpha)</m> haben eine Mächtigkeit <m>\lt \aleph_\alpha</m>,
+        sind also entweder endlich oder von einer der Mächtigkeiten <m>\aleph_\xi</m> für
+        <m>\xi \lt \alpha</m>.
+        Danach ist z. B.
+        <md>
+            <mrow>W(\omega_1) = W(\omega_0) + Z(\aleph_0),</mrow>
+        </md>
+        d. h. <m>W(\omega_1)</m> besteht aus den endlichen Zahlen und den Ordnungszahlen der
+        Mächtigkeit <m>\aleph_0</m>, oder <m>\omega_1</m> ist der Typus, <m>\aleph_1</m> die
+        Mächtigkeit der Menge der Zahlen
+        <md>
+            <mrow>0, 1, 2, \ldots, \omega, \omega + 1, \ldots, \omega 2, \ldots, \omega^2, \ldots</mrow>
+        </md>
+        Das Schema
+    </p>
+
+    <!-- The Schema is set as a diagram of braces in the original (PDF 139), with no label or caption; cropped from the scan. -->
+    <image xml:id="ch5-schema-zahlenklassen" source="ch5-figure-1" width="90%">
+        <description>
+            <p>
+                A horizontal line of ordinal numbers. Along the top, braces group from left to
+                right: the finite numbers (Endl. Zahlen), then the number classes Z(aleph_0) starting
+                at omega_0, Z(aleph_1) starting at omega_1, Z(aleph_2) starting at omega_2, dots
+                past omega_3, and Z(aleph_alpha) between omega_alpha and omega_(alpha+1), then dots.
+                Below, nested braces all starting at the left mark W(omega_0) over the finite
+                numbers, W(omega_1) up to omega_1, W(omega_2) up to omega_2, and W(omega_3) up to
+                omega_3.
+            </p>
+        </description>
+    </image>
+
+    <p>
+        dürfte die Zusammenfassung der Zahlen zu Zahlenklassen und die im Zahlensystem durch die
+        Anfangszahlen bewirkten Einschnitte einigermaßen
+        illustrieren.<!-- Original: footnote 1 --><fn xml:id="ch5-fn-zweite-zahlenklasse">G. <em>Cantor</em> nennt <m>Z(\aleph_0)</m> die zweite, <m>Z(\aleph_1)</m> die dritte Zahlenklasse usw., indem er alle endlichen Zahlen zur ersten Zahlenklasse rechnet. Nach unserer Definition bildet jede endliche Zahl <m>\nu</m> für sich eine Zahlenklasse <m>Z(\nu)</m>, und wir haben der Reihe nach die Klassen <m>Z(0), Z(1), Z(2), \ldots, Z(\aleph_0), Z(\aleph_1), \ldots</m></fn>
+    </p>
+
+    <p>
+        <!-- page 126 (PDF 140) -->Nach <xref ref="ch5-eq-5-1"/> ist <m>Z(\aleph_\alpha)</m> ein
+        <em>Rest</em> (vgl. <xref ref="ch5-p-abschnitt-rest" text="custom">S. 103</xref>) von
+        <m>W(\omega_{\alpha + 1})</m> und hat den Typus <m>-\omega_\alpha + \omega_{\alpha + 1}</m>,
+        ferner eine Mächtigkeit <m>\leqq \aleph_{\alpha + 1}</m> (<m>W(\omega_\alpha)</m> hat den
+        Typus <m>\omega_\alpha</m> und die Mächtigkeit <m>\aleph_\alpha</m>).
+        Wir werden sofort zeigen, daß auch <m>Z(\aleph_\alpha)</m> den Typus
+        <m>\omega_{\alpha + 1}</m> und die Mächtigkeit <m>\aleph_{\alpha + 1}</m> hat.
+    </p>
+
+    <p>
+        Wir sahen gelegentlich (<xref ref="ch5-p-limeszahl-omega-eta" text="custom">S. 109</xref>),
+        daß jede Limeszahl <m>\alpha</m> in der Form <m>\omega\beta</m> darstellbar ist; für die
+        betreffenden Mächtigkeiten folgt daraus
+        <md>
+            <mrow>\mathfrak{a} = \aleph_0 \mathfrak{b}, \quad \aleph_0 \mathfrak{a} = \aleph_0 \aleph_0 \mathfrak{b} = \aleph_0 \mathfrak{b} = \mathfrak{a},</mrow>
+        </md>
+        also bleibt die Mächtigkeit jeder Limeszahl bei Multiplikation mit <m>\aleph_0</m>
+        ungeändert.
+    </p>
+
+    <p>
+        Andererseits ist jede Anfangszahl Limeszahl; denn wäre <m>\omega_\alpha = \beta + 1</m>, so
+        müßte <m>\beta</m> von geringerer Mächtigkeit als <m>\beta + 1</m> sein, während doch jede
+        unendliche Mächtigkeit <m>\mathfrak{b} = \mathfrak{b} + 1</m> ist.
+        Demgemäß gilt für jedes Alef
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="ch5-eq-5-3" number="yes">\aleph_0 \aleph_\alpha = \aleph_\alpha</mrow>
+        </md>
+        und um so mehr, nach dem Äquivalenzsatz,
+        <md>
+            <mrow>n \aleph_\alpha \amp = \aleph_\alpha \qquad (n = 1, 2, 3, \ldots)</mrow>
+            <mrow>\aleph_\alpha + \aleph_\alpha \amp = \aleph_\alpha</mrow>
+            <mrow>\aleph_\alpha + \mathfrak{b} \amp = \aleph_\alpha \qquad (\mathfrak{b} \leqq \aleph_\alpha)</mrow>
+        </md>
+        Aus dieser letzten Formel ist der Schluß zu ziehen:
+        <md>
+            <!-- Original: (4) -->
+            <mrow xml:id="ch5-eq-5-4" number="yes">\mathfrak{x} + \mathfrak{y} \lt \aleph_\alpha \quad \text{für} \quad \mathfrak{x} \lt \aleph_\alpha, \ \mathfrak{y} \lt \aleph_\alpha.</mrow>
+        </md>
+        Denn <m>\mathfrak{x}, \mathfrak{y}</m> sind Kardinalzahlen, also jedenfalls vergleichbar; sei
+        etwa <m>\mathfrak{x} \geqq \mathfrak{y}</m>.
+        Ist dann <m>\mathfrak{x}</m> ein Alef <m>= \aleph_\xi</m> (<m>\xi \lt \alpha</m>), so folgt
+        nach der letzten Formel
+        <md>
+            <mrow>\mathfrak{x} + \mathfrak{y} = \aleph_\xi + \mathfrak{y} = \aleph_\xi \lt \aleph_\alpha;</mrow>
+        </md>
+        ist <m>\mathfrak{x}</m>, also auch <m>\mathfrak{y}</m> endlich, so ist auch
+        <m>\mathfrak{x} + \mathfrak{y}</m> endlich, also
+        <md>
+            <mrow>\mathfrak{x} + \mathfrak{y} \lt \aleph_0 \leqq \aleph_\alpha.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Zerlegen wir jetzt <m>W(\omega_\alpha)</m> irgendwie in einen Abschnitt und einen Rest,
+        d. h. setzen wir
+        <md>
+            <mrow>\omega_\alpha = \xi + \eta \qquad (\eta \gt 0)</mrow>
+        </md>
+        und entsprechend
+        <md>
+            <mrow>\aleph_\alpha = \mathfrak{x} + \mathfrak{y}.</mrow>
+        </md>
+        Wegen <m>\xi \lt \omega_\alpha</m> und wegen des Charakters der Anfangszahlen ist
+        <m>\mathfrak{x} \lt \aleph_\alpha</m>; dann muß aber <m>\mathfrak{y} = \aleph_\alpha</m> sein,
+        da für <m>\mathfrak{y} \lt \aleph_\alpha</m> nach <xref ref="ch5-eq-5-4"/> auch
+        <m>\mathfrak{x} + \mathfrak{y} \lt \aleph_\alpha</m> wäre.
+        Also ist <m>\eta \geqq \omega_\alpha</m> und zugleich <m>\eta \leqq \omega_\alpha</m>, also
+        <m>\eta = \omega_\alpha</m>, d. h. jeder Rest von <m>W(\omega_\alpha)</m> hat
+        ebenfalls<!-- Original: footnote 1 --><fn xml:id="ch5-fn-reste">Diese Eigenschaft, ihren Resten gleich zu sein, kommt nicht allein den Anfangszahlen zu, sondern sämtlichen Potenzen der Basis <m>\omega</m> und nur diesen. Den Beweis, auf Grund der <xref ref="ch5-p-einschaltung" text="custom">S. 120</xref> gezeigten Einschaltung einer Ordnungszahl zwischen zwei Potenzen von <m>\omega</m>, wollen wir dem Leser überlassen.</fn>
+        den Typus <m>\omega_\alpha</m>.
+    </p>
+
+    <p>
+        <!-- page 127 (PDF 141) -->Nach <xref ref="ch5-eq-5-1"/> hat also, wie angekündigt,
+        <m>Z(\aleph_\alpha)</m> den Typus <m>\omega_{\alpha + 1}</m> und die Mächtigkeit
+        <m>\aleph_{\alpha + 1}</m>; z. B. hat die Menge aller Ordnungszahlen
+        <md>
+            <mrow>\omega, \omega + 1, \ldots, \omega 2, \ldots, \omega^2, \ldots</mrow>
+        </md>
+        von der Mächtigkeit <m>\aleph_0</m> den Typus <m>\omega_1</m> und die Mächtigkeit
+        <m>\aleph_1</m>.
+    </p>
+
+    <p>
+        Da <m>Z(\aleph_0)</m> Teilmenge von <m>T(\aleph_0)</m> ist, welche Typenklasse nach
+        <xref ref="ch4-sec-abzaehlbare-typen" text="custom">Kap. IV, § 7</xref> die Mächtigkeit des
+        Kontinuums hat, so folgt
+        <md>
+            <mrow>2^{\aleph_0} \geqq \aleph_1;</mrow>
+        </md>
+        die Frage, ob hier das Gleichheitszeichen gilt, ist das Kontinuumproblem.
+    </p>
+
+    <p>
+        Aus <xref ref="ch5-eq-5-2"/> folgt noch
+        <md>
+            <!-- Original: (5) -->
+            <mrow xml:id="ch5-eq-5-5" number="yes">\omega_\alpha = \omega_0 + \sum_\xi^{W(\alpha)} \omega_{\xi + 1},</mrow>
+            <!-- Original: (6) -->
+            <mrow xml:id="ch5-eq-5-6" number="yes">\aleph_\alpha = \aleph_0 + \sum_\xi^{W(\alpha)} \aleph_{\xi + 1}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Wir haben bereits in <xref ref="ch5-eq-5-3"/> eine Alefgleichung nebst mehreren Folgerungen
+        kennen gelernt; die wichtigste solche Gleichung
+        <md>
+            <!-- Original: (7) -->
+            <mrow xml:id="ch5-eq-5-7" number="yes">\aleph_\alpha^2 = \aleph_\alpha \cdot \aleph_\alpha = \aleph_\alpha,</mrow>
+        </md>
+        welche besagt, <em>daß das Quadrat jedes Alefs ihm selbst gleich ist</em>, müssen wir jetzt
+        beweisen.
+        Wir bedienen uns wieder der transfiniten Induktion.
+        Für <m>\alpha = 0</m> ist die Gleichung <xref ref="ch5-eq-5-7"/> richtig; wir zeigen, daß sie
+        für <m>\alpha</m> richtig ist, falls sie für alle <m>\xi \lt \alpha</m> richtig ist.
+        Der Beweis ist eine unmittelbare Übertragung jenes Diagonalverfahrens, mit dem wir eine
+        Doppelfolge in eine einfache Folge verwandelten und damit die Gleichung
+        <m>\aleph_0 \aleph_0 = \aleph_0</m> bewiesen.
+        Wir betrachten die Menge <m>P</m> aller geordneten Paare <m>(\xi, \eta)</m>, wo
+        <m>\xi \lt \eta \lt \omega_\alpha</m>; ordnen wir sie lexikographisch, so ist
+        <m>P = \sum\limits_\xi P_\xi</m>, wenn <m>P_\xi</m> die Menge der Paare mit festem
+        <m>\xi</m>, also die Menge der Paare
+        <md>
+            <!-- The pairs are printed without commas between them (PDF 141). -->
+            <mrow>(\xi, \xi + 1) \ (\xi, \xi + 2) \ldots (\xi, \eta) \ldots \qquad (\xi \lt \eta \lt \omega_\alpha)</mrow>
+        </md>
+        bedeutet.
+        Diese Menge ist mit <m>W(\omega_\alpha) - W(\xi + 1)</m> ähnlich, d. h. mit einem Rest von
+        <m>W(\omega_\alpha)</m>, hat also den Typus <m>\omega_\alpha</m>; <m>P</m> hat den Typus
+        <m>\sum\limits_\xi \omega_\alpha = \omega_\alpha \omega_\alpha = \omega_\alpha^2</m> und die
+        Mächtigkeit <m>\aleph_\alpha^2</m>.
+        Andererseits sei <m>Q</m> die lexikographisch geordnete Menge der umgekehrten Paare
+        <m>(\eta, \xi)</m>, also <m>Q = \sum\limits_\eta Q_\eta</m>, wo <m>Q_\eta</m> die Menge der
+        Paare mit festem <m>\eta</m>, d. h. der Paare
+        <md>
+            <mrow>(\eta, 0) \ (\eta, 1) \ldots (\eta, \xi) \ldots \qquad (\xi \lt \eta)</mrow>
+        </md>
+        bedeutet (<m>Q_0 = 0</m>).
+        Diese Menge ist mit <m>W(\eta)</m> ähnlich, also vom Typus <m>\eta</m>, und <m>Q</m> vom Typus
+        <m>\sum\limits_\eta \eta</m>, welche Summe nach
+        <xref ref="ch5-p-partialsummen" text="custom">S. 107</xref> der Limes ihrer Partialsummen
+        <md>
+            <mrow>\beta_\eta = \sum_\xi^{W(\eta)} \xi \leqq \sum_\xi^{W(\eta)} \eta = \eta^2</mrow>
+        </md>
+        <!-- page 128 (PDF 142) -->ist.
+        Nun ist aber <m>\eta^2 \lt \omega_\alpha</m>; denn vom Falle eines endlichen <m>\eta</m>
+        abgesehen, wo diese Ungleichung trivial ist, hat <m>\eta</m> eine Mächtigkeit
+        <m>\aleph_\beta \lt \aleph_\alpha</m>, <m>\eta^2</m> die Mächtigkeit
+        <m>\aleph_\beta^2 = \aleph_\beta \lt \aleph_\alpha</m>, weil zum Zwecke der Induktion
+        <m>\aleph_\beta</m> gleich seinem Quadrat angenommen war.
+        Also ist jedes <m>\beta_\eta \lt \omega_\alpha</m>, der Limes dieser Zahlen <m>\beta_\eta</m>
+        also <m>\leqq \omega_\alpha</m>, <m>Q</m> ist von einem Typus <m>\leqq \omega_\alpha</m> und
+        einer Mächtigkeit <m>\leqq \aleph_\alpha</m>.
+        Aber <m>Q</m> ist mit <m>P</m> äquivalent und von der Mächtigkeit
+        <m>\aleph_\alpha^2 \geqq \aleph_\alpha</m>, demnach <m>\aleph_\alpha^2 = \aleph_\alpha</m>
+        (<m>Q</m> ist also, beiläufig, vom Typus <m>\omega_\alpha</m>).
+    </p>
+
+    <p>
+        Die hiermit bewiesene Gleichung liefert nach dem assoziativen Gesetz auch
+        <md>
+            <mrow>\aleph_\alpha^n = \aleph_\alpha</mrow>
+        </md>
+        für jede natürliche Zahl <m>n</m>.
+        Bezüglich weiterer Potenzen von <m>\aleph_\alpha</m> sind wir noch ohne jede Kenntnis.
+        Nehmen wir z. B. den Exponenten <m>\aleph_0</m>, so gibt es zweifellos unendlich viele Alefs,
+        für die
+        <md>
+            <mrow>\aleph_\alpha^{\aleph_0} \gt \aleph_\alpha.</mrow>
+        </md>
+        Ein solches ist schon <m>\aleph_0</m>; ferner <m>\aleph_\omega</m>, denn nach
+        <xref ref="ch5-eq-5-6"/> ist
+        <md>
+            <mrow>\aleph_\omega = \aleph_0 + \aleph_1 + \aleph_2 + \aleph_3 + \ldots</mrow>
+        </md>
+        und für die Summe
+        <md>
+            <mrow>\mathfrak{a} = \mathfrak{a}_1 + \mathfrak{a}_2 + \mathfrak{a}_3 + \ldots</mrow>
+        </md>
+        einer aufsteigenden Folge von Mächtigkeiten haben wir S. 59<!-- XREF: ch3, § 4, page 59 (PDF 73), the sum a and product b of an ascending sequence of cardinals, a < b ≦ a^ℵ0 --> gesehen, daß
+        <m>\mathfrak{a} \lt \mathfrak{a}^{\aleph_0}</m>.
+        Das Gleiche gilt, wie unmittelbar einleuchtet, für jedes Alef, das der Limes oder die Summe
+        einer aufsteigenden Folge von Alefs (d. h. einer Alefmenge vom Typus <m>\omega</m>) ist.
+        Andererseits gibt es auch unendlich viele Mächtigkeiten, für die
+        <m>\mathfrak{a}^{\aleph_0} = \mathfrak{a}</m>; eine solche ist z. B. die Mächtigkeit des
+        Kontinuums <m>\mathfrak{a} = 2^{\aleph_0}</m> und allgemein jede Potenz
+        <m>\mathfrak{a} = \mathfrak{b}^{\aleph_0}</m>.
+        Lassen wir also vorwegnehmend auch diese Mächtigkeiten als Alefs gelten, so gibt es auch
+        unendlich viele Alefs, für die
+        <md>
+            <mrow>\aleph_\alpha^{\aleph_0} = \aleph_\alpha.</mrow>
+        </md>
+        Die Frage, ob <m>\aleph_1</m> zur einen oder anderen Kategorie gehört, ob also
+        <md>
+            <mrow>\aleph_1^{\aleph_0} \gt \aleph_1 \quad \text{oder} \quad \aleph_1^{\aleph_0} = \aleph_1,</mrow>
+        </md>
+        ist wieder das Kontinuumproblem, denn wegen <m>\aleph_1 \leqq 2^{\aleph_0}</m> ist
+        <md>
+            <mrow>2^{\aleph_0} \leqq \aleph_1^{\aleph_0} \leqq (2^{\aleph_0})^{\aleph_0} = 2^{\aleph_0},</mrow>
+        </md>
+        also <m>\aleph_1^{\aleph_0}</m> die Mächtigkeit des Kontinuums.
+    </p>
+
+    <p>
+        Aus der Formel <xref ref="ch5-eq-5-7"/> erfahren wir auch näheres über den <em>Umfang</em>
+        der Zahlenklassen <m>Z(\aleph_\alpha)</m> oder der Mengen <m>W(\omega_{\alpha + 1})</m>.
+        Wir können den Satz aussprechen:
+    </p>
+
+    <!-- Original: I., statement in spaced type -->
+    <theorem xml:id="ch5-thm-5-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Eine Summe von Ordnungszahlen <m>\lt \omega_{\alpha + 1}</m> über ein Argument
+                <m>\lt \omega_{\alpha + 1}</m> ist selbst noch <m>\lt \omega_{\alpha + 1}</m>.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        <!-- page 129 (PDF 143) -->Sei <m>\beta \lt \omega_{\alpha + 1}</m> und jeder Zahl
+        <m>\eta \lt \beta</m> eine Ordnungszahl <m>\mu_\eta \lt \omega_{\alpha + 1}</m> zugeordnet.
+        Die Summe <m>\mu = \sum\limits_\eta \mu_\eta</m> mit dem Argument <m>W(\beta)</m> ist dann, wie
+        behauptet wird, auch noch <m>\lt \omega_{\alpha + 1}</m>.
+        Wenn <m>\mathfrak{m}</m>, <m>\mathfrak{m}_\eta</m>, <m>\mathfrak{b}</m> die Mächtigkeiten von
+        <m>\mu</m>, <m>\mu_\eta</m>, <m>\beta</m> sind, so ist <m>\mathfrak{b} \lt \aleph_{\alpha + 1}</m>,
+        also <m>\mathfrak{b} \leqq \aleph_\alpha</m> und ebenso
+        <m>\mathfrak{m}_\eta \leqq \aleph_\alpha</m>.
+        Demnach ist
+        <md>
+            <mrow>\mathfrak{m} = \sum_\eta \mathfrak{m}_\eta \leqq \sum_\eta \aleph_\alpha = \aleph_\alpha \cdot \mathfrak{b} \leqq \aleph_\alpha^2 = \aleph_\alpha \lt \aleph_{\alpha + 1},</mrow>
+        </md>
+        also wirklich <m>\mu \lt \omega_{\alpha + 1}</m>.
+    </p>
+
+    <p>
+        Eine unmittelbare Folge davon ist:
+    </p>
+
+    <!-- Original: II., statement in spaced type -->
+    <theorem xml:id="ch5-thm-5-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Ist <m>W</m> eine Menge, vom Typus <m>\beta \lt \omega_{\alpha + 1}</m>, von
+                Ordnungszahlen <m>\lt \omega_{\alpha + 1}</m>, so ist die nächstgrößere Zahl über
+                <m>W</m> immer noch <m>\lt \omega_{\alpha + 1}</m>.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Denn ist <m>W = \{\mu_0, \mu_1, \ldots, \mu_\eta, \ldots\}</m>, so ist die nächstgrößere Zahl
+        über <m>W</m> höchstens gleich <m>\sum (\mu_\eta + 1) \lt \omega_{\alpha + 1}</m>, da ja neben
+        <m>\mu_\eta</m> auch <m>\mu_\eta + 1</m> kleiner als <m>\omega_{\alpha + 1}</m> ist.
+    </p>
+
+    <p>
+        Wir können auch sagen: unter den angegebenen Voraussetzungen ist
+        <m>W(\omega_{\alpha + 1})</m> mit seiner Teilmenge <m>W</m> niemals <em>konfinal</em>.
+    </p>
+
+    <p>
+        Z. B. enthält die Menge <m>W(\omega_1)</m> mit jeder Zahl <m>\mu</m> auch die nächstgrößere
+        <m>\mu + 1</m>, und mit jeder Zahlenmenge
+        <!-- No closing brace is printed after the dots at the line end (PDF 143). -->
+        <m>\{\mu_0, \mu_1, \mu_2, \ldots</m> vom Typus <m>\omega</m> auch ihren Limes
+        <m>\mu_\omega = \lim \mu_\nu</m>; dasselbe gilt auch von der Zahlenklasse <m>Z(\aleph_0)</m>.
+        Die Menge <m>W(\omega_2)</m> oder die Zahlenklasse <m>Z(\aleph_1)</m> hat dieselben
+        Eigenschaften, enthält aber außerdem mit jeder Zahlenmenge vom Typus <m>\omega_1</m> auch noch
+        deren Limes; usw.
+    </p>
+
+    <p>
+        Anders als die Mengen <m>W(\omega_{\alpha + 1})</m> können sich die Mengen
+        <!-- No closing parenthesis is printed after ω_α at the line end (PDF 143). -->
+        <m>W(\omega_\alpha</m> verhalten.
+        Z. B. enthält die Menge <m>W(\omega_\omega)</m> die Zahlen
+        <m>\omega_0, \omega_1, \omega_2, \ldots</m>, die eine Menge vom Typus <m>\omega</m> bilden,
+        nicht aber deren Limes <m>\omega_\omega</m>.
+        Die Anfangszahl <m>\omega_\omega</m> ist <q>singulär</q>
+        (<xref ref="ch5-sec-anfangszahlen" text="custom">§ 6</xref>).
+    </p>
+</section>
+
+<!-- Original: § 6. Die Anfangszahlen. -->
+<section xml:id="ch5-sec-anfangszahlen">
+    <title>Die Anfangszahlen</title>
+
+    <p>
+        Wir beweisen zunächst den wichtigen Satz:
+    </p>
+
+    <!-- Original: I., statement in spaced type -->
+    <theorem xml:id="ch5-thm-6-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Jede geordnete Menge von der Mächtigkeit <m>\aleph_\alpha</m> ist mit einer
+                wohlgeordneten Teilmenge vom Typus <m>\leqq \omega_\alpha</m>
+                konfinal.<!-- Original: footnote 1 --><fn xml:id="ch5-fn-typus-konfinal">Wir wollen auch sagen: die Menge <m>A</m> ist mit dem Typus <m>\beta</m> konfinal, wenn <m>A</m> mit einer Menge vom Typus <m>\beta</m> konfinal ist; der Typus <m>\alpha</m> ist mit dem Typus <m>\beta</m> konfinal, wenn eine (also jede) Menge vom Typus <m>\alpha</m> mit einer Menge vom Typus <m>\beta</m> konfinal ist.</fn>
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Bevor wir den Satz beweisen, einige Beispiele:
+    </p>
+
+    <p>
+        Hat die Menge ein letztes Element, so ist sie mit der aus diesem letzten Element bestehenden
+        Teilmenge konfinal; die Menge ist mit <m>1</m> konfinal.
+        Die Menge der rationalen Zahlen, von der
+        <!-- page 130 (PDF 144) -->Mächtigkeit <m>\aleph_0</m>, ist mit der Menge der
+        natürlichen Zahlen, der Typus <m>\eta</m> also mit <m>\omega = \omega_0</m> konfinal.
+        Die Menge der reellen Zahlen, deren Mächtigkeit (unter Vorwegnahme des Wohlordnungssatzes)
+        ein unbekanntes <m>\aleph_\alpha \gt \aleph_0</m> ist, ist ebenfalls mit der Menge der
+        natürlichen Zahlen vom Typus <m>\omega \lt \omega_\alpha</m> konfinal.
+        Die Menge <m>W(\omega_\omega)</m>, von der Mächtigkeit <m>\aleph_\omega</m>, ist mit der
+        Teilmenge der Anfangszahlen <m>(\omega_0, \omega_1, \omega_2, \ldots)</m> vom Typus
+        <m>\omega \lt \omega_\omega</m> konfinal.
+    </p>
+
+    <p>
+        Unsere geordnete Menge <m>A</m>, von der Mächtigkeit <m>\aleph_\alpha</m>, also mit
+        <m>W(\omega_\alpha)</m> äquivalent, läßt sich in der Form
+        <md>
+            <mrow>A = \{a_0, a_1, \ldots, a_\xi, \ldots\} \qquad (\xi \lt \omega_\alpha)</mrow>
+        </md>
+        schreiben, wobei die Ordnung der Elemente in <m>A</m> nicht notwendig mit der Größenordnung
+        der Indices übereinstimmt.
+        Es kann also, für <m>\xi \lt \eta</m>,
+        <!-- The sign is a slanted < over = over > (zoomed at 600 dpi, PDF 144): \lesseqgtr. -->
+        <m>a_\xi \lesseqgtr a_\eta</m> sein.
+        Ist speziell <m>a_\xi \lt a_\eta</m>, und ist dies, bei einem bestimmten <m>\eta</m>, für alle
+        <m>\xi \lt \eta</m> der Fall, so nennen wir für den Augenblick <m>a_\eta</m> ein
+        ausgezeichnetes Element; ein ausgezeichnetes Element ist also ein solches, das in
+        <m>A</m> nach allen Elementen mit kleinerem Index steht.
+        Das Element <m>a_0</m> rechnen wir ebenfalls zu den ausgezeichneten Elementen.
+        Sei nun <m>B</m> die Menge der ausgezeichneten Elemente.
+        Diese Elemente haben die Ordnung ihrer Indices; <m>B</m> ist also wohlgeordnet und von einem
+        Typus <m>\leqq \omega_\alpha</m>.
+        Wir behaupten, daß <m>A</m> mit <m>B</m> konfinal ist, d. h. daß kein Element von <m>A</m> auf
+        alle Elemente von <m>B</m> folgt.
+        Gäbe es nämlich solche, so sei unter ihnen <m>a_\eta</m> das mit kleinstem Index.
+        Für <m>\xi \lt \eta</m> ist dann stets <m>a_\xi \lt a_\eta</m>, denn wäre
+        <m>a_\xi \gt a_\eta</m> für irgend ein <m>\xi</m>, so würde schon <m>a_\xi</m> auf alle
+        Elemente von <m>B</m> folgen.
+        Daraus ergibt sich aber der Widerspruch, daß <m>a_\eta</m> ein ausgezeichnetes Element ist,
+        während es doch auf alle Elemente von <m>B</m> folgen, also nicht zu <m>B</m> gehören sollte.
+        Hiermit ist der Satz <xref ref="ch5-thm-6-I" text="custom">I</xref> bewiesen.
+    </p>
+
+    <p>
+        Eine Ordnungszahl <m>\gt 0</m>, die mit einer kleineren konfinal ist, nennen wir
+        <em>singulär</em>; eine solche, die mit keiner kleineren konfinal ist, <em>regulär</em>.
+    </p>
+
+    <p>
+        Jede endliche Zahl <m>\gt 0</m>, wie überhaupt jeder Typus einer Menge mit letztem Element,
+        ist mit <m>1</m> konfinal, und <m>1</m> ist also die einzige <em>endliche</em> reguläre Zahl.
+    </p>
+
+    <p>
+        <em>Jede unendliche reguläre Ordnungszahl ist eine Anfangszahl.</em>
+        Denn ist <m>\alpha</m> von der Mächtigkeit <m>\aleph_\xi</m> und <m>\gt \omega_\xi</m>, so ist
+        <m>\alpha</m> nach dem Satze <xref ref="ch5-thm-6-I" text="custom">I</xref> mit einer Zahl
+        <m>\beta \leqq \omega_\xi \lt \alpha</m> konfinal, also singulär.
+        Unter den Zahlen von <m>Z(\aleph_\xi)</m> kann also höchstens die Anfangszahl
+        <m>\omega_\xi</m> regulär sein.
+    </p>
+
+    <p>
+        Daß umgekehrt nicht jede Anfangszahl regulär ist, haben wir an <m>\omega_\omega</m> gesehen,
+        welche Zahl mit <m>\omega</m> konfinal, also singulär ist.
+        Indessen gilt:
+    </p>
+
+    <p>
+        <!-- page 131 (PDF 145) --><em>Jede Anfangszahl, deren Index keine Limeszahl ist, ist
+        regulär.</em>
+        Daß <m>\omega_0 = \omega</m> mit keiner kleineren, also endlichen Zahl konfinal sein kann, ist
+        ja evident, da <m>W(\omega)</m> kein letztes Element hat.
+        Andererseits besagt der Satz <xref ref="ch5-thm-5-II" text="custom">§ 5, II</xref>, daß
+        <m>W(\omega_{\alpha + 1})</m> mit keiner Teilmenge <m>W</m> von kleinerem Typus, also
+        <m>\omega_{\alpha + 1}</m> mit keiner kleineren Ordnungszahl konfinal ist:
+        <m>\omega_{\alpha + 1}</m> ist regulär.
+    </p>
+
+    <p>
+        Bezüglich der Anfangszahlen mit Limesindex ist daran zu erinnern, daß <m>\omega_\alpha</m> eine
+        Normalfunktion ist
+        (<xref ref="ch5-p-omega-alpha-normalfunktion" text="custom">S. 125</xref>); für eine Limeszahl
+        <m>\alpha = \lim \xi</m> ist also <m>\omega_\alpha = \lim \omega_\xi</m> und
+        <m>W(\omega_\alpha)</m> mit der Menge <m>\{\omega_0, \omega_1, \ldots, \omega_\xi, \ldots\}</m>
+        vom Typus <m>\alpha</m> konfinal.
+        <em>Jede Anfangszahl</em> <m>\omega_\alpha</m> <em>mit Limesindex ist mit ihrem Index</em>
+        <m>\alpha</m> <em>konfinal.</em>
+        Demnach ist sie singulär, falls <m>\omega_\alpha \gt \alpha</m>, und könnte nur regulär sein,
+        wenn <m>\omega_\alpha = \alpha</m>, d. h. wenn <m>\alpha</m> eine <em>kritische</em> Zahl für die
+        Normalfunktion <m>\omega_\alpha</m> ist.
+        Die erste dieser kritischen Zahlen ist nach
+        <xref ref="ch5-sec-transfinite-induktion" text="custom">§ 3</xref> der Limes der Zahlen
+        <md>
+            <mrow>\omega = \omega_0, \quad \omega' = \omega_\omega, \quad \omega'' = \omega_{\omega'}, \quad \ldots,</mrow>
+        </md>
+        da <m>0</m> keine kritische Zahl (<m>\omega_0 \gt 0</m>) ist, und diese Zahl
+        <m>\kappa = \omega_\kappa</m> ist, obwohl von einer unvorstellbar großen Mächtigkeit, doch noch
+        singulär, da sie als Limes einer Folge mit <m>\omega</m> konfinal ist.
+        Wenn es also reguläre Anfangszahlen mit Limesindex gibt (und es ist bisher nicht gelungen, in
+        dieser Annahme einen Widerspruch zu entdecken), so ist die kleinste unter ihnen von einer so
+        exorbitanten Größe, daß sie für die üblichen Zwecke der Mengenlehre kaum jemals in Betracht
+        kommen wird.
+    </p>
+
+    <p>
+        Unter den Ordnungszahlen, mit denen eine geordnete Menge <m>A</m> konfinal
+        ist<!-- Original: footnote 1 --><fn xml:id="ch5-fn-vorlaeufig">Vorläufig, vor dem Beweis des Wohlordnungssatzes, wäre noch die Möglichkeit zuzulassen, daß es solche Ordnungszahlen nicht gibt. Für jede Menge, die wohlgeordnet werden kann, ist die Existenz solcher Zahlen durch den Satz <xref ref="ch5-thm-6-I" text="custom">I</xref> gesichert.</fn>,
+        ist eine die kleinste; diese muß regulär sein, denn wäre sie mit einer kleineren Zahl
+        konfinal, so wäre <m>A</m> auch mit dieser konfinal
+        (<xref ref="ch4-thm-koinitial-transitiv" text="custom">Kap. IV, § 4, I</xref>).
+        <m>A</m> ist also mit einer regulären Zahl konfinal; falls ohne letztes Element, mit einer
+        regulären Anfangszahl.
+    </p>
+
+    <p>
+        Andererseits kann <m>A</m> nicht zugleich mit zwei verschiedenen regulären Zahlen konfinal
+        sein.
+        Ist nämlich <m>A</m> zugleich mit der Anfangszahl <m>\omega_\gamma</m> und mit
+        <m>\beta \lt \omega_\gamma</m> konfinal, so ist, wie wir sofort zeigen werden,
+        <m>\omega_\gamma</m> mit <m>\beta</m> konfinal; dann kann <m>A</m> aber nicht zugleich mit
+        einer regulären Anfangszahl <m>\omega_\gamma</m> und einer kleineren Zahl <m>\beta</m>, also
+        nicht zugleich mit zwei regulären Zahlen konfinal sein.
+        Um die ausgesprochene Behauptung zu beweisen, nehmen wir an, daß <m>A</m> mit einer Teilmenge
+        <m>B</m> vom Typus <m>\beta</m> und mit einer Teilmenge <m>C</m>
+        <!-- page 132 (PDF 146) -->vom Typus <m>\omega_\gamma</m> konfinal ist.
+        Die Summe <m>S = \mathfrak{S}(B, C)</m> ist dann ebenfalls mit <m>B</m> und <m>C</m> konfinal;
+        sie ist offenbar wohlgeordnet und von einem Typus <m>\geqq \omega_\gamma</m>.
+        Es ist aber leicht zu sehen, daß <m>S</m> wie <m>C</m> vom Typus <m>\omega_\gamma</m> ist.
+        Sei <m>S'</m> der durch ein Element <m>s</m> bestimmte Abschnitt von <m>S</m> und
+        <md>
+            <mrow>B' = \mathfrak{D}(B, S'), \quad C' = \mathfrak{D}(C, S'), \quad S' = \mathfrak{S}(B', C').</mrow>
+        </md>
+        Da <m>S</m> mit <m>B</m> konfinal ist, so gibt es Elemente <m>b \geqq s</m>; ist <m>b</m> das
+        erste dieser Elemente, so ist <m>B'</m> der durch <m>b</m> bestimmte Abschnitt von <m>B</m>.
+        Also sind <m>B'</m> und <m>C'</m> Abschnitte von <m>B</m> und <m>C</m>, ihre Typen kleiner als
+        <m>\beta</m> und <m>\omega_\gamma</m> oder beide kleiner als <m>\omega_\gamma</m>, ihre
+        Mächtigkeiten <m>\lt \aleph_\gamma</m>, die Summe ihrer Mächtigkeiten nach
+        <xref ref="ch5-eq-5-4" text="custom">§ 5, (4)</xref> also wieder <m>\lt \aleph_\gamma</m>.
+        Demnach hat auch jeder Abschnitt von <m>S</m> eine Mächtigkeit <m>\lt \aleph_\gamma</m> und der
+        Typus von <m>S</m> kann nicht <m>\gt \omega_\gamma</m> sein, ist also
+        <m>= \omega_\gamma</m>.
+        Da <m>S</m> mit <m>B</m> konfinal ist, so ist <m>\omega_\gamma</m> mit <m>\beta</m> konfinal,
+        w. z. b. w.
+    </p>
+
+    <p>
+        Wir haben damit den Satz gewonnen:
+    </p>
+
+    <!-- Original: II., statement in spaced type -->
+    <theorem xml:id="ch5-thm-6-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Jede geordnete Menge (die wohlgeordnet werden kann) ist mit einer und nur einer
+                regulären Ordnungszahl konfinal; falls sie kein letztes Element hat, mit einer und nur
+                einer regulären Anfangszahl.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Dieser Satz ist für die Analysis geordneter Mengen von großer Tragweite.
+        Speziell auf wohlgeordnete Mengen angewandt, ordnet er jeder von <m>0</m> verschiedenen
+        Ordnungszahl <m>\alpha</m> diejenige reguläre Zahl <m>\leqq \alpha</m> zu, mit der
+        <m>\alpha</m> konfinal ist.
+        Ist <m>\alpha</m> mit <m>1</m> konfinal, so hat <m>W(\alpha)</m> ein letztes Element oder
+        <m>\alpha</m> einen unmittelbaren Vorgänger <m>\alpha - 1</m>.
+        Ist <m>\alpha</m> mit der regulären Anfangszahl <m>\omega_\xi</m> konfinal, so ist
+        <m>W(\alpha)</m> mit einer Teilmenge vom Typus <m>\omega_\xi</m> konfinal; <m>\alpha</m> ist also
+        der Limes einer Menge vom Typus <m>\omega_\xi</m> oder kürzer ein
+        <m>\omega_\xi</m>-<em>Limes</em>, eine <m>\omega_\xi</m>-<em>Zahl</em>.
+        Jede Zahl der Zahlenklasse <m>Z(\aleph_\alpha)</m> ist entweder mit <m>1</m> oder mit einer
+        regulären Anfangszahl <m>\leqq \omega_\alpha</m> konfinal.
+        So sind z. B. die Zahlen von <m>Z(\aleph_0)</m> entweder Zahlen mit unmittelbarem Vorgänger
+        oder <m>\omega</m>-Zahlen, die Zahlen von <m>Z(\aleph_1)</m> entweder Zahlen mit unmittelbarem
+        Vorgänger oder <m>\omega</m>-Zahlen oder <m>\omega_1</m>-Zahlen usw., womit die Bemerkungen über
+        den Umfang der Zahlenklassen am Schlusse von
+        <xref ref="ch5-sec-alefs-zahlenklassen" text="custom">§ 5</xref> zu vergleichen sind.
+        Den dortigen Sätzen <xref ref="ch5-thm-5-I" text="custom">I</xref>,
+        <xref ref="ch5-thm-5-II" text="custom">II</xref> entsprechen hier, für beliebige reguläre
+        Anfangszahlen, die folgenden:
+    </p>
+
+    <!-- Original: III., statement in spaced type -->
+    <theorem xml:id="ch5-thm-6-III">
+        <title>III</title>
+        <statement>
+            <p>
+                Ist <m>\omega_\alpha</m> eine reguläre Anfangszahl und <m>W</m> eine Menge, vom Typus
+                <m>\beta \lt \omega_\alpha</m>, von Ordnungszahlen <m>\lt \omega_\alpha</m>, so ist die
+                nächstgrößere Zahl über <m>W</m> immer noch <m>\lt \omega_\alpha</m>.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Dies ist ja nur eine Umschreibung der Tatsache, daß <m>W(\omega_\alpha)</m> nicht mit
+        <m>W</m>, <m>\omega_\alpha</m> nicht mit <m>\beta</m> konfinal ist.
+    </p>
+
+    <!-- Original: IV., statement in spaced type -->
+    <theorem xml:id="ch5-thm-6-IV">
+        <title>IV</title>
+        <statement>
+            <p>
+                Eine Summe von Ordnungszahlen <m>\lt \omega_\alpha</m> über ein
+                <!-- page 133 (PDF 147) -->Argument <m>\lt \omega_\alpha</m> ist selbst noch
+                <m>\lt \omega_\alpha</m>, wenn <m>\omega_\alpha</m> eine reguläre Anfangszahl ist.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Denn ist <m>\beta \lt \omega_\alpha</m> und jeder Zahl <m>\eta \lt \beta</m> eine Ordnungszahl
+        <m>\mu_\eta \lt \omega_\alpha</m> zugeordnet (diese brauchen nicht die Rangordnung ihrer
+        Indices zu haben, auch nicht paarweise verschieden zu sein), so ist die Menge <m>W</m> der
+        verschiedenen <m>\mu_\eta</m>, der Größe nach geordnet, von einem Typus <m>\beta'</m>, der
+        höchstens dieselbe Mächtigkeit <m>\mathfrak{b}</m> wie <m>\beta</m> hat, also
+        <m>\beta' \lt \omega_\alpha</m>.
+        Die nächstgrößere Zahl <m>\mu</m> über <m>W</m> ist nach
+        <xref ref="ch5-thm-6-III" text="custom">III</xref> immer noch <m>\lt \omega_\alpha</m> und hat
+        eine Mächtigkeit <m>\mathfrak{m} \lt \aleph_\alpha</m>.
+        Danach ist <m>\sum\limits_\eta \mu_\eta \leqq \sum\limits_\eta \mu = \mu\beta</m>; die
+        Mächtigkeit <m>\mathfrak{m}\mathfrak{b}</m> dieses Produkts ist (von dem trivialen Fall der
+        Endlichkeit beider Faktoren abgesehen) entweder
+        <m>\leqq \mathfrak{m}^2 = \mathfrak{m} \lt \aleph_\alpha</m> oder
+        <m>\leqq \mathfrak{b}^2 = \mathfrak{b} \lt \aleph_\alpha</m>.
+        Also ist <m>\mu\beta \lt \omega_\alpha</m> und erst recht
+        <m>\sum \mu_\eta \lt \omega_\alpha</m>.
+    </p>
+
+    <p>
+        Der Satz <xref ref="ch5-thm-6-IV" text="custom">IV</xref> gilt aber auch <em>nur</em> für
+        reguläre Anfangszahlen, von einem trivialen Ausnahmefall abgesehen; d. h. wenn
+        <m>\alpha \gt 2</m> und jede Summe von Zahlen <m>\lt \alpha</m> über ein Argument
+        <m>\lt \alpha</m> selber <m>\lt \alpha</m> ist, so ist <m>\alpha</m> eine reguläre
+        Anfangszahl.<!-- Original: footnote 1 --><fn xml:id="ch5-fn-alpha-zwei">Für <m>\alpha = 2</m> ist das Argument vom Typus <m>1</m> und die beiden möglichen Summen <m>0</m> und <m>1</m> sind tatsächlich <m>\lt 2</m>. Für <m>\alpha = 0</m> oder <m>1</m> hat der Satz überhaupt keinen Sinn.</fn>
+        Hat nämlich <m>\alpha</m> einen unmittelbaren Vorgänger <m>\alpha - 1</m>, so ist eine der
+        möglichen Summen
+        <md>
+            <mrow>(\alpha - 1) + (\alpha - 1) \gt (\alpha - 1) + 1 = \alpha.</mrow>
+        </md>
+        Ist <m>\alpha</m> Limeszahl und mit <m>\beta \lt \alpha</m> konfinal, so ist <m>W(\alpha)</m>
+        mit einer Teilmenge <m>W</m> vom Typus <m>\beta</m> konfinal, und die Summe aller Zahlen von
+        <m>W</m> ist größer als jede Zahl von <m>W</m>, also <m>\geqq \lim W = \alpha</m>.
+    </p>
+</section>
+
+<!-- Original: § 7. Der Wohlordnungssatz. -->
+<section xml:id="ch5-sec-wohlordnungssatz">
+    <title>Der Wohlordnungssatz</title>
+
+    <!-- Original: unnumbered statement in bold type -->
+    <theorem xml:id="ch5-thm-wohlordnungssatz">
+        <statement>
+            <p>
+                Jede Menge kann wohlgeordnet werden.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        G. <em>Cantor</em> hat diesen Satz als <q>Denkgesetz</q> ausgesprochen, aber erst
+        E. <em>Zermelo</em> hat zwei strenge Beweise gegeben.
+    </p>
+
+    <p>
+        Man pflegte sich früher den Satz etwa so plausibel zu machen.
+        Aus der unendlichen Menge <m>A</m> greife man willkürlich ein Element heraus, das man mit
+        <m>a_0</m> bezeichne, dann aus <m>A - \{a_0\}</m> ein Element <m>a_1</m>, aus
+        <m>A - \{a_0, a_1\}</m> ein weiteres Element <m>a_2</m> usf.
+        Dies ist für jede endliche Zahl möglich.
+        Wenn die Menge <m>\{a_0, a_1, a_2, \ldots\}</m> noch nicht die ganze Menge <m>A</m> ist, so
+        läßt sich aus <m>A - \{a_0, a_1, a_2, \ldots\}</m> ein weiteres Element <m>a_\omega</m>
+        auswählen, wenn damit <m>A</m> noch nicht erschöpft ist, ein Element <m>a_{\omega + 1}</m> usw.
+        Dies Verfahren muß einmal ein Ende nehmen, denn über der Menge <m>W</m> der Ordnungszahlen,
+        denen man Elemente von <m>A</m> zuordnen kann, gibt es größere Zahlen, und diesen kann man
+        also keine Elemente von <m>A</m> mehr zuordnen.
+        Man kann nun
+        <!-- page 134 (PDF 148) -->leicht zeigen (s. u.), daß dann auch alle Elemente von
+        <m>A</m> verbraucht sind, also <m>A</m> mit <m>W</m> äquivalent ist.
+    </p>
+
+    <p>
+        Wir können die meisten Bedenken, die gegen dieses Raisonnement vorgebracht worden sind, nicht
+        teilen.
+        Indessen bedarf die eben genannte Menge <m>W</m> jedenfalls einer vorsichtigeren Definition:
+        da man von der Menge aller Ordnungszahlen nicht sprechen darf, so darf man auch nicht ohne
+        weiteres voraussetzen, daß alle Ordnungszahlen, welche eine bestimmte Eigenschaft haben, eine
+        Menge bilden.
+        Ferner hat das Verfahren in der oben angegebenen Form einen unerwünschten Anschein von
+        <em>zeitlichem</em> Ablauf, von dem man natürlich abstrahieren muß; in praxi wäre es ja für
+        das menschliche Denken unmöglich, das Element <m>a_\omega</m> erst dann auszuwählen, nachdem
+        man schon unendlich viele Elemente <m>a_0, a_1, a_2, \ldots</m> ausgewählt und an diese
+        Sukzession von Wahl- oder Denkakten, deren jeder eine Minimalzeit erfordert, unendlich lange
+        Zeit verschwendet hätte.
+        An solche praktischen, psychologischen Bedingungen darf man sich nicht klammern: das Element
+        <m>a_\omega</m> ist im Sinne der transfiniten Induktion durch die Menge
+        <m>W_\omega = \{a_0, a_1, a_2, \ldots\}</m> der vorhergehenden Elemente bestimmt, als irgend
+        ein Element von <m>A - W_\omega</m>, und jeden einzelnen Bestimmungsakt wie deren Reihenfolge
+        parallel der Reihenfolge der Ordnungszahlen hat man sich gänzlich zeitlos zu denken.
+        Zur Unterstützung dieser zeitlosen Auffassung hat E. <em>Zermelo</em> den glücklichen
+        Gedanken gehabt, von vornherein aus <em>jeder</em> von Null verschiedenen Teilmenge
+        <m>A'</m> von <m>A</m> eins ihrer Elemente
+        <md>
+            <mrow>a' = f(A')</mrow>
+        </md>
+        auszuwählen, so daß man also, sozusagen, mit dieser Auswahl nicht wartet, ob und bis die
+        Menge <m>A'</m> einmal an die Reihe kommt, sondern für jede Menge, ob sie daran kommt oder
+        nicht, das aus ihr zu wählende Element prae limine bereit hat.
+        Das System sukzessiver Wahlakte ist damit durch ein, in der Praxis des Denkens natürlich
+        ebenso unausführbares System simultaner Wahlakte ersetzt.
+    </p>
+
+    <p>
+        Hiernach gestaltet sich der Beweis des Wohlordnungssatzes folgendermaßen.
+        Jeder von Null verschiedenen Teilmenge <m>A'</m> von <m>A</m> wird ein zu ihr gehöriges
+        Element <m>a' = f(A')</m> eindeutig zugeordnet; wir nennen dies das
+        <em>ausgezeichnete</em> Element von <m>A'</m>.
+        Auch die Menge <m>A</m> selbst hat ein ausgezeichnetes Element <m>f(A)</m>.
+    </p>
+
+    <p>
+        Ferner sei <m>Z</m> die Menge aller
+        Typen<!-- Original: footnote 1 --><fn xml:id="ch5-fn-summe-zahlenklassen">Gegen diese Menge ist nichts einzuwenden; sie ist die Summe aller Zahlenklassen <m>Z(\mathfrak{x})</m> für <m>\mathfrak{x} \leqq \mathfrak{a}</m>, wenn <m>\mathfrak{a}</m> die Mächtigkeit von <m>A</m> ist.</fn>
+        wohlordnungsfähiger Teilmengen von <m>A</m> und <m>\zeta</m> die kleinste nicht zu <m>Z</m>
+        gehörige Zahl.
+        Ist <m>\eta</m> eine Zahl von <m>Z</m> und <m>\xi \lt \eta</m>, so ist offenbar auch
+        <m>\xi</m> eine Zahl von <m>Z</m>; <!-- page 135 (PDF 149) -->umgekehrt ist also jede Zahl
+        <m>\gt \zeta</m> ebenfalls nicht zu <m>Z</m> gehörig, während jede Zahl <m>\lt \zeta</m> nach
+        Definition zu <m>Z</m> gehört.
+        Demgemäß ist <m>Z = W(\zeta)</m>.
+        Da die Menge <m>A</m> selbstverständlich <m>\supset 0</m> angenommen wird, also Teilmengen vom
+        Typus <m>1</m> hat, so ist <m>\zeta \geqq 2</m> (für unendliches <m>A</m> ist leicht
+        einzusehen, daß <m>\zeta</m> Limeszahl ist).
+    </p>
+
+    <p>
+        Wir ordnen nun allen Elementen <m>\alpha</m> von <m>Z</m> oder einem Teil davon Elemente
+        <m>a_\alpha</m> von <m>A</m> in folgender, durch transfinite Induktion bestimmter Weise zu:
+    </p>
+
+    <p>
+        Der Zahl <m>0</m> entspreche das Element <m>a_0 = f(A)</m>.
+    </p>
+
+    <p>
+        Ist <m>\alpha \gt 0</m>, ist jeder Zahl <m>\xi \lt \alpha</m> ein Element <m>a_\xi</m>
+        zugeordnet und ist die Menge <m>W_\alpha</m> dieser Elemente nicht mit <m>A</m> identisch, so
+        sei
+        <md>
+            <mrow>a_\alpha = f(A - W_\alpha) = f(A_\alpha),</mrow>
+        </md>
+        wobei <m>A = W_\alpha + A_\alpha</m> gesetzt ist.
+        Ist hingegen <m>W_\alpha = A</m> oder ist einer Zahl <m>\xi</m> kein Element von <m>A</m>
+        zugeordnet, so werde auch der Zahl <m>\alpha</m> kein Element von <m>A</m>
+        zugeordnet.<!-- Original: footnote 1 --><fn xml:id="ch5-fn-element-b">Wenn man will, kann man ein von allen Elementen von <m>A</m> verschiedenes Element <m>b</m> hinzunehmen und in dem Falle, daß der Zahl <m>\alpha</m> kein Element von <m>A</m> entspricht, <m>a_\alpha = b</m> setzen, womit die Funktion <m>a_\alpha</m> für alle Zahlen <m>\alpha</m> von <m>Z</m> definiert ist.</fn>
+    </p>
+
+    <p>
+        Hiermit ist für jede Zahl <m>\alpha</m> von <m>Z</m> entschieden, ob ihr ein Element von
+        <m>A</m> entspricht oder nicht, und im ersten Falle ist dieses Element <m>a_\alpha</m>
+        eindeutig bestimmt.
+        Aus unseren Vorschriften geht ferner hervor, daß, wenn der Zahl <m>\alpha</m> ein Element
+        <m>a_\alpha</m> entspricht, auch jeder kleineren Zahl <m>\xi</m> ein Element <m>a_\xi</m>
+        entspricht und daß
+        <!-- The inequality sign is printed as a + with a vertical bar through it (PDF 149), the old form of ≠. -->
+        <m>a_\alpha \neq a_\xi</m> ist, da ja <m>a_\xi</m> zu <m>W_\alpha</m> und <m>a_\alpha</m> zum
+        Komplement <m>A - W_\alpha</m> gehört.
+    </p>
+
+    <p>
+        Sei jetzt <m>W</m> die Menge derjenigen Zahlen von <m>Z</m>, denen Elemente von <m>A</m>
+        entsprechen, und <m>\alpha</m> die kleinste nicht zu <m>W</m> gehörige Zahl.
+        Es ist also <m>W \subseteq Z</m> und <m>\alpha \leqq \zeta</m>.
+        Jede Zahl <m>\gt \alpha</m> gehört dann ebenfalls nicht zu <m>W</m>, woraus analog wie bei
+        <m>Z</m> hervorgeht, daß <m>W = W(\alpha)</m>.
+        Jeder Zahl <m>\xi \lt \alpha</m> entspricht ein Element <m>a_\xi</m> und für
+        <m>\xi \lt \eta \lt \alpha</m> ist <m>a_\xi \neq a_\eta</m>.
+        Gibt man den Elementen <m>a_\xi</m> die Ordnung ihrer Indices, so wird
+        <m>W_\alpha = \{a_0, a_1, \ldots, a_\xi, \ldots\}</m> eine wohlgeordnete Teilmenge von
+        <m>A</m> vom Typus <m>\alpha</m>; da wir angenommen hatten, daß <m>\zeta</m> nicht mehr Typus
+        einer wohlgeordneten Teilmenge von <m>A</m> ist, so muß <m>\alpha \lt \zeta</m> sein.
+        Ferner ist dann <m>W_\alpha = A</m>, denn für <m>W_\alpha \subset A</m> würde auch noch der
+        Zahl <m>\alpha</m> das Element <m>a_\alpha = f(A - W_\alpha)</m> zuzuordnen sein.
+        Hierdurch ist also <m>A</m> als wohlgeordnete Menge vom Typus <m>\alpha</m> dargestellt,
+        w. z. b. w.
+    </p>
+
+    <p>
+        Der erste Beweis von <em>Zermelo</em> verläuft in der Hauptsache ähnlich wie der soeben
+        vorgetragene, vermeidet indessen die anfängliche Einführung der Menge <m>Z</m> und die
+        Definition von <m>a_\alpha</m> durch
+        <!-- page 136 (PDF 150) -->transfinite Induktion.
+        Hier wird so geschlossen: es gibt jedenfalls wohlgeordnete Teilmengen von <m>A</m>
+        <md>
+            <mrow>W_\alpha = \{a_0, a_1, \ldots, a_\xi, \ldots\} \qquad (\xi \lt \alpha)</mrow>
+        </md>
+        von der Art, daß <m>a_\xi = f(A - W_\xi)</m>, insbesondere <m>a_0 = f(A)</m>; die Summe aller
+        dieser <m>W_\alpha</m> ist wieder eine solche Menge und mit <m>A</m> identisch.
+        Wir begnügen uns mit dieser Charakteristik, wollen uns aber nicht versagen, den zweiten
+        <em>Zermelo</em>schen Beweis hier zu reproduzieren, weil er den großen Vorzug hat, von der
+        Theorie der Ordnungszahlen überhaupt nichts vorauszusetzen.
+        Zum besseren Verständnis schicken wir voraus, daß er die Menge in einer ähnlichen Weise, wie
+        sie <xref ref="ch4-sec-ordnung" text="custom">Kap. IV, § 1</xref> erwähnt wurde, durch
+        Aufstellung des Systems ihrer <em>Reste</em> oder Endstücke ordnet.
+    </p>
+
+    <!-- The steps I-X of Zermelo's second proof are set in ordinary (not spaced) type, as numbered
+         paragraphs of the argument, so they are kept as paragraphs that begin with their numeral. -->
+    <p xml:id="ch5-zermelo-I">
+        I. Aus jeder von <m>0</m> verschiedenen Teilmenge <m>A</m> von <m>M</m> wird ein Element
+        <m>a = f(A)</m>, das <em>ausgezeichnete</em> Element von <m>A</m>, gewählt.
+        Die Menge
+        <md>
+            <mrow>A' = A - \{f(A)\},</mrow>
+        </md>
+        die nach Weglassung des ausgezeichneten Elements aus <m>A</m> übrig bleibt, nennen wir den
+        <em>Nachfolger</em> von <m>A</m>.
+    </p>
+
+    <p xml:id="ch5-zermelo-II">
+        II. Ein System <m>\mathfrak{S}</m> von Teilmengen von <m>M</m> heißt eine <em>Kette</em>, wenn
+        <ol marker="1.">
+            <li><m>M</m> selbst zu <m>\mathfrak{S}</m> gehört,</li>
+            <li>der Nachfolger <m>A'</m> einer zu <m>\mathfrak{S}</m> gehörigen Menge <m>A</m> wieder
+            zu <m>\mathfrak{S}</m> gehört,</li>
+            <li>der Durchschnitt beliebig vieler Mengen von <m>\mathfrak{S}</m> wieder zu
+            <m>\mathfrak{S}</m> gehört.</li>
+        </ol>
+    </p>
+
+    <p>
+        Es gibt gewiß Ketten, z. B. ist das System aller Teilmengen von <m>M</m> eine solche.
+    </p>
+
+    <p>
+        Der Durchschnitt beliebig vieler Ketten ist offenbar selbst eine Kette.
+        Der Durchschnitt aller Ketten heiße die <em>kleinste Kette</em> <m>\mathfrak{K}</m>.
+        Wenn also von einem Teilsystem <m>\mathfrak{K}' \subseteq \mathfrak{K}</m> sich herausstellt,
+        daß es eine Kette ist, so muß <m>\mathfrak{K}' = \mathfrak{K}</m> sein.
+    </p>
+
+    <p xml:id="ch5-zermelo-III">
+        III. Ein Element <m>A</m> von <m>\mathfrak{K}</m> heiße ein <em>normales</em> Element, wenn es
+        alle sonstigen Elemente <m>B</m> von <m>\mathfrak{K}</m> entweder als Teilmengen enthält oder
+        als Teilmenge in ihnen enthalten ist, wenn also entweder <m>A \supset B</m> oder
+        <m>A \subset B</m>.
+        Es gibt gewiß normale Elemente, z. B. <m>M</m>.
+        Unterscheiden wir in bezug auf ein normales Element <m>A</m> die übrigen Elemente von
+        <m>\mathfrak{K}</m> als die Elemente <m>U \supset A</m> und <m>V \subset A</m>.
+    </p>
+
+    <p xml:id="ch5-zermelo-IV">
+        IV. Der Nachfolger <m>U'</m> jedes Elements <m>U</m> ist <m>\supseteq A</m>.
+    </p>
+
+    <p>
+        Sonst müßte nämlich <m>U' \subset A</m> sein (da <m>U'</m> Element von <m>\mathfrak{K}</m>,
+        also
+        <!-- A set sign: ⊃ over = over ⊂ (zoomed at 600 dpi, PDF 150); there is no single glyph for the set form, so it is stacked from \supset, =, \subset to keep it apart from the order sign \gtreqless. -->
+        <m>\mathrel{\substack{\supset\\=\\\subset}} A</m> ist), und aus <m>U \supset A \supset U'</m> würde folgen, daß
+        <m>U - U'</m> aus mindestens zwei Elementen bestünde, während diese Menge doch nur aus dem
+        einen Element <m>f(U)</m> besteht.
+    </p>
+
+    <p xml:id="ch5-zermelo-V">
+        <!-- page 137 (PDF 151) -->V. Diejenigen Elemente von <m>\mathfrak{K}</m>, die
+        <m>\supseteq A</m>, und diejenigen, die <m>\subseteq A'</m>, bilden zusammen eine Kette
+        <m>\mathfrak{K}'</m>.
+    </p>
+
+    <p>
+        Die Behauptung setzt <m>A \supset 0</m> voraus.
+        Unser System <m>\mathfrak{K}'</m> besteht aus den Elementen <m>U</m>, aus <m>A</m> und aus
+        denjenigen Elementen <m>W</m> unter den <m>V</m>, die <m>\subseteq A'</m>.
+        Es ist zu zeigen, daß <m>\mathfrak{K}'</m> eine Kette ist, also die Eigenschaften in
+        <xref ref="ch5-zermelo-II" text="custom">II</xref> hat.
+        <ol marker="1.">
+            <li><m>M</m> ist <m>\supseteq A</m>, also ein <m>U</m> oder <m>A</m>.</li>
+            <li>
+                <m>U'</m> ist <m>\supseteq A</m> nach <xref ref="ch5-zermelo-IV" text="custom">IV</xref>,
+                also ein <m>U</m> oder <m>A</m>.
+                <!-- The next two clauses stand on lines of their own under item 2 (PDF 151). -->
+                <m>A'</m> ist ein <m>W</m>.
+                <m>W' \subset W \subseteq A'</m> ist ein <m>W</m>.
+            </li>
+            <li>Der Durchschnitt beliebig vieler Elemente von <m>\mathfrak{K}'</m> ist, sobald unter
+            ihnen ein <m>W</m> vorkommt, selbst ein <m>W</m>, sonst ein <m>U</m> oder <m>A</m>.</li>
+        </ol>
+        Damit ist die Behauptung bewiesen.
+        Da nun <m>\mathfrak{K}' \subseteq \mathfrak{K}</m>, so ist <m>\mathfrak{K}' = \mathfrak{K}</m>,
+        d. h.
+    </p>
+
+    <p xml:id="ch5-zermelo-VI">
+        VI. Ist <m>A</m> ein normales Element <m>\supset 0</m>, so sind alle Elemente von
+        <m>\mathfrak{K}</m> entweder <m>\supseteq A</m> oder <m>\subseteq A'</m>, also
+        <!-- The same stacked set sign, ⊃ over = over ⊂ (PDF 151), stacked as on PDF 150. -->
+        <m>\mathrel{\substack{\supset\\=\\\subset}} A'</m>.
+        Der Nachfolger eines normalen Elements ist wieder normal.
+    </p>
+
+    <p xml:id="ch5-zermelo-VII">
+        VII. Der Durchschnitt beliebig vieler normaler Elemente ist wieder normal.
+    </p>
+
+    <p>
+        Es sei <m>D = \mathfrak{D}(A_1, A_2, \ldots) = \FD_i A_i</m> der Durchschnitt einer beliebigen
+        Menge von normalen Elementen, <m>B</m> ein beliebiges Element von <m>\mathfrak{K}</m>.
+        Für jedes <m>i</m> ist
+        <!-- The stacked set sign, ⊃ over = over ⊂ (PDF 151), stacked as on PDF 150. -->
+        <m>B \mathrel{\substack{\supset\\=\\\subset}} A_i</m>.
+        Entweder ist, für mindestens ein <m>i</m>, <m>B \supseteq A_i</m>, dann ist auch
+        <m>B \supseteq D</m>.
+        Oder es ist, für jedes <m>i</m>, <m>B \subset A_i</m>, dann ist auch <m>B \subseteq D</m>.
+        Also ist <m>D</m> normal.
+    </p>
+
+    <p>
+        Aus <xref ref="ch5-zermelo-VI" text="custom">VI</xref>,
+        <xref ref="ch5-zermelo-VII" text="custom">VII</xref> und der Tatsache, daß <m>M</m> normal ist,
+        folgt, daß alle normalen Elemente von <m>\mathfrak{K}</m> wieder eine Kette
+        <m>\mathfrak{K}' \subseteq \mathfrak{K}</m> bilden; abermals ist also
+        <m>\mathfrak{K}' = \mathfrak{K}</m>, mit anderen Worten:
+    </p>
+
+    <p xml:id="ch5-zermelo-VIII">
+        VIII. Alle Elemente von <m>\mathfrak{K}</m> sind normal; für zwei Elemente <m>A, B</m> von
+        <m>\mathfrak{K}</m> ist also stets eine der Relationen
+        <!-- A set sign: ⊂ over = over ⊃ (zoomed at 600 dpi, PDF 151), stacked from \subset, =, \supset. -->
+        <m>A \mathrel{\substack{\subset\\=\\\supset}} B</m> erfüllt.
+    </p>
+
+    <p>
+        Hierdurch wird <m>\mathfrak{K}</m> geordnet; wir wollen von zwei verschiedenen Elementen
+        dasjenige als das spätere definieren, das als Teilmenge im andern enthalten ist, also
+        <!-- The first sign is the slanted order sign < over = over >, the second the set sign ⊃ over = over ⊂ (zoomed at 600 dpi, PDF 151). -->
+        <m>A \lesseqgtr B</m> für <m>A \mathrel{\substack{\supset\\=\\\subset}} B</m>.
+        Die umfassendste Menge <m>M</m> ist also das erste Element von <m>\mathfrak{K}</m>.
+    </p>
+
+    <p xml:id="ch5-zermelo-IX">
+        IX. Diese Ordnung ist eine Wohlordnung.
+        Wir haben zu beweisen, daß jedes Endstück von <m>\mathfrak{K}</m>, wenn es überhaupt Elemente
+        hat, ein erstes Element hat.
+        Sei <m>\mathfrak{K} = \mathfrak{U} + \mathfrak{V}</m>; <m>U</m> und <m>V</m> bezeichnen
+        Elemente von <m>\mathfrak{U}</m> und <m>\mathfrak{V}</m>, und es sei <m>U \lt V</m>, also
+        <m>U \supset V</m>.
+        Nach Annahme gibt es wirklich Elemente <m>V</m> und ebenso können wir die Existenz von
+        Elementen <m>U</m> voraussetzen, da sonst <m>M</m> das erste Element von
+        <m>\mathfrak{V} = \mathfrak{K}</m> wäre.
+        Es sei <m>D</m> der Durchschnitt aller <m>U</m>, also <m>D \supseteq V</m> für jedes
+        <m>V</m>.
+        Ist <m>D</m> selbst ein <m>V</m>, so ist es das erste <m>V</m>.
+        Ist <m>D</m> ein <m>U</m>, also noch <m>D \supset V</m>, so ist <m>D</m> das letzte <m>U</m>.
+        Dann ist der <!-- page 138 (PDF 152) -->Nachfolger <m>D'</m> ein <m>V</m>, und zwar das
+        erste, denn gäbe es ein früheres <m>V \supset D'</m>, so würde aus
+        <m>D \supset V \supset D'</m> folgen, daß <m>D - D'</m> aus mindestens zwei Elementen
+        bestünde, während diese Menge ja nur das eine Element <m>f(D)</m> hat.
+        Also hat <m>\mathfrak{V}</m> ein erstes Element (<m>D</m> oder <m>D'</m>).
+    </p>
+
+    <p xml:id="ch5-zermelo-X">
+        X. Es besteht eine umkehrbar eindeutige Beziehung zwischen den Elementen von <m>M</m> und den
+        von <m>0</m> verschiedenen Elementen von <m>\mathfrak{K}</m>, so daß durch die Wohlordnung von
+        <m>\mathfrak{K}</m> auch <m>M</m> wohlgeordnet wird.
+    </p>
+
+    <p>
+        Jedes Element <m>A \supset 0</m> von <m>\mathfrak{K}</m> bestimmt sein ausgezeichnetes Element
+        <m>a = f(A)</m>.
+        Für <m>A \neq B</m> ist <m>a \neq b</m>, denn ist etwa <m>A \supset B</m>, so ist
+        <m>B \subseteq A'</m> und <m>b</m> gehört zu <m>A'</m>, <m>a</m> hingegen nicht.
+        Einem Element <m>a</m> von <m>M</m> kann also höchstens ein Element <m>A</m> von
+        <m>\mathfrak{K}</m> derart entsprechen, daß <m>a = f(A)</m>.
+        Umgekehrt aber entspricht jedem <m>a</m> wirklich ein solches <m>A</m>.
+        Ist nämlich <m>A = F(a)</m> der Durchschnitt aller Mengen von <m>\mathfrak{K}</m>, die das
+        Element <m>a</m> enthalten (zu denen z. B. <m>M</m> gehört), so muß <m>a = f(A)</m> sein, da
+        sonst <m>A' \subset A</m> wäre und doch noch <m>a</m> enthalten würde.
+        Die Relationen <m>a = f(A)</m>, <m>A = F(a)</m> ordnen also jedem <m>a</m> umkehrbar eindeutig
+        ein Element <m>A \supset 0</m> von <m>\mathfrak{K}</m> zu.
+    </p>
+
+    <p>
+        Definieren wir also <m>a \lt b</m> für <m>A \supset B</m> (<m>A = F(a)</m>,
+        <m>B = F(b)</m>), so wird hierdurch die Menge <m>M</m> wohlgeordnet.
+        Für <m>a \lt b</m> ist <m>b</m> Element von <m>B</m>, also auch von <m>A</m>.
+        Ist umgekehrt <m>a \neq b</m> und <m>b</m> Element von <m>A</m>, so ist <m>A \supset B</m>
+        (denn für <m>A \subset B</m> wäre <m>A \subseteq B'</m>, <m>b</m> nicht Element von <m>A</m>)
+        und <m>a \lt b</m>.
+        Die Menge <m>A = F(a)</m> stellt sich also, nach geschehener Wohlordnung von <m>M</m>, als
+        Menge der Elemente <m>\geqq a</m> heraus, d. h. als der zu <m>a</m> gehörige Rest, und
+        umgekehrt ihr ausgezeichnetes Element <m>a = f(A)</m> als das erste Element von <m>A</m>.
+    </p>
+
+    <p>
+        Um Mißverständnisse zu vermeiden, ist darauf aufmerksam zu machen, daß für eine beliebige,
+        nicht zu <m>\mathfrak{K}</m> gehörige Teilmenge <m>A</m> von <m>M</m> ihr ausgezeichnetes
+        Element <m>a = f(A)</m> nach der Wohlordnung nicht das erste Element von <m>A</m> zu sein
+        braucht.
+    </p>
+
+    <p>
+        Mit dem Wohlordnungssatze ist nun endlich die erwünschte Einfachheit im Aufbau der
+        Mengenlehre erreicht.
+        Alle unendlichen Mächtigkeiten sind jetzt als Alefs und alle Mächtigkeiten als paarweise
+        vergleichbar erkannt; <m>\aleph_{\alpha + 1}</m> ist <em>die</em> (nicht mehr bloß: eine) auf
+        <m>\aleph_\alpha</m> nächstfolgende Mächtigkeit, z. B. <m>\aleph_1</m> die zweite unendliche
+        Mächtigkeit.
+        Die wirkliche Ausführung einer Wohlordnung mit Hilfe eines wirklich angegebenen Systems
+        ausgezeichneter Elemente <m>a = f(A)</m> entzieht sich allerdings noch vollständig unserer
+        Fähigkeit; man überlege sich z. B. im einfachsten Fall, dem der Wohlordnung des Kontinuums
+        (der Menge der reellen Zahlen), durch welches allgemeine Gesetz man aus <em>jeder</em> Menge
+        reeller Zahlen ein Element herausgreifen solle.
+        Infolgedessen darf man sich nicht wundern, daß wir von dem Ziel, das Kontinuum wirklich
+        wohlzuordnen und <!-- page 139 (PDF 153) -->seiner Mächtigkeit ihren richtigen Platz unter den
+        Alefs anzuweisen, anscheinend noch sehr weit entfernt sind (vgl.
+        <xref ref="ch10-sec-beispiele" text="custom">Kap. X, § 4</xref>).
+    </p>
+
+    <p>
+        Ein Beispiel, das wir dem Leser zur Übung vorschlagen: aus jeder Menge natürlicher Zahlen
+        werde als ausgezeichnetes Element die Zahl gewählt, die die wenigsten Primfaktoren hat und
+        unter denen mit gleicher Anzahl der Primfaktoren die kleinste ist.
+        Die Menge der natürlichen Zahlen wird hierdurch nach dem Typus <m>\omega^2</m> wohlgeordnet.
+    </p>
+</section>
 </chapter>
