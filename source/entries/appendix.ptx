@@ -1612,15 +1612,15 @@
             so lauten die unseren Drehungen entsprechenden orthogonalen Transformationen
             <md>
                 <!-- Original: (ψ) -->
-                <mrow xml:id="appendix-eq-psi">\left\{\begin{aligned} x' \amp = x\lambda - y\mu \\ y' \amp = x\mu + y\lambda \\ z' \amp = z \end{aligned}\right. \tag{\psi}</mrow>
+                <mrow xml:id="appendix-eq-psi">\left\{\begin{aligned} x' \amp = x\lambda - y\mu \\ y' \amp = x\mu + y\lambda \\ z' \amp = z \end{aligned}\right. \tag{$\psi$}</mrow>
             </md>
             <md>
                 <!-- Original: (φ) -->
-                <mrow xml:id="appendix-eq-phi">\left\{\begin{aligned} x' \amp = -x\cos\vartheta + z\sin\vartheta \\ y' \amp = -y \\ z' \amp = \phantom{-}x\sin\vartheta + z\cos\vartheta \end{aligned}\right. \tag{\varphi}</mrow>
+                <mrow xml:id="appendix-eq-phi">\left\{\begin{aligned} x' \amp = -x\cos\vartheta + z\sin\vartheta \\ y' \amp = -y \\ z' \amp = \phantom{-}x\sin\vartheta + z\cos\vartheta \end{aligned}\right. \tag{$\varphi$}</mrow>
             </md>
             <md>
                 <!-- Original: (φψ) -->
-                <mrow xml:id="appendix-eq-phi-psi">\left\{\begin{aligned} x' \amp = -x\lambda\cos\vartheta + y\mu + z\lambda\sin\vartheta \\ y' \amp = -x\mu\cos\vartheta - y\lambda + z\mu\sin\vartheta \\ z' \amp = \phantom{-}x\sin\vartheta \phantom{{} + y\mu} + z\cos\vartheta. \end{aligned}\right. \tag{\varphi\psi}</mrow>
+                <mrow xml:id="appendix-eq-phi-psi">\left\{\begin{aligned} x' \amp = -x\lambda\cos\vartheta + y\mu + z\lambda\sin\vartheta \\ y' \amp = -x\mu\cos\vartheta - y\lambda + z\mu\sin\vartheta \\ z' \amp = \phantom{-}x\sin\vartheta \phantom{{} + y\mu} + z\cos\vartheta. \end{aligned}\right. \tag{$\varphi\psi$}</mrow>
             </md>
             Durch Vertauschung von <m>\mu</m> mit <m>-\mu</m> tritt <m>\psi^2</m> an Stelle von <m>\psi</m>.
             Nun bedeute <m>\alpha</m> ein Produkt von <m>n</m> Doppelfaktoren <m>\varphi\psi</m> oder
