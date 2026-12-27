@@ -472,10 +472,10 @@
             <mrow>B_1' = A_1' - A_2' + A_3' - \cdots \pm A_m'</mrow>
         </md>
         oder
-        <!-- The comma in D(A_3, C) does not show in the scan (PDF 23); supplied. -->
+        <!-- The page prints D(A_3 C) without the comma (PDF 23); kept as printed. -->
         <md>
             <mrow>\amp \mathfrak{D}(A_1 - A_2 + A_3 - \cdots \pm A_m, C) =</mrow>
-            <mrow>\amp \qquad \mathfrak{D}(A_1, C) - \mathfrak{D}(A_2, C) + \mathfrak{D}(A_3, C) - \cdots \pm \mathfrak{D}(A_m, C),</mrow>
+            <mrow>\amp \qquad \mathfrak{D}(A_1, C) - \mathfrak{D}(A_2, C) + \mathfrak{D}(A_3\ C) - \cdots \pm \mathfrak{D}(A_m, C),</mrow>
         </md>
         das distributive Gesetz für Differenzenketten.
     </p>
@@ -1098,9 +1098,9 @@
         Ebenso können drei, vier und beliebig viele Folgen zu einer einzigen Folge vereinigt werden.
         Ja sogar eine <em>Folge von Folgen</em> kann zu einer einzigen Folge vereinigt werden.
         Man denke sich nämlich diese Folgen zunächst untereinander geschrieben:
-        <!-- The comma after a_2 in the first row does not show in the scan (PDF 32); supplied. -->
+        <!-- The page prints no comma after a_2 in the first row (PDF 32); kept as printed. -->
         <md>
-            <mrow>a_1,\ a_2,\ a_3,\ a_4,\ \ldots</mrow>
+            <mrow>a_1,\ a_2\ \ a_3,\ a_4,\ \ldots</mrow>
             <mrow>b_1,\ b_2,\ b_3,\ b_4,\ \ldots</mrow>
             <mrow>c_1,\ c_2,\ c_3,\ c_4,\ \ldots</mrow>
             <mrow>d_1,\ d_2,\ d_3,\ d_4,\ \ldots</mrow>
@@ -1242,9 +1242,9 @@
         geschrieben denken, in der jede alle folgenden als Teilmengen enthält: <m>A_1</m> ist die Summe,
         <m>B_1</m> der Durchschnitt aller <m>X</m>.
         Man erkennt sofort, daß
-        <!-- The comma after the second B does not show in the scan (PDF 34); supplied. -->
+        <!-- The page prints no comma after the second B (PDF 34); kept as printed. -->
         <md>
-            <mrow>\bar{B}_1, \bar{B}_2, \ldots, \bar{B}_\infty, \bar{A}_\infty, \ldots, \bar{A}_2, \bar{A}_1</mrow>
+            <mrow>\bar{B}_1, \bar{B}_2 \ldots, \bar{B}_\infty, \bar{A}_\infty, \ldots, \bar{A}_2, \bar{A}_1</mrow>
         </md>
         die symmetrischen Grundmengen der Komplemente <m>\bar{X}</m> sind.
     </p>
@@ -1891,6 +1891,7 @@
         Nehmen wir noch weiter an, daß <em>die <m>M</m> und <m>\mathfrak{M}</m> Komplemente
         voneinander seien</em> (jedes <m>T - M</m> ist ein <m>\mathfrak{M}</m>, jedes
         <m>T - \mathfrak{M}</m> ein <m>M</m>).
+        <!-- PDF 44: the closing parenthesis after (M, 𝔐 shows only as a faint broken mark at the cut right margin; read as ")". -->
         Dann ist <m>-x(t)</m> von der Klasse <m>(T - \mathfrak{M}, T - M) = (M, \mathfrak{M})</m>, also von
         derselben Klasse wie <m>x(t)</m>; auch die Differenz zweier solcher Funktionen <m>x(t)</m> ist von
         derselben Klasse.
