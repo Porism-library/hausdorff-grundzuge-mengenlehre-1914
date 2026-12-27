@@ -1,8 +1,3182 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: X. Inhalte von Punktmengen -->
+<!-- Original: Zehntes Kapitel. Inhalte von Punktmengen. -->
 <chapter xml:id="ch10" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Inhalte von Punktmengen</title>
+
+<!-- page 399 (PDF 413) -->
+<!-- Original: § 1. Das Problem der Inhaltsbestimmung. -->
+<section xml:id="ch10-sec-problem">
+    <title>Das Problem der Inhaltsbestimmung</title>
+
     <p>
-        Not yet transcribed (printed pages 399-448).
+        Schon in der Elementargeometrie und sodann in der Integralrechnung wird gewissen
+        Punktmengen <m>A</m> des euklidischen Raumes <m>E_3</m> ein <em>Volumen</em> <m>f_3(A)</m>
+        zugeschrieben, gewissen eine <em>Fläche</em> <m>f_2(A)</m>, gewissen eine <em>Länge</em>
+        <m>f_1(A)</m>.
+        Mengen mit nichtverschwindendem Volumen heißen <em>Körper</em> und haben keine
+        <!-- The opening parenthesis before "oder" is not visible on the faded page (PDF 413); the closing one after "große" is printed. -->(oder,
+        wenn man will, <q>unendlich große</q>) Fläche und keine Länge; Mengen mit
+        nichtverschwindender Fläche heißen <em>Flächen</em> und haben keine Länge, wohl aber
+        verschwindendes Volumen; Mengen mit nichtverschwindender Länge heißen <em>Linien</em>
+        oder Kurven und haben verschwindende Fläche und verschwindendes Volumen.
+        Dies alles scheint bei Mengen elementaren Charakters sehr klar zu sein; aber schon eine
+        Menge wie die der rationalen Punkte eines Würfels setzt uns in Verlegenheit, da sie weder
+        mit Körpern noch Flächen noch Linien große Ähnlichkeit hat.
+        Die Mengenlehre wird also den Versuch machen müssen, ob und in welchem Umfange man einer
+        beliebigen Menge <m>A</m> solche Maßzahlen <m>f_1(A)</m>, <m>f_2(A)</m>, <m>f_3(A)</m>
+        zuordnen kann, die für gewöhnliche Punktmengen die gewöhnliche Bedeutung haben.
+        Fügen wir noch <m>f_4(A) = f_5(A) = \ldots = 0</m> hinzu und verallgemeinern das Problem in
+        ersichtlicher Weise, so wird man für eine Punktmenge <m>A_n</m> im <m>n</m>-dimensionalen
+        Raume ihren <em><m>m</m>-dimensionalen Inhalt</em> <m>f_m(A_n)</m> wenigstens von einem
+        gewissen Index <m>m</m> ab zu definieren suchen, unter Zulassung oder Erwartung des
+        Verschwindens von <m>f_{m+1}</m>, falls <m>f_m</m> definiert ist.
+        Die wichtigsten und für die übrigen grundlegenden dieser Inhalte sind die
+        <m>n</m>-dimensionalen Inhalte <m>f_n(A_n)</m> von Mengen des <m>n</m>-dimensionalen
+        Raumes, also die Längen linearer, die Flächen
+        <!-- page 400 (PDF 414) -->ebener, die Volumina räumlicher Punktmengen usw.; wir werden sie
+        ausschließlich in Betracht ziehen und schlechthin als Inhalte <m>f(A)</m> bezeichnen.
     </p>
+
+    <p xml:id="ch10-p-zwei-stufen">
+        Die fundamentale Wichtigkeit des Inhaltsbegriffs beruht vor allem auf seinem Zusammenhang
+        mit dem <em>Integralbegriff</em> (<xref ref="ch10-sec-integral" text="custom">§ 5</xref>):
+        das Integral einer positiven Funktion wird einfach als Inhalt einer gewissen Punktmenge
+        <em>definiert</em>.
+    </p>
+
+    <p>
+        Die Theorie des Inhalts hat sich in zwei Stufen entwickelt, die man am besten durch zwei
+        Gesetze für <em>additives Verhalten</em> charakterisiert.
+        Der Inhaltsbegriff der älteren Stufe, auf Ansätzen von <em>G. Cantor</em> und
+        <em>H. Hankel</em> beruhend und von <em>G. Peano</em> und <em>C. Jordan</em>
+        vervollständigt, erfüllt die Gleichung
+        <md>
+            <mrow>f(A + B) = f(A) + f(B)</mrow>
+        </md>
+        für zwei (oder endlich viele) paarweise fremde Mengen; der Inhaltsbegriff der neueren
+        Stufe, den wir <em>E. Borel</em> und <em>H. Lebesgue</em> verdanken, erfüllt die Gleichung
+        <md>
+            <mrow>f(A + B + C + \ldots) = f(A) + f(B) + f(C) + \ldots</mrow>
+        </md>
+        für eine endliche oder abzählbare Menge von Summanden.
+        Der älteren Stufe entspricht der <em>Riemann</em>sche, der neueren der
+        <em>Lebesgue</em>sche Integralbegriff.
+        Der Übergang vom Endlichen zum Abzählbaren in der neueren Inhalts- und Integraltheorie darf
+        als einer der größten Fortschritte der Mathematik bezeichnet werden, aus dem sehr einfachen
+        Grunde, weil <em>Folgen</em> (von Zahlen, Funktionen, Punkten, Mengen) eben das Fundament
+        der Analysis sind: jenes verschärfte Summengesetz macht den Inhaltsbegriff ohne weiteres
+        von Mengenfolgen auf deren Summe und Durchschnitt, entsprechend den Integralbegriff von
+        Funktionenfolgen auf deren Limes übertragbar.
+    </p>
+
+    <p xml:id="ch10-postulate">
+        Wir werden den Inhaltsbegriff <em>konstruktiv</em> behandeln, d. h. durch eine bestimmte
+        Vorschrift die Zahlen <m>f(A)</m> definieren und ihre Eigenschaften entwickeln.
+        In der Wahl dieser Vorschrift läßt man sich natürlich durch gewisse Forderungen leiten, die
+        an den Inhalt gestellt werden.
+        Eine nur auf solchen Forderungen beruhende <em>axiomatische</em> Behandlungsweise ist von
+        <em>H. Lebesgue</em> versucht worden, aber nicht zum Abschluß gekommen.
+        Man wird jedenfalls das endliche, womöglich auch das abzählbare Summengesetz postulieren
+        und überdies verlangen, daß <em>kongruente</em><!-- Original: footnote 1 (PDF 414) --><fn xml:id="ch10-fn-kongruent">Dieser Begriff ist hier elementargeometrisch zu verstehen; es handelt sich um Mengen, die umkehrbar eindeutig und entfernungstreu aufeinander bezogen werden können.</fn>
+        Mengen gleichen Inhalt haben; um endlich einen allen Inhalten gemeinsamen
+        Proportionalitätsfaktor zu bestimmen und insbesondere das Verschwinden
+        <!-- page 401 (PDF 415) -->aller Inhalte auszuschließen, wird man die Volumeneinheit
+        fixieren, d. h. einem <m>n</m>-dimensionalen Würfel mit der Seitenlänge 1 den Inhalt 1
+        vorschreiben.
+        Danach formuliert <em>Lebesgue</em> das Problem dahin, jeder (beschränkten) Menge <m>A</m>
+        des Raumes <m>E_n</m> als Inhalt eine Zahl <m>f(A) \geqq 0</m> unter folgenden Bedingungen
+        zuzuordnen:
+        <dl width="narrow">
+            <li xml:id="ch10-ax-alpha">
+                <title>(<m>\alpha</m>)</title>
+                <p>Kongruente Mengen haben denselben Inhalt.</p>
+            </li>
+            <li xml:id="ch10-ax-beta">
+                <title>(<m>\beta</m>)</title>
+                <p>Der Einheitswürfel hat den Inhalt 1.</p>
+            </li>
+            <li xml:id="ch10-ax-gamma">
+                <title>(<m>\gamma</m>)</title>
+                <p>Es ist <m>f(A + B) = f(A) + f(B)</m>.</p>
+            </li>
+            <li xml:id="ch10-ax-delta">
+                <title>(<m>\delta</m>)</title>
+                <p>Es ist <m>f(A + B + C + \ldots) = f(A) + f(B) + f(C) + \ldots</m> für eine beschränkte Summe von abzählbar vielen Mengen.</p>
+            </li>
+        </dl>
+    </p>
+
+    <p>
+        <em>Dieses Problem</em> (unter Festhaltung des abzählbaren Summenaxioms
+        <xref ref="ch10-ax-delta" text="title"/> und in Ausdehnung auf alle beschränkten Mengen)
+        <em>ist aber unlösbar</em>, und zwar bereits für die linearen, um so mehr für die
+        <m>n</m>-dimensionalen Mengen.<!-- Original: footnote 1 (PDF 415) --><fn xml:id="ch10-fn-zylinder">Eine den obigen Ansprüchen genügende <m>n</m>-dimensionale Inhaltsbestimmung würde auch eine <m>(n-1)</m>-dimensionale liefern. Man lasse jeder <m>(n-1)</m>-dimensionalen Menge <m>B</m> den <m>n</m>-dimensionalen zylindrischen Körper <m>A</m> von der Basis <m>B</m> und der Höhe 1, d. h. die Menge derjenigen Punkte <m>x = (x_1, x_2, \ldots, x_{n-1}, x_n)</m> entsprechen, für die <m>y = (x_1, x_2, \ldots, x_{n-1})</m> ein Punkt von <m>B</m> und <m>0 \leqq x_n \leqq 1</m> ist, und definiere <m>f_{n-1}(B) = f_n(A)</m>.</fn>
+        Wir führen den Beweis so, daß wir die Einheitsstrecke <m>A</m> (<m>0 \leqq x \lt 1</m>),
+        die den Inhalt <m>f(A) = 1</m> haben soll, in abzählbar viele kongruente (genauer:
+        zerlegungsgleiche) Summanden spalten, die also gleichen Inhalt haben müßten und damit das
+        Axiom <xref ref="ch10-ax-delta" text="title"/> umstoßen.
+        Lassen wir zunächst <m>x</m> alle reellen Zahlen durchlaufen und ordnen zwei Zahlen mit
+        ganzzahliger Differenz denselben Punkt von <m>A</m> zu: geometrisch gesprochen, wir wickeln
+        die gerade Linie, in der <m>A</m> liegt, auf eine Kreisperipherie vom Radius
+        <m>\dfrac{1}{2\pi}</m>, die hierdurch umkehrbar eindeutig auf <m>A</m> bezogen wird.
+        Zwei Mengen der Form
+        <md>
+            <mrow>A_0 = \{x,\ y,\ z,\ \ldots\}, \quad A_1 = \{x + \alpha,\ y + \alpha,\ z + \alpha,\ \ldots\}</mrow>
+        </md>
+        sind auf dem Kreise unmittelbar kongruent, da <m>A_1</m> aus <m>A_0</m> durch Verschiebung
+        um den Bogen <m>\alpha</m> entsteht.
+        Auf der Einheitsstrecke sind sie zerlegungsgleich.
+        Denn nimmt man <m>0 \lt \alpha \lt 1</m> an, was offenbar erlaubt ist, zerlegt <m>A_0</m>
+        gemäß den Ungleichungen <m>0 \leqq x \lt 1 - \alpha</m> und <m>1 - \alpha \leqq x \lt 1</m>
+        in <m>A_0 = B_0 + C_0</m>, hingegen <m>A_1</m> gemäß den Ungleichungen
+        <m>0 \leqq x \lt \alpha</m> und <m>\alpha \leqq x \lt 1</m> in <m>A_1 = C_1 + B_1</m>, so
+        entsteht <m>B_1</m> aus <m>B_0</m> durch Verschiebung um <m>\alpha</m>, <m>C_1</m> aus
+        <m>C_0</m> durch Verschiebung um <m>\alpha - 1</m>; <m>B_1</m> ist mit <m>B_0</m>,
+        <m>C_1</m> mit <m>C_0</m> kongruent.
+        Nach den Forderungen <xref ref="ch10-ax-alpha" text="title"/><xref ref="ch10-ax-gamma" text="title"/>
+        haben also <m>A_0</m> und <m>A_1</m> denselben Inhalt.
+    </p>
+
+    <p xml:id="ch10-p-spaltung">
+        Ist nun <m>\alpha</m> eine <em>irrationale</em> Zahl, so entspricht jedem Punkt <m>x</m>
+        eine abzählbare Menge
+        <md>
+            <mrow>P_x = \{\ldots,\ x - 2\alpha,\ x - \alpha,\ x,\ x + \alpha,\ x + 2\alpha,\ \ldots\},</mrow>
+        </md>
+        <!-- page 402 (PDF 416) -->gewissermaßen die Menge der Ecken eines dem Kreise
+        eingeschriebenen regulären Polygons, das aber unendlich viele Seiten hat und sich nicht
+        schließt; zwei verschiedene Mengen <m>P_x</m>, <m>P_y</m> haben keinen Punkt gemein.
+        Wir wählen jetzt aus jeder Menge <m>P_x</m> genau einen Punkt <m>x</m> aus und nennen
+        <m>A_0 = \{x,\ y,\ \ldots\}</m> die Menge dieser Punkte, ferner für ganzzahliges <m>m</m>
+        <md>
+            <mrow>A_m = \{x + m\alpha,\ y + m\alpha,\ \ldots\}</mrow>
+        </md>
+        die Menge, die aus <m>A_0</m> auf dem Kreise durch Verschiebung um den Bogen
+        <m>m\alpha</m> entsteht.
+        Es ist dann
+        <md>
+            <mrow>A = \sum_m A_m = A_0 + A_1 + A_{-1} + A_2 + A_{-2} + \cdots</mrow>
+        </md>
+        und alle <m>A_m</m> haben denselben Inhalt <m>f(A_m) = f(A_0)</m>.
+        Das endliche Summenaxiom <xref ref="ch10-ax-gamma" text="title"/> würde dann, weil für
+        jede natürliche Zahl <m>n</m>
+        <md>
+            <mrow>1 = f(A) \geqq f(A_1) + f(A_2) + \ldots + f(A_n) = n \cdot f(A_0)</mrow>
+        </md>
+        ist, <m>f(A_0) = 0</m> bedingen, und damit ist das abzählbare Summenaxiom
+        <xref ref="ch10-ax-delta" text="title"/> verletzt.
+    </p>
+
+    <p>
+        Merkwürdigerweise ist selbst ohne die Forderung <xref ref="ch10-ax-delta" text="title"/>
+        eine Lösung des Inhaltsproblems für alle beschränkten Mengen unmöglich, wenigstens im
+        drei- oder mehrdimensionalen Raum (vgl. <xref ref="appendix" text="custom">Anhang</xref>).
+    </p>
+
+    <p>
+        Die <em>elementargeometrische</em> Vorstufe, auf der die weiteren Inhaltsbegriffe
+        beruhen, wollen wir nur flüchtig streifen.
+        Als Elementarfigur verwenden wir auf der Geraden die <em>Strecke</em>, in der Ebene das
+        <em>Dreieck</em>, im Raum das <em>Tetraeder</em>, im <m>n</m>-dimensionalen Raume das durch
+        <m>n + 1</m> Punkte <m>a, b, \ldots, l</m> bestimmte <q>Simplex</q>, nämlich die Menge der
+        Punkte <m>x</m>, deren rechtwinklige Koordinaten gegeben sind durch
+        <md>
+            <mrow>x_i = \alpha a_i + \beta b_i + \ldots + \lambda l_i \quad (i = 1,\ 2,\ \ldots,\ n),</mrow>
+        </md>
+        wobei die Zahlen <m>\alpha, \beta, \ldots, \lambda</m> <em>nichtnegativ</em> und
+        <md>
+            <mrow>\alpha + \beta + \ldots + \lambda = 1</mrow>
+        </md>
+        ist.
+        Dieser Menge<!-- Original: footnote 1 (PDF 416) --><fn xml:id="ch10-fn-konvex">Es ist die kleinste konvexe Menge (vgl. S. 329<!-- XREF: ch8, page 329 (PDF 343), the smallest convex set containing a given set -->), welche die Punkte <m>a, b, \ldots, l</m> enthält.</fn>
+        ordnen wir als Inhalt den durch <m>n!</m> dividierten absoluten Betrag der Determinante
+        <md>
+            <mrow>\begin{vmatrix} a_1 \amp b_1 \amp \ldots \amp l_1 \\ a_2 \amp b_2 \amp \ldots \amp l_2 \\ \cdot \amp \cdot \amp \cdots \amp \cdot \\ a_n \amp b_n \amp \ldots \amp l_n \\ 1 \amp 1 \amp \ldots \amp 1 \end{vmatrix}</mrow>
+        </md>
+        zu; mit dieser Bewegungsinvariante als Grundlage alles folgenden ist die
+        <em>Lebesgue</em>sche Forderung <xref ref="ch10-ax-alpha" text="title"/> für kongruente
+        Mengen wie
+        <!-- page 403 (PDF 417) -->auch die Forderung <xref ref="ch10-ax-beta" text="title"/> für
+        den Einheitswürfel von vornherein garantiert.
+    </p>
+
+    <p>
+        Der bequemeren Redeweise wegen wählen wir die auf den Fall der <em>Ebene</em> bezüglichen
+        Ausdrücke.
+        Die genannten Mengen sind dann (abgeschlossene) <em>Dreiecke</em> <m>D</m> (inkl. Grenze),
+        die sich auf Strecken oder Punkte reduzieren können; auch die Nullmenge wollen wir zu
+        ihnen rechnen.
+        Eine Summe
+        <md>
+            <mrow>P = \mathfrak{S}(D_1,\ D_2,\ \ldots,\ D_n)</mrow>
+        </md>
+        endlich vieler solcher Dreiecke heiße ein (abgeschlossenes)
+        <em>Polygon</em>.<!-- Original: footnote 1 (PDF 417) --><fn xml:id="ch10-fn-polygon">Es kann in mehrere fremde Polygone zerfallen, in das Komplementärgebiet hineinragende Strecken enthalten und überhaupt noch sehr mannigfaltige Gestalten haben. Man bemerke, daß wir jetzt Polygonflächen, in <xref ref="ch8" text="custom">Kap. VIII</xref>, § 11<!-- XREF: ch8, § 11 --> Polygonumfänge als Polygone bezeichnen.</fn>
+        Da der Durchschnitt zweier Dreiecke ein Polygon ist, so ist Summe und Durchschnitt zweier
+        Polygone wieder ein Polygon; die Polygone bilden einen Ring.
+        Die obige Darstellung ist insbesondere so möglich, daß die Dreiecke paarweise keine
+        inneren Punkte gemein haben; in diesem Falle definieren wir als Polygoninhalt die Summe der
+        Dreiecksinhalte
+        <md>
+            <mrow>f(P) = f(D_1) + f(D_2) + \ldots + f(D_n),</mrow>
+        </md>
+        von welcher Zahl in bekannter Weise die Unabhängigkeit von der Dreieckszerlegung
+        nachzuweisen ist.
+        Sind <m>P</m>, <m>Q</m> abgeschlossene Polygone mit dem Durchschnitt <m>R</m> und der
+        Summe <m>S</m>, so ist eine Darstellung
+        <md>
+            <mrow>P = \mathfrak{S}(R,\ P'), \quad Q = \mathfrak{S}(R,\ Q'), \quad S = \mathfrak{S}(R,\ P',\ Q')</mrow>
+        </md>
+        möglich, wo auch <m>P'</m>, <m>Q'</m> abgeschlossene Polygone sind, die mit einander und
+        mit <m>R</m> keinen inneren Punkt gemein haben; aus den Gleichungen
+        <m>f(P) = f(R) + f(P')</m> usw. folgt dann
+        <md>
+            <mrow>f(P) + f(Q) = f(R) + f(S).</mrow>
+        </md>
+        Wir wollen dies die <em>Symmetrieformel</em> der Polygoninhalte nennen, in Erinnerung
+        daran, daß <m>S</m>, <m>R</m> die symmetrischen Grundmengen von <m>P</m>, <m>Q</m> sind
+        (<xref ref="ch1" text="custom">Kap. I</xref>, <xref ref="ch1-sec-symmetrische-mengen" text="custom">§ 6</xref>).
+    </p>
+</section>
+
+<!-- Original: § 2. Der Peano-Jordansche Inhalt. -->
+<section xml:id="ch10-sec-peano-jordan">
+    <title>Der Peano-Jordansche Inhalt</title>
+
+    <p>
+        Im folgenden ist nur von beschränkten Mengen die Rede.
+        Wir definieren:
+    </p>
+
+    <definition xml:id="ch10-def-aeusserer-inhalt">
+        <statement>
+            <p>
+                Der <term>äußere Inhalt</term> <m>\varphi(A)</m> einer Menge <m>A</m> ist die untere
+                Schranke der Inhalte der einschließenden Polygone.
+            </p>
+        </statement>
+    </definition>
+
+    <p>
+        Wenn also <m>P</m> ein abgeschlossenes Polygon <m>\supseteq A</m> bedeutet, so
+        <!-- page 404 (PDF 418) -->ist stets <m>f(P) \geqq \varphi(A)</m>, während sich zu jedem
+        positiven <m>\varepsilon</m> mindestens ein <m>P</m> angeben läßt derart, daß
+        <md>
+            <mrow>f(P) \lt \varphi(A) + \varepsilon;</mrow>
+        </md>
+        wir wollen dies die <m>\varepsilon</m>-Bedingung für <m>P</m> nennen.
+    </p>
+
+    <p>
+        Für ein Polygon selbst ist <m>\varphi(P) = f(P)</m>.
+    </p>
+
+    <p>
+        Wenn jedes Polygon <m>P</m>, das <m>A</m> einschließt, zugleich <m>A'</m> einschließt, so
+        ist <m>\varphi(A) \geqq \varphi(A')</m>.
+        Insbesondere ist dies für <m>A \supseteq A'</m> der Fall.
+        Aber es gilt auch für <m>A' = A_\alpha</m>, weil die <m>P</m> abgeschlossene Mengen sind;
+        also ist <m>\varphi(A) \geqq \varphi(A_\alpha)</m> und zugleich
+        <m>\varphi(A_\alpha) \geqq \varphi(A)</m>, demnach
+        <md>
+            <mrow>\varphi(A) = \varphi(A_\alpha).</mrow>
+        </md>
+    </p>
+
+    <theorem xml:id="ch10-thm-haeufungspunkte">
+        <statement>
+            <p>
+                Der äußere Inhalt einer Menge bleibt bei Hinzufügung ihrer Häufungspunkte
+                ungeändert.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Z. B. hat die Menge der rationalen Punkte des Einheitsquadrates den äußeren Inhalt 1.
+    </p>
+
+    <p>
+        Es seien <m>A_1</m>, <m>A_2</m> zwei beschränkte Mengen,
+        <md>
+            <mrow>A = \mathfrak{S}(A_1,\ A_2), \quad A' = \mathfrak{D}(A_1,\ A_2).</mrow>
+        </md>
+        Wir schließen <m>A_1</m>, <m>A_2</m> in Polygone <m>P_1</m>, <m>P_2</m> gemäß der
+        <m>\varepsilon</m>-Bedingung ein und setzen
+        <md>
+            <mrow>P = \mathfrak{S}(P_1,\ P_2), \quad P' = \mathfrak{D}(P_1,\ P_2).</mrow>
+        </md>
+        Da <m>P \supseteq A</m>, <m>P' \supseteq A'</m>, so erhält man nach der Symmetrieformel
+        der Polygoninhalte
+        <md>
+            <mrow>\varphi(A_1) + \varphi(A_2) + 2\varepsilon \amp \gt f(P_1) + f(P_2)</mrow>
+            <mrow>\amp = f(P) + f(P')</mrow>
+            <mrow>\amp \geqq \varphi(A) + \varphi(A'),</mrow>
+        </md>
+        also
+        <md>
+            <mrow>\varphi(A) + \varphi(A') \lt \varphi(A_1) + \varphi(A_2) + 2\varepsilon</mrow>
+        </md>
+        für jedes positive <m>\varepsilon</m> und demnach
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch10-eq-2-1" number="yes">\varphi(A) + \varphi(A') \leqq \varphi(A_1) + \varphi(A_2),</mrow>
+        </md>
+        was man wieder als <em>Symmetrieformel der äußeren Inhalte</em> bezeichnen kann.
+    </p>
+
+    <p>
+        Wir heben einen Fall hervor, wo das Gleichheitszeichen gilt.
+        Wenn sich <m>A_1</m>, <m>A_2</m> in Polygone <m>Q_1</m>, <m>Q_2</m> einschließen lassen,
+        die keinen innern Punkt gemein haben, so schließe man <m>A</m> in ein Polygon <m>P</m>
+        gemäß der <m>\varepsilon</m>-Bedingung ein; die Polygone
+        <m>P_1 = \mathfrak{D}(P,\ Q_1)</m>, <m>P_2 = \mathfrak{D}(P,\ Q_2)</m> schließen
+        <m>A_1</m>, <m>A_2</m> ein und haben keinen inneren Punkt gemein.
+        Wegen <m>P \supseteq \mathfrak{S}(P_1,\ P_2)</m> ist
+        <md>
+            <mrow>\varphi(A) + \varepsilon \gt f(P) \geqq f(P_1) + f(P_2) \geqq \varphi(A_1) + \varphi(A_2),</mrow>
+        </md>
+        also <m>\varphi(A) \geqq \varphi(A_1) + \varphi(A_2)</m> und in Verbindung mit
+        <xref ref="ch10-eq-2-1"/>
+        <md>
+            <mrow>\varphi(A) = \varphi(A_1) + \varphi(A_2).</mrow>
+        </md>
+        Insbesondere gilt dies, wenn <m>A_1</m> in einem Polygon <m>P</m> liegt, mit dem
+        <!-- page 405 (PDF 419) --><m>A_2</m> keinen Punkt gemein hat
+        (<m>A_1 \subseteq P</m>, <m>A_2 \subseteq E - P</m>).
+        Sind daher <m>A \subseteq B</m> zwei Mengen, zwischen denen ein Polygon liegt
+        (<m>A \subseteq P \subseteq B</m>), so ist
+        <md>
+            <mrow>B - A = (B - P) + (P - A),</mrow>
+            <mrow>\varphi(B - A) = \varphi(B - P) + \varphi(P - A),</mrow>
+        </md>
+        insbesondere (für <m>A = 0</m>)
+        <md>
+            <mrow>\varphi(B) = \varphi(B - P) + \varphi(P),</mrow>
+        </md>
+        also
+        <md>
+            <mrow>\varphi(B) - \varphi(B - A) = \varphi(P) - \varphi(P - A).</mrow>
+        </md>
+        Diese Formel zeigt, daß der Ausdruck
+        <md>
+            <mrow>\psi(A) = \varphi(P) - \varphi(P - A),</mrow>
+        </md>
+        wo <m>P</m> ein Polygon über <m>A</m> ist, von <m>P</m> unabhängig ist; denn sind
+        <m>P</m>, <m>P'</m> zwei solche Polygone und <m>B \supseteq \mathfrak{S}(P,\ P')</m>, so ist
+        <md>
+            <mrow>\varphi(P) - \varphi(P - A) = \varphi(P') - \varphi(P' - A) = \varphi(B) - \varphi(B - A).</mrow>
+        </md>
+        Diese nur von <m>A</m> abhängige Zahl <m>\psi(A)</m> heißt der <em>innere Inhalt</em> von
+        <m>A</m>; da nach <xref ref="ch10-eq-2-1"/> <m>\varphi(P) \leqq \varphi(A) + \varphi(P - A)</m>,
+        so ist <m>\psi(A) \leqq \varphi(A)</m>, der innere Inhalt höchstens dem äußeren gleich.
+    </p>
+
+    <p>
+        Für ein Polygon <m>P</m> ist, wenn wir es in sich selbst einschließen,
+        <m>\psi(P) = \varphi(P) - \varphi(0) = \varphi(P) = f(P)</m>.
+        Allgemein definieren wir, wenn äußerer und innerer Inhalt übereinstimmen,
+        <md>
+            <mrow>f(A) = \varphi(A) = \psi(A)</mrow>
+        </md>
+        als <em>Inhalt</em> schlechthin und nennen die Menge <m>A</m> <em>meßbar</em> (im
+        <em>Peano-Jordan</em>schen Sinn).
+    </p>
+
+    <p>
+        Sind wieder <m>A_1</m>, <m>A_2</m> zwei beliebige Mengen, <m>A</m> ihre Summe, <m>A'</m> ihr
+        Durchschnitt, ferner <m>B_1</m>, <m>B_2</m>, <m>B</m>, <m>B'</m> die Komplemente dieser
+        Mengen in bezug auf ein <m>A</m> einschließendes Polygon <m>P</m>, wobei also <m>B</m> der
+        Durchschnitt und <m>B'</m> die Summe von <m>B_1</m>, <m>B_2</m> ist, so gibt die
+        Symmetrieformel der äußeren Inhalte
+        <md>
+            <mrow>\varphi(B) + \varphi(B') \leqq \varphi(B_1) + \varphi(B_2)</mrow>
+        </md>
+        durch Subtraktion von <m>2\varphi(P)</m> die <em>Symmetrieformel der inneren Inhalte</em>
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch10-eq-2-2" number="yes">\psi(A) + \psi(A') \geqq \psi(A_1) + \psi(A_2).</mrow>
+        </md>
+        Für zwei fremde Mengen <m>A_1</m>, <m>A_2</m> gelten die <em>Summenformeln</em>
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="ch10-eq-2-3" number="yes">\left\{\begin{aligned} \varphi(A_1 + A_2) \amp \leqq \varphi(A_1) + \varphi(A_2) \\ \varphi(A_1 + A_2) \amp \geqq \psi(A_1) + \varphi(A_2) \\ \psi(A_1 + A_2) \amp \leqq \psi(A_1) + \varphi(A_2) \\ \psi(A_1 + A_2) \amp \geqq \psi(A_1) + \psi(A_2) \end{aligned}\right.</mrow>
+        </md>
+        von denen die erste und vierte eine Spezialisierung der Symmetrieformeln sind.
+        Die mittleren erhält man folgendermaßen.
+        Wir <!-- page 406 (PDF 420) -->schließen <m>A_1 + A_2</m> in ein Polygon <m>P</m> ein und es
+        sei <m>P = A_1 + A_2 + A_3</m>.
+        Auf Grund der Beziehung zwischen äußerem und innerem Inhalt und mit Benutzung der beiden
+        schon bewiesenen Formeln <xref ref="ch10-eq-2-3"/> ist dann
+        <md>
+            <mrow>\varphi(A_1 + A_2) - \varphi(A_2) \amp = \psi(A_1 + A_3) - \psi(A_3) \geqq \psi(A_1),</mrow>
+            <mrow>\psi(A_1 + A_2) - \psi(A_1) \amp = \varphi(A_2 + A_3) - \varphi(A_3) \leqq \varphi(A_2).</mrow>
+        </md>
+        Aus den mittleren Summenformeln erhält man noch zwei weitere durch Vertauschung der
+        Indices 1, 2.
+    </p>
+
+    <p>
+        Sind jetzt <m>A_1</m>, <m>A_2</m> zwei <em>meßbare</em> Mengen mit der Summe <m>A</m> und dem
+        Durchschnitt <m>A'</m>, so folgt aus den Symmetrieformeln
+        <md>
+            <mrow>\psi(A) + \psi(A') \geqq f(A_1) + f(A_2) \geqq \varphi(A) + \varphi(A'),</mrow>
+        </md>
+        also, weil stets <m>\psi \leqq \varphi</m>, die Meßbarkeit von <m>A</m> und <m>A'</m>
+        nebst der <em>Symmetrieformel der Inhalte</em>
+        <md>
+            <mrow>f(A) + f(A') = f(A_1) + f(A_2).</mrow>
+        </md>
+    </p>
+
+    <theorem xml:id="ch10-thm-jordan-ring">
+        <statement>
+            <p>
+                Summe und Durchschnitt von zwei (oder endlich vielen) meßbaren Mengen sind meßbar.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Ist ferner <m>A_1 + A_2</m> meßbar, so folgt aus den mittleren Summenformeln
+        <md>
+            <mrow>f(A_1 + A_2) = \psi(A_1) + \varphi(A_2) = \varphi(A_1) + \psi(A_2),</mrow>
+        </md>
+        was zunächst eine Verallgemeinerung der Formel ergibt, durch die der innere Inhalt
+        definiert wurde: es ist
+        <md>
+            <mrow>\psi(A) = f(M) - \varphi(M - A),</mrow>
+        </md>
+        wenn <m>M</m> eine meßbare Menge <m>\supseteq A</m> bedeutet.
+        Außerdem folgt, wenn <m>A_1</m> meßbar ist, auch die Meßbarkeit von <m>A_2</m>:
+        <em>eine Differenz meßbarer Mengen ist meßbar. Die meßbaren Mengen bilden einen
+        Körper.</em>
+    </p>
+
+    <p>
+        Ist <m>A_1</m> meßbar, so geben die Summenformeln
+        <md>
+            <mrow>\varphi(A_1 + A_2) = f(A_1) + \varphi(A_2), \quad \psi(A_1 + A_2) = f(A_1) + \psi(A_2).</mrow>
+        </md>
+        Insbesondere haben zwei Mengen, deren Differenz den (äußeren) Inhalt Null hat, denselben
+        äußeren und denselben inneren Inhalt.
+    </p>
+
+    <p>
+        Ein abgeschlossenes Dreieck <m>D</m> hat denselben Inhalt wie sein Inneres
+        <m>\Delta = D_i</m>, da der Rand <m>D_r</m> vom Inhalt Null (ein zur Streckensumme
+        ausgeartetes Polygon) ist.
+        Wir nennen die <m>\Delta</m> (wozu auch die Nullmenge gehört) <em>Dreiecksgebiete</em> und
+        ihre Summen
+        <md>
+            <mrow>\Pi = \mathfrak{S}(\Delta_1,\ \Delta_2,\ \ldots,\ \Delta_n)</mrow>
+        </md>
+        <em>Polygongebiete</em>; da der Durchschnitt zweier <m>\Delta</m> ein <m>\Pi</m> ist, so
+        bilden auch die Polygongebiete einen Ring.
+        Sie sind meßbar und ihre Inhalte genügen natürlich wie die aller meßbaren Mengen der
+        Symmetrieformel.
+    </p>
+
+    <p>
+        <!-- page 407 (PDF 421) -->Durch Tilgung eines <m>\Delta</m> aus einem <m>D</m> entsteht,
+        wie man leicht sieht, ein abgeschlossenes Polygon; <m>D - \Delta</m> ist ein <m>P</m>,
+        ebenso <m>\Delta - D</m> ein <m>\Pi</m>.
+        <m>D - \Pi</m> ist Durchschnitt von Mengen <m>D - \Delta</m>, also ein <m>P</m>, und
+        <m>\Delta - P</m> ein <m>\Pi</m>.
+        <m>P - \Pi</m> oder allgemeiner <m>P - \mathfrak{D}(P, \Pi)</m> ist ein <m>P</m>, als
+        Durchschnitt <m>\mathfrak{D}(P, D - \Pi)</m> für irgend ein
+        <m>D \supseteq \mathfrak{S}(P, \Pi)</m>; <m>\Pi - P</m> oder
+        <m>\Pi - \mathfrak{D}(P, \Pi)</m> ist ein <m>\Pi</m>.
+    </p>
+
+    <p>
+        Hiernach ist leicht zu erkennen, daß <em>der innere Inhalt <m>\psi(A)</m> einer Menge die
+        obere Schranke der Inhalte aller eingeschlossenen Polygongebiete ist</em>, welche
+        Eigenschaft auch zur Definition hätte dienen können.
+        Denn schließen wir <m>A</m> in ein Dreiecksgebiet <m>\Delta</m> ein und setzen
+        <m>\Delta = A + B</m>, so ist <m>\psi(A) = f(\Delta) - \varphi(B)</m>.
+        Schließen wir <m>B</m> in ein <m>P</m> mit <m>f(P) \lt \varphi(B) + \varepsilon</m> ein, so
+        ist
+        <md>
+            <mrow>\Pi = \Delta - \mathfrak{D}(\Delta,\ P) \subseteq A</mrow>
+        </md>
+        ein Polygongebiet und
+        <md>
+            <mrow>f(\Pi) \geqq f(\Delta) - f(P) \gt \psi(A) - \varepsilon,</mrow>
+        </md>
+        während andererseits, für jedes <m>\Pi \subseteq A</m>,
+        <m>\psi(A) \geqq \psi(\Pi) = f(\Pi)</m> ist; also ist <m>\psi(A)</m> die obere Schranke
+        der <m>f(\Pi)</m>.
+        Da jedes Polygongebiet <m>\subseteq A</m> auch im Innern <m>A_i</m> von <m>A</m> liegt, so
+        folgt als Analogon zur Formel <m>\varphi(A) = \varphi(A_\alpha)</m> die Formel
+        <md>
+            <mrow>\psi(A) = \psi(A_i).</mrow>
+        </md>
+    </p>
+
+    <!-- The spaced (theorem) type covers only the first clause, up to "ungeändert;" (PDF 421); the rest of the sentence is in ordinary type and follows the block. -->
+    <theorem xml:id="ch10-thm-randpunkte">
+        <statement>
+            <p>
+                Der innere Inhalt bleibt bei Weglassung der Randpunkte ungeändert;
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        eine Menge ohne innere Punkte (Randmenge) hat stets den inneren Inhalt Null.
+        Z. B. hat die Menge der rationalen Punkte des Einheitsquadrats den inneren Inhalt 0; da
+        sie den äußeren Inhalt 1 hatte, ist sie nicht meßbar.
+        Das gleiche gilt von der Menge der irrationalen Punkte.
+        Da jedes Gebiet insichdicht, also <m>A_i</m> im Kern <m>A_k</m> von <m>A</m> enthalten ist,
+        so ist auch <m>\psi(A_k) = \psi(A)</m>; die Kohärenzen <m>A_h</m>, <m>A_{hh}</m>,
+        <m>\ldots</m> und im Falle einer abgeschlossenen Menge die Ableitungen haben alle
+        denselben inneren Inhalt wie <m>A</m> selbst.<!-- Original: footnote 1 (PDF 421) --><fn xml:id="ch10-fn-ableitungen">Für den Fall einer abgeschlossenen Menge gilt dies auch vom äußeren Inhalt (vgl. <xref ref="ch10-p-abgeschlossen-aeusserer" text="custom">S. 414</xref>).</fn>
+        Da ferner jeder innere Punkt von <m>A</m> auch Verdichtungspunkt, also <m>A_i</m> in der
+        Menge <m>A_v = \mathfrak{D}(A,\ A_\gamma)</m> enthalten ist, so ist auch
+        <m>\psi(A_v) = \psi(A)</m>; eine höchstens abzählbare Menge hat stets den inneren Inhalt
+        Null.
+    </p>
+
+    <p>
+        Ein Polygongebiet <m>\Pi</m> hat denselben Inhalt wie das abgeschlossene Polygon
+        <m>\Pi_\alpha</m>, das aus <m>\Pi</m> durch Hinzufügung der Häufungspunkte entsteht, ein
+        abgeschlossenes Polygon <m>P</m> denselben Inhalt wie sein Inneres, das Polygongebiet
+        <m>P_i</m>.<!-- Original: footnote 2 (PDF 421) --><fn xml:id="ch10-fn-polygongebiet">Für <m>\Pi = \mathfrak{S}\,\Delta_m</m> ist <m>\Pi_\alpha = \mathfrak{S}\,\Delta_{m\alpha}</m> ein abgeschlossenes Polygon. Daß <m>P_i</m> ein Polygongebiet ist, kann man so unmittelbar nicht schließen, da aus <m>P = \mathfrak{S}\,D_m</m> nur <m>P_i \supseteq \mathfrak{S}\,D_{mi}</m> folgt. Schließt man aber <m>P</m> in ein <m>\Delta</m> ein und setzt <m>\Delta - P = \Pi</m>, so ist <m>P_i = \Delta - \mathfrak{D}(\Delta,\ \Pi_\alpha)</m> ein Polygongebiet.</fn>
+        Andererseits gibt es zu
+        <!-- page 408 (PDF 422) -->jedem <m>D</m> ein einschließendes <m>\Delta</m> mit beliebig
+        kleinem <m>f(\Delta - D)</m>, also zu jedem <m>P = \mathfrak{S}\,D_m</m> ein einschließendes
+        <md>
+            <mrow>\Pi = \mathfrak{S}\,\Delta_m, \quad \Pi - P \subseteq \mathfrak{S}(\Delta_m - D_m)</mrow>
+        </md>
+        mit beliebig kleinem <m>f(\Pi - P)</m>, und ebenso zu jedem <m>\Pi</m> ein eingeschlossenes
+        <m>P</m> mit beliebig kleinem <m>f(\Pi - P)</m>.
+        Man kann also ein <m>P</m> durch ein eingeschlossenes <m>\Pi</m> genau, durch ein
+        einschließendes <m>\Pi</m> beliebig nahe approximieren, und analog ein <m>\Pi</m> durch ein
+        einschließendes resp. eingeschlossenes <m>P</m>.
+        Danach können die <m>P</m> und <m>\Pi</m> einander vertreten; <m>\varphi(A)</m> ist auch
+        die untere Schranke der Inhalte der einschließenden <m>\Pi</m>, <m>\psi(A)</m> die obere
+        Schranke der Inhalte der eingeschlossenen <m>P</m>.
+    </p>
+</section>
+
+<!-- Original: § 3. Das Lebesguesche Maß. -->
+<section xml:id="ch10-sec-lebesgue-mass">
+    <title>Das Lebesguesche Maß</title>
+
+    <p>
+        Wir geben, indem wir nach wie vor mit beschränkten Mengen operieren, eine zweite
+        Definition der Zahlen <m>\varphi(A)</m>, <m>\psi(A)</m>, die wir jetzt <em>äußeres</em>
+        und <em>inneres Maß</em> und im Falle der Gleichheit das <em>Maß</em> <m>f(A)</m> der
+        Menge <m>A</m> nennen.
+        Die im vorigen Paragraphen erklärten Inhalte sollen von nun an mit
+        <m>\varphi_0(A)</m>, <m>\psi_0(A)</m>, <m>f_0(A)</m> bezeichnet werden, wobei der Index 0
+        an <m>f_0(A)</m> indessen auch wegbleiben kann.
+        Die Mengen, für die <m>f(A)</m> existiert, heißen <em>meßbar</em> (im
+        <em>Lebesgue</em>schen Sinne).
+    </p>
+
+    <p>
+        An Stelle der Polygone treten, für die Bestimmung des äußeren Maßes, jetzt die Summen
+        von Polygonfolgen, und zwar wollen wir hier Polygongebiete verwenden.
+        Unter
+        <md>
+            <mrow>G = \mathfrak{S}(\Pi_1,\ \Pi_2,\ \ldots) = \mathfrak{S}\,\Pi_n</mrow>
+        </md>
+        verstehen wir die beschränkte Summe einer Folge <em>aufsteigender</em> Polygongebiete
+        <m>\Pi_1 \subseteq \Pi_2 \subseteq \ldots</m>; eine solche Polygonsumme ist ein
+        <em>Gebiet</em>, wie umgekehrt jedes Gebiet sich als Summe der in ihm enthaltenen
+        Dreiecksgebiete mit rationalen Eckpunkten, also als Summe einer Dreiecksfolge
+        <m>G = \mathfrak{S}(\Delta_1,\ \Delta_2,\ \ldots)</m> und demnach, mit
+        <m>\Pi_n = \mathfrak{S}(\Delta_1,\ \Delta_2,\ \ldots,\ \Delta_n)</m>, als Summe einer
+        aufsteigenden Folge von Polygongebieten darstellen läßt.
+        Wir ordnen jener Polygonsumme die Zahl
+        <md>
+            <mrow>g = \lim \pi_n = \lim f(\Pi_n)</mrow>
+        </md>
+        zu, von der wir natürlich zunächst noch gar nicht wissen, ob sie bloß von der Menge
+        <m>G</m> und nicht auch von der gewählten Summendarstellung abhängt.
+        Wir definieren:
+    </p>
+
+    <definition xml:id="ch10-def-aeusseres-mass">
+        <statement>
+            <p>
+                Das <term>äußere Maß</term> <m>\varphi(A)</m> ist die untere Schranke der <m>g</m>
+                für alle die Menge <m>A</m> einschließenden Gebiete <m>G</m>.
+            </p>
+        </statement>
+    </definition>
+
+    <p>
+        <!-- page 409 (PDF 423) -->Es ist also für <m>G \supseteq A</m> stets
+        <m>g \geqq \varphi(A)</m>, während sich zu jedem positiven <m>\varepsilon</m> ein <m>G</m>
+        mit
+        <md>
+            <mrow>g \lt \varphi(A) + \varepsilon</mrow>
+        </md>
+        angeben läßt.
+    </p>
+
+    <p>
+        Für <m>A \supseteq A'</m> ist offenbar <m>\varphi(A) \geqq \varphi(A')</m>.
+    </p>
+
+    <p>
+        Es ist stets
+        <md>
+            <mrow>\varphi(A) \leqq \varphi_0(A),</mrow>
+        </md>
+        das äußere Maß höchstens gleich dem äußeren Inhalt.
+        Denn da <m>\varphi_0(A)</m> auch die untere Schranke aller <m>f(\Pi)</m> für
+        <m>\Pi \supseteq A</m> ist (<xref ref="ch10-sec-peano-jordan" text="custom">§ 2</xref> am
+        Ende), so können wir ein <m>\Pi \supseteq A</m> mit
+        <m>f(\Pi) \lt \varphi_0(A) + \varepsilon</m> bestimmen; die Polygonsumme
+        <m>\mathfrak{S}(\Pi,\ \Pi,\ \Pi,\ \ldots)</m> gibt dann <m>f(\Pi) \geqq \varphi(A)</m>, also
+        <m>\varphi_0(A) + \varepsilon \gt \varphi(A)</m> und damit die behauptete Ungleichung.
+    </p>
+
+    <theorem xml:id="ch10-thm-abgeschlossen-mass-inhalt">
+        <statement>
+            <p>
+                Für eine abgeschlossene Menge <m>A</m> ist <m>\varphi(A) = \varphi_0(A)</m>.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Denn bestimmen wir <m>G \supseteq A</m> nach der <m>\varepsilon</m>-Bedingung.
+        Die Menge <m>A</m> ist in <m>\mathfrak{S}(\Pi_1,\ \Pi_2,\ \ldots)</m>, also nach dem
+        <em>Borel</em>schen Satze schon in einer endlichen Summe
+        <m>\mathfrak{S}(\Pi_1,\ \Pi_2,\ \ldots,\ \Pi_n) = \Pi_n</m> enthalten, demnach
+        <md>
+            <mrow>\varphi_0(A) \leqq \pi_n \leqq \lim \pi_n \lt \varphi(A) + \varepsilon,</mrow>
+        </md>
+        also <m>\varphi_0(A) \leqq \varphi(A)</m> und in Verbindung mit der allgemeinen Formel das
+        Gleichheitszeichen.
+    </p>
+
+    <p>
+        Insbesondere ist, für ein abgeschlossenes Polygon,
+        <md>
+            <mrow>\varphi(P) = \varphi_0(P) = f(P)</mrow>
+        </md>
+        gleich dem elementaren Inhalt.
+    </p>
+
+    <p>
+        Sind <m>A_1</m>, <m>A_2</m> zwei Mengen mit der Summe <m>A</m> und dem Durchschnitt
+        <m>A'</m>, so schließen wir sie in zwei Gebiete
+        <md>
+            <mrow>G_1 = \mathfrak{S}\,\Pi_{1n}, \quad G_2 = \mathfrak{S}\,\Pi_{2n}</mrow>
+        </md>
+        gemäß der <m>\varepsilon</m>-Bedingung ein und setzen
+        <md>
+            <mrow>G \amp = \mathfrak{S}(G_1,\ G_2), \amp G' \amp = \mathfrak{D}(G_1,\ G_2),</mrow>
+            <mrow>\Pi_n \amp = \mathfrak{S}(\Pi_{1n},\ \Pi_{2n}), \amp \Pi_n' \amp = \mathfrak{D}(\Pi_{1n},\ \Pi_{2n}).</mrow>
+        </md>
+        Dann ist
+        <md>
+            <mrow>G = \mathfrak{S}\,\Pi_n, \quad G' = \mathfrak{S}\,\Pi_n';</mrow>
+        </md>
+        die erste Formel ist evident, die zweite entsteht aus
+        <md>
+            <mrow>G' = \mathfrak{S}\,\mathfrak{D}(\Pi_{1m},\ \Pi_{2n})</mrow>
+        </md>
+        durch Weglassung derjenigen Summanden, die wegen des Aufsteigens der Folgen
+        <m>\Pi_{1n}</m>, <m>\Pi_{2n}</m> in den Summanden <m>\Pi_n'</m> enthalten sind.
+    </p>
+
+    <p>
+        Da nun die <m>\Pi_n</m>, <m>\Pi_n'</m> wieder aufsteigende Folgen bilden, so ist nach der
+        Symmetrieformel für die Inhalte der Polygongebiete
+        <md>
+            <mrow>\varphi(A_1) + \varphi(A_2) + 2\varepsilon \amp \gt \lim(\pi_{1n} + \pi_{2n})</mrow>
+            <mrow>\amp = \lim(\pi_n + \pi_n')</mrow>
+            <mrow>\amp \geqq \varphi(A) + \varphi(A'),</mrow>
+        </md>
+        <!-- page 410 (PDF 424) -->also gilt auch hier die <em>Symmetrieformel der äußeren Maße</em>
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch10-eq-3-1" number="yes">\varphi(A) + \varphi(A') \leqq \varphi(A_1) + \varphi(A_2).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Wir zeigen wieder, daß in einem gewissen Fall das Gleichheitszeichen gilt.
+        Wenn sich <m>A_1</m>, <m>A_2</m> in Polygongebiete <m>\Gamma_1</m>, <m>\Gamma_2</m> ohne
+        gemeinsamen Punkt einschließen lassen, so schließe man <m>A</m> in ein Gebiet
+        <m>G = \mathfrak{S}\,\Pi_n</m> gemäß der <m>\varepsilon</m>-Bedingung ein.
+        Setzt man
+        <md>
+            <mrow>\Pi_{1n} = \mathfrak{D}(\Pi_n,\ \Gamma_1), \quad \Pi_{2n} = \mathfrak{D}(\Pi_n,\ \Gamma_2),</mrow>
+        </md>
+        so bilden diese Polygongebiete aufsteigende Folgen, deren Summen <m>A_1</m> und <m>A_2</m>
+        einschließen; also ist
+        <md>
+            <mrow>\varphi(A) + \varepsilon \gt \lim \pi_n \geqq \lim(\pi_{1n} + \pi_{2n}) \geqq \varphi(A_1) + \varphi(A_2)</mrow>
+        </md>
+        und demgemäß
+        <md>
+            <mrow>\varphi(A) = \varphi(A_1) + \varphi(A_2).</mrow>
+        </md>
+        Wenn <m>A_1</m> in einem abgeschlossenen Polygon <m>P</m> liegt, mit dem <m>A_2</m> keinen
+        Punkt gemein hat (<m>A_1 \subseteq P</m>, <m>A_2 \subseteq E - P</m>), so gilt diese Formel
+        auch noch.
+        Denn die Menge <m>B = \mathfrak{D}(A_1,\ P_r)</m> der Punkte von <m>A_1</m>, die auf dem
+        Rande von <m>P</m> liegen, hat den äußeren Inhalt 0 und erst recht das äußere Maß 0; nach
+        <xref ref="ch10-eq-3-1"/> ist
+        <m>\varphi(A) \leqq \varphi(A - B) + \varphi(B) = \varphi(A - B)</m>, also
+        <m>\varphi(A - B) = \varphi(A)</m> und ebenso <m>\varphi(A_1 - B) = \varphi(A_1)</m>.
+        Die Menge <m>A_1 - B = \mathfrak{D}(A_1,\ P_i)</m> liegt in dem Polygongebiet <m>P_i</m>,
+        <m>A_2</m> in dem dazu fremden Polygongebiet <m>\Delta - P</m>, wenn <m>\Delta</m> ein
+        Dreiecksgebiet <m>\supseteq P + A_2</m> ist, also ist
+        <md>
+            <mrow>\varphi(A - B) \amp = \varphi(A_1 - B) + \varphi(A_2),</mrow>
+            <mrow>\varphi(A) \amp = \varphi(A_1) + \varphi(A_2).</mrow>
+        </md>
+        Hieraus folgt nun genau wie in <xref ref="ch10-sec-peano-jordan" text="custom">§ 2</xref>,
+        daß der Ausdruck
+        <md>
+            <mrow>\psi(A) = \varphi(P) - \varphi(P - A),</mrow>
+        </md>
+        wenn <m>P</m> ein abgeschlossenes Polygon über <m>A</m> ist, von <m>P</m> unabhängig ist;
+        wir nennen ihn das <em>innere Maß</em> von <m>A</m>.
+        Die Vergleichung mit dem inneren Inhalt
+        <md>
+            <mrow>\psi_0(A) = \varphi_0(P) - \varphi_0(P - A),</mrow>
+        </md>
+        wobei <m>\varphi(P) = \varphi_0(P)</m> und <m>\varphi(P - A) \leqq \varphi_0(P - A)</m>,
+        gibt <m>\psi(A) \geqq \psi_0(A)</m>; das innere Maß ist mindestens gleich dem inneren
+        Inhalt.
+        Nach <xref ref="ch10-eq-3-1"/> ist ferner <m>\psi(A) \leqq \varphi(A)</m>, sodaß zwischen
+        den vier definierten Zahlen die Beziehung
+        <md>
+            <mrow>\psi_0(A) \leqq \psi(A) \leqq \varphi(A) \leqq \varphi_0(A)</mrow>
+        </md>
+        besteht.
+        Danach existiert das Maß jedenfalls, wenn der Inhalt existiert, und alle im
+        <em>Peano-Jordan</em>schen Sinne meßbaren Mengen sind es auch im <em>Lebesgue</em>schen
+        Sinne; wogegen das Umgekehrte, wie wir sehen werden, nicht der Fall ist, der Kreis der
+        meßbaren Mengen also durch die <em>Lebesgue</em>sche Maßbestimmung wirklich erweitert
+        wird.
+    </p>
+
+    <p>
+        <!-- page 411 (PDF 425) -->Wörtlich wie in
+        <xref ref="ch10-sec-peano-jordan" text="custom">§ 2</xref> beweist man auch die
+        <em>Symmetrieformel der inneren Maße</em>
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch10-eq-3-2" number="yes">\psi(A) + \psi(A') \geqq \psi(A_1) + \psi(A_2)</mrow>
+        </md>
+        und die Summenformeln
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="ch10-eq-3-3" number="yes">\left\{\begin{aligned} \varphi(A_1 + A_2) \amp \leqq \varphi(A_1) + \varphi(A_2) \\ \varphi(A_1 + A_2) \amp \geqq \psi(A_1) + \varphi(A_2) \\ \psi(A_1 + A_2) \amp \leqq \psi(A_1) + \varphi(A_2) \\ \psi(A_1 + A_2) \amp \geqq \psi(A_1) + \psi(A_2) \end{aligned}\right.</mrow>
+        </md>
+        da dies alles ja, unabhängig von der Bedeutung von <m>\varphi(A)</m>, nur auf der
+        Symmetrieformel <xref ref="ch10-eq-3-1"/> und der Definitionsformel von <m>\psi(A)</m>
+        beruht.
+    </p>
+
+    <theorem xml:id="ch10-thm-lebesgue-koerper">
+        <statement>
+            <p>
+                Summe, Durchschnitt und Differenz zweier meßbarer Mengen ist wieder meßbar; die
+                meßbaren Mengen bilden einen Körper.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Aber jetzt kommt etwas Neues hinzu: die meßbaren Mengen bilden ein
+        <m>\sigma</m>-System (wenigstens in dem Sinne, daß die <em>beschränkte</em> Summe einer Folge
+        meßbarer Mengen wieder meßbar ist) und ein <m>\delta</m>-System.
+        Es gilt nämlich:
+    </p>
+
+    <theorem xml:id="ch10-thm-aufsteigend">
+        <statement>
+            <p>
+                Ist <m>A = \mathfrak{S}\,A_m</m> die Summe einer aufsteigenden Folge
+                <m>A_1 \subseteq A_2 \subseteq \ldots</m>, so ist
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch10-eq-3-4" number="yes">\varphi(A) = \lim \varphi(A_m).</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Zunächst ist jedenfalls <m>\varphi(A) \geqq \varphi(A_m)</m>, also
+        <m>\varphi(A) \geqq \lim \varphi(A_m)</m>.
+        Schließen wir nun <m>A_m</m> in ein Gebiet
+        <m>G_m = \mathfrak{S}(\Pi_{m1},\ \Pi_{m2},\ \ldots)</m> mit
+        <md>
+            <mrow>g_m = \lim_n \pi_{mn} \lt \varphi(A_m) + \varepsilon</mrow>
+        </md>
+        ein.
+        Wir behaupten, daß die Mengen <m>\Pi_{mn}</m> nicht nur mit dem Index <m>n</m>, sondern
+        auch mit dem Index <m>m</m> aufsteigend (<m>\Pi_{1n} \subseteq \Pi_{2n} \subseteq \ldots</m>)
+        gewählt werden können.
+        Nachdem <m>G_1</m> gewählt ist, schließe man <m>A_2</m> in <m>G_2</m> mit der Ungleichung
+        <md>
+            <mrow>g_2 \lt \varphi(A_2) + [\varphi(A_1) + \varepsilon - g_1]</mrow>
+        </md>
+        ein und setze wieder
+        <md>
+            <mrow>G = \mathfrak{S}(G_1,\ G_2), \quad G' = \mathfrak{D}(G_1,\ G_2)</mrow>
+        </md>
+        usw. wie beim Beweise der Symmetrieformel <xref ref="ch10-eq-3-1"/>.
+        Dabei ist
+        <md>
+            <mrow>G \supseteq \mathfrak{S}(A_1,\ A_2) = A_2, \quad G' \supseteq \mathfrak{D}(A_1,\ A_2) = A_1,</mrow>
+        </md>
+        also
+        <md>
+            <mrow>g + \varphi(A_1) \amp \leqq g + g' = g_1 + g_2</mrow>
+            <mrow>\amp \lt \varphi(A_1) + \varphi(A_2) + \varepsilon,</mrow>
+            <mrow>g \amp \lt \varphi(A_2) + \varepsilon.</mrow>
+        </md>
+        Das Gebiet <m>G = \mathfrak{S}\,\Pi_n</m> mit <m>\Pi_n = \mathfrak{S}(\Pi_{1n},\ \Pi_{2n})</m>
+        erfüllt also die Forderungen, die wir an <m>G_2</m> stellen wollten: es schließt <m>A_2</m>
+        ein mit <m>g \lt \varphi(A_2) + \varepsilon</m> und es ist <m>\Pi_{1n} \subseteq \Pi_n</m>.
+        Ändern wir die Bezeichnung
+        <!-- page 412 (PDF 426) -->und nennen <m>G</m> jetzt <m>G_2</m>, so ist
+        <m>g_2 \lt \varphi(A_2) + \varepsilon</m> und <m>\Pi_{1n} \subseteq \Pi_{2n}</m>.
+        Verfahren wir mit <m>G_3</m> gegenüber <m>G_2</m>, wie wir mit <m>G_2</m> gegenüber
+        <m>G_1</m> verfahren sind, und setzen dies fort, so ist die obige Behauptung bewiesen.
+    </p>
+
+    <p>
+        Die Summe aller <m>G_m</m> läßt sich nunmehr unter Fortlassung entbehrlicher Summanden
+        in der Gestalt
+        <md>
+            <mrow>G = \mathfrak{S}\,G_m = \mathfrak{S}\,\Pi_{mn} = \mathfrak{S}\,\Pi_{mm}</mrow>
+        </md>
+        schreiben, wo die <m>\Pi_{mm}</m> wieder eine aufsteigende Folge bilden.
+        Man hat
+        <md>
+            <mrow>\pi_{mm} \leqq \lim_n \pi_{mn} \lt \varphi(A_m) + \varepsilon</mrow>
+        </md>
+        und wegen <m>A \subseteq G</m>
+        <md>
+            <mrow>\varphi(A) \leqq \lim \pi_{mm} \leqq \lim \varphi(A_m) + \varepsilon,</mrow>
+        </md>
+        also <m>\varphi(A) \leqq \lim \varphi(A_m)</m> und in Verbindung mit der umgekehrten
+        Ungleichung die behauptete Gleichung <xref ref="ch10-eq-3-4"/>.
+        Der Beweis ist, wie man sieht, wieder einmal ein <q>Diagonalverfahren</q>, das eine
+        Doppelfolge in eine einfache Folge umwandelt.
+    </p>
+
+    <p xml:id="ch10-p-innere-masse-folge">
+        Für die inneren Maße unserer Mengen gilt <m>\psi(A) \geqq \psi(A_m)</m> und
+        <md>
+            <mrow>\psi(A) \geqq \lim \psi(A_m);</mrow>
+        </md>
+        hier ist das Ungleichheitszeichen im allgemeinen nicht entbehrlich, wie wir aus einem
+        Beispiel (<xref ref="ch10-p-beispiel-p-n" text="custom">S. 419</xref>) sehen werden.
+        Sind nun die Mengen <m>A_m</m> meßbar, so folgt
+        <md>
+            <mrow>\varphi(A) = \lim f(A_m) \leqq \psi(A)</mrow>
+        </md>
+        und daraus die Meßbarkeit von <m>A</m> nebst <m>f(A) = \lim f(A_m)</m>.
+    </p>
+
+    <p>
+        Durch Komplementbildung in bezug auf ein Polygon oder eine meßbare Menge gewinnt man den
+        dualistischen Satz:
+    </p>
+
+    <theorem xml:id="ch10-thm-absteigend">
+        <statement>
+            <p>
+                Ist <m>A = \mathfrak{D}\,A_m</m> der Durchschnitt einer absteigenden Folge
+                <m>A_1 \supseteq A_2 \supseteq \ldots</m>, so ist
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch10-eq-3-5" number="yes">\psi(A) = \lim \psi(A_m).</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+
+    <p xml:id="ch10-p-gleichzeitig-absteigend">
+        Gleichzeitig ist
+        <md>
+            <mrow>\varphi(A) \leqq \lim \varphi(A_m),</mrow>
+        </md>
+        woraus man wieder im Falle der Meßbarkeit der Mengen <m>A_m</m> die Meßbarkeit von
+        <m>A</m> nebst <m>f(A) = \lim f(A_m)</m> folgert.
+        Also:
+    </p>
+
+    <theorem xml:id="ch10-thm-sigma-delta">
+        <statement>
+            <p>
+                Die (beschränkte) Summe und der Durchschnitt einer Folge meßbarer Mengen ist
+                meßbar.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Dieser Satz bezeichnet den großen Fortschritt der <em>Lebesgue</em>schen Maßbestimmung
+        gegenüber der <em>Peano-Jordan</em>schen Inhaltsbestimmung.
+    </p>
+
+    <p>
+        Jedes Gebiet ist meßbar, denn <m>G = \mathfrak{S}\,\Pi_n</m> ist Summe einer Folge
+        meßbarer Mengen (Polygongebiete).
+        Zugleich ist, bei aufsteigenden <m>\Pi_n</m>, <m>f(G) = \lim f(\Pi_n)</m>; die zuvor
+        benutzten Zahlen <m>g</m> stellen sich also
+        <!-- page 413 (PDF 427) -->als die Maße der betreffenden Gebiete heraus, und das äußere
+        Maß <m>\varphi(A)</m> ist die untere Schranke der Maße der <m>A</m> einschließenden
+        Gebiete.
+    </p>
+
+    <p>
+        Jede abgeschlossene Menge <m>F</m> ist meßbar, denn in bezug auf ein einschließendes
+        Dreiecksgebiet ist das Komplement <m>\Delta - F = G</m> ein Gebiet, <m>F</m> eine
+        Differenz von Gebieten.
+        Man erkennt auch auf gleiche Weise, daß die abgeschlossenen Mengen mit den Durchschnitten
+        <m>\mathfrak{D}\,P_n</m> absteigender Folgen abgeschlossener Polygone identisch sind, daß,
+        für <m>F = \mathfrak{D}\,P_n</m>, <m>f = f(F) = \lim p_n = \lim f(P_n)</m> ist, und daß das
+        innere Maß <m>\psi(A)</m> die obere Schranke der Zahlen <m>f</m> für
+        <m>F \subseteq A</m> oder die obere Schranke der Maße der in <m>A</m> enthaltenen
+        abgeschlossenen Mengen ist.
+    </p>
+
+    <p>
+        Für eine abgeschlossene Menge hatten wir <m>f(F) = \varphi(F) = \varphi_0(F)</m>
+        gefunden, das Maß gleich dem äußeren Inhalt; schließen wir ein Gebiet <m>G</m> in ein
+        <m>D</m> ein, so daß <m>D - G = F</m> abgeschlossen ist, so ist
+        <m>f(G) = f(D) - \varphi_0(F) = \psi_0(G)</m>, das Maß eines Gebietes gleich dem inneren
+        Inhalt.
+        Wir erhalten also folgende übersichtliche Zusammenstellung (<em>Young</em>):
+    </p>
+
+    <tabular>
+        <row>
+            <cell halign="right">äußerer Inhalt</cell>
+            <cell>=</cell>
+            <cell>untere Schranke der Inhalte der einschließenden Polygone,</cell>
+        </row>
+        <row>
+            <cell halign="right">innerer Inhalt</cell>
+            <cell>=</cell>
+            <cell>obere Schranke der Inhalte der eingeschlossenen Polygone,</cell>
+        </row>
+        <row>
+            <cell halign="right">äußeres Maß</cell>
+            <cell>=</cell>
+            <cell>untere Schranke der inneren Inhalte der einschließenden Gebiete,</cell>
+        </row>
+        <row>
+            <cell halign="right">inneres Maß</cell>
+            <cell>=</cell>
+            <cell>obere Schranke der äußeren Inhalte der eingeschlossenen abgeschlossenen Mengen.</cell>
+        </row>
+    </tabular>
+
+    <p>
+        Zu den meßbaren Mengen gehören ferner alle die, die aus den <m>F</m> und <m>G</m> durch
+        Summen- und Durchschnittsbildung von Folgen entstehen, also die <em>Borel</em>schen (oder,
+        wie man auch sagt, im <em>Borel</em>schen Sinne meßbaren) Mengen <m>F_\sigma</m>,
+        <m>G_\delta</m>, <m>F_{\sigma\delta}</m>, <m>G_{\delta\sigma}</m>, <m>\ldots</m>.
+    </p>
+
+    <p>
+        Eine abzählbare Menge hat, als Summe einer aufsteigenden Folge endlicher Mengen, das Maß
+        Null.
+        Die Menge der rationalen Punkte im Einheitsquadrat hat das Maß 0, die der irrationalen das
+        Maß 1; beide Mengen sind im <em>Lebesgue</em>schen, nicht aber im
+        <em>Peano-Jordan</em>schen Sinne meßbar.
+    </p>
+
+    <p xml:id="ch10-p-approximation-g-delta">
+        Jede Menge <m>A</m> kann von oben her genau durch eine Menge <m>G_\delta \supseteq A</m>,
+        von unten her genau durch eine Menge <m>F_\sigma \subseteq A</m> approximiert werden, d. h.
+        so daß
+        <md>
+            <mrow>\varphi(A) = f(G_\delta), \quad \psi(A) = f(F_\sigma).</mrow>
+        </md>
+        Denn wählt man ein <m>G_n \supseteq A</m> mit
+        <m>f(G_n) \lt \varphi(A) + \dfrac{1}{n}</m>, so hat der Durchschnitt <m>G_\delta</m> dieser
+        Gebietsfolge das Maß <m>\varphi(A)</m>; analog ist <m>F_\sigma</m> zu bilden.
+    </p>
+
+    <p>
+        <!-- page 414 (PDF 428) -->Eine Menge mit positivem inneren Maß ist von der Mächtigkeit
+        des Kontinuums, da das approximierende <m>F_\sigma</m> weder endlich noch abzählbar sein
+        kann (S. 321<!-- XREF: ch8, page 321 (PDF 335), an uncountable F_sigma has the power of the continuum -->).
+    </p>
+
+    <p>
+        Da <m>A_\alpha - A_i = A_g</m> die <em>Grenze</em> von <m>A</m> und abgeschlossen ist, so
+        hat man
+        <md>
+            <mrow>\varphi_0(A) \amp = \varphi_0(A_\alpha) = f(A_\alpha),</mrow>
+            <mrow>\psi_0(A) \amp = \psi_0(A_i) = f(A_i),</mrow>
+            <mrow>\varphi_0(A) - \psi_0(A) \amp = f(A_g) = \varphi_0(A_g);</mrow>
+        </md>
+        der Unterschied zwischen dem äußeren und inneren Inhalt von <m>A</m> ist das Maß oder der
+        äußere Inhalt der Grenze von <m>A</m>.
+        Eine Menge hat Inhalt, wenn ihre Grenze das Maß oder den Inhalt Null hat.
+    </p>
+
+    <p xml:id="ch10-p-abgeschlossen-aeusserer">
+        Ist <m>F</m> abgeschlossen und <m>A \subseteq F</m> höchstens abzählbar, so ist
+        <md>
+            <mrow>\varphi_0(F) = f(F) = f(F - A) \leqq \varphi_0(F - A) \leqq \varphi_0(F),</mrow>
+        </md>
+        also <m>\varphi_0(F) = \varphi_0(F - A)</m>.
+        Der äußere Inhalt einer <em>abgeschlossenen</em> Menge wird durch Weglassung von endlich
+        oder abzählbar vielen Punkten nicht geändert, ist also (wie der innere Inhalt) dem äußeren
+        Inhalt aller Ableitungen und des Kernes gleich.
+    </p>
+
+    <p>
+        Für die (beschränkte) Summe <m>S = \mathfrak{S}(A_1,\ A_2,\ \ldots)</m> einer beliebigen
+        Mengenfolge gilt, weil <m>S</m> die Summe der aufsteigenden Folge von Mengen
+        <m>\mathfrak{S}(A_1,\ A_2,\ \ldots,\ A_n)</m> ist,
+        <md>
+            <mrow>\varphi(S) \amp = \lim \varphi\bigl(\mathfrak{S}(A_1,\ A_2,\ \ldots,\ A_n)\bigr)</mrow>
+            <mrow>\amp \leqq \lim[\varphi(A_1) + \varphi(A_2) + \ldots + \varphi(A_n)],</mrow>
+            <!-- Original: (6) -->
+            <mrow xml:id="ch10-eq-3-6" number="yes">\varphi(S) \amp \leqq \varphi(A_1) + \varphi(A_2) + \ldots,</mrow>
+        </md>
+        <!-- Two specks after the comma of (6) on PDF 428 are not transcribed. -->
+        welche Formel natürlich nur bei Konvergenz der rechten Seite einen Sinn hat.
+        Für <em>paarweise fremde</em> Mengen <m>A_n</m> gilt außerdem
+        <md>
+            <mrow>\psi(S) \amp \geqq \lim \psi(A_1 + A_2 + \ldots + A_n)</mrow>
+            <mrow>\amp \geqq \lim[\psi(A_1) + \psi(A_2) + \ldots + \psi(A_n)],</mrow>
+            <!-- Original: (7) -->
+            <mrow xml:id="ch10-eq-3-7" number="yes">\psi(S) \amp \geqq \psi(A_1) + \psi(A_2) + \ldots.</mrow>
+        </md>
+        Also im Falle meßbarer Mengen <m>A_n</m>
+        <md>
+            <mrow>f(A_1 + A_2 + \ldots) = f(A_1) + f(A_2) + \ldots.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Ferner hat man im allgemeinen Falle für den oberen und unteren Limes der Mengenfolge
+        (S. 21<!-- XREF: ch1, § 9, page 21 (PDF 35), Lim sup and Lim inf of a sequence of sets -->)
+        <md>
+            <mrow>M = \Lim\sup A_n = \mathfrak{D}(S_1,\ S_2,\ \ldots), \qquad L = \Lim\inf A_n = \mathfrak{S}(D_1,\ D_2,\ \ldots)</mrow>
+        </md>
+        mit
+        <md>
+            <mrow>S_n = \mathfrak{S}(A_n,\ A_{n+1},\ \ldots), \quad D_n = \mathfrak{D}(A_n,\ A_{n+1},\ \ldots),</mrow>
+        </md>
+        also, da die <m>S_n</m> eine absteigende, die <m>D_n</m> eine aufsteigende Folge bilden,
+        <md>
+            <mrow>\psi(M) = \lim \psi(S_n), \quad \varphi(L) = \lim \varphi(D_n).</mrow>
+        </md>
+        Ist z. B. <m>M = 0</m> oder vom innern Maße Null, so folgt <m>\lim \psi(S_n) = 0</m> und
+        erst recht <m>\lim \psi(A_n) = 0</m>.
+    </p>
+
+    <p>
+        <!-- page 415 (PDF 429) -->Wir fragen noch, wann die Ungleichungen für das äußere und
+        innere Maß einer Summe in Gleichungen übergehen.
+        Nennen wir den Durchschnitt von <m>A</m> mit einer meßbaren Menge eine <em>in <m>A</m>
+        meßbare Menge</em>; dieser Begriff der relativen Meßbarkeit ist ein Analogon der relativen
+        Abgeschlossenheit und anderer Relativbegriffe.
+        Ist nun <m>M</m> eine meßbare Menge, <m>D = \mathfrak{D}(A, M)</m> in <m>A</m> meßbar und
+        <m>S = \mathfrak{S}(A, M) = M + (A - D)</m>, so ist nach Symmetrie- und Summenformeln
+        <md>
+            <mrow>\varphi(A) + \varphi(M) \amp \geqq \varphi(D) + \varphi(S)</mrow>
+            <mrow>\amp \geqq \varphi(D) + \varphi(A - D) + \psi(M),</mrow>
+        </md>
+        also, wegen der Meßbarkeit von <m>M</m>, <m>\varphi(A) \geqq \varphi(D) + \varphi(A - D)</m>
+        und schließlich
+        <md>
+            <mrow>\varphi(A) = \varphi(D) + \varphi(A - D),</mrow>
+        </md>
+        ebenso
+        <md>
+            <mrow>\psi(A) = \psi(D) + \psi(A - D).</mrow>
+        </md>
+        Daraus folgt:
+    </p>
+
+    <theorem xml:id="ch10-thm-zerlegung-relativ">
+        <statement>
+            <p>
+                Wird <m>A = A_1 + A_2 + \ldots</m> in endlich oder abzählbar viele, paarweise
+                fremde, in <m>A</m> meßbare Mengen <m>A_n</m> zerlegt, so ist
+                <md>
+                    <mrow>\varphi(A) \amp = \varphi(A_1) + \varphi(A_2) + \ldots,</mrow>
+                    <mrow>\psi(A) \amp = \psi(A_1) + \psi(A_2) + \ldots.</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Ist nämlich <m>A_n = \mathfrak{D}(A,\ M_n)</m> in <m>A</m> meßbar, so hat man zunächst
+        <md>
+            <mrow>\varphi(A) = \varphi(A_1) + \varphi(A - A_1),</mrow>
+        </md>
+        sodann, weil <m>A_2 = \mathfrak{D}(A - A_1,\ A_2) = \mathfrak{D}(A - A_1,\ M_2)</m> auch in
+        <m>A - A_1</m> meßbar ist,
+        <md>
+            <mrow>\varphi(A - A_1) = \varphi(A_2) + \varphi(A - A_1 - A_2),</mrow>
+        </md>
+        und so fortfahrend für <m>B_n = A_1 + A_2 + \ldots + A_n</m>:
+        <md>
+            <mrow>\varphi(A) \amp = \varphi(A_1) + \varphi(A_2) + \ldots + \varphi(A_n) + \varphi(A - B_n),</mrow>
+            <mrow>\psi(A) \amp = \psi(A_1) + \psi(A_2) + \ldots + \psi(A_n) + \psi(A - B_n).</mrow>
+        </md>
+        Daraus folgt die Behauptung für endlich viele Summanden; für abzählbar viele schließt man
+        einerseits
+        <md>
+            <mrow>\varphi(A) \geqq \varphi(A_1) + \varphi(A_2) + \ldots</mrow>
+        </md>
+        und in Verbindung mit <xref ref="ch10-eq-3-6"/> das Gleichheitszeichen, andererseits
+        <md>
+            <mrow>\psi(A) = \psi(A_1) + \psi(A_2) + \ldots,</mrow>
+        </md>
+        da die absteigende Folge der <m>A - B_n</m> den Durchschnitt 0 hat und nach
+        <xref ref="ch10-eq-3-5"/> <m>\lim \psi(A - B_n) = 0</m> ist.
+    </p>
+
+    <p>
+        Ein Teil dieses Satzes ist umkehrbar:
+    </p>
+
+    <theorem xml:id="ch10-thm-zerlegung-umkehrung">
+        <statement>
+            <p>
+                wenn
+                <md>
+                    <mrow>\varphi(A) = \varphi(A_1) + \varphi(A_2) + \ldots,</mrow>
+                </md>
+                so sind die Mengen <m>A_n</m> in <m>A</m> meßbar.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        <!-- page 416 (PDF 430) -->Handelt es sich zunächst um zwei Summanden,
+        <m>A = A_1 + A_2</m>, so gibt es nach
+        <xref ref="ch10-p-approximation-g-delta" text="custom">S. 413</xref> eine meßbare Menge
+        (z. B. ein <m>G_\delta</m>) <m>M_1 \supseteq A_1</m> mit <m>f(M_1) = \varphi(A_1)</m> und
+        ebenso ein <m>M_2 \supseteq A_2</m> mit <m>f(M_2) = \varphi(A_2)</m>.
+        Setzt man wieder <m>M = \mathfrak{S}(M_1, M_2)</m>, <m>M' = \mathfrak{D}(M_1, M_2)</m>, so
+        ist
+        <md>
+            <mrow>\varphi(A) = f(M_1) + f(M_2) = f(M) + f(M') \geqq \varphi(A) + f(M'),</mrow>
+        </md>
+        also <m>f(M') = 0</m>, <m>M'</m> und seine Teilmengen haben das Maß Null.
+        Danach ist <m>\mathfrak{D}(M_1, A_2) \subseteq \mathfrak{D}(M_1, M_2)</m> vom Maße 0 und
+        <md>
+            <mrow>A_1 = \mathfrak{D}(A - A_2,\ M_1) = \mathfrak{D}\bigl(A,\ M_1 - \mathfrak{D}(M_1,\ A_2)\bigr)</mrow>
+        </md>
+        der Durchschnitt von <m>A</m> mit einer meßbaren Menge.
+    </p>
+
+    <p>
+        Handelt es sich um beliebig viele Summanden, so folgt aus der vorausgesetzten Gleichung
+        nach den Summenformeln
+        <md>
+            <mrow>\varphi(A) \amp = \varphi(A_1) + \varphi(A_2) + \varphi(A_3) + \ldots</mrow>
+            <mrow>\amp \geqq \varphi(A_1) + \varphi(A_2 + A_3 + \ldots) \geqq \varphi(A),</mrow>
+        </md>
+        also <m>\varphi(A) = \varphi(A_1) + \varphi(A - A_1)</m>, demnach die relative Meßbarkeit
+        von <m>A_1</m> und jedem <m>A_n</m>.
+    </p>
+
+    <p xml:id="ch10-p-umgekehrte-nicht">
+        Hiernach zieht die Gleichung <m>\varphi(A) = \sum \varphi(A_n)</m> die Gleichung
+        <m>\psi(A) = \sum \psi(A_n)</m> nach sich, während das Umgekehrte nicht gilt (vgl.
+        <xref ref="ch10-p-beispiel-p-n" text="custom">S. 419</xref>).
+    </p>
+
+    <p>
+        Um nachträglich auch die <em>unbeschränkten</em> Mengen (die man auch von vornherein
+        durch geeignete Modifikationen hätte berücksichtigen können) in den Kreis der Betrachtung
+        zu ziehen, definieren wir für eine beliebige Menge <m>A</m> die Zahlen
+        <m>\varphi_0(A)</m>, <m>\psi_0(A)</m>, <m>\varphi(A)</m>, <m>\psi(A)</m> als obere
+        Schranken der Zahlen <m>\varphi_0(B)</m>, <m>\psi_0(B)</m>, <m>\varphi(B)</m>,
+        <m>\psi(B)</m> für alle in <m>A</m> enthaltenen beschränkten Mengen <m>B</m>,
+        vorausgesetzt, daß diese oberen Schranken existieren (d. h. endlich sind).
+        Wird die Ebene als Summe <m>E = \mathfrak{S}\,E_n</m> einer aufsteigenden Folge
+        beschränkter Mengen <m>E_n</m> dargestellt, derart, daß zu jeder beschränkten Menge ein
+        sie einschließendes <m>E_n</m> existiert (z. B. als Summe konzentrischer Kreisflächen mit
+        den Radien <m>n</m>), so ist, mit <m>A_n = \mathfrak{D}(A, E_n)</m>,
+        <m>A = \mathfrak{S}\,A_n</m> und man sieht leicht, daß die Gleichungen
+        <md>
+            <mrow>\varphi_0(A) = \lim \varphi_0(A_n)</mrow>
+        </md>
+        usw. bestehen, vorausgesetzt, daß die Grenzwerte rechterhand existieren.
+        Alles Bisherige, Symmetrieformeln, Summenformeln usw., überträgt sich damit fast ohne
+        Änderung auf diejenigen unbeschränkten Mengen, deren äußere Inhalte resp. Maße existieren.
+    </p>
+
+    <p>
+        Wir bemerken noch, daß manche Theoreme über das Maß von Punktmengen vielleicht ein
+        vertrauteres Gesicht zeigen, wenn man sie in der Sprache der
+        <em>Wahrscheinlichkeitsrechnung</em> ausdrückt.
+        Wenn zwei Mengen <m>P</m> und <m>M</m> meßbar, <m>M</m> insbesondere von positivem Maß ist,
+        so kann man, für <m>P \subseteq M</m>, den Quotienten <m>f(P) : f(M)</m> oder,
+        <!-- page 417 (PDF 431) -->im allgemeinen Falle, den Quotienten
+        <m>f\bigl(\mathfrak{D}(P, M)\bigr) : f(M)</m> als <em>Wahrscheinlichkeit</em> dafür
+        definieren, daß ein Punkt von <m>M</m> der Menge <m>P</m> angehöre.
+        Betrachten wir nur Teilmengen einer festen Menge <m>M</m>, die das Maß 1 hat, so ist
+        <m>f(P) = p</m> die Wahrscheinlichkeit, daß ein Punkt der Menge <m>P</m> angehöre.
+        Ist <m>P = \mathfrak{S}(P_1, P_2)</m>, <m>P' = \mathfrak{D}(P_1, P_2)</m>, so ist
+        <m>p + p' = p_1 + p_2</m>; <m>p</m> ist die Wahrscheinlichkeit, daß ein Punkt zu
+        <m>P_1</m> oder <m>P_2</m> gehöre, <m>p'</m> die Wahrscheinlichkeit, daß ein Punkt sowohl
+        zu <m>P_1</m> als zu <m>P_2</m> gehöre.
+        Wenn <m>P_1</m>, <m>P_2</m> keinen Punkt gemein haben, so ist <m>p = p_1 + p_2</m>.
+        Ferner ist <m>p' = p_1 \cdot \dfrac{p'}{p_1}</m> (für <m>p_1 \gt 0</m>); die
+        Wahrscheinlichkeit, daß ein Punkt gleichzeitig zu <m>P_1</m> und <m>P_2</m> gehöre, ist die
+        Wahrscheinlichkeit, daß er zu <m>P_1</m> gehöre, multipliziert mit der, daß ein Punkt von
+        <m>P_1</m> zu <m>P_2</m> gehöre.
+        Die für sogenannte <q>unabhängige</q> Ereignisse gültige Formel <m>p' = p_1 p_2</m> ist
+        natürlich hier im allgemeinen nicht richtig.
+        Auch versteht es sich von selbst, daß bei dieser (im ganzen überhaupt willkürlichen)
+        Definition die Wahrscheinlichkeit 0 nicht der Ausdruck der Unmöglichkeit und die
+        Wahrscheinlichkeit 1 nicht der der Gewißheit ist; denn 0 ist die Wahrscheinlichkeit, daß
+        ein Punkt einer Menge vom Maße Null (die noch von der Mächtigkeit des Kontinuums sein kann)
+        angehöre.
+    </p>
+</section>
+
+<!-- Original: § 4. Beispiele und Anwendungen. -->
+<section xml:id="ch10-sec-beispiele">
+    <title>Beispiele und Anwendungen</title>
+
+    <!-- Original: I. Lineare Gebiete und abgeschlossene Mengen. (run-in heading in spaced type; PreTeXt numbers the subsection 10.4.1) -->
+    <subsection xml:id="ch10-subsec-lineare-gebiete">
+        <title>Lineare Gebiete und abgeschlossene Mengen</title>
+
+    <p>
+        Das Maß eines linearen beschränkten Gebietes <m>G \supset 0</m> ist sehr einfach zu
+        bestimmen; <m>G</m> ist eine Summe (S. 330<!-- XREF: ch8, page 330 (PDF 344), a linear open set is a sum of finitely or countably many disjoint intervals -->)
+        von endlich oder abzählbar vielen zusammenhängenden Gebieten, d. h. offenen Intervallen
+        (<m>a \lt x \lt b</m>), und bezeichnet <m>\delta = b - a</m> die Länge eines solchen
+        Intervalls <m>\Delta = [a, b]</m>, so ist
+        <md>
+            <mrow>G = \Delta_1 + \Delta_2 + \ldots, \quad f(G) = \delta_1 + \delta_2 + \ldots.</mrow>
+        </md>
+        Das Maß einer beschränkten abgeschlossenen Menge <m>F</m> erhält man durch
+        Komplementbildung; man schließe <m>F</m> in ein offenes Intervall <m>\Delta</m> ein, dann
+        ist <m>\Delta - F = G</m> ein Gebiet und <m>f(F) = \delta - f(G)</m>.
+    </p>
+
+    <p>
+        Stellt man <m>G = \mathfrak{S}(\Delta_1,\ \Delta_2,\ \ldots)</m> als Summe von Intervallen
+        dar, die nicht paarweise fremd sind, so ist <m>f(G) \leqq \delta_1 + \delta_2 + \ldots</m>.
+    </p>
+
+    <p>
+        Wir wissen bereits, <em>daß ein z. B. in der Einheitsstrecke <m>\Delta</m>
+        (<m>0 \lt x \lt 1</m>) dichtes Gebiet beliebig kleines Maß haben kann</em>; ist
+        <m>R = \{r_1,\ r_2,\ \ldots\}</m> eine abzählbare in <m>\Delta</m> dichte Menge, etwa die
+        der rationalen Zahlen zwischen 0 und 1, und wählt man zu <m>r_n</m> ein einschließendes
+        Intervall <m>\Delta_n \subseteq \Delta</m>, so hat das in <m>\Delta</m> dichte Gebiet
+        <m>G = \mathfrak{S}\,\Delta_n</m> ein Maß <m>f(G) \leqq \sum \delta_n</m>, und diese Summe
+        kann man konvergent und beliebig klein wählen.
+        Ist <m>D</m> (<m>0 \leqq x \leqq 1</m>) die abgeschlossene Einheitsstrecke, so ist die
+        abgeschlossene Menge
+        <!-- page 418 (PDF 432) --><m>F = D - G</m> in <m>D</m> <em>nirgendsdicht</em> und hat
+        doch ein der Zahl 1 beliebig nahe kommendes Maß.
+        Das Maß <m>f(G) = \psi_0(G)</m> ist der innere Inhalt von <m>G</m>, das Maß
+        <m>f(F) = \varphi_0(F)</m> der äußere Inhalt von <m>F</m>, während der äußere Inhalt
+        <m>\varphi_0(G) = 1</m> und der innere Inhalt <m>\psi_0(F) = 0</m> ist.
+    </p>
+
+    <p>
+        Die <em>Cantor</em>sche nirgendsdichte perfekte Menge <m>F</m>, bestehend aus denjenigen
+        Zahlen in <m>D</m>, die eine triadische Entwicklung ohne Einsen haben
+        (S. 254<!-- XREF: ch7, page 254 (PDF 268), Cantor's nowhere dense perfect set of triadic fractions without ones -->),
+        hat das Maß Null; das Gebiet <m>G = D - F</m> ist nämlich die Summe paarweise fremder
+        Intervalle, deren eins die Länge <m>\frac{1}{3}</m>, zwei die Länge <m>\frac{1}{9}</m>, vier
+        die Länge <m>\frac{1}{27}</m> usw. haben, und hat das Maß
+        <m>\frac{1}{3}\{1 + \frac{2}{3} + (\frac{2}{3})^2 + \ldots\} = 1</m>.
+        Man kann die Konstruktion leicht so abändern, daß <m>F</m> ein positives Maß erhält.
+        Ist z. B.
+        <md>
+            <mrow>G = \left[\frac{1}{3},\ \frac{2}{3}\right] + \left[\frac{4}{27},\ \frac{5}{27}\right] + \left[\frac{22}{27},\ \frac{23}{27}\right] + \cdots,</mrow>
+        </md>
+        d. h. entsteht <m>G</m> so, daß man das mittlere Drittel der Einheitsstrecke, von den
+        verbleibenden Strecken die mittleren Neuntel, dann die mittleren <m>27^{\text{tel}}</m><!-- The page prints "27" with a raised "tel" (PDF 432); PreTeXt has no superscript in text, so it is set in math, like n^te on PDF 436 and 438. -->
+        nimmt usw., so ist
+        <md>
+            <mrow>f(G) = \frac{1}{3} + \frac{2}{3}\,\frac{1}{9} + \frac{2 \cdot 8}{3 \cdot 9}\,\frac{1}{27} + \frac{2 \cdot 8 \cdot 26}{3 \cdot 9 \cdot 27}\,\frac{1}{81} + \ldots \lt \frac{1}{3} + \frac{1}{9} + \frac{1}{27} + \ldots = \frac{1}{2};</mrow>
+        </md>
+        <m>G</m> ist in <m>D</m> dicht und die verbleibende nirgendsdichte perfekte Menge
+        <m>F = D - G</m> hat ein Maß <m>\gt \frac{1}{2}</m>.
+    </p>
+
+    <p>
+        Zu der <em>Cantor</em>schen perfekten Menge <m>F</m> vom Maße Null ist noch zu bemerken:
+        alle Teilmengen von <m>F</m> haben natürlich auch das Maß Null, und da <m>F</m> von der
+        Mächtigkeit <m>\aleph</m> des Kontinuums ist, so ist das System dieser Teilmengen von der
+        Mächtigkeit <m>2^\aleph</m>.
+        <em>Es gibt also ebensoviele (<m>2^\aleph</m>) meßbare Mengen wie Mengen überhaupt.</em>
+    </p>
+
+    <p xml:id="ch10-p-unmessbare">
+        <em>Andererseits gibt es auch <m>2^\aleph</m> unmeßbare Mengen.</em>
+        Wir hatten (<xref ref="ch10-p-spaltung" text="custom">S. 402</xref>) die Einheitsstrecke
+        <m>A</m> derart in
+        <md>
+            <mrow>A = \sum A_m = \ldots + A_{-1} + A_0 + A_1 + \ldots</mrow>
+        </md>
+        gespalten, daß die <m>A_m</m> paarweise zerlegungsgleich (bei Aufwickelung von <m>A</m>
+        auf eine Kreisperipherie unmittelbar kongruent) waren.
+        Es ist leicht einzusehen, daß alle diese Mengen dasselbe äußere und dasselbe innere Maß
+        haben müssen; z. B. war <m>A_0 = B_0 + C_0</m>, <m>A_1 = B_1 + C_1</m>, <m>B_0</m> mit
+        <m>B_1</m> und <m>C_0</m> mit <m>C_1</m> kongruent, überdies waren <m>B_0</m> und
+        <m>C_0</m> in <m>A_0</m> <em>relativ meßbar</em>, nämlich Durchschnitte von <m>A_0</m> mit
+        (einseitig begrenzten) Intervallen, ebenso <m>B_1</m> und <m>C_1</m> in <m>A_1</m> meßbar.
+        Demnach ist
+        <md>
+            <mrow>\varphi(A_1) = \varphi(B_1) + \varphi(C_1) = \varphi(B_0) + \varphi(C_0) = \varphi(A_0),</mrow>
+        </md>
+        ebenso <m>\psi(A_1) = \psi(A_0)</m>.
+        Die Mengen <m>A_m</m> sind unmeßbar; wegen <m>1 = f(A) \geqq \sum \psi(A_m)</m> ist ihr
+        inneres Maß Null; das äußere ist positiv, da sonst <m>f(A) \leqq \sum \varphi(A_m)</m>
+        ebenfalls verschwinden würde.
+        Eine dieser Mengen, <m>A_0</m>, erhielt man, indem man aus <m>\aleph</m> paarweise fremden,
+        <!-- page 419 (PDF 433) -->abzählbaren Mengen, den damaligen <m>P_x</m>, je einen Punkt
+        auswählte, und diese Wahl ist auf <m>{\aleph_0}^\aleph = 2^\aleph</m> Weisen möglich.
+    </p>
+
+    <p>
+        Auch die Mengen <m>A_{m+1} + A_{m+2} + \cdots + A_{m+n}</m> sind, bei festgehaltener
+        natürlicher Zahl <m>n</m>, paarweise in derselben Art wie oben zerlegungsgleich (auf dem
+        Kreise kongruent) und haben dasselbe äußere wie dasselbe innere Maß; das letztere ergibt
+        sich wieder <m>= 0</m>.
+        Es ist also
+        <md>
+            <mrow>\psi(A_1 + A_2 + \ldots + A_n) = \psi(A_1) + \psi(A_2) + \ldots + \psi(A_n),</mrow>
+        </md>
+        während die Gleichung
+        <md>
+            <mrow>\varphi(A_1 + A_2 + \ldots + A_n) = \varphi(A_1) + \varphi(A_2) + \ldots + \varphi(A_n)</mrow>
+        </md>
+        jedenfalls von einem gewissen <m>n</m> ab nicht mehr richtig sein kann, da die linke Seite
+        <m>\leqq 1</m> bleibt (vgl. <xref ref="ch10-p-umgekehrte-nicht" text="custom">S. 416</xref>).
+    </p>
+
+    <p xml:id="ch10-p-beispiel-p-n">
+        Setzt man noch
+        <md>
+            <mrow>P_n = A_0 + A_1 + A_{-1} + \ldots + A_n + A_{-n},</mrow>
+        </md>
+        so ist <m>A = \mathfrak{S}(P_1,\ P_2,\ \ldots)</m> Summe einer aufsteigenden Mengenfolge und
+        demnach konvergiert <m>\varphi(P_n)</m> nach <m>\varphi(A) = 1</m>, während
+        <m>\psi(P_n) = 0</m> nicht nach <m>\psi(A) = 1</m> konvergiert.
+        Entsprechend kann man eine absteigende Folge von Mengen bilden, deren äußeres Maß nicht
+        nach dem des Durchschnitts konvergiert (vgl.
+        <xref ref="ch10-p-gleichzeitig-absteigend" text="custom">S. 412</xref>).
+    </p>
+
+    <p>
+        Auf Grund der drei ersten <em>Lebesgue</em>schen Postulate
+        (<xref ref="ch10-postulate" text="custom">S. 401</xref>) wäre den Mengen <m>A_m</m> der
+        Inhalt Null zuzuschreiben; man sieht, daß die Tragweite dieser Forderungen noch durchaus
+        nicht erschöpft ist und die Frage nach einer etwaigen, noch weitere Mengen umfassenden
+        Inhaltsbestimmung offen bleibt.
+    </p>
+    </subsection>
+
+    <!-- Original: II. Mengen dyadischer Brüche. (run-in heading in spaced type; PreTeXt numbers the subsection 10.4.2) -->
+    <subsection xml:id="ch10-subsec-dyadische-brueche">
+        <title>Mengen dyadischer Brüche</title>
+
+    <p>
+        Betrachten wir eine irrationale<!-- Original: footnote 1 (PDF 433) --><fn xml:id="ch10-fn-dyadisch">Wir beschränken uns auf diese wegen der Eindeutigkeit der dyadischen Entwicklung; natürlich würde es auch genügen, die dyadisch rationalen Zahlen auszuschließen oder unter deren beiden dyadischen Entwicklungen eine zu bevorzugen.</fn>
+        Zahl <m>x</m> zwischen 0 und 1 und entwickeln sie in einen dyadischen Bruch:
+        <md>
+            <mrow>x = \frac{x_1}{2} + \frac{x_2}{2^2} + \frac{x_3}{2^3} + \ldots = (x_1,\ x_2,\ x_3,\ \ldots) \qquad (x_n = 0,\ 1).</mrow>
+        </md>
+        Unter den <m>n</m> ersten Ziffern mögen sich <m>p</m> Nullen und <m>q = n - p</m> Einsen
+        befinden.
+        Dann gilt der Satz (<em>E. Borel</em>):
+    </p>
+
+    <theorem xml:id="ch10-thm-borel-dyadisch">
+        <statement>
+            <p>
+                Die Menge der <m>x</m>, für die <m>\lim \dfrac{p}{n} = \dfrac{1}{2}</m>, hat das Maß 1.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Oder: das Komplement, d. h. die Menge derjenigen <m>x</m>, für die <m>\dfrac{p}{n}</m>
+        entweder überhaupt nicht oder nicht nach <m>\dfrac{1}{2}</m> konvergiert, hat das Maß 0.
+        Es besteht also die Wahrscheinlichkeit 1 dafür, daß
+        <!-- page 420 (PDF 434) -->die dyadische Entwicklung von <m>x</m> asymptotisch
+        ebensoviele Nullen wie Einsen aufweise.
+    </p>
+
+    <p>
+        Dieser Satz ist merkwürdig.
+        Auf der einen Seite erscheint er als plausible Übertragung des <q>Gesetzes der großen
+        Zahlen</q> ins Unendliche; andererseits ist doch die Existenz eines Limes für eine
+        Zahlenfolge, noch dazu eines vorgeschriebenen Limes, ein sehr spezieller Fall, den man a
+        priori für äußerst unwahrscheinlich halten sollte.
+    </p>
+
+    <p>
+        Um den Satz zu beweisen, bemerken wir zunächst: die Menge der <m>x</m>, deren Entwicklung
+        mit <m>n</m> gegebenen Ziffern <m>a_1, a_2, \ldots, a_n</m> beginnt, ist offenbar die Menge
+        der irrationalen Punkte der Strecke
+        <md>
+            <mrow>\frac{a_1}{2} + \ldots + \frac{a_n}{2^n} \lt x \lt \frac{a_1}{2} + \ldots + \frac{a_n + 1}{2^n},</mrow>
+        </md>
+        hat also das Maß <m>\dfrac{1}{2^n}</m> (die Menge der rationalen Punkte kommt, als vom
+        Maße 0, nicht in Betracht).
+        Die Menge der <m>x</m>, für die unter den <m>n</m> ersten Ziffern <m>p</m> Nullen und
+        <m>q</m> Einsen vorhanden sind, setzt sich aus
+        <m>\dbinom{n}{p} = \dfrac{n!}{p!\, q!}</m> solchen paarweise fremden Strecken zusammen und
+        hat also das Maß <m>\dbinom{n}{p} \dfrac{1}{2^n}</m>.
+    </p>
+
+    <p>
+        Ferner sei <m>\varepsilon</m> eine positive Zahl und <m>M(n, \varepsilon)</m> die Menge
+        derjenigen <m>x</m>, für die
+        <m>\left|\dfrac{p}{n} - \dfrac{1}{2}\right| \geqq \varepsilon</m>.
+        Das Maß dieser Menge, die sich immer noch aus einer endlichen Anzahl der zuvor betrachteten
+        Mengen zusammensetzt, ist
+        <md>
+            <mrow>m(n, \varepsilon) = \overset{*}{\sum} \binom{n}{p} \frac{1}{2^n},</mrow>
+        </md>
+        die Summe <m>\overset{*}{\sum}</m> über diejenigen <m>p</m> erstreckt, wo
+        <m>\left|\dfrac{p}{n} - \dfrac{1}{2}\right| \geqq \varepsilon</m>.
+    </p>
+
+    <p>
+        Um diese Zahl elementar abzuschätzen, wenden wir auf die für beliebige <m>x</m>, <m>y</m>
+        geltende Identität
+        <md>
+            <mrow>\sum \binom{n}{p} x^p y^q = (x + y)^n</mrow>
+        </md>
+        (wo die Summe über alle <m>p = 0, 1, \ldots, n</m> zu erstrecken ist und <m>q = n - p</m>),
+        wiederholt den Differentiationsprozeß
+        <m>x\dfrac{\partial}{\partial x} - y\dfrac{\partial}{\partial y}</m> an.
+        Setzen wir
+        <md>
+            <mrow>u = x + y, \quad v = x - y,</mrow>
+        </md>
+        so folgt
+        <md>
+            <mrow>\sum \binom{n}{p} x^p y^q \amp = u^n,</mrow>
+            <mrow>\sum \binom{n}{p} (p - q) x^p y^q \amp = nu^{n-1}v,</mrow>
+            <mrow>\sum \binom{n}{p} (p - q)^2 x^p y^q \amp = nu^n + n(n - 1)u^{n-2}v^2,</mrow>
+            <!-- page 421 (PDF 435) -->
+            <mrow>\sum \binom{n}{p} (p - q)^3 x^p y^q \amp = n(3n - 2)u^{n-1}v + n(n - 1)(n - 2)u^{n-3}v^3,</mrow>
+            <mrow>\sum \binom{n}{p} (p - q)^4 x^p y^q \amp = n(3n - 2)u^n + n(n - 1)(6n - 8)u^{n-2}v^2</mrow>
+            <mrow>\amp \qquad + n(n - 1)(n - 2)(n - 3)u^{n-4}v^4.</mrow>
+        </md>
+        Also für <m>x = y = \frac{1}{2}</m>
+        <md>
+            <mrow>\sum \binom{n}{p} (p - q)^4 \frac{1}{2^n} = 3n^2 - 2n \lt 3n^2</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>\sum \binom{n}{p} \frac{1}{2^n} \left(\frac{p}{n} - \frac{1}{2}\right)^4 \lt \frac{3}{16}\,\frac{1}{n^2}.</mrow>
+        </md>
+        Hieraus folgt
+        <md>
+            <mrow>\frac{3}{16}\,\frac{1}{n^2} \gt \overset{*}{\sum} \binom{n}{p} \frac{1}{2^n} \left(\frac{p}{n} - \frac{1}{2}\right)^4 \geqq \varepsilon^4 \cdot \overset{*}{\sum} \binom{n}{p} \frac{1}{2^n},</mrow>
+            <mrow>m(n, \varepsilon) \lt \frac{3}{16\varepsilon^4} \cdot \frac{1}{n^2}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Sodann sei <m>M(\varepsilon) = \Lim_n\sup M(n, \varepsilon)</m> die Menge der <m>x</m>, für
+        die <em>unendlich oft</em> <m>\left|\dfrac{p}{n} - \dfrac{1}{2}\right| \geqq \varepsilon</m>.
+        Es ist also
+        <md>
+            <mrow>M(\varepsilon) \amp = \mathfrak{D}\bigl(S(1, \varepsilon),\ S(2, \varepsilon),\ \ldots\bigr),</mrow>
+            <mrow>S(n, \varepsilon) \amp = \mathfrak{S}\bigl(M(n, \varepsilon),\ M(n + 1, \varepsilon),\ \ldots\bigr).</mrow>
+        </md>
+        Das Maß von <m>S(n, \varepsilon)</m> ist
+        <md>
+            <mrow>s(n, \varepsilon) \leqq m(n, \varepsilon) + m(n + 1, \varepsilon) + \ldots \lt \frac{3}{16\varepsilon^4}\left(\frac{1}{n^2} + \frac{1}{(n + 1)^2} + \ldots\right);</mrow>
+        </md>
+        wegen der Konvergenz der Reihe <m>\sum \dfrac{1}{n^2}</m> ist daher das Maß von
+        <m>M(\varepsilon)</m>
+        <md>
+            <mrow>m(\varepsilon) = \lim s(n, \varepsilon) = 0.</mrow>
+        </md>
+        Die Menge <m>M(\varepsilon)</m> hat also das Maß Null, folglich auch die Menge
+        <md>
+            <!-- The index under the first 𝔖 is a solid blot in the scan; ε is read, since the sum runs over ε = 1, 1/2, 1/3, ... -->
+            <mrow>M = \FS_\varepsilon M(\varepsilon) = \mathfrak{S}\bigl(M(1),\ M(\tfrac{1}{2}),\ M(\tfrac{1}{3}),\ \ldots\bigr)</mrow>
+        </md>
+        und dies ist gerade die Menge derjenigen <m>x</m>, für die nicht
+        <m>\lim \dfrac{p}{n} = \dfrac{1}{2}</m> (sei es, daß der Limes nicht existiert oder nicht
+        <m>\frac{1}{2}</m> ist), d. h. zu denen sich eine positive Zahl <m>\varepsilon</m> angeben
+        läßt derart, daß unendlich oft
+        <m>\left|\dfrac{p}{n} - \dfrac{1}{2}\right| \geqq \varepsilon</m>.
+        Das Komplement von <m>M</m> hat also das Maß 1, womit der <em>Borel</em>sche Satz bewiesen
+        ist.
+    </p>
+
+    <p>
+        Man kann durch weiteren Fortschritt in der Kette der obigen Identitäten oder auch durch
+        die in der Wahrscheinlichkeitsrechnung übliche Herbeiziehung von Integralen sogar noch
+        beweisen, daß die Konvergenz von <m>\dfrac{p}{n}</m> an <m>\dfrac{1}{2}</m> mit der
+        Wahrscheinlichkeit 1 eine gewisse Stärke hat, z. B. daß für jede Zahl
+        <m>\vartheta \lt \frac{1}{2}</m> die Menge der Punkte, für die
+        <m>\lim \left(\dfrac{p}{n} - \dfrac{1}{2}\right) \cdot n^\vartheta = 0</m>, das Maß 1 hat.
+    </p>
+
+    <p>
+        <!-- page 422 (PDF 436) -->Es ist evident, daß ein dem <em>Borel</em>schen Satz analoger
+        für triadische Brüche usw. gilt; z. B. hat die Menge der Dezimalbrüche zwischen 0 und 1,
+        die asymptotisch jede Ziffer 0, 1, <m>\ldots</m>, 9 gleich oft enthalten, das Maß 1.
+        Die Menge der Dezimalbrüche, in denen eine Ziffer fehlt, hat das Maß Null; so auch die
+        <em>Cantor</em>sche perfekte Menge der triadischen Brüche, in denen die Ziffer 1 fehlt.
+    </p>
+    </subsection>
+
+    <!-- Original: III. Mengen von Kettenbrüchen. (run-in heading in spaced type; PreTeXt numbers the subsection 10.4.3) -->
+    <subsection xml:id="ch10-subsec-kettenbrueche">
+        <title>Mengen von Kettenbrüchen</title>
+
+    <p>
+        Jede irrationale Zahl <m>x</m> zwischen 0 und 1 läßt sich auf eine und nur eine Weise in
+        einen Kettenbruch
+        <md>
+            <mrow>x = 1 : x_1 + 1 : x_2 + 1 : x_3 + \ldots = (x_1,\ x_2,\ x_3,\ \ldots)</mrow>
+        </md>
+        entwickeln, wo die <q>Teilnenner</q> <m>x_n</m> natürliche Zahlen sind.
+    </p>
+
+    <p>
+        Wir wollen das Maß der Menge derjenigen Zahlen <m>x</m> ermitteln oder wenigstens
+        abschätzen, deren Teilnenner durch Ungleichungen der Form
+        <md>
+            <mrow>a_n \leqq x_n \lt b_n \quad \text{oder} \quad a_n \leqq x_n</mrow>
+        </md>
+        eingeengt sind, wobei die <m>a_n</m> natürliche Zahlen, die <m>b_n</m> natürliche Zahlen
+        <m>\gt a_n</m> (also jedenfalls <m>\geqq 2</m>) sind.
+    </p>
+
+    <p>
+        Bezeichnen wir den Komplex der ersten <m>n</m> Ziffern des Kettenbruchs mit
+        <m>\xi_n = (x_1,\ x_2,\ \ldots,\ x_n)</m>; zugleich soll dies den Wert des endlichen
+        Kettenbruchs
+        <md>
+            <mrow>\xi_n = 1 : x_1 + 1 : x_2 + 1 : \ldots : x_{n-1} + 1 : x_n</mrow>
+        </md>
+        bedeuten.
+        Dieser <m>n^{\text{te}}</m> Näherungsbruch ist bekanntlich
+        <m>\xi_n = \dfrac{u_n}{v_n}</m>, wobei
+        <md>
+            <mrow>u_1 \amp = 1\,, \amp u_2 \amp = x_2\,, \amp u_n \amp = x_n u_{n-1} + u_{n-2},</mrow>
+            <mrow>v_1 \amp = x_1, \amp v_2 \amp = x_2 x_1 + 1, \amp v_n \amp = x_n v_{n-1} + v_{n-2};</mrow>
+        </md>
+        um die für <m>n \gt 2</m> gültigen Rekursionsformeln auch für <m>n = 1, 2</m>
+        aufrechtzuerhalten, ist noch
+        <md>
+            <mrow>u_{-1} \amp = 1, \amp u_0 \amp = 0,</mrow>
+            <mrow>v_{-1} \amp = 0, \amp v_0 \amp = 1</mrow>
+        </md>
+        zu setzen.
+        Allgemein ist <m>u_{n-1} v_n - u_n v_{n-1} = (-1)^n</m>.
+    </p>
+
+    <p>
+        Die Menge <m>M(x_1,\ x_2,\ \ldots,\ x_n) = M(\xi_n)</m> der <m>x</m>, die mit gegebenen
+        <m>n</m> Ziffern beginnen, ist die Menge der irrationalen Zahlen des Intervalls mit den
+        Endpunkten
+        <md>
+            <mrow>(x_1,\ x_2,\ \ldots,\ x_n) = \xi_n = \frac{u_n}{v_n}</mrow>
+        </md>
+        und
+        <md>
+            <mrow>(x_1,\ x_2,\ \ldots,\ x_n,\ 1) = (\xi_n,\ 1) = \frac{u_n + u_{n-1}}{v_n + v_{n-1}}.</mrow>
+        </md>
+        Die Länge dieses Intervalls oder das Maß jener Menge ist
+        <md>
+            <mrow>m(\xi_n) = \left|\frac{u_n}{v_n} - \frac{u_n + u_{n-1}}{v_n + v_{n-1}}\right| = \frac{1}{v_n(v_n + v_{n-1})} = \frac{1}{v_{n-1}}\left(\frac{1}{v_n} - \frac{1}{v_n + v_{n-1}}\right)</mrow>
+        </md>
+        <!-- page 423 (PDF 437) -->oder, wenn wir die Abhängigkeit von der letzten Ziffer
+        <m>x_n</m> hervorheben,
+        <md>
+            <mrow>m(\xi_n) = m(\xi_{n-1},\ x_n) = \frac{1}{v_{n-1}}\left(\frac{1}{x_n v_{n-1} + v_{n-2}} - \frac{1}{(x_n + 1)v_{n-1} + v_{n-2}}\right).</mrow>
+        </md>
+        Aus solchen Intervallen (von den rationalen Zahlen abgesehen), die für bestimmtes
+        <m>n</m> wegen der Eindeutigkeit der Kettenbruchdarstellung paarweise fremd sind, setzen
+        sich die im folgenden auftretenden Mengen als endliche oder abzählbare Summen zusammen.
+    </p>
+
+    <p>
+        Wir halten jetzt nur die ersten <m>n - 1</m> Ziffern
+        <m>\xi_{n-1} = (x_1,\ x_2,\ \ldots,\ x_{n-1})</m>
+        fest,<!-- Original: footnote 1 (PDF 437) --><fn xml:id="ch10-fn-n-gleich-1">Wie dies und das folgende für <m>n = 1</m> aufzufassen ist, liegt auf der Hand.</fn>
+        während wir <m>x_n</m> durch die Bedingung <m>a \leqq x_n \lt b</m> (<m>a \lt b</m>
+        natürliche Zahlen) fixieren.
+        Die Menge dieser Zahlen <m>x</m> sei
+        <md>
+            <mrow>P(\xi_{n-1}) = M(\xi_{n-1},\ a) + M(\xi_{n-1},\ a + 1) + \ldots + M(\xi_{n-1},\ b - 1);</mrow>
+        </md>
+        ihr Maß ist nach der obigen Formel
+        <md>
+            <mrow>p(\xi_{n-1}) = \frac{1}{v_{n-1}}\left(\frac{1}{a v_{n-1} + v_{n-2}} - \frac{1}{b v_{n-1} + v_{n-2}}\right).</mrow>
+        </md>
+        Falls die Ziffer <m>x_n</m> nur einseitig durch <m>a \leqq x_n</m> begrenzt wird, erhalten
+        wir
+        <md>
+            <mrow>P(\xi_{n-1}) = M(\xi_{n-1},\ a) + M(\xi_{n-1},\ a + 1) + \ldots</mrow>
+        </md>
+        und
+        <md>
+            <mrow>p(\xi_{n-1}) = \frac{1}{v_{n-1}} \cdot \frac{1}{a v_{n-1} + v_{n-2}};</mrow>
+        </md>
+        eine besondere Berücksichtigung dieses Falles ist entbehrlich, wenn man in bekannter
+        Weise den uneigentlichen Wert <m>b = \infty</m> zuläßt.
+        Ist endlich noch <m>a = 1</m>, so erhält man wieder die Menge <m>M(\xi_{n-1})</m> aller mit
+        <m>\xi_{n-1}</m> beginnenden Kettenbrüche, mit dem Maß
+        <md>
+            <mrow>m(\xi_{n-1}) = \frac{1}{v_{n-1}} \cdot \frac{1}{v_{n-1} + v_{n-2}}.</mrow>
+        </md>
+        Daraus folgt
+        <md>
+            <mrow>\frac{p(\xi_{n-1})}{m(\xi_{n-1})} = \frac{v_{n-1} + v_{n-2}}{a v_{n-1} + v_{n-2}} - \frac{v_{n-1} + v_{n-2}}{b v_{n-1} + v_{n-2}}</mrow>
+        </md>
+        oder mit
+        <md>
+            <mrow>\vartheta = \frac{v_{n-2}}{v_{n-1}}:</mrow>
+            <mrow>\frac{p(\xi_{n-1})}{m(\xi_{n-1})} = \frac{1 + \vartheta}{a + \vartheta} - \frac{1 + \vartheta}{b + \vartheta} = \varphi(a, b, \vartheta).</mrow>
+        </md>
+        Nun liegt <m>\vartheta</m> zwischen 0 und 1, da die Zahlen <m>v_n</m> mit dem Index
+        wachsen; bezeichnet man also von der Funktion <m>\varphi(a, b, \vartheta)</m> das Minimum
+        und Maximum im Intervall <m>0 \leqq \vartheta \leqq 1</m> mit
+        <md>
+            <mrow>\rho = \rho(a, b), \quad \sigma = \sigma(a, b),</mrow>
+        </md>
+        wobei der Bedeutung dieser Funktion nach <m>0 \lt \rho \leqq \sigma \leqq 1</m>, so ist
+        <md>
+            <mrow>\rho \cdot m(\xi_{n-1}) \leqq p(\xi_{n-1}) \leqq \sigma \cdot m(\xi_{n-1}).</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- page 424 (PDF 438) -->Nun lassen wir auch die ersten <m>n - 1</m> Ziffern noch
+        variieren, während die Bedingung <m>a \leqq x_n \lt b</m> für <m>x_n</m> festgehalten wird;
+        d. h. wir bilden die Menge
+        <md>
+            <mrow>M = M(\xi_{n-1}) + M(\eta_{n-1}) + \cdots</mrow>
+        </md>
+        der Kettenbrüche, deren Anfangsziffernkomplex <m>\xi_{n-1}</m> eine irgendwie
+        vorgeschriebene (natürlich höchstens abzählbare) Menge
+        <m>\{\xi_{n-1},\ \eta_{n-1},\ \ldots\}</m> durchläuft, während alle folgenden Ziffern frei
+        variieren, und die Menge
+        <md>
+            <mrow>P = P(\xi_{n-1}) + P(\eta_{n-1}) + \cdots</mrow>
+        </md>
+        derjenigen Kettenbrüche von <m>M</m>, deren <m>n^{\text{te}}</m> Ziffer außerdem noch an
+        <m>a \leqq x_n \lt b</m> gebunden ist.
+        Da die Maße <m>m</m>, <m>p</m> dieser Mengen die Summen der Maße der entsprechenden
+        Summanden sind, so gilt
+        <md>
+            <mrow>\rho m \leqq p \leqq \sigma m, \quad \rho \leqq \frac{p}{m} \leqq \sigma.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Endlich sei nun <m>M_n</m> die Menge der Kettenbrüche, für die gleichzeitig
+        <md>
+            <mrow>a_1 \leqq x_1 \lt b_1, \quad a_2 \leqq x_2 \lt b_2, \ldots, \quad a_n \leqq x_n \lt b_n,</mrow>
+        </md>
+        während die übrigen Ziffern frei variieren.
+        Dann steht <m>M_n</m> zu <m>M_{n-1}</m> in eben dem Verhältnis wie zuvor <m>P</m> zu
+        <m>M</m>, falls man <m>a</m>, <m>b</m> durch <m>a_n</m>, <m>b_n</m> ersetzt, und für die
+        Maße <m>m_n</m> findet man
+        <md>
+            <mrow>\rho_n \leqq \frac{m_n}{m_{n-1}} \leqq \sigma_n,</mrow>
+            <mrow>\rho_n = \rho(a_n, b_n), \quad \sigma_n = \sigma(a_n, b_n).</mrow>
+        </md>
+        Dabei ist unter <m>M_0</m> die Menge aller Kettenbrüche zu verstehen, also
+        <m>m_0 = 1</m>.
+        Durch Multiplikation findet man
+        <md>
+            <mrow>\rho_1\, \rho_2 \cdots \rho_n \leqq m_n \leqq \sigma_1\, \sigma_2 \cdots \sigma_n.</mrow>
+        </md>
+        Die Menge <m>M = \mathfrak{D}(M_1,\ M_2,\ \ldots)</m> der Kettenbrüche, die für jedes
+        <m>n</m> der Bedingung <m>a_n \leqq x_n \lt b_n</m> genügen, hat als Durchschnitt einer
+        absteigenden Folge das Maß <m>m = \lim m_n</m>.
+        Andererseits konvergieren auch die Produkte <m>\rho_1 \rho_2 \cdots \rho_n</m>, die wegen
+        <m>0 \lt \rho_n \leqq 1</m> eine absteigende Folge bilden, gegen einen gewissen Grenzwert
+        <m>\rho_1\, \rho_2 \cdots</m>, ebenso die <m>\sigma_1\, \sigma_2 \cdots \sigma_n</m> gegen
+        <m>\sigma_1\, \sigma_2 \cdots</m>, und man hat endlich
+        <md>
+            <mrow>\rho_1\, \rho_2 \cdots \leqq m \leqq \sigma_1\, \sigma_2 \cdots.</mrow>
+        </md>
+        Es kommt nur noch auf die Bestimmung der <m>\rho</m> und <m>\sigma</m> an.
+        Die Ableitung der fraglichen Funktion
+        <m>\varphi(\alpha, \beta, \vartheta)</m><!-- As printed (PDF 438, checked at 600 dpi): Greek α, β, where the function was defined as φ(a, b, ϑ). -->
+        nach <m>\vartheta</m> hat das Zeichen von
+        <md>
+            <mrow>(a - 1)(b - 1) - (1 + \vartheta)^2,</mrow>
+        </md>
+        ist also für <m>a = 1</m> immer negativ, für <m>a \gt 1</m> immer <m>\geqq 0</m> bis auf
+        die beiden <q>singulären</q> Fälle <m>a = 2</m>, <m>b = 3</m> und <m>a = 2</m>,
+        <m>b = 4</m>, wo sie innerhalb<!-- page 425 (PDF 439) --> des Intervalls das Zeichen
+        wechselt.
+        Abgesehen von den singulären Fällen, wo man
+        <md>
+            <mrow>\rho(2, 3) \amp = \tfrac{1}{6}, \amp \sigma(2, 3) \amp = 3 - 2\sqrt{2},</mrow>
+            <mrow>\rho(2, 4) \amp = \tfrac{1}{4}, \amp \sigma(2, 4) \amp = 2 - \sqrt{3}</mrow>
+        </md>
+        findet, tritt also Maximum und Minimum der Funktion an den Intervallgrenzen ein und es
+        ist für <m>a = 1</m>
+        <md>
+            <mrow>\rho(1, b) = \frac{b - 1}{b + 1}, \quad \sigma(1, b) = \frac{b - 1}{b},</mrow>
+        </md>
+        für <m>a \gt 1</m>
+        <md>
+            <mrow>\rho(a, b) = \frac{1}{a} - \frac{1}{b}, \quad \sigma(a, b) = \frac{2}{a + 1} - \frac{2}{b + 1};</mrow>
+        </md>
+        insbesondere noch für <m>b = \infty</m> (wenn also die Ungleichung <m>a \leqq x</m> an
+        Stelle von <m>a \leqq x \lt b</m> tritt) und <m>a \geqq 1</m>
+        <md>
+            <mrow>\rho(a, \infty) = \frac{1}{a}, \quad \sigma(a, \infty) = \frac{2}{a + 1}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Wir fragen nun, in welchem Fall die Menge <m>M</m> positives Maß hat; dazu ist
+        <em>notwendig</em>, daß das Produkt <m>\sigma_1 \sigma_2 \cdots</m> positiv sei, also die
+        Reihe <m>\sum(1 - \sigma_n)</m> konvergiere, und <em>hinreichend</em>, daß
+        <m>\rho_1 \rho_2 \cdots</m> positiv sei, also die Reihe <m>\sum(1 - \rho_n)</m>
+        konvergiere.
+        Nun ist für <m>a \gt 1</m> im allgemeinen Fall
+        <md>
+            <mrow>1 - \sigma(a, b) = \frac{a - 1}{a + 1} + \frac{2}{b + 1} \geqq \frac{1}{3}</mrow>
+        </md>
+        und in den singulären <m>1 - \sigma</m> eine feste positive Zahl; diese Fälle dürfen also
+        jedenfalls, wenn <m>\sum(1 - \sigma_n)</m> konvergieren soll, nicht unendlich oft auftreten,
+        es müssen fast alle <m>a_n = 1</m> sein.
+        Für <m>a = 1</m> ist <m>1 - \sigma(1, b) = \dfrac{1}{b}</m>, und danach ist noch die
+        Konvergenz von <m>\sum \dfrac{1}{b_n}</m> notwendig.
+        Da dann <m>1 - \rho(1, b) = \dfrac{2}{b + 1}</m> und mit <m>\sum \dfrac{1}{b_n}</m> auch
+        <m>\sum \dfrac{1}{b_n + 1}</m> konvergiert, ist die gefundene Bedingung auch hinreichend.
+        Also:
+    </p>
+
+    <theorem xml:id="ch10-thm-kettenbrueche">
+        <statement>
+            <p>
+                Die Menge <m>M</m> der durch die Ungleichungen <m>a_n \leqq x_n \lt b_n</m>
+                eingeschränkten Kettenbrüche hat dann und nur dann positives Maß, wenn fast alle
+                <m>a_n = 1</m> sind und die Reihe <m>\sum \dfrac{1}{b_n}</m> konvergiert.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Falls an Stelle einer solchen Ungleichung die einseitige <m>a_n \leqq x_n</m> tritt, ist
+        <m>\dfrac{1}{b_n} = 0</m> zu setzen, während die Ungleichung <m>x_n \lt b_n</m> soviel wie
+        <m>a_n = 1</m> besagt.
+        Nimmt man alle <m>a_n = 1</m>, so hat die durch die Ungleichungen <m>x_n \lt b_n</m>
+        definierte Kettenbruchmenge <m>M</m> ein Maß, das zwischen
+        <md>
+            <mrow>\prod \rho_n = \prod \frac{b_n - 1}{b_n + 1} \quad \text{und} \quad \prod \sigma_n = \prod \frac{b_n - 1}{b_n}</mrow>
+        </md>
+        <!-- page 426 (PDF 440) -->liegt, und das dann und nur dann positiv ist, wenn die Reihe
+        <m>\sum \dfrac{1}{b_n}</m> konvergiert.
+    </p>
+
+    <p>
+        Die Bedeutung des obigen Satzes kann man etwa so bezeichnen, daß ein zu langsames oder zu
+        schnelles Wachstum der Teilnenner <m>x_n</m> die Wahrscheinlichkeit Null erhält.
+        Setzt man z. B. alle <m>b_n = b</m>, alle <m>a_n = 1</m>, so hat die Menge der
+        Kettenbrüche, deren sämtliche Teilnenner <m>\lt b</m>, das Maß 0; und die Summe dieser
+        Mengen für <m>b = 2, 3, 4, \ldots</m> oder die Menge aller Kettenbrüche mit
+        <em>beschränkter</em> Ziffernfolge hat ebenfalls das Maß 0.
+        Dies bleibt bestehen, wenn man nur für eine bestimmte Teilfolge natürlicher Zahlen
+        <m>p</m> die <m>b_p = b</m>, alle übrigen <m>= \infty</m> setzt; die Kettenbrüche, bei
+        denen eine (im voraus fixierte) Teilfolge der <m>x_n</m> beschränkt ist, bilden ebenfalls
+        eine Menge vom Maße Null.
+        <mdash/> Andererseits, setzt man <m>a_n = a_{n+1} = \ldots = 2</m>,
+        <m>a_1 = \ldots = a_{n-1} = 1</m>, und alle <m>b_n = \infty</m>, so hat die Menge der
+        Kettenbrüche, wo <m>x_n, x_{n+1}, \ldots \geqq 2</m>, das Maß 0, und die Summe dieser
+        Mengen für <m>n = 1, 2, 3, \ldots</m> oder die Menge der Kettenbrüche mit nur endlich
+        vielen Einsen hat auch noch das Maß 0: es besteht also die Wahrscheinlichkeit 1 für das
+        Auftreten unendlich vieler Einsen unter den Teilnennern (während das Auftreten von lauter
+        Einsen in einer im voraus fixierten Teilfolge die Wahrscheinlichkeit 0 hatte).
+        Dagegen hat z. B. die Menge der Kettenbrüche, wo <m>x_n \lt kn^2</m> (<m>k</m> eine
+        natürliche Zahl <m>\gt 1</m>), wegen der Konvergenz der Reihe
+        <m>\sum \dfrac{1}{n^2}</m> ein positives Maß, das zwischen den Grenzen liegt
+        <md>
+            <mrow>\prod \frac{kn^2 - 1}{kn^2 + 1} = \prod\left(1 - \frac{1}{kn^2}\right) : \prod\left(1 + \frac{1}{kn^2}\right) = \sin\frac{\pi}{\sqrt{k}} : \operatorname{sh}\frac{\pi}{\sqrt{k}}</mrow>
+        </md>
+        und
+        <md>
+            <mrow>\prod \frac{kn^2 - 1}{kn^2} = \prod\left(1 - \frac{1}{kn^2}\right) = \sin\frac{\pi}{\sqrt{k}} : \frac{\pi}{\sqrt{k}},</mrow>
+        </md>
+        z. B. für <m>k = 4</m> zwischen den Grenzen
+        <m>1 : \operatorname{sh}\dfrac{\pi}{2} = 2 : \left(e^{\frac{\pi}{2}} - e^{-\frac{\pi}{2}}\right)</m>
+        und <m>2 : \pi</m> (<m>0{,}4345\ldots</m> und <m>0{,}6366\ldots</m>).
+    </p>
+    </subsection>
+
+    <!-- Original: IV. Meßbare Funktionen. (run-in heading in spaced type; PreTeXt numbers the subsection 10.4.4) -->
+    <subsection xml:id="ch10-subsec-messbare-funktionen">
+        <title>Meßbare Funktionen</title>
+
+    <p>
+        In der (beschränkten) euklidischen Punktmenge <m>A</m> sei eine reelle Funktion
+        <m>f(x)</m> definiert.
+        Damit sind für jedes reelle <m>y</m> die Mengen
+        <md>
+            <mrow>A(y) \amp = \text{Menge der Stellen } x, \text{ wo } f(x) \geqq y,</mrow>
+            <mrow>A(y + 0) \amp = \text{Menge der Stellen } x, \text{ wo } f(x) \gt y</mrow>
+        </md>
+        definiert, die wir schon in <xref ref="ch1" text="custom">Kap. I</xref>,
+        <xref ref="ch1-sec-folgen-reeller-zahlen" text="custom">§ 11</xref> und
+        <xref ref="ch9" text="custom">IX</xref>, § 5<!-- XREF: ch9, § 5 --> behandelt haben.
+        Mit <em>Lebesgue</em> nennen wir die Funktion <m>f(x)</m> <em>meßbar</em>, wenn die Menge
+        <m>A(y)</m> für jedes <m>y</m> meßbar ist.
+        Es ist dann auch die ganze Menge
+        <md>
+            <mrow>A = \FS_n A(-n) \qquad (n = 1, 2, 3, \ldots)</mrow>
+        </md>
+        <!-- page 427 (PDF 441) -->und jede Menge
+        <md>
+            <mrow>A(y + 0) = \FS_n A\left(y + \frac{1}{n}\right)</mrow>
+        </md>
+        meßbar (in einer nicht meßbaren Menge gibt es keine meßbaren Funktionen).
+        Bezeichnet man also die meßbaren Teilmengen von <m>A</m> mit <m>M</m>, so sind nach
+        unserer damaligen Ausdrucksweise die meßbaren Funktionen in <m>A</m> von der Klasse
+        <m>(M, M)</m>, wo die <m>M</m> ein <m>(\sigma\delta)</m>-System bilden und ihre eigenen
+        Komplemente sind, d. h. <m>A - M</m> wieder ein <m>M</m> ist; daraus folgt, <em>daß Summe
+        und Differenz von zwei meßbaren Funktionen und der Limes einer konvergenten Folge meßbarer
+        Funktionen wieder eine meßbare Funktion ist</em>.
+        Mit <m>f(x)</m> ist auch ihr Betrag <m>|f(x)|</m>, ihr Quadrat <m>f(x)^2</m>, ihr Produkt
+        <m>c \cdot f(x)</m> mit einer Konstanten und, falls <m>f(x)</m> in <m>A</m> nirgends
+        verschwindet, ihr reziproker Wert <m>1 : f(x)</m> meßbar; das Produkt von zwei meßbaren
+        Funktionen ist meßbar, da mit <m>f</m> und <m>g</m> auch <m>f \pm g</m>,
+        <m>(f + g)^2 - (f - g)^2 = 4fg</m> und <m>fg</m> meßbar sind.
+        Nehmen wir <m>A</m> als meßbar, so ist eine in <m>A</m> stetige oder oberhalb stetige
+        Funktion meßbar, denn die Mengen <m>A(y)</m> sind dann in <m>A</m> abgeschlossen oder
+        Durchschnitte von <m>A</m> mit abgeschlossenen, d. h. meßbaren Mengen
+        (S. 393<!-- XREF: ch9, page 393 (PDF 407), the sets A(y) of an upper semicontinuous function -->);
+        ebenso die unterhalb stetigen und alle aus stetigen durch Limesbildung entstehenden
+        Funktionen, d. h. die <em>Baire</em>schen Funktionen.
+        Die vier Ableitungen einer stetigen Funktion sind meßbar
+        (S. 396<!-- XREF: ch9, page 396 (PDF 410), the four derivatives (Dini derivatives) of a continuous function -->).
+        Die Meßbarkeit einer Funktion steht im engsten Zusammenhange mit ihrer Integrabilität
+        (<xref ref="ch10-sec-integral" text="custom">§ 5</xref>).
+    </p>
+
+    <p xml:id="ch10-p-konvergente-folge">
+        Wir knüpfen daran einige Betrachtungen über eine in <m>A</m> konvergente Folge meßbarer
+        Funktionen, deren Limes
+        <m>f(x) = f_n(x)</m><!-- As printed (PDF 441, checked at 600 dpi): "f(x) = f_n(x)", with no "lim". -->
+        also wieder meßbar ist.
+        Es sei für ein bestimmtes positives <m>\varepsilon</m>
+        <md>
+            <mrow>A_n \amp = \text{Menge der Stellen, wo } |f_n(x) - f(x)| \lt \varepsilon,</mrow>
+            <mrow>P_n \amp = \mathfrak{D}(A_n,\ A_{n+1},\ \ldots)</mrow>
+            <mrow>\amp = \text{Menge der Stellen, wo } |f_p(x) - f(x)| \lt \varepsilon \text{ für } p \geqq n,</mrow>
+        </md>
+        und
+        <md>
+            <mrow>B_n = A - A_n, \quad Q_n = A - P_n = \mathfrak{S}(B_n,\ B_{n+1},\ \ldots).</mrow>
+        </md>
+        Da nun jeder Punkt <m>x</m> fast allen Mengen <m>A_n</m> angehört, so ist
+        <md>
+            <mrow>A \amp = \Lim\inf A_n = \mathfrak{S}(P_1,\ P_2,\ \ldots),</mrow>
+            <mrow>0 \amp = \Lim\sup B_n = \mathfrak{D}(Q_1,\ Q_2,\ \ldots).</mrow>
+        </md>
+        Diese Mengen sind meßbar; das Maß von <m>Q_n</m> (und erst recht von <m>B_n</m>)
+        konvergiert mit <m>\dfrac{1}{n}</m> nach Null, das Maß von <m>P_n</m> (und erst recht von
+        <m>A_n</m>) konvergiert nach dem Maß von <m>A</m>.
+    </p>
+
+    <p>
+        Deuten wir jetzt auch die Abhängigkeit von <m>\varepsilon</m> an, indem wir
+        <m>A(n, \varepsilon)</m> statt <m>A_n</m> schreiben usw.
+        Man kann demgemäß für beliebig vorgeschriebene positive Zahlen <m>\varepsilon</m>,
+        <m>\sigma</m> die natürliche Zahl <m>n</m> so groß wählen, daß
+        <m>f\bigl(Q(n, \varepsilon)\bigr) \lt \sigma</m>.
+    </p>
+
+    <p>
+        <!-- page 428 (PDF 442) -->Wählen wir eine Folge positiver Zahlen <m>\varepsilon_k</m>, die
+        nach 0 konvergieren, und eine Folge positiver Zahlen <m>\sigma_k</m> mit konvergenter Summe
+        <m>\sigma = \sigma_1 + \sigma_2 + \ldots</m>.
+        Für jeden Index <m>k</m> können wir <m>n_k</m> so groß wählen, daß
+        <m>f\bigl(Q(n_k, \varepsilon_k)\bigr) \lt \sigma_k</m>.
+        Die Menge <m>Q = \FS_k Q(n_k, \varepsilon_k)</m> hat dann ein Maß
+        <m>\lt \sigma_1 + \sigma_2 + \ldots = \sigma</m>, das man demgemäß beliebig klein machen
+        kann.
+        In der Komplementärmenge
+        <md>
+            <mrow>P = A - Q = \FD_k P(n_k, \varepsilon_k)</mrow>
+        </md>
+        ist, für jedes <m>k</m>,
+        <md>
+            <mrow>|f_n(x) - f(x)| \lt \varepsilon_k \text{ für } n \geqq n_k,</mrow>
+        </md>
+        d. h. in <m>P</m> ist die Konvergenz gleichmäßig.
+    </p>
+
+    <theorem xml:id="ch10-thm-gleichmaessig">
+        <statement>
+            <p>
+                Jede konvergente Folge meßbarer Funktionen konvergiert gleichmäßig bis auf eine
+                Menge von beliebig kleinem Maß.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Man folgert hieraus, daß sämtliche <em>Baire</em>schen Funktionen bis auf eine Menge von
+        beliebig kleinem Maß stetig sind; d. h. zu jedem positiven <m>\sigma</m> gibt es eine
+        Menge <m>Q</m> von einem Maße <m>\lt \sigma</m> derart, daß die auf <m>P = A - Q</m>
+        eingeschränkte Teilfunktion <m>f(x \mid P)</m> stetig
+        ist.<!-- Original: footnote 1 (PDF 442) --><fn xml:id="ch10-fn-gesamtfunktion">Dies besagt natürlich nicht, daß die Gesamtfunktion <m>f(x \mid A)</m> in den Punkten von <m>P</m> stetig sei.</fn>
+        Diese Eigenschaft überträgt sich nämlich von einer konvergenten Funktionenfolge auf ihren
+        Limes.
+        In der Tat wähle man bei gegebenem <m>\sigma = \sigma_1 + \sigma_2 + \ldots</m> die Menge
+        <m>Q_n</m> vom Maße <m>\lt \sigma_n</m> so, daß <m>f_n(x \mid P_n)</m> in
+        <m>P_n = A - Q_n</m> stetig ist; die Menge <m>Q' = \mathfrak{S}\,Q_n</m> hat ein Maß
+        <m>\lt \sigma</m> und in der Menge <m>P' = A - Q' = \mathfrak{D}\,P_n</m> sind alle
+        Funktionen <m>f_n(x \mid P')</m> stetig.
+        Für eine geeignete Menge <m>Q''</m> vom Maße <m>f(Q'') \lt \sigma - f(Q')</m> ist die
+        Konvergenz in <m>P = P' - Q'' = A - (Q' + Q'')</m> gleichmäßig, also der Limes
+        <m>f(x \mid P)</m> stetig, wobei <m>Q = A - P = Q' + Q''</m> vom Maße <m>\lt \sigma</m> ist.
+    </p>
+
+    <p>
+        Betrachten wir noch einen <em>iterierten Limes</em> meßbarer Funktionen
+        <md>
+            <mrow>f(x) = \lim_p \lim_q f_{pq}(x)</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>f(x) = \lim_p f_p(x), \quad f_p(x) = \lim_q f_{pq}(x).</mrow>
+        </md>
+        Bedeuten <m>A(p, q, \varepsilon)</m>, <m>B(p, q, \varepsilon)</m> die Mengen der Stellen,
+        wo
+        <md>
+            <mrow>|f_{pq}(x) - f(x)| \lt \varepsilon \text{ resp. } \geqq \varepsilon,</mrow>
+        </md>
+        so kann man durch passende Wahl der Zahlen <m>p</m>, <m>q</m> das Maß von
+        <m>B(p, q, \varepsilon)</m> beliebig klein machen; man kann nämlich der Menge, wo
+        <m>|f_p(x) - f(x)| \geqq \frac{1}{2}\varepsilon</m>, durch passende Wahl von <m>p</m> ein
+        Maß <m>\lt \frac{1}{2}\sigma</m>, und dann der Menge, wo
+        <m>|f_{pq}(x) - f_p(x)| \geqq \frac{1}{2}\varepsilon</m>, durch passende Wahl von <m>q</m>
+        ein Maß <m>\lt \frac{1}{2}\sigma</m> geben, wonach die Summe beider Mengen
+        <!-- page 429 (PDF 443) -->und die darin enthaltene Menge <m>B(p, q, \varepsilon)</m> ein
+        Maß <m>\lt \sigma</m> bekommt.
+        Man wähle wieder die Zahlen <m>\varepsilon_k</m> nach 0 konvergierend und die Zahlen
+        <m>\sigma_k</m> mit konvergenter Summe, sodann die Zahlen <m>p_k</m>, <m>q_k</m> derart,
+        daß <m>B_k = B(p_k, q_k, \varepsilon_k)</m> ein Maß <m>\lt \sigma_k</m> hat; in
+        <m>A_k = A(p_k, q_k, \varepsilon_k)</m> ist <m>|f_{p_k q_k}(x) - f(x)| \lt \varepsilon_k</m>.
+        In der Menge <m>P = \Lim\inf A_k</m> ist dann <m>\lim\limits_k f_{p_k q_k}(x) = f(x)</m>.
+        Man setze noch
+        <md>
+            <mrow>Q = A - P = \Lim\sup B_k = \mathfrak{D}(Q_1,\ Q_2,\ \ldots),</mrow>
+            <mrow>Q_k = \mathfrak{S}(B_k,\ B_{k+1},\ \ldots).</mrow>
+        </md>
+        Die Menge <m>Q_k</m> hat ein Maß <m>\lt \sigma_k + \sigma_{k+1} + \ldots</m>, das also mit
+        <m>\dfrac{1}{k}</m> nach 0 konvergiert, und <m>Q</m> hat demnach das Maß Null.
+        Also:
+    </p>
+
+    <theorem xml:id="ch10-thm-doppelfolge">
+        <statement>
+            <p>
+                bis auf eine Menge vom Maße Null ist der wiederholte Limes einer Doppelfolge von
+                meßbaren Funktionen <m>f_{pq}(x)</m> auch als Limes einer einfachen Folge von
+                Funktionen <m>f_{p_k q_k}(x)</m> darstellbar.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Hieraus schließt man ähnlich wie vorhin, daß jede <em>Baire</em>sche Funktion bis auf eine
+        Menge vom Maße Null Limes stetiger Funktionen ist; die wiederholte Limesbildung führt, wenn
+        man Mengen vom Maße Null nicht beachtet, nicht weiter als die einfache.
+    </p>
+
+    <p>
+        Daß es <em>unmeßbare Funktionen</em> gibt, geht aus der Existenz unmeßbarer Mengen direkt
+        hervor.
+        Die mehrfach (<xref ref="ch10-p-spaltung" text="custom">S. 402</xref>,
+        <xref ref="ch10-p-unmessbare" text="custom">418</xref>) erwähnte Spaltung der
+        Einheitsstrecke <m>A = \sum A_m</m> in unmeßbare Bestandteile liefert z. B. eine unmeßbare
+        Funktion, wenn man in <m>A_m</m> einfach <m>f(x) = m</m> setzt.
+    </p>
+
+    <p>
+        Hiervon kann man mit <em>H. Lebesgue</em> eine interessante Anwendung machen.
+        Das <em>Zermelo</em>sche Wohlordnungsverfahren
+        (S. 136<!-- XREF: ch5, page 136 (PDF 150), Zermelo's well-ordering procedure -->)
+        verlangt, jeder nicht verschwindenden Teilmenge von <m>A</m> ein zu ihr gehöriges Element
+        zuzuordnen.
+        Insbesondere muß also jeder der <xref ref="ch10-p-spaltung" text="custom">S. 401</xref>
+        betrachteten Teilmengen
+        <md>
+            <mrow>P_x = \{\ldots,\ x - \alpha,\ x,\ x + \alpha,\ \ldots\}</mrow>
+        </md>
+        ein zu ihr gehöriger Punkt
+        <md>
+            <mrow>f(x) = x - \alpha m(x)</mrow>
+        </md>
+        entsprechen, wo <m>m(x)</m> eine von <m>x</m> abhängige ganze Zahl ist; wir haben hierbei
+        wieder <m>x</m> von der Beschränkung <m>0 \leqq x \lt 1</m> befreit, sodaß Werten von
+        <m>x</m> mit ganzzahliger Differenz derselbe Punkt der Einheitsstrecke <m>A</m> entspricht.
+        Da nun allen Punkten von <m>P_x</m> derselbe Punkt zugeordnet sein soll, so darf
+        <m>f(x)</m> bei einer Änderung von <m>x</m> um Vielfache von <m>\alpha</m> nur ganzzahlige
+        Änderungen erfahren, d. h. <m>f(x + \alpha) - f(x)</m> muß eine ganze Zahl sein.
+        Das gibt wegen der Irrationalität von <m>\alpha</m>
+        <md>
+            <mrow>m(x + \alpha) = m(x) + 1.</mrow>
+        </md>
+        <!-- page 430 (PDF 444) -->Die Funktion <m>m(x)</m> nimmt also in jeder Menge
+        <m>P_x</m> alle ganzzahligen Werte an und jeden nur einmal; wir erhalten damit genau eine
+        solche Zerlegung <m>A = \sum A_m</m>, wie wir sie betrachteten, wobei <m>A_0</m> die Menge
+        der Stellen in <m>A</m> ist, wo <m>m(x) = 0</m>, und <m>A_m</m> die Menge derer, wo
+        <m>m(x) = m</m>.
+        Die Funktionen <m>m(x)</m> und <m>f(x)</m> sind also nicht meßbar, und diese Tatsache, daß
+        die <em>Zermelo</em>sche Auswahl der ausgezeichneten Elemente auf unmeßbare, also
+        <q>analytisch nicht darstellbare</q>
+        Funktionen<!-- Original: footnote 1 (PDF 444) --><fn xml:id="ch10-fn-analytisch">Analytische Operationen sind, wenn man dem Ausdruck einen präzisen Sinn geben will, wohl die vier Spezies und die Bestimmung des Grenzwerts einer konvergenten Folge zu nennen; analytisch darstellbar diejenigen Funktionen, die aus <m>x</m> (oder mehreren Variablen) und Konstanten durch analytische Operationen entstehen. Alle diese Funktionen sind jedenfalls <em>Baire</em>sche Funktionen, also meßbar.</fn>
+        führt, erklärt in gewissem Sinne die Unzugänglichkeit des Wohlordnungsproblems.
+    </p>
+    </subsection>
+</section>
+
+<!-- Original: § 5. Das Lebesguesche Integral. -->
+<section xml:id="ch10-sec-integral">
+    <title>Das Lebesguesche Integral</title>
+
+    <p>
+        Wir ordnen einer reellen nichtnegativen Funktion in gewisser Weise eine Punktmenge, ihre
+        <q>Ordinatenmenge</q>, zu und definieren das Integral der Funktion als Inhalt resp. Maß der
+        Punktmenge; je nachdem erhalten wir das <em>Riemann</em>sche oder das
+        <em>Lebesgue</em>sche Integral.
+        Das letztere zeichnet sich durch die weit umfassendere Menge integrabler Funktionen und
+        durch den erleichterten Übergang von einer Funktionenfolge zu ihrem Limes aus: wir wollen
+        unsere Betrachtung auf eine Einführung in diesen modernen Integralbegriff beschränken.
+        Wir behandeln nur <em>einfache</em> Integrale von Funktionen einer reellen Variablen, wo
+        also <m>f(x)</m> in einer linearen Punktmenge <m>A</m> definiert ist und eine ebene
+        Ordinatenmenge liefert; diese Einschränkung, die der bequemeren Ausdrucksweise dient, ist
+        übrigens durchaus unerheblich und kann mit einem Federstrich beseitigt werden, indem man
+        unter <m>A</m> eine <m>n</m>-dimensionale, unter <m>B</m> die entsprechende
+        <m>(n + 1)</m>-dimensionale euklidische Punktmenge versteht.
+        Mehrfache Integrale (die bekanntlich von mehrmaligen einfachen Integralen zu unterscheiden
+        sind) bieten also prinzipiell keine größere Schwierigkeit als einfache.
+        Wesentlicher ist die im folgenden innegehaltene Einschränkung auf <em>eigentliche</em>
+        Integrale, wo <m>f(x)</m> eine beschränkte Funktion eines beschränkten Arguments ist und zu
+        einer beschränkten Ordinatenmenge führt.
+    </p>
+
+    <p>
+        Wir bezeichnen die Längenmaße linearer Mengen mit <m>\varphi_1(A)</m>, <m>\psi_1(A)</m>,
+        <m>f_1(A)</m> (äußeres Maß, inneres Maß, Maß), die Flächenmaße ebener Mengen mit
+        <m>\varphi_2(B)</m>, <m>\psi_2(B)</m>, <m>f_2(B)</m>.
+    </p>
+
+    <p>
+        Wir wählen in einer Ebene ein rechtwinkliges Achsensystem;
+        <!-- page 431 (PDF 445) --><m>A</m> sei eine beschränkte Punktmenge auf der
+        Abszissenachse und <m>f(x)</m> eine in <m>A</m> definierte, reelle, beschränkte,
+        <em>nichtnegative</em> Funktion <m>\bigl(f(x) \geqq 0\bigr)</m>.
+        Unter einer zu dieser Funktion gehörigen Ordinate <m>B_x</m> verstehen wir die
+        Verbindungsstrecke der beiden Punkte <m>(x, 0)</m> und <m>\bigl(x, f(x)\bigr)</m>, wenn
+        <m>x</m> ein Punkt von <m>A</m> ist; wir wollen dieser Strecke ihren oberen Endpunkt nicht
+        zurechnen, also <m>B_x</m> als Menge der Punkte <m>(x, y)</m> mit festem <m>x</m> und
+        <md>
+            <mrow>0 \leqq y \lt f(x)</mrow>
+        </md>
+        erklären.
+        <m>B_x</m> ist nur für positives <m>f(x)</m> von Null verschieden.
+        Die (beschränkte) Summe
+        <md>
+            <mrow>B = \sum_x^A B_x</mrow>
+        </md>
+        aller dieser Ordinaten nennen wir die zur Funktion gehörige <em>Ordinatenmenge</em> (der
+        Leser kennt sie aus den Elementen als <q>das von der Kurve <m>y = f(x)</m>, der
+        Abszissenachse und zwei Ordinaten begrenzte Flächenstück</q>, wenn <m>A</m> nämlich ein
+        Intervall ist).
+        Wir definieren dann als <em>oberes und unteres
+        Integral</em><!-- Original: footnote 1 (PDF 445) --><fn xml:id="ch10-fn-dx">Wir schreiben hier unbedenklich <m>\int f(x)</m> statt <m>\int f(x)\,dx</m> und unterdrücken auch die Angabe des Argumentes <m>A</m> (des <q>Integrationsgebietes</q>).</fn>
+        von <m>f(x)</m> <em>das äußere und innere Maß</em> von <m>B</m>:
+        <md>
+            <mrow>\UpInt f(x) = \varphi_2(B), \qquad \LoInt f(x) = \psi_2(B),</mrow>
+        </md>
+        und als <em>Integral</em> schlechthin den gemeinsamen Wert beider im Gleichheitsfalle,
+        also das <em>Maß</em> von <m>B</m>:
+        <md>
+            <mrow>\int f(x) = f_2(B).</mrow>
+        </md>
+        Wenn das Integral existiert, heißt die Funktion integrabel oder auch
+        summierbar.<!-- Original: footnote 2 (PDF 445) --><fn xml:id="ch10-fn-summierbar">Dieser Ausdruck soll die Integrabilität im <em>Lebesgue</em>schen Sinne von der im <em>Riemann</em>schen Sinne unterscheiden.</fn>
+    </p>
+
+    <p xml:id="ch10-p-integral-beliebig">
+        Diese Erklärungen bezogen sich auf den Fall einer nichtnegativen Funktion.
+        Ist <m>f(x)</m> jetzt eine beliebige, aber beschränkte, in <m>A</m> definierte Funktion,
+        so setzen wir
+        <md>
+            <mrow>f'(x) = \tfrac{1}{2}\,|f(x)| + \tfrac{1}{2} f(x), \quad f''(x) = \tfrac{1}{2}\,|f(x)| - \tfrac{1}{2} f(x),</mrow>
+        </md>
+        also
+        <md>
+            <mrow>f(x) = f'(x) - f''(x).</mrow>
+        </md>
+        Die Funktionen <m>f'(x)</m>, <m>f''(x)</m> sind nichtnegativ; <m>f'(x)</m> ist
+        <m>= f(x)</m>, wo <m>f(x) \geqq 0</m>, sonst <m>= 0</m>, und Entsprechendes gilt von
+        <m>f''(x)</m>.
+        Wir <!-- page 432 (PDF 446) -->definieren dann, wenn <m>B'</m>, <m>B''</m> die
+        Ordinatenmengen dieser Funktionen sind, als oberes und unteres Integral von <m>f(x)</m>
+        <md>
+            <mrow>\UpInt f(x) \amp = \UpInt f'(x) - \LoInt f''(x) = \varphi_2(B') - \psi_2(B''),</mrow>
+            <mrow>\LoInt f(x) \amp = \LoInt f'(x) - \UpInt f''(x) = \psi_2(B') - \varphi_2(B''),</mrow>
+        </md>
+        woraus folgt
+        <md>
+            <mrow>\UpInt f(x) - \LoInt f(x) = [\varphi_2(B') - \psi_2(B')] + [\varphi_2(B'') - \psi_2(B'')],</mrow>
+        </md>
+        sodaß das obere Integral nicht kleiner als das untere ist.
+        Beide fallen dann und nur dann zusammen, wenn einzeln <m>B'</m> und <m>B''</m> meßbar,
+        <m>f'(x)</m> und <m>f''(x)</m> integrabel sind, und der gemeinsame Wert wird in diesem
+        Falle als Integral von <m>f(x)</m>
+        <md>
+            <mrow>\int f(x) = \int f'(x) - \int f''(x) = f_2(B') - f_2(B'')</mrow>
+        </md>
+        erklärt.
+    </p>
+
+    <p>
+        Der Funktion <m>|f(x)|</m> entspricht die Ordinatenmenge <m>B = B' + B''</m>; zugleich mit
+        <m>f(x)</m> ist also <m>|f(x)|</m> integrabel (nicht umgekehrt).
+        Für die Funktion <m>-f(x)</m> tauschen <m>B'</m> und <m>B''</m> die Rollen, also ist
+        <md>
+            <mrow>\UpInt -f(x) = -\LoInt f(x), \qquad \LoInt -f(x) = -\UpInt f(x).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Ist <m>0 \leqq f(x) \leqq g(x)</m>, so ist die Ordinatenmenge von <m>f(x)</m> in der von
+        <m>g(x)</m> enthalten, also
+        <md>
+            <mrow>\UpInt f(x) \leqq \UpInt g(x), \qquad \LoInt f(x) \leqq \LoInt g(x).</mrow>
+        </md>
+        Diese Ungleichungen bleiben auch bestehen, wenn <m>f(x) \leqq g(x)</m> von beliebigem
+        Vorzeichen sind, da dann <m>f'(x) \leqq g'(x)</m>, <m>f''(x) \geqq g''(x)</m>.
+        Insbesondere ist
+        <md>
+            <mrow>\UpInt \pm f(x) \leqq \UpInt |f(x)|, \qquad \LoInt \pm f(x) \leqq \LoInt |f(x)|,</mrow>
+        </md>
+        woraus folgt, daß die Beträge von <m>\UpInt f(x)</m> und <m>\LoInt f(x)</m> höchstens
+        gleich <m>\UpInt |f(x)|</m> sind.
+        Ist <m>f(x)</m> integrabel, so ist
+        <md>
+            <mrow>\left|\int f(x)\right| \leqq \int |f(x)|.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Werfen wir im Vorbeigehen noch einen Blick auf das <em>Riemann</em>sche Integral, das man
+        erhält, wenn man nicht die <em>Lebesgue</em>schen Maße, sondern die
+        <em>Peano-Jordan</em>schen Inhalte für <m>\varphi_2</m>, <m>\psi_2</m>, <m>f_2</m> setzt;
+        oberes und unteres Integral werden hier auch als die <em>Darboux</em>schen Integrale
+        bezeichnet.
+        Es bedarf keiner Ausführung, daß durch den Übergang vom Inhalt zum Maß das obere Integral
+        <!-- page 433 (PDF 447) -->(wenn es sich überhaupt ändert) verkleinert, das untere
+        vergrößert, beide einander genähert werden.
+        Das System der integrablen Funktionen erweitert sich wie das der meßbaren Mengen; eine
+        Funktion mit <em>Riemann</em>schem Integral hat auch ein <em>Lebesgue</em>sches (mit dem
+        gleichen Wert), aber sie kann dieses ohne jenes haben.
+        Dem Leser wird es vielleicht noch erwünscht sein, wenn wir die hier gegebene Erklärung der
+        <em>Darboux</em>schen Integrale mit der traditionellen zu völliger Übereinstimmung bringen.
+        Nehmen wir <m>f(x) \geqq 0</m> und <m>A</m> als abgeschlossenes Intervall <m>(a, b)</m> an
+        (dies ist erlaubt, da man zu dem ursprünglichen Argument beliebig viele Stellen mit
+        <m>f(x) = 0</m> hinzufügen kann, die ja zur Ordinatenmenge keinen Beitrag liefern).
+        Teilen wir das Intervall durch Einschaltung von Zwischenpunkten
+        <md>
+            <mrow>a = x_0 \lt x_1 \lt x_2 \lt \ldots \lt x_{n-1} \lt x_n = b</mrow>
+        </md>
+        und errichten über dem Teilintervall <m>x_{i-1} \leqq x \leqq x_i</m> ein (abgeschlossenes)
+        Rechteck <m>R_i</m>; die Summe dieser Rechtecke sei
+        <md>
+            <mrow>R = \mathfrak{S}(R_1,\ R_2,\ \ldots,\ R_n).</mrow>
+        </md>
+        Durch ganz elementare Überlegungen erkennt man, daß <m>\varphi_2(B)</m> untere Schranke
+        der Inhalte <m>f_2(R)</m> der Rechteckssummen <m>R \supseteq B</m>, <m>\psi_2(B)</m> obere
+        Schranke der Inhalte <m>f_2(R)</m> der Rechteckssummen <m>R \subseteq B</m> ist (d. h. daß
+        man statt der definitionsgemäß zu verwendenden allgemeinen Polygone diese speziellen
+        Polygone <m>R</m> benutzen darf).
+        Wählt man noch die Höhen der Rechtecke im ersten Fall möglichst klein, im zweiten
+        möglichst groß, so heißt das: ist <m>\mu_i</m> die obere, <m>\lambda_i</m> die untere
+        Schranke von <m>f(x)</m> im Intervall
+        <m>(x_{i-1}, x_i)</m><!-- The first x (PDF 447) is broken on the page and looks like an r; read as x. -->
+        von der Länge <m>\delta_i = x_i - x_{i-1}</m>, so ist das obere <em>Darboux</em>sche
+        Integral <m>\UpInt f(x)</m> die untere Schranke der Summen <m>\sum \mu_i \delta_i</m>, das
+        untere <m>\LoInt f(x)</m> die obere Schranke der Summen <m>\sum \lambda_i \delta_i</m>, für
+        alle möglichen Intervallteilungen.
+        Das ist die bekannte Definition in ihrer einfachsten Gestalt, und dies bleibt auch für
+        Funktionen beliebigen Vorzeichens richtig.
+    </p>
+
+    <p>
+        Unsere weitere Betrachtung bezieht sich wieder auf das <em>Lebesgue</em>sche Integral.
+        Wir definieren wie in
+        <xref ref="ch10-subsec-messbare-funktionen" text="custom">§ 4, IV</xref> für eine reelle
+        Zahl <m>y</m>
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch10-eq-5-1" number="yes">A(y) = \text{Menge der Stellen } x, \text{ wo } f(x) \geqq y,</mrow>
+        </md>
+        und nennen die Funktion <m>f(x)</m> <em>meßbar</em>, wenn die Menge <m>A(y)</m> für jedes
+        <m>y</m> linear meßbar ist, d. h. ein Längenmaß <m>f_1\bigl(A(y)\bigr)</m> besitzt.
+    </p>
+
+    <p>
+        <em>Integrale konstanter Funktionen.</em>
+        Ist <m>h</m> eine positive Zahl und <m>f(x) = h</m> in <m>A</m> konstant, so ist
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch10-eq-5-2" number="yes">\UpInt h = h \cdot \varphi_1(A), \qquad \LoInt h = h \cdot \psi_1(A).</mrow>
+        </md>
+    </p>
+
+    <proof>
+        <p>
+            <!-- page 434 (PDF 448) -->Ist zunächst <m>G</m> ein lineares Gebiet, <m>H</m> die
+            zugehörige (der konstanten Funktion <m>f(x) = h</m> entsprechende) Ordinatenmenge, so ist
+            <md>
+                <mrow>f_2(H) = h \cdot f_1(G).</mrow>
+            </md>
+            Denn <m>G</m> zerfällt in (endlich oder abzählbar viele) paarweise fremde, offene
+            Strecken, <m>H</m> entsprechend in paarweise fremde Rechtecke von der Höhe <m>h</m> (mit
+            einem Teil des Randes).
+            Das Längenmaß von <m>G</m> ist die Summe der Streckenlängen, das Flächenmaß von <m>H</m>
+            die Summe der Rechtecksflächen oder der mit <m>h</m> multiplizierten Streckenlängen.
+        </p>
+
+        <p>
+            Schließen wir jetzt <m>A</m> in ein lineares Gebiet <m>G</m> ein mit
+            <m>f_1(G) \lt \varphi_1(A) + \varepsilon</m>, so schließt die Ordinatenmenge <m>H</m> von
+            <m>G</m> die Ordinatenmenge <m>B</m> von <m>A</m> ein und es ist
+            <md>
+                <mrow>\varphi_2(B) \leqq f_2(H) = h \cdot f_1(G) \lt h \cdot \varphi_1(A) + h\varepsilon,</mrow>
+            </md>
+            also <m>\varphi_2(B) \leqq h \cdot \varphi_1(A)</m>.
+        </p>
+
+        <p>
+            Andererseits sei <m>B'</m> die Menge, die aus <m>B</m> durch Hinzufügung der oberen
+            Endpunkte der Ordinaten entsteht (<m>0 \leqq y \leqq h</m>); <m>B'</m> unterscheidet sich
+            von <m>B</m> um eine Menge vom Flächenmaß Null und es ist daher
+            <m>\varphi_2(B') = \varphi_2(B)</m>.
+            Schließen wir <m>B'</m> in ein ebenes Gebiet <m>H'</m> ein mit
+            <m>f_2(H') \lt \varphi_2(B') + \varepsilon</m>.
+            Zu jedem Punkt <m>z</m> der Ordinate <m>B'_x</m> gibt es eine quadratische Umgebung
+            <m>Q_z \subseteq H'</m> (ein Quadratinneres mit <m>z</m> als Mittelpunkt und Seiten
+            parallel den Koordinatenachsen); nach dem <em>Borel</em>schen Satze genügen, da
+            <m>B'_x</m> abgeschlossen ist, endlich viele <m>Q_z</m> zur Bedeckung von <m>B'_x</m>,
+            und aus diesen <m>Q_z</m> gewinnt man ein in <m>H'</m> liegendes, <m>B'_x</m>
+            einschließendes unberandetes Rechteck <m>H'_x</m> mit Seiten parallel den
+            Koordinatenachsen.
+            Von diesem Rechteck, das unter die Abszissenachse und über die Gerade <m>y = h</m>
+            hinausragt, sei <m>G_x</m> der Durchschnitt mit der Abszissenachse und <m>H_x</m> der
+            Durchschnitt mit dem Parallelstreifen <m>0 \leqq y \lt h</m>.
+            Dann ist <m>G_x</m> eine offene Strecke, <m>G = \mathfrak{S}\,G_x</m> ein lineares Gebiet
+            <m>\supseteq A</m> und <m>H = \mathfrak{S}\,H_x \subseteq H'</m> die Ordinatenmenge zu
+            <m>G</m>.
+            Demnach hat man
+            <md>
+                <mrow>\varphi_2(B) + \varepsilon \gt f_2(H') \geqq f_2(H) = h \cdot f_1(G) \geqq h \cdot \varphi_1(A),</mrow>
+            </md>
+            also <m>\varphi_2(B) \geqq h \cdot \varphi_1(A)</m> und schließlich
+            <m>\varphi_2(B) = h \cdot \varphi_1(A)</m>.
+        </p>
+
+        <p>
+            Durch Komplementbildung (indem man <m>A</m> in eine Strecke, <m>B</m> in das entsprechende
+            Rechteck einschließt) findet man <m>\psi_2(B) = h \cdot \psi_1(A)</m>, womit die
+            Gleichungen <xref ref="ch10-eq-5-2"/> bewiesen sind.
+            Das Integral <m>\int h</m> existiert dann und nur dann, wenn <m>A</m> meßbar ist, und ist
+            <m>= h \cdot f_1(A)</m>; dies gilt auch für negatives <m>h</m>.
+        </p>
+    </proof>
+
+    <p>
+        <em>Zerlegung in Horizontalstreifen.</em>
+        Für eine in <m>A</m> definierte <em>nichtnegative</em> Funktion <m>f(x)</m> schneiden wir
+        die Ordinatenmenge <m>B = \sum B_x</m> mit dem Parallelstreifen <m>h \leqq y \lt k</m>,
+        wobei <m>h \geqq 0</m> voraus<!-- page 435 (PDF 449) -->gesetzt sei; der Durchschnitt sei
+        <m>D = \sum D_x</m>.
+        Der Ordinatendurchschnitt <m>D_x</m> ist durch das Zusammenbestehen der Ungleichungen
+        <md>
+            <mrow>h \leqq y \lt k,\ f(x)</mrow>
+        </md>
+        definiert, verschwindet also jedenfalls für <m>f(x) \lt h</m> (sogar auch noch für
+        <m>f(x) = h</m>); und <m>D</m> kann, wenn wir die Abszissenachse nach <m>y = h</m>
+        verlegen, als Ordinatenmenge einer Funktion angesehen werden, die nur für
+        <m>f(x) \geqq h</m>, also nach <xref ref="ch10-eq-5-1"/> in der Menge <m>A(h)</m>
+        definiert, in der Menge <m>A(k)</m> gleich <m>k - h</m> und sonst gleich
+        <md>
+            <mrow>f(x) - h \lt k - h</mrow>
+        </md>
+        ist.
+        <m>D</m> liegt also zwischen zwei Mengen, die sich als Ordinatenmengen der konstanten
+        Funktion <m>k - h</m> mit den Argumenten <m>A(h)</m> und <m>A(k)</m> auffassen lassen, und
+        daraus folgt
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="ch10-eq-5-3" number="yes">\left\{\begin{aligned} (k - h)\,\varphi_1\bigl(A(k)\bigr) \leqq \varphi_2(D) \leqq (k - h)\,\varphi_1\bigl(A(h)\bigr), \\ (k - h)\,\psi_1\bigl(A(k)\bigr) \leqq \psi_2(D) \leqq (k - h)\,\psi_1\bigl(A(h)\bigr). \end{aligned}\right.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Fig. 53. (beside the text on PDF 449; the text does not cite it) -->
+    <figure xml:id="ch10-fig-53">
+        <caption/>
+        <image source="ch10-figure-53" width="40%">
+            <description><p>A rectangle whose bottom edge is labelled y = 0, crossed by two horizontal lines labelled y = h and y = k. A wavy curve starts above the line y = k, falls below y = h, rises again above y = k and falls once more. The parts of the strip between y = h and y = k that lie under the curve are shaded.</p></description>
+        </image>
+    </figure>
+
+    <p>
+        Aus diesen Formeln gewinnen wir eine notwendige Integrabilitätsbedingung.
+        Ist <m>f(x)</m> integrabel, so ist <m>B</m>, also auch <m>D</m> meßbar,
+        <m>\varphi_2(D) = \psi_2(D)</m>, und die letzten Ungleichungen geben
+        <md>
+            <mrow>\varphi_1\bigl(A(k)\bigr) \leqq \psi_1\bigl(A(h)\bigr) \qquad (0 \leqq h \lt k).</mrow>
+        </md>
+        Halten wir <m>k</m> fest und lassen <m>h</m> eine Folge positiver, wachsender, nach
+        <m>k</m> konvergenter Zahlen <m>h_n</m> durchlaufen, so bilden die Mengen <m>A(h_n)</m> eine
+        absteigende Folge mit dem Durchschnitt <m>A(k)</m> und es ist
+        (<xref ref="ch10-sec-lebesgue-mass" text="custom">§ 3</xref>, <xref ref="ch10-eq-3-5"/>)
+        <md>
+            <mrow>\psi_1\bigl(A(k)\bigr) = \lim \psi_1\bigl(A(h_n)\bigr) \geqq \varphi_1\bigl(A(k)\bigr),</mrow>
+        </md>
+        also <m>\psi_1\bigl(A(k)\bigr) = \varphi_1\bigl(A(k)\bigr)</m>, mit andern Worten:
+    </p>
+
+    <theorem xml:id="ch10-thm-integrabel-notwendig">
+        <statement>
+            <p>
+                Damit <m>f(x)</m> integrabel sei, muß jede Menge <m>A(y)</m> für <m>y \gt 0</m>
+                linear meßbar sein.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Für die Menge <m>A(0) = A</m> versagt dieser Schluß, und das ist ganz naturgemäß, da ja
+        die Stellen, wo <m>f(x) = 0</m>, keinen Beitrag zur Ordinatenmenge geben; aus eben
+        demselben Grunde kann man allerdings (nach eventueller Hinzufügung solcher Stellen)
+        <m>A</m> als meßbar, z. B. als Intervall, <em>voraussetzen</em>.
+        Da auch, für negatives <m>y</m>, <m>A(y) = A</m> ist, so ergibt sich: <em>eine (in einer
+        meßbaren Menge <m>A</m> definierte) integrable Funktion ist meßbar.</em>
+    </p>
+
+    <theorem xml:id="ch10-thm-integral-null">
+        <statement>
+            <p>
+                Wenn das Integral der nichtnegativen Funktion <m>f(x)</m> Null ist, so ist
+                <m>f(x) = 0</m> bis auf eine Menge vom Maße Null.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Denn dann ist <m>\varphi_2(B) = 0</m>, also in <xref ref="ch10-eq-5-3"/>
+        <m>\varphi_2(D) = 0</m>, <m>\varphi_1\bigl(A(k)\bigr) = 0</m>; die Menge <m>A(k)</m> für
+        positives <m>k</m> und folglich die Menge
+        <md>
+            <mrow>\mathfrak{S}\bigl(A(1),\ A(\tfrac{1}{2}),\ A(\tfrac{1}{3}),\ \ldots\bigr)</mrow>
+        </md>
+        der Stellen, wo <m>f(x) \gt 0</m>, hat das Längenmaß Null.
+    </p>
+
+    <p>
+        <!-- page 436 (PDF 450) -->Um zu beweisen, daß auch umgekehrt eine meßbare Funktion
+        integrabel ist, verstehen wir unter <m>d</m> die obere Schranke von <m>f(x)</m> oder eine
+        noch größere Zahl, sodaß die Ordinatenmenge im Horizontalstreifen <m>0 \leqq y \lt d</m>
+        liegt.
+        Wir teilen durch Einschaltung von Zahlen
+        <md>
+            <mrow>0 = y_0 \lt y_1 \lt y_2 \lt \cdots \lt y_{n-1} \lt y_n = d</mrow>
+        </md>
+        diesen Streifen in Teilstreifen, und es sei <m>B_i</m> der Durchschnitt von <m>B</m> mit
+        dem Streifen
+        <md>
+            <mrow>y_{i-1} \leqq y \lt y_i \qquad (i = 1, 2, \ldots, n).</mrow>
+        </md>
+        Hierdurch wird <m>B = \sum B_i</m> in <em>relativ meßbare</em> Mengen zerlegt, sodaß
+        (<xref ref="ch10-thm-zerlegung-relativ" text="custom">S. 415</xref>)
+        <md>
+            <mrow>\varphi_2(B) = \sum \varphi_2(B_i), \quad \psi_2(B) = \sum \psi_2(B_i).</mrow>
+        </md>
+        Benutzt man dann die Formeln <xref ref="ch10-eq-5-3"/>, so folgt
+        <md>
+            <mrow>\sum (y_i - y_{i-1})\varphi_1\bigl(A(y_i)\bigr) \leqq \varphi_2(B) \leqq \sum (y_i - y_{i-1})\varphi_1\bigl(A(y_{i-1})\bigr)</mrow>
+        </md>
+        und analog für <m>\psi</m>.
+    </p>
+
+    <p>
+        Da <m>\varphi_1\bigl(A(y)\bigr)</m> eine mit wachsendem <m>y</m> monoton abnehmende
+        (genauer: nicht zunehmende) Funktion von <m>y</m>, also im <em>Riemann</em>schen Sinne
+        integrabel ist, so ist, bei allen möglichen Zerlegungen in Teilstreifen, die obere Schranke
+        der linken Seite und die untere der rechten Seite in der letzten Formel das
+        <em>Riemann</em>sche Integral von <m>\varphi_1\bigl(A(y)\bigr)</m>, also in gewöhnlicher
+        Schreibweise
+        <md>
+            <!-- Original: (4) -->
+            <mrow xml:id="ch10-eq-5-4" number="yes">\varphi_2(B) = \int\limits_0^d \varphi_1\bigl(A(y)\bigr)\,dy, \quad \psi_2(B) = \int\limits_0^d \psi_1\bigl(A(y)\bigr)\,dy.</mrow>
+        </md>
+        Hiermit sind <em>Lebesgue</em>sche Integrale auf gewöhnliche, Flächenmaße auf Längenmaße
+        zurückgeführt; zugleich ergibt sich, <em>daß eine meßbare Funktion integrabel</em> und
+        <md>
+            <!-- Original: (5) -->
+            <mrow xml:id="ch10-eq-5-5" number="yes">f_2(B) = \int\limits_0^d f_1\bigl(A(y)\bigr)\,dy</mrow>
+        </md>
+        ihr Integral ist.
+        Wenn <m>f(x)</m> bis auf eine Menge vom Längenmaß Null verschwindet, also
+        <m>f_1\bigl(A(y)\bigr) = 0</m> für positives <m>y</m>, so ist <m>\int f(x) = 0</m>.
+    </p>
+
+    <p>
+        Falls es sich, statt um eine nichtnegative, um eine (beschränkte) Funktion <m>f(x)</m>
+        beliebigen Vorzeichens handelt und wir das Argument <m>A</m> als meßbar annehmen, so lehrt
+        die Definition des Integrals
+        (<xref ref="ch10-p-integral-beliebig" text="custom">S. 432</xref>): ist <m>f(x)</m>
+        integrabel, so sind <m>f'(x)</m> und <m>f''(x)</m> integrabel, also meßbar, und
+        <m>f(x) = f'(x) - f''(x)</m> ebenfalls meßbar; ist <m>f(x)</m> meßbar, so sind auch
+        <m>|f(x)|</m>, <m>f'(x)</m> und <m>f''(x)</m> meßbar, also <m>f'(x)</m> und <m>f''(x)</m> und
+        damit <m>f(x)</m> integrabel.
+        Die Identität integrabler und meßbarer (beschränkter) Funktionen gilt also für Funktionen
+        beliebigen Vorzeichens.
+    </p>
+
+    <p>
+        <!-- page 437 (PDF 451) --><em>Zerlegung in Vertikalstreifen.</em>
+        Eine in <m>A</m> definierte Funktion <m>f(x)</m> gibt für jede Teilmenge <m>P</m> von
+        <m>A</m> eine Teilfunktion <m>f(x \mid P)</m>, deren Integrale (über das Argument <m>P</m>)
+        wir mit
+        <md>
+            <mrow>\UpInt f(x \mid P), \quad \LoInt f(x \mid P), \quad \int f(x \mid P)</mrow>
+        </md>
+        bezeichnen.
+        Diese Integrale sind für nichtnegatives <m>f(x)</m>
+        <md>
+            <mrow>\varphi_2(Q), \quad \psi_2(Q), \quad f_2(Q),</mrow>
+        </md>
+        wenn <m>Q = \sum\limits_x^P B_x</m> die der Teilfunktion entsprechende Ordinatenmenge ist.
+        Wenn <m>P</m> in <m>A</m> meßbar ist, so ist auch <m>Q</m> in <m>B</m> meßbar; denn ist
+        <m>P = \mathfrak{D}(A, M)</m>, so ist <m>Q = \mathfrak{D}(B, N)</m>, wo <m>N</m> eine über
+        der linear meßbaren Menge <m>M</m> errichtete Ordinatenmenge von konstanter, hinreichend
+        großer Höhe ist.
+        Wird <m>A</m> in eine endliche oder abzählbare Menge paarweise fremder Summanden
+        <m>A = A_1 + A_2 + \ldots</m> zerlegt, so entspricht dieser eine Zerlegung
+        <m>B = B_1 + B_2 + \ldots</m> der Ordinatenmenge, und aus den Formeln
+        <xref ref="ch10-sec-lebesgue-mass" text="custom">§ 3</xref>, <xref ref="ch10-eq-3-6"/>,
+        <xref ref="ch10-eq-3-7"/> folgt
+        <md>
+            <mrow>\UpInt f(x) \leqq \sum \UpInt f(x \mid A_n), \quad \LoInt f(x) \geqq \sum \LoInt f(x \mid A_n).</mrow>
+        </md>
+        Nehmen wir aber insbesondere die <m>A_n</m> in <m>A</m> <em>meßbar</em> an, so sind auch die
+        <m>B_n</m> in <m>B</m> meßbar und es gelten die Gleichungen
+        <md>
+            <!-- Original: (6) -->
+            <mrow xml:id="ch10-eq-5-6" number="yes">\UpInt f(x) = \sum \UpInt f(x \mid A_n), \quad \LoInt f(x) = \sum \LoInt f(x \mid A_n),</mrow>
+        </md>
+        von denen man unmittelbar sieht, daß sie, und zwar mit absoluter Konvergenz der Reihen
+        rechterhand, für eine Funktion beliebigen Vorzeichens bestehen bleiben.
+        Ist <m>f(x)</m> integrabel, so auch jedes <m>f(x \mid A_n)</m>, und dann gilt
+        <md>
+            <!-- Original: (7) -->
+            <mrow xml:id="ch10-eq-5-7" number="yes">\int f(x) = \sum \int f(x \mid A_n).</mrow>
+        </md>
+        Insbesondere ist dies alles richtig, wenn <m>A</m> und die <m>A_n</m> (absolut) meßbar
+        sind.
+    </p>
+
+    <p>
+        Um hiervon eine Anwendung zu machen, nehmen wir <m>A</m> als Intervall <m>(a, b)</m> und
+        <m>f(x)</m> als integrabel an; unter <m>\int\limits_\alpha^\beta f(x)</m> verstehen wir das
+        Integral über ein Teilintervall <m>(\alpha, \beta)</m> für <m>\alpha \leqq \beta</m> und
+        setzen
+        <md>
+            <mrow>\int\limits_\beta^\alpha f(x) = -\int\limits_\alpha^\beta f(x).</mrow>
+        </md>
+        Ob wir die Endpunkte des Intervalls mitzählen, ist natürlich belanglos, da einzelne
+        Ordinaten das Flächenmaß 0 haben.
+        Sind alle diese Intervallintegrale (oder nur die bei fester unterer und variabler oberer
+        Grenze) bekannt, so ist <m>\int f(x \mid P)</m> für jede meßbare
+        <!-- page 438 (PDF 452) -->Teilmenge <m>P</m> von <m>A</m> bekannt; denn nach
+        <xref ref="ch10-eq-5-7"/> erhält man das Integral über ein Gebiet <m>G</m> als Summe von
+        Integralen über paarweise fremde Intervalle, das Integral über eine abgeschlossene Menge
+        <m>F</m> als Differenz von Integralen über <m>A</m> und <m>G</m> (<m>A - F</m> ist, von den
+        Endpunkten von <m>A</m> eventuell abgesehen, ein <m>G</m>), das Integral über eine Menge
+        <m>F_\sigma</m> wieder nach <xref ref="ch10-eq-5-7"/>, da wir mit aufsteigenden
+        <m>F_n</m>
+        <md>
+            <mrow>F_\sigma = \mathfrak{S}(F_1,\ F_2,\ \ldots) = F_1 + (F_2 - F_1) + (F_3 - F_2) + \ldots</mrow>
+        </md>
+        annehmen können, endlich für eine beliebige meßbare Menge <m>P</m>, die wir ja in ein
+        <m>F_\sigma</m> mit gleichem Maß und eine Menge vom Maße Null zerlegen können,
+        <m>\int f(x \mid P) = \int f(x \mid F_\sigma)</m>.
+        Wenn insbesondere alle Intervallintegrale verschwinden, so auch alle Integrale über meßbare
+        Teilmengen; dann muß aber <m>f(x)</m> bis auf eine Menge vom Maße Null verschwinden.
+        Denn ist <m>P</m> die meßbare Menge der Stellen, wo <m>f(x) \gt 0</m>, so folgt aus dem
+        Verschwinden von <m>\int f(x \mid P)</m> nach
+        <xref ref="ch10-thm-integral-null" text="custom">S. 435</xref>, daß <m>P</m> vom Maße Null
+        sein muß, und das Gleiche für die Menge der Stellen mit <m>f(x) \lt 0</m>.
+        Also:
+    </p>
+
+    <theorem xml:id="ch10-thm-intervallintegrale">
+        <statement>
+            <p>
+                eine in <m>(a, b)</m> integrable Funktion <m>f(x)</m>, deren Integral in jedem
+                Teilintervall verschwindet, verschwindet selbst bis auf eine Menge vom Maße Null.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Kehren wir zu den Formeln <xref ref="ch10-eq-5-6"/> zurück; wir wollen jetzt <m>A</m> als
+        <em>meßbar</em> und eine Zerlegung in endlich viele <em>meßbare</em> Mengen
+        <md>
+            <mrow>A = A_1 + A_2 + \ldots + A_n = \sum A_i</mrow>
+        </md>
+        annehmen; zur Abkürzung setzen wir
+        <md>
+            <mrow>\delta_i = f_1(A_i), \quad \sum \delta_i = f_1(A).</mrow>
+        </md>
+        Ist weiter <m>\mu_i</m> die obere, <m>\lambda_i</m> die untere Schranke von <m>f(x)</m> in
+        <m>A_i</m>, so gibt die Ungleichung <m>\lambda_i \leqq f(x \mid A_i) \leqq \mu_i</m> durch
+        Integration über <m>A_i</m>
+        <md>
+            <mrow>\lambda_i \delta_i \leqq \LoInt f(x \mid A_i) \leqq \UpInt f(x \mid A_i) \leqq \mu_i \delta_i,</mrow>
+            <!-- Original: (8) -->
+            <mrow xml:id="ch10-eq-5-8" number="yes">\sum \lambda_i \delta_i \leqq \LoInt f(x) \leqq \UpInt f(x) \leqq \sum \mu_i \delta_i.</mrow>
+        </md>
+        Nennt man <m>\Phi</m> die untere Schranke der oberen Summen <m>\sum \mu_i \delta_i</m>,
+        <m>\Psi</m> die obere Schranke der unteren Summen <m>\sum \lambda_i \delta_i</m> bei allen
+        möglichen Zerlegungen, so ist also
+        <md>
+            <!-- Original: (9) -->
+            <mrow xml:id="ch10-eq-5-9" number="yes">\UpInt f(x) \leqq \Phi, \quad \LoInt f(x) \geqq \Psi.</mrow>
+        </md>
+        Wir werden nachher sehen, daß hierin die Gleichheitszeichen gelten, sodaß wir damit die
+        beiden <em>Lebesgue</em>schen Integrale in formal ähnlicher Weise wie die
+        <em>Darboux</em>schen erklären können, nur daß statt der speziellen Zerlegungen in
+        Intervalle die allgemeinen in meßbare Mengen zu betrachten sind.
+    </p>
+
+    <p>
+        <!-- page 439 (PDF 453) -->Ist zunächst <m>f(x)</m> meßbar oder integrabel, so gehört zu
+        den fraglichen Zerlegungen die folgende: wenn alle Werte von <m>f(x)</m> zwischen <m>c</m>
+        und <m>d</m> liegen, so teilen wir dies Intervall wieder durch Einschaltung von
+        Zwischenpunkten
+        <md>
+            <mrow>c = y_0 \lt y_1 \lt y_2 \lt \ldots \lt y_{n-1} \lt y_n = d</mrow>
+        </md>
+        und setzen
+        <md>
+            <mrow>A_i = A(y_{i-1}) - A(y_i),</mrow>
+        </md>
+        d. h.
+        <md>
+            <mrow>A_i = \text{Menge der Stellen, wo } y_{i-1} \leqq f(x) \lt y_i;</mrow>
+        </md>
+        denn diese Mengen sind meßbar.
+        Da dann <m>\mu_i \leqq y_i</m>, <m>\lambda_i \geqq y_{i-1}</m>, so kann die Differenz der
+        oberen und unteren Summe
+        <md>
+            <mrow>\sum (\mu_i - \lambda_i)\delta_i \leqq \sum (y_i - y_{i-1})\delta_i</mrow>
+        </md>
+        beliebig klein gemacht werden, indem man die Teilintervalle
+        <m>y_i - y_{i-1} \lt \varepsilon</m> wählt (die Summe wird dann
+        <m>\lt \varepsilon \cdot \sum \delta_i = \varepsilon \cdot f_1(A)</m>).
+        Für eine integrable Funktion ist also in der Tat
+        <md>
+            <mrow>\int f(x) = \Phi = \Psi,</mrow>
+        </md>
+        das Integral die untere Schranke der oberen und zugleich die obere Schranke der
+        unteren Summen.
+    </p>
+
+    <p>
+        Sind <m>f(x)</m> und <m>g(x)</m>, also auch <m>h(x) = f(x) + g(x)</m> integrable Funktionen
+        in <m>A</m>, so gilt für die bezüglichen Schranken in irgend einer Teilmenge von <m>A</m>
+        <md>
+            <!-- Original: (10) -->
+            <mrow xml:id="ch10-eq-5-10" number="yes">\mu_h \leqq \mu_f + \mu_g, \quad \lambda_h \geqq \lambda_f + \lambda_g</mrow>
+        </md>
+        und demnach
+        <md>
+            <mrow>\int h(x) \leqq \int f(x) + \int g(x), \quad \int h(x) \geqq \int f(x) + \int g(x),</mrow>
+        </md>
+        also
+        <md>
+            <mrow>\int \bigl(f(x) + g(x)\bigr) = \int f(x) + \int g(x),</mrow>
+        </md>
+        das Integral der Summe ist die Summe der Integrale.
+    </p>
+
+    <p>
+        Für eine Konstante <m>c</m> ist
+        <md>
+            <mrow>\int c f(x) = c \cdot \int f(x).</mrow>
+        </md>
+        Wenn die in <m>A</m> definierten, integrablen Funktionen <m>f_n(x)</m> <em>gleichmäßig
+        beschränkt</em> sind, d. h. eine Ungleichung
+        <md>
+            <mrow>|f_n(x)| \leqq \mu</mrow>
+        </md>
+        für alle <m>n</m> und <m>x</m> besteht, und wenn <m>f(x) = \lim f_n(x)</m>, so ist
+        <md>
+            <!-- Original: (11) -->
+            <mrow xml:id="ch10-eq-5-11" number="yes">\int f(x) = \lim \int f_n(x),</mrow>
+        </md>
+        <em>das Integral des Limes gleich dem Limes des Integrals.</em>
+
+    </p>
+
+    <p>
+        <!-- page 440 (PDF 454) -->Es ist nämlich auch <m>f(x)</m> integrabel (meßbar) und mit
+        <m>g_n(x) = |f_n(x) - f(x)|</m>
+        <md>
+            <mrow>\left|\int f_n(x) - \int f(x)\right| = \left|\int \bigl(f_n(x) - f(x)\bigr)\right| \leqq \int g_n(x).</mrow>
+        </md>
+        Für ein bestimmtes <m>\varepsilon \gt 0</m> sei <m>P_n</m> die Menge der Stellen <m>x</m>,
+        wo <m>g_n(x) \lt \varepsilon</m>, <m>Q_n = A - P_n</m> die Menge derer, wo
+        <m>g_n(x) \geqq \varepsilon</m>; in <m>Q_n</m> ist aber wenigstens
+        <m>g_n(x) \leqq |f_n(x)| + |f(x)| \leqq 2\mu</m>.
+        Da <m>P_n</m> und <m>Q_n</m> meßbar sind, so folgt
+        <md>
+            <mrow>\int g_n(x) \leqq \varepsilon \cdot f_1(P_n) + 2\mu \cdot f_1(Q_n).</mrow>
+        </md>
+        Nun ist <m>\Lim\sup Q_n = 0</m>
+        (<xref ref="ch10-p-konvergente-folge" text="custom">S. 427</xref>),
+        <m>\lim f_1(Q_n) = 0</m>, also für hinlänglich großes <m>n</m> das zweite Glied der rechten
+        Seite <m>\lt \varepsilon</m> und
+        <md>
+            <mrow>\int g_n(x) \lt \varepsilon \cdot f_1(A) + \varepsilon, \quad \lim \int g_n(x) = 0,</mrow>
+        </md>
+        womit die Formel <xref ref="ch10-eq-5-11"/> bewiesen ist.
+    </p>
+
+    <p>
+        Die Tatsache, daß eine konvergente Folge integrabler Funktionen immer wieder eine
+        integrable Funktion liefert, und die relativ geringe Einschränkung, unter der die
+        Vertauschung von Integral und Limes (im Fall einer Funktionensumme also die Integration
+        gliedweise) gestattet ist, bildet einen fundamentalen Vorzug der <em>Lebesgue</em>schen
+        Integrale vor den <em>Riemann</em>schen, bei denen die gleichmäßige Konvergenz
+        <mdash/> eine freilich auch zu enge Bedingung <mdash/> gefordert zu werden pflegt.
+    </p>
+
+    <p>
+        Um Anwendungen davon zu geben, sei <m>B</m> eine beschränkte ebene Punktmenge, nicht mehr
+        notwendig eine Ordinatenmenge, <m>B_x</m> ihr Durchschnitt mit der zur Abszisse <m>x</m>
+        gehörigen Geraden parallel der Ordinatenachse, <m>A</m> die Projektion von <m>B</m> auf die
+        Abszissenachse oder eine diese Projektion enthaltende beschränkte Teilmenge der
+        Abszissenachse, etwa ein hinreichend großes Intervall, so daß außerhalb <m>A</m> jedenfalls
+        <m>B_x = 0</m> und <m>B = \sum\limits_x^A B_x</m> ist.
+        Wir suchen einen Zusammenhang zwischen dem Flächenmaß von <m>B</m> und den Längenmaßen der
+        <m>B_x</m>.
+    </p>
+
+    <p>
+        Ist <m>B</m> zunächst ein Polygon <m>P</m>, so ist <m>P_x</m> eine Summe endlich vieler
+        Strecken und
+        <md>
+            <mrow>f_2(P) = \int f_1(P_x).</mrow>
+        </md>
+        Denn die Ordinatenmenge zur Funktion <m>f_1(P_x)</m> ist offenbar selbst ein Polygon,
+        dessen Flächengleichheit mit <m>P</m> elementargeometrisch bewiesen werden kann, durch
+        Zerlegung in rechtwinklige Dreiecke mit Katheten parallel den Koordinatenachsen.
+    </p>
+
+    <p>
+        Ist ferner <m>G</m> ein ebenes Gebiet, so läßt sich dies als Summe einer aufsteigenden
+        Folge <m>P_1 \subseteq P_2 \subseteq \ldots</m> von Polygonen darstellen; entsprechend ist
+        das lineare Gebiet <m>G_x</m> die Summe der Folge
+        <!-- page 441 (PDF 455) --><m>P_{1x} \subseteq P_{2x} \subseteq \ldots</m>.
+        Nach der Limeseigenschaft der <em>Lebesgue</em>schen Integrale ist
+        <md>
+            <mrow>f_2(G) \amp = \lim f_2(P_n) = \lim \int f_1(P_{nx})</mrow>
+            <mrow>\amp = \int \lim f_1(P_{nx}) = \int f_1(G_x).</mrow>
+        </md>
+        Entsprechendes gilt für eine abgeschlossene Menge <m>F</m>, die ja als Durchschnitt einer
+        absteigenden Polygonfolge darstellbar ist.
+        Wir haben also
+        <md>
+            <mrow>f_2(G) = \int f_1(G_x), \quad f_2(F) = \int f_1(F_x).</mrow>
+        </md>
+        Für eine beliebige Menge <m>B</m> bestimme man ein ebenes Gebiet <m>G \supseteq B</m> mit
+        <m>f_2(G) \lt \varphi_2(B) + \varepsilon</m>; <m>G_x \supseteq B_x</m> ist ein lineares
+        Gebiet, also <m>f_1(G_x) \geqq \varphi_1(B_x)</m>.
+        Das gibt
+        <md>
+            <mrow>\varphi_2(B) + \varepsilon \gt f_2(G) = \int f_1(G_x) = \UpInt f_1(G_x) \geqq \UpInt \varphi_1(B_x)</mrow>
+        </md>
+        und die erste der Ungleichungen
+        <md>
+            <!-- Original: (12) -->
+            <mrow xml:id="ch10-eq-5-12" number="yes">\varphi_2(B) \geqq \UpInt \varphi_1(B_x), \qquad \psi_2(B) \leqq \LoInt \psi_1(B_x);</mrow>
+        </md>
+        die zweite erhält man durch entsprechende Verwendung einer Menge <m>F \subseteq B</m>.
+        Ist <m>B</m> meßbar, so folgt
+        <md>
+            <mrow>\UpInt \varphi_1(B_x) \leqq \LoInt \psi_1(B_x),</mrow>
+        </md>
+        also die Gleichheit dieser beiden Integrale und der beiden andern; d. h.
+        <m>\varphi_1(B_x)</m> und <m>\psi_1(B_x)</m> sind integrabel und
+        <md>
+            <!-- Original: (13) -->
+            <mrow xml:id="ch10-eq-5-13" number="yes">f_2(B) = \int \varphi_1(B_x) = \int \psi_1(B_x).</mrow>
+        </md>
+    </p>
+
+    <p>
+        <em>Approximation durch integrable Funktionen.</em>
+        Zu jeder Funktion <m>f(x)</m> gibt es eine integrable Funktion
+        <m>\overline{f}(x) \geqq f(x)</m> und eine integrable Funktion
+        <m>\underline{f}(x) \leqq f(x)</m> mit
+        <md>
+            <!-- Original: (14) -->
+            <mrow xml:id="ch10-eq-5-14" number="yes">\UpInt f(x) = \int \overline{f}(x), \quad \LoInt f(x) = \int \underline{f}(x).</mrow>
+        </md>
+        Denn ist <m>f(x)</m> in <m>A</m> definiert und zunächst <m>\geqq 0</m>, so bestimme man zu
+        seiner Ordinatenmenge <m>B</m> eine meßbare Menge <m>M \supseteq B</m> (z. B. ein
+        <m>G_\delta</m>) mit <m>f_2(M) = \varphi_2(B)</m>.
+        Man kann dieses <m>M</m> durch jede meßbare Menge zwischen <m>M</m> und <m>B</m> ersetzen,
+        so durch die (bei linear meßbarem <m>A</m> eben meßbare) Menge
+        <m>\sum\limits_x^A M_x</m>; die Funktion
+        <md>
+            <mrow>\varphi_1(M_x) \geqq \varphi_1(B_x) = f(x)</mrow>
+        </md>
+        ist integrabel und ihr Integral <m>= \varphi_2(B)</m>.
+        Die erste und analog die zweite Behauptung gilt also für eine nichtnegative Funktion
+        <m>f(x)</m>; man überträgt sie unmittelbar auf eine Funktion beliebigen Vorzeichens.
+    </p>
+
+    <p>
+        <!-- page 442 (PDF 456) -->Damit ist unmittelbar zu erkennen, daß in den Formeln
+        <xref ref="ch10-eq-5-9"/> die Gleichheitszeichen gelten, also <m>\UpInt f</m> die untere
+        Schranke <m>\Phi</m> der oberen Summen <m>\sum \mu_i \delta_i</m> und <m>\LoInt f</m> die
+        obere Schranke <m>\Psi</m> der unteren Summen <m>\sum \lambda_i \delta_i</m> ist.
+        Denn <m>\UpInt f = \int \overline{f}</m> ist die untere Schranke der oberen Summen
+        <m>\sum \overline{\mu}_i \delta_i \geqq \mu_i \delta_i</m><!-- As printed (PDF 456, checked at 600 dpi): no summation sign on the right-hand side. -->,
+        also <m>\geqq \Phi</m>, was mit <xref ref="ch10-eq-5-9"/> kombiniert
+        <m>\UpInt f = \Phi</m> ergibt; ebenso <m>\LoInt f = \Psi</m>.
+    </p>
+
+    <p>
+        Hieraus mit Hilfe von <xref ref="ch10-eq-5-10"/> oder durch Verwendung approximierender
+        integrabler Funktionen findet man die Ungleichungen
+        <md>
+            <!-- Original: (15) -->
+            <mrow xml:id="ch10-eq-5-15" number="yes">\left\{\begin{aligned} \UpInt (f + g) \amp \leqq \UpInt f + \UpInt g, \\ \LoInt (f + g) \amp \geqq \LoInt f + \LoInt g. \end{aligned}\right.</mrow>
+        </md>
+        Vertauscht man <m>g</m> mit <m>-g</m>, so liefert die erste
+        <md>
+            <mrow>\UpInt (f - g) \leqq \UpInt f - \LoInt g</mrow>
+        </md>
+        oder mit Ersetzung von <m>f</m> durch <m>f + g</m> die erste der beiden Formeln
+        <md>
+            <!-- Original: (16) -->
+            <mrow xml:id="ch10-eq-5-16" number="yes">\left\{\begin{aligned} \UpInt (f + g) \amp \geqq \UpInt f + \LoInt g, \\ \LoInt (f + g) \amp \leqq \UpInt f + \LoInt g. \end{aligned}\right.</mrow>
+        </md>
+        Diese Summenformeln für Funktionen entsprechen denen für Mengen
+        <m>\bigl(</m><xref ref="ch10-sec-lebesgue-mass" text="custom">§ 3</xref>,
+        <xref ref="ch10-eq-3-3"/><m>\bigr)</m>, was übrigens cum grano salis zu verstehen ist:
+        sind <m>B_1</m> und <m>B_2</m> die Ordinatenmengen der nichtnegativen Funktionen
+        <m>f_1(x)</m> und <m>f_2(x)</m>, so ist <m>B = \mathfrak{S}(B_1, B_2)</m> die
+        Ordinatenmenge nicht von <m>f_1(x) + f_2(x)</m>, sondern von
+        <m>f(x) = \max[f_1(x), f_2(x)]</m>, und <m>B' = \mathfrak{D}(B_1, B_2)</m> die von
+        <m>f'(x) = \min[f_1(x), f_2(x)]</m>.
+    </p>
+
+    <p>
+        Auf die Theorie der <em>uneigentlichen</em> Integrale, wo Argument und Funktion
+        unbeschränkt sein
+        können,<!-- Original: footnote 1 (PDF 456) --><fn xml:id="ch10-fn-uneigentlich">Man wird hier sogar zweckmäßig die uneigentlichen Funktionswerte <m>+\infty</m>, <m>-\infty</m> zulassen; dem Wert <m>+\infty</m> entspricht als Ordinate eine Halbgerade <m>y \geqq 0</m>.</fn>
+        wollen wir nicht eingehen; wir bemerken nur, daß bei Zugrundelegung derselben Definitionen
+        wie <xref ref="ch10-p-integral-beliebig" text="custom">S. 432</xref> mit
+        <m>\int f(x)</m> auch <m>\int |f(x)|</m> existiert, also nur die sogenannten <em>absolut
+        konvergenten</em> Integrale auf diese Weise in Betracht gezogen werden.
+        Die weitere Behandlung ist der hier gegebenen analog, wenn auch nicht alles buchstäblich zu
+        übertragen ist; z. B. wird man bei der Zerlegung in Horizontal- und Vertikalstreifen auch
+        abzählbar viele Summanden berücksichtigen müssen.
+    </p>
+</section>
+
+<!-- page 443 (PDF 457) -->
+<!-- Original: § 6. Differentiation und Integration. -->
+<section xml:id="ch10-sec-differentiation">
+    <title>Differentiation und Integration</title>
+
+    <p>
+        In dem abgeschlossenen Intervall <m>(a, b)</m> sei eine reelle Funktion <m>f(x)</m>
+        definiert.<!-- Original: footnote 1 (PDF 457) --><fn xml:id="ch10-fn-eine-variable">In diesem Paragraphen ist die Beschränkung auf Funktionen einer reellen Variablen nicht nur formaler Natur.</fn>
+        Man teile das Intervall durch Einschiebung von Zwischenpunkten
+        <md>
+            <mrow>a = x_0 \lt x_1 \lt x_2 \lt \ldots \lt x_{n-1} \lt x_n = b</mrow>
+        </md>
+        und bilde die Summe der Beträge der Funktionsdifferenzen
+        <md>
+            <mrow>v_0 = \sum |f(x_i) - f(x_{i-1})| \qquad (i = 1, 2, \ldots, n).</mrow>
+        </md>
+        Wenn diese <m>v_0</m>, für alle Intervallteilungen, eine beschränkte Menge bilden, so heißt
+        die Funktion von <em>beschränkter Variation</em>; die obere Schranke <m>v</m> der
+        <m>v_0</m> heißt die (totale) Variation von <m>f(x)</m> im Intervall <m>(a, b)</m>.
+    </p>
+
+    <p>
+        Bezeichnet man mit <m>p_0</m> die Summe der positiven, mit <m>-n_0</m> die Summe der
+        negativen unter den Differenzen <m>f(x_i) - f(x_{i-1})</m> (natürlich <m>p_0 = 0</m>, wenn
+        keine positiven existieren), so ist
+        <md>
+            <mrow>v_0 = p_0 + n_0, \quad f(b) - f(a) = p_0 - n_0.</mrow>
+        </md>
+        Die oberen Schranken <m>p</m>, <m>n</m> der Zahlen <m>p_0</m>, <m>n_0</m> bei allen
+        Intervallteilungen heißen die positive und negative Variation von <m>f(x)</m>.
+        Da <m>f(b) - f(a)</m> von der Intervallteilung unabhängig ist, so folgt aus
+        <md>
+            <mrow>p_0 = \tfrac{1}{2} v_0 + \tfrac{1}{2}[f(b) - f(a)], \quad n_0 = \tfrac{1}{2} v_0 - \tfrac{1}{2}[f(b) - f(a)],</mrow>
+        </md>
+        daß diese Gleichungen auch beim Übergang zu den oberen Schranken bestehen bleiben, also
+        <md>
+            <mrow>v = p + n, \quad f(b) - f(a) = p - n.</mrow>
+        </md>
+        Ist <m>f(x)</m> im Intervall <m>(a, b)</m> von beschränkter Variation, so auch in jedem
+        Intervall <m>(a, x)</m> für <m>a \leqq x \leqq b</m>.
+        Werden die totale, positive, negative Variation in diesem Intervall mit <m>v(x)</m>,
+        <m>p(x)</m>, <m>n(x)</m> bezeichnet, so sind dies offenbar monoton wachsende Funktionen,
+        d. h. <m>v(x) \leqq v(x')</m> für <m>x \lt x'</m>.
+        Es folgt daraus, daß eine Funktion beschränkter Variation
+        <md>
+            <mrow>f(x) = f(a) + p(x) - n(x)</mrow>
+        </md>
+        <em>als Differenz (oder Summe) zweier monotoner Funktionen</em> dargestellt werden kann,
+        übrigens, wie man unmittelbar erkennt, eine stetige Funktion beschränkter Variation als
+        Differenz stetiger monotoner Funktionen.
+        Umgekehrt ist eine monotone Funktion jedenfalls von beschränkter Variation, da hier stets
+        <m>v_0 = |f(b) - f(a)|</m> ist, und die Summe oder Differenz zweier Funktionen von
+        beschränkter Variation ist wieder eine solche.
+    </p>
+
+    <p>
+        <!-- page 444 (PDF 458) -->Bilden wir eine <em>wohlgeordnete, abgeschlossene</em> Menge
+        <md>
+            <mrow>X = \{x_0,\ x_1,\ \ldots,\ x_\xi,\ \ldots,\ x_\eta\}</mrow>
+        </md>
+        mit <m>x_0 = a</m>, <m>x_\eta = b</m>.
+        Ist <m>f(x)</m> in <m>(a, b)</m> <em>stetig und von beschränkter Variation</em>
+        <m>v</m>, so ist
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch10-eq-6-1" number="yes">f(b) - f(a) = \sum_\xi [f(x_{\xi+1}) - f(x_\xi)] \qquad (\xi \lt \eta).</mrow>
+        </md>
+        Für endliches <m>\eta</m> ist dies evident.
+        Ist <m>\eta</m> unendlich, so ist es abzählbar, da jede wohlgeordnete lineare Punktmenge
+        höchstens abzählbar ist
+        (S. 279<!-- XREF: ch8, page 279 (PDF 293), a well-ordered linear point set is at most countable -->).
+        Da nun die Summe der Beträge endlich vieler Glieder der Reihe rechterhand stets
+        <m>\leqq v</m> ist, so ist diese Reihe absolut konvergent, ebenso ihre Teilreihen.
+        Hiernach ist durch Induktion leicht zu beweisen, daß die behauptete Formel für die
+        angenommene Menge <m>X</m> vom Typus <m>\eta + 1</m> gilt, wenn sie für alle Mengen des
+        Typus <m>\xi + 1</m> (<m>\xi \lt \eta</m>) richtig ist.
+        Der Schluß von <m>\eta</m> auf <m>\eta + 1</m> ist evident.
+        Ist <m>\eta</m> hingegen Limeszahl und zwar Limes der Folge
+        <m>0 = \eta_0 \lt \eta_1 \lt \eta_2 \lt \ldots</m>, so erhält man durch Spaltung in
+        Teilreihen (die wegen der absoluten Konvergenz zulässig ist)
+        <md>
+            <mrow>\sum_\xi = \sum_{\xi_1} + \sum_{\xi_2} + \cdots,</mrow>
+        </md>
+        wobei diese Indices gemäß den Ungleichungen
+        <md>
+            <mrow>\eta_0 \leqq \xi_1 \lt \eta_1, \ \eta_1 \leqq \xi_2 \lt \eta_2, \ \ldots</mrow>
+        </md>
+        variieren, also
+        <md>
+            <mrow>\sum_\xi \amp = [f(x_{\eta_1}) - f(x_{\eta_0})] + [f(x_{\eta_2}) - f(x_{\eta_1})] + \cdots</mrow>
+            <mrow>\amp = \lim f(x_{\eta_n}) - f(x_0).</mrow>
+        </md>
+        Da nun die Menge <m>X</m> abgeschlossen war, so ist <m>\lim x_{\eta_n} = x_\eta</m>, und da
+        <m>f(x)</m> stetig sein sollte, <m>\lim f(x_{\eta_n}) = f(x_\eta)</m>, mithin
+        <md>
+            <mrow>\sum_\xi = f(x_\eta) - f(x_0) = f(b) - f(a).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Sei jetzt <m>f(x)</m> eine im Intervall <m>A = (a, b)</m> definierte Funktion, deren
+        <em>sämtliche Differenzenquotienten</em>
+        <md>
+            <mrow>f(\alpha, \beta) = \frac{f(\beta) - f(\alpha)}{\beta - \alpha}</mrow>
+        </md>
+        <em>eine beschränkte Menge bilden</em>; <m>f(x)</m> ist offenbar stetig und von
+        beschränkter Variation.
+        Ihre vier Ableitungen
+        (S. 396<!-- XREF: ch9, page 396 (PDF 410), the four derivatives of a function -->) sind
+        beschränkt und meßbar, also integrabel.
+        Sei etwa
+        <md>
+            <mrow>g(x) = \limsup_{h=0} f(x, x + h) \qquad (h \gt 0)</mrow>
+        </md>
+        die obere rechte Ableitung (<m>g(b)</m> ein beliebiger Wert); wir wollen zeigen, daß
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch10-eq-6-2" number="yes">\int g(x) = f(b) - f(a).</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- page 445 (PDF 459) -->Nach dem Begriff des oberen Limes gibt es für jedes <m>x</m>
+        außer <m>b</m> und jedes positive <m>\varepsilon</m> beliebig kleine (positive) Werte von
+        <m>h</m>, für die
+        <md>
+            <mrow>f(x, x + h) \gt g(x) - \varepsilon,</mrow>
+        </md>
+        während zugleich für alle hinreichend kleinen Werte von <m>h</m>
+        <md>
+            <mrow>f(x, x + h) \lt g(x) + \varepsilon;</mrow>
+        </md>
+        es gibt also beliebig kleine <m>h</m>, die beide Ungleichungen erfüllen.
+    </p>
+
+    <p>
+        Wählen wir die positive Zahl <m>\mu</m> so groß, daß für alle <m>x</m>
+        <md>
+            <!-- The opening bar is not visible in the scan (faded); |g(x)| is read, as the interval (-μ, μ) requires -->
+            <mrow>|g(x)| \lt \mu</mrow>
+        </md>
+        und teilen das Intervall <m>(-\mu, \mu)</m> in <m>n</m> der Einfachheit wegen gleichlange
+        Teilintervalle <m>(y_{i-1}, y_i)</m> mit <m>y_i = -\mu + \dfrac{i}{n} \cdot 2\mu</m>; ist
+        <m>A_i</m> die Menge der Stellen, wo
+        <md>
+            <mrow>y_{i-1} \lt g(x) \leqq y_i, \qquad (i = 1, 2, \ldots, n)</mrow>
+        </md>
+        so ist
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="ch10-eq-6-3" number="yes">\sum y_{i-1} f_1(A_i) \leqq \int g(x) \leqq \sum y_i f_1(A_i).</mrow>
+        </md>
+        Die äußeren Glieder unterscheiden sich wegen
+        <md>
+            <mrow>A = \sum A_i, \quad f_1(A) = \sum f_1(A_i) = b - a</mrow>
+        </md>
+        um <m>\dfrac{2\mu}{n}(b - a)</m>, also um beliebig wenig für hinreichend großes <m>n</m>.
+        Wir schließen ferner jede Menge <m>A_i</m> in ein lineares Gebiet <m>G_i</m> ein mit
+        <md>
+            <mrow>f_1(G_i) \lt f_1(A_i) + \frac{1}{n^2}.</mrow>
+        </md>
+        Ist <m>a \leqq x \lt b</m>, und gehört <m>x</m> zu <m>A_i</m>, so gibt es wegen
+        <m>y_{i-1} \lt g(x) \lt y_{i+1}</m> beliebig kleine positive <m>h</m> derart, daß
+        <m>x + h \leqq b</m> und
+        <md>
+            <mrow>y_{i-1} \lt f(x, x + h) \lt y_{i+1};</mrow>
+        </md>
+        wir wählen unter diesen ein (von <m>x</m> abhängiges) <m>h = h(x)</m> derart, daß das
+        Intervall
+        <md>
+            <mrow>J(x) = \text{Menge der Punkte } u \text{ mit } x \leqq u \lt x + h(x)</mrow>
+        </md>
+        noch dem Gebiet <m>G_i</m> angehört.
+        Den rechten Endpunkt dieses dem Punkte <m>x</m> zugeordneten Intervalls bezeichnen wir noch
+        mit
+        <md>
+            <mrow>\varphi(x) = x + h(x).</mrow>
+        </md>
+        Man kann nun mit einer endlichen oder abzählbaren Menge <em>paarweise fremder</em>
+        Intervalle <m>J(x)</m> das Gesamtintervall in folgender Weise bedecken.
+        Wir weisen gewissen Ordnungszahlen <m>\lt \omega_1</m> Punkte des Intervalls <m>A</m> zu,
+        indem wir durch Induktion definieren: <m>x_0 = a</m> und für <m>\eta \gt 0</m>
+        <md>
+            <mrow>x_\eta = \text{obere Schranke von } \varphi(x_\xi) \text{ für } \xi \lt \eta,</mrow>
+        </md>
+        vorausgesetzt, daß alle <m>x_\xi</m> definiert und <m>\lt b</m> sind.
+        Betrachtungen,
+        <!-- page 446 (PDF 460) -->wie sie dem Leser nun schon geläufig sind, lehren, daß
+        hiermit eine <em>wohlgeordnete abgeschlossene</em> Menge
+        <md>
+            <mrow>X = \{x_0,\ x_1,\ \ldots,\ x_\xi,\ \ldots,\ x_\eta\}</mrow>
+        </md>
+        mit <m>x_0 = a</m> und <m>x_\eta = b</m> definiert wird; ihr Anfang lautet, falls sie
+        unendlich ist,
+        <md>
+            <mrow>x_0 = a,\ x_1 = \varphi(x_0) \gt x_0,\ x_2 = \varphi(x_1) \gt x_1,\ \ldots,\ x_\omega = \lim x_\nu,\ \ldots.</mrow>
+        </md>
+        Für <m>\xi \lt \eta</m> ist <m>J(x_\xi)</m> das wie oben bestimmte Intervall zwischen
+        <m>x_\xi</m> incl. und <m>\varphi(x_\xi) = x_{\xi+1}</m> excl.
+        Bedeutet noch <m>J_i</m> die Summe derjenigen Intervalle <m>J(x_\xi)</m>, deren linke
+        Endpunkte <m>x_\xi</m> zu <m>A_i</m> gehören, so ist
+        <md>
+            <mrow>A - \{b\} = \sum_\xi J(x_\xi) = \sum_i J_i;</mrow>
+        </md>
+        jedes <m>J_i</m> ist als Intervallsumme meßbar und
+        <md>
+            <mrow>\sum f_1(J_i) = b - a.</mrow>
+        </md>
+        Nach Konstruktion ist nun, wenn <m>x_\xi</m> zu <m>A_i</m> gehört,
+        <md>
+            <mrow>y_{i-1} \lt f(x_\xi, x_{\xi+1}) \lt y_{i+1},</mrow>
+            <mrow>y_{i-1}(x_{\xi+1} - x_\xi) \lt f(x_{\xi+1}) - f(x_\xi) \lt y_{i+1}(x_{\xi+1} - x_\xi).</mrow>
+        </md>
+        Also durch Summation über alle <m>\xi \lt \eta</m>, wobei drei absolut konvergente Reihen
+        entstehen, und auf Grund von <xref ref="ch10-eq-6-1"/>
+        <md>
+            <!-- Original: (4) -->
+            <mrow xml:id="ch10-eq-6-4" number="yes">\sum y_{i-1} f_1(J_i) \leqq f(b) - f(a) \leqq \sum y_{i+1} f_1(J_i);</mrow>
+        </md>
+        die äußeren Glieder dieser Ungleichung unterscheiden sich um
+        <m>\dfrac{4\mu}{n} \cdot (b - a)</m>.
+    </p>
+
+    <p>
+        Endlich vergleichen wir noch die linken Glieder in <xref ref="ch10-eq-6-3"/> und
+        <xref ref="ch10-eq-6-4"/> mit einander und mit <m>\sum y_{i-1} f_1(G_i)</m>, wobei zu
+        beachten ist, daß <m>J_i</m> und <m>A_i</m> Teilmengen von <m>G_i</m> sind.
+        Demnach ist
+        <md>
+            <mrow>\left|\sum y_{i-1}[f_1(G_i) - f_1(A_i)]\right| \leqq \mu \cdot \sum [f_1(G_i) - f_1(A_i)] \lt \frac{\mu}{n},</mrow>
+        </md>
+        ebenso
+        <md>
+            <mrow>\left|\sum y_{i-1}[f_1(G_i) - f_1(J_i)]\right| \leqq \mu \cdot \sum [f_1(G_i) - f_1(J_i)] \lt \frac{\mu}{n},</mrow>
+        </md>
+        also
+        <md>
+            <mrow>\left|\sum y_{i-1}[f_1(J_i) - f_1(A_i)]\right| \lt \frac{2\mu}{n}.</mrow>
+        </md>
+        Für hinreichend großes <m>n</m> unterscheiden sich also die sämtlichen in
+        <xref ref="ch10-eq-6-3"/> und <xref ref="ch10-eq-6-4"/> verglichenen Größen beliebig wenig
+        von einander, womit die Gleichung <xref ref="ch10-eq-6-2"/> bewiesen ist.
+    </p>
+
+    <p>
+        Dies gilt natürlich für jede der vier Ableitungen.
+        Also:
+    </p>
+
+    <theorem xml:id="ch10-thm-ableitung-integral">
+        <statement>
+            <p>
+                Ist <m>f(x)</m> eine im Intervall <m>(a, b)</m> definierte Funktion mit beschränkten
+                Differenzenquotienten, <m>g(x)</m> eine ihrer vier Ableitungen, so ist
+                <md>
+                    <mrow>\int\limits_a^b g(x) = f(b) - f(a).</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        <!-- page 447 (PDF 461) -->Für irgend zwei dieser Ableitungen ist
+        <m>\int\limits_a^b \bigl(g_1(x) - g_2(x)\bigr) = 0</m>, und da <em>dies auch für jedes
+        Teilintervall gilt</em>, so ist
+        (<xref ref="ch10-thm-intervallintegrale" text="custom">S. 438</xref>)
+        <m>g_1(x) = g_2(x)</m> bis auf eine Menge vom Maße Null.
+        Je zwei dieser Ableitungen und danach alle vier stimmen bis auf eine Menge vom Maße Null
+        überein; bis auf eine Menge vom Maße Null hat also <m>f(x)</m> eine einzige Ableitung
+        <m>f'(x)</m> oder <em>jede Funktion mit beschränkten Differenzenquotienten ist bis auf
+        eine Menge vom Maße Null differenzierbar</em>.
+    </p>
+
+    <p>
+        Ist <m>f(x)</m> in <m>(a, b)</m> integrabel, so hat ihr Integral
+        <md>
+            <mrow>F(x) = \int\limits_a^x f(x)</mrow>
+        </md>
+        beschränkte Differenzenquotienten, denn
+        <m>F(\alpha, \beta) = \int\limits_\alpha^\beta f(x) : (\beta - \alpha)</m> ist dem Betrage
+        nach höchstens gleich der oberen Schranke von <m>|f(x)|</m> im Gesamtintervall.
+        Ist <m>g(x)</m> eine der Ableitungen von <m>F(x)</m>, so ist
+        <md>
+            <mrow>\int\limits_a^b g(x) = F(b) = \int\limits_a^b f(x),</mrow>
+        </md>
+        und daraus folgt wie oben, daß bis auf eine Menge vom Maße Null <m>f(x)</m> die Ableitung
+        von <m>F(x)</m> ist.
+        <em>Jede integrable oder meßbare (beschränkte) Funktion ist bis auf eine Menge vom Maße
+        Null eine Ableitung, also Limes einer Folge stetiger Funktionen</em>; man vergleiche dies
+        mit den Betrachtungen über <em>Baire</em>sche Funktionen in
+        <xref ref="ch10-subsec-messbare-funktionen" text="custom">§ 4, IV</xref>.
+    </p>
+
+    <p>
+        Diese Sätze gewinnen natürlich noch an Interesse, wenn man sie von den durch Beschränkung
+        auf eigentliche Integrale gebotenen Voraussetzungen befreit.
+        Für den vorletzten Satz über die Differenzierbarkeit einer Funktion mit beschränkten
+        Differenzenquotienten ist diese Verallgemeinerung ohne Herbeiziehung uneigentlicher
+        Integrale möglich und gibt den schönen Satz von <em>Lebesgue</em>:
+    </p>
+
+    <theorem xml:id="ch10-thm-lebesgue-differenzierbar">
+        <statement>
+            <p>
+                Jede stetige Funktion von beschränkter Variation ist bis auf eine Menge vom Maße
+                Null differenzierbar.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Es genügt, dies für die monotonen Funktionen zu beweisen.
+        Ist <m>y = f(x)</m> im Intervall <m>(x_0, x_1)</m> stetig und monoton (nichtabnehmend) mit
+        <m>y' \geqq y</m> für <m>x' \gt x</m>, so ist, mit einer willkürlichen positiven Konstanten
+        <m>\beta</m>,
+        <md>
+            <mrow>t = x + \beta y</mrow>
+        </md>
+        ebenfalls stetig und monoton (wachsend) mit <m>t' \gt t</m> für <m>x' \gt x</m>.
+        Führen wir <m>t</m> als unabhängige Variable ein, so werden <m>x = x(t)</m>,
+        <m>y = y(t)</m>
+        <!-- page 448 (PDF 462) -->Funktionen von <m>t</m> im Intervall <m>(t_0, t_1)</m> mit
+        beschränkten Differenzenquotienten, denn es folgt für zusammengehörige Werte
+        <md>
+            <mrow>t' - t = x' - x + \beta(y' - y),</mrow>
+            <mrow>0 \leqq \frac{x' - x}{t' - t} \leqq 1, \quad 0 \leqq \frac{y' - y}{t' - t} \leqq \frac{1}{\beta}.</mrow>
+        </md>
+        Bis auf eine Menge <m>T_0</m> (von Zahlen <m>t</m>) vom Maße Null sind also <m>x(t)</m>,
+        <m>y(t)</m> gleichzeitig differenzierbar.
+        Ist ferner <m>\xi(t)</m> die untere rechte Ableitung von <m>x(t)</m>, so ist
+        <md>
+            <mrow>x_1 - x_0 = \int\limits_{t_0}^{t_1} \xi(t),</mrow>
+        </md>
+        und bedeutet <m>T_1</m> die Menge der Stellen <m>t</m>, wo <m>\xi(t) = 0</m>, <m>T_2</m> die
+        der übrigen, also <m>(t_0, t_1) = T_1 + T_2</m>, so folgt, weil überall
+        <m>\xi(t) \leqq 1</m>,
+        <md>
+            <mrow>x_1 - x_0 \leqq f_1(T_2) = t_1 - t_0 - f_1(T_1),</mrow>
+        </md>
+        also hat <m>T_1</m> ein Längenmaß
+        <md>
+            <mrow>f_1(T_1) \leqq t_1 - t_0 - (x_1 - x_0) = \beta(y_1 - y_0).</mrow>
+        </md>
+        Bis auf die Menge <m>T = \mathfrak{S}(T_0, T_1)</m> vom Maße <m>\leqq \beta(y_1 - y_0)</m>
+        sind also gleichzeitig die Ableitungen <m>\dfrac{dx}{dt} \gt 0</m> und
+        <m>\dfrac{dy}{dt}</m>, also auch die Ableitung <m>\dfrac{dy}{dx}</m> vorhanden.
+        Der Menge <m>T</m> entspricht als Bild vermöge <m>x = x(t)</m> eine Menge <m>X</m> vom
+        äußeren Maße <m>\varphi_1(X) \leqq f_1(T)</m>, wie man unmittelbar erkennt, wenn man
+        <m>T</m> in ein lineares Gebiet einschließt und beachtet, daß einem <m>t</m>-Intervall stets
+        ein <m>x</m>-Intervall von höchstens derselben Länge <m>x' - x \leqq t' - t</m> entspricht.
+        Die Menge der Stellen <m>x</m>, wo <m>\dfrac{dy}{dx}</m> nicht existiert, ist
+        <m>\subseteq X</m>, hat also ein äußeres Maß <m>\leqq \beta(y_1 - y_0)</m>, also, da
+        <m>\beta</m> beliebig ist, das Maß Null; die monotone Funktion <m>y = f(x)</m> ist bis auf
+        eine Menge vom Maße Null differenzierbar.
+    </p>
+</section>
 </chapter>
