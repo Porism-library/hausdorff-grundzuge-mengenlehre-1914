@@ -1,0 +1,46 @@
+entry: ch8
+decisions:
+  - pdf_page: 279
+    where: "§ 2, proof for L-bar and M-bar: 'Gehört nun erstens x zu L̄, so hat jedes G_m'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "In this scan many commas have lost their tails and look like dots, on nearly every page (PDF 275 'Punkte y. die', PDF 367 'ist. genau zwei' and 'wie ähnlich folgt. einfach'). A full stop before a lower-case continuation in mid-sentence is one of these broken commas. The conventions say a broken mark is read as the mark, with a comment, and the file already has that comment."
+  - pdf_page: 361
+    where: "§ 11, 'Beispiel' beside Fig. 30: 'das in H enthaltene Polygon, 𝔊_1 und 𝔊_2'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The same broken comma as on PDF 279. It is read as a comma, and the comment the conventions ask for is already there."
+  - pdf_page: 275
+    pdf_pages: [275, 291, 361, 367]
+    where: "PDF 275 'Gebiete sein, die'; PDF 291 'Daraus folgt, daß'; PDF 361 'verbinden kann, der bis'; PDF 367 'Querschnitt von G, der zwei'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "At each place the page shows a comma broken down to a dot. The comma reading was right, but the comment the conventions require was missing. Added the comment at all four places; the text is unchanged."
+  - pdf_page: 286
+    where: "§ 3, proof of Theorem V, display 'S ⊆ 𝔖(G_{i_1}, G_{i_2}, …) ⊆ 𝔖_i G_i = S'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The 1 is a subscript type set too high, a slip in placing the type, not a different symbol. The next line prints G_{i_1} correctly. Writing G_{i^1} would turn the slip into a false exponent. The file keeps i_1 and records the raised 1 in a comment."
+  - pdf_page: 366
+    where: "§ 11, paragraph 'Beispiel: Das nicht schraffierte Gebiet (Fig. 34) …'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "The paragraph is set in body type, the same size as the paragraphs around it (and like the 'Beispiel' paragraph on PDF 361). Removed the 'small type begins/ends' comments."
+  - pdf_page: 352
+    where: "§ 11, footnote 2 to 'orientierten': 'x ⩽ y für l_x ⩽ l_y'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The full-size photograph settles it (zooms p352-fn2-leq-sign, p352-fn2-leq-sign2). Both signs in the footnote, in 'x ⩽ y' and in 'l_x ⩽ l_y', are a slanted ⩽: a single lower stroke parallel to the lower arm of the angle. That is a different glyph from the double horizontal bars of ≦. For comparison: the body of the same page prints ≦ with two horizontal bars ('P ≦ J'', 'P' ≦ 𝔇(G, A)', zooms p352-body-leq, p352-body-leq2). The numeric ≦ in footnote type on PDF 314 ('sämtlich ≦ ρ', zoom p314-fn-leqq-sign, 300 dpi) also has two horizontal bars, so the slanted form is not just how ≦ looks in small type. The conventions' rule for \\leqq covers the double-barred sign and does not reach this one. \\leqslant renders what is printed, so the file stays as it is. This decision rests on the printed shape, not on the mathematics."
+summary: "Of the reviewer's five findings, the quiet comma mendings are broken commas, which the conventions read as commas; I only added the missing comments (PDF 275, 291, 361, 367). The raised subscript on PDF 286 was rightly normalised, and the small-type markers on PDF 366 were wrong and are removed. The \\leqslant in the PDF 352 footnote was checked on the archive's full-size photograph: the page really prints a slanted ⩽, unlike the book's double-barred ≦, so the file is right as it stands. The other decisions were made earlier on the 150 dpi page images, without zooms."
