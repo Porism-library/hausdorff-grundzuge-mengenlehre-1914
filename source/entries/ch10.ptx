@@ -1721,7 +1721,7 @@
         </md>
         Es kommt nur noch auf die Bestimmung der <m>\rho</m> und <m>\sigma</m> an.
         Die Ableitung der fraglichen Funktion
-        <m>\varphi(\alpha, \beta, \vartheta)</m><!-- As printed (PDF 438, checked at 600 dpi): Greek α, β, where the function was defined as φ(a, b, ϑ). -->
+        <m>\varphi(a, b, \vartheta)</m><fn xml:id="ch10-corrected-1">The original prints <m>\varphi(\alpha, \beta, \vartheta)</m>, an apparent misprint. The function was defined so, and its derivative follows in <m>a</m> and <m>b</m>.</fn>
         nach <m>\vartheta</m> hat das Zeichen von
         <md>
             <mrow>(a - 1)(b - 1) - (1 + \vartheta)^2,</mrow>
@@ -1880,7 +1880,7 @@
     <p xml:id="ch10-p-konvergente-folge">
         Wir knüpfen daran einige Betrachtungen über eine in <m>A</m> konvergente Folge meßbarer
         Funktionen, deren Limes
-        <m>f(x) = f_n(x)</m><!-- As printed (PDF 441, checked at 600 dpi): "f(x) = f_n(x)", with no "lim". -->
+        <m>f(x) = \lim f_n(x)</m><fn xml:id="ch10-corrected-2">The original prints <m>f(x) = f_n(x)</m>, an apparent misprint. It is the limit of the sequence.</fn>
         also wieder meßbar ist.
         Es sei für ein bestimmtes positives <m>\varepsilon</m>
         <md>
@@ -2778,7 +2778,7 @@
         Schranke <m>\Phi</m> der oberen Summen <m>\sum \mu_i \delta_i</m> und <m>\LoInt f</m> die
         obere Schranke <m>\Psi</m> der unteren Summen <m>\sum \lambda_i \delta_i</m> ist.
         Denn <m>\UpInt f = \int \overline{f}</m> ist die untere Schranke der oberen Summen
-        <m>\sum \overline{\mu}_i \delta_i \geqq \mu_i \delta_i</m><!-- As printed (PDF 456, checked at 600 dpi): no summation sign on the right-hand side. -->,
+        <m>\sum \overline{\mu}_i \delta_i \geqq \sum \mu_i \delta_i</m><fn xml:id="ch10-corrected-3">The original prints <m>\mu_i \delta_i</m> without the sign of summation, an apparent misprint.</fn>,
         also <m>\geqq \Phi</m>, was mit <xref ref="ch10-eq-5-9"/> kombiniert
         <m>\UpInt f = \Phi</m> ergibt; ebenso <m>\LoInt f = \Psi</m>.
     </p>

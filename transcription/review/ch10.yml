@@ -35,4 +35,32 @@ decisions:
     verdict: rejected
     cause: misread
     note: "Zoomed: both relations in the line are plain <, not ≦; the transcription matches the page."
+  - pdf_page: 438
+    where: 'p. 424'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varphi(\alpha, \beta, \vartheta)'
+    corrected: '\varphi(a, b, \vartheta)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 441
+    where: 'p. 427'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>f(x) = f_n(x)</m>'
+    corrected: '<m>f(x) = \lim f_n(x)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 456
+    where: 'p. 442'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum \overline{\mu}_i \delta_i \geqq \mu_i \delta_i'
+    corrected: '\sum \overline{\mu}_i \delta_i \geqq \sum \mu_i \delta_i'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed two sentences on PDF 453 that were wrongly marked as letter-spaced emphasis. Rejected three codex findings: the blotted index on PDF 435 (ε, as the sum needs), the faded opening bar on PDF 459 (kept, with a comment) and the supposed ≦ on PDF 460 (the page prints <)."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

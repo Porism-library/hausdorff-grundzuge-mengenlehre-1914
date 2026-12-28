@@ -14,4 +14,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "Zoomed at 300 dpi: the sign is three lines, a rounded set sign ⊂ over = over ⊃, between the sets A and A_β. The book macro \\subeqsup in main.ptx stacks exactly that, and the source comment records it. The reviewer did not claim an error, and nothing needs changing."
+  - pdf_page: 270
+    where: 'p. 256'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'alle Zahlen von <m>a</m>'
+    corrected: 'alle Zahlen von <m>A</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer made two findings, both about the three-line relation signs. Both signs were zoomed on the page and the transcription matches each of them (\\lesseqgtr on PDF 223, the \\subeqsup macro on PDF 235), so both are rejected and the entry is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

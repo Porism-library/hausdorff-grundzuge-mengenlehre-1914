@@ -43,4 +43,32 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The full-size photograph settles it (zooms p352-fn2-leq-sign, p352-fn2-leq-sign2). Both signs in the footnote, in 'x ⩽ y' and in 'l_x ⩽ l_y', are a slanted ⩽: a single lower stroke parallel to the lower arm of the angle. That is a different glyph from the double horizontal bars of ≦. For comparison: the body of the same page prints ≦ with two horizontal bars ('P ≦ J'', 'P' ≦ 𝔇(G, A)', zooms p352-body-leq, p352-body-leq2). The numeric ≦ in footnote type on PDF 314 ('sämtlich ≦ ρ', zoom p314-fn-leqq-sign, 300 dpi) also has two horizontal bars, so the slanted form is not just how ≦ looks in small type. The conventions' rule for \\leqq covers the double-barred sign and does not reach this one. \\leqslant renders what is printed, so the file stays as it is. This decision rests on the printed shape, not on the mathematics."
+  - pdf_page: 323
+    where: 'p. 309, the inequality'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\alpha u + \beta v \geqq u^a v^\beta'
+    corrected: '\alpha u + \beta v \geqq u^\alpha v^\beta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 323
+    where: 'p. 309, the series'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum u_p^a v_p^\beta'
+    corrected: '\sum u_p^\alpha v_p^\beta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 367
+    where: 'p. 353'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Denn sind <m>G_1, G_2, \ldots</m> diejenigen'
+    corrected: 'Denn sind <m>G_1, G_3, \ldots</m> diejenigen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Of the reviewer's five findings, the quiet comma mendings are broken commas, which the conventions read as commas; I only added the missing comments (PDF 275, 291, 361, 367). The raised subscript on PDF 286 was rightly normalised, and the small-type markers on PDF 366 were wrong and are removed. The \\leqslant in the PDF 352 footnote was checked on the archive's full-size photograph: the page really prints a slanted ⩽, unlike the book's double-barred ≦, so the file is right as it stands. The other decisions were made earlier on the 150 dpi page images, without zooms."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
