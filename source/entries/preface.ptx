@@ -1,7 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Vorwort</title>
+    <!-- page V (PDF 11) -->
     <p>
-        Not yet transcribed (printed pages V-VI).
+        Das vorliegende Werk will ein Lehrbuch und kein Bericht sein:
+        es versucht die Hauptsachen der Mengenlehre ohne Voraussetzung
+        höherer Vorkenntnisse mit vollständig ausgeführten Beweisen darzustellen
+        und verzichtet dafür auf Vollständigkeit des behandelten
+        Stoffes. Hinsichtlich der thematischen Begrenzung, bei der ja
+        übrigens die Mitwirkung subjektiver Gründe nicht auszuschalten ist,
+        habe ich der Mengenlehre selbst vor ihren Anwendungen den Vorzug
+        gegeben; infolgedessen wird man vielleicht finden, daß den geordneten
+        Mengen zuviel und etwa den reellen Funktionen einer
+        reellen Variablen zuwenig Platz eingeräumt worden sei. Was die
+        Tendenz anbelangt, immer zu beweisen und niemals bloß zu referieren,
+        so ist mir die in dem bekannten <em>Voltaireschen</em> Worte bezeichnete
+        Gefahr nicht entgangen; aber in einem Gebiet, wo schlechthin
+        nichts selbstverständlich und das Richtige häufig paradox, das Plausible
+        falsch ist, gibt es außer der lückenlosen Deduktion kaum ein
+        Mittel, sich und den Leser vor Täuschungen zu bewahren. Ich
+        habe, um von dem menschlichen Privileg des Irrtums einen möglichst
+        sparsamen Gebrauch zu machen, nichts ungeprüft übernommen
+        und manches von der Wiedergabe ausgeschlossen, was mir nur auf
+        persönlichen Kredit hin glaubwürdig erschien; aber selbst fertige
+        und im ganzen einwandfreie Darstellungen, die ich meinem Plane
+        einzugliedern hatte, mußte ich häufig einer gründlichen Umarbeitung
+        unterziehen, bis sie sich den mir vorschwebenden Forderungen an
+        Präzision fügten.
     </p>
+    <p>
+        Nach diesem Programm glaube ich, daß das Buch von jedem,
+        der über einige Abstraktion des Denkens verfügt, insbesondere oder
+        außerdem von Studierenden der Mathematik in mittleren Semestern
+        mit Erfolg gelesen werden kann; auf der andern Seite würde ich
+        seinen Zweck für verfehlt halten, wenn ich nicht hoffen dürfte,<!-- The page shows a speck between "hoffen" and "dürfte"; not a mark of the text (PDF 11). -->
+        auch den Fachgenossen manches Neue, mindestens in methodischer
+        <!-- page VI (PDF 12) -->
+        und formaler Hinsicht, zu bieten. Daß man zerstreute Einzelheiten
+        logisch verkettet und systematisiert, bisherige Resultate von unnötig
+        speziellen und komplizierenden Voraussetzungen befreit, einen
+        Fortschritt in Einfachheit und Allgemeinheit anstrebt, ist schließlich
+        das mindeste, was von dem Bearbeiter eines schon behandelten
+        Stoffes verlangt werden kann. Diesen Anforderungen hoffe ich innerhalb
+        gewisser Grenzen entsprochen und dem Gegenstande wenigstens
+        einige neue Seiten abgewonnen zu haben; um zur Rechtfertigung
+        dieses Anspruches nicht nur auf das Buch als Ganzes zu verweisen,
+        mögen hier etwa die symmetrischen Mengen, die Limesbildungen
+        von Mengenfolgen, die Umgebungstheorie der Punktmengen, die
+        systematische Durchführung der Relativbegriffe, die reduziblen Mengen,
+        die Behandlung des Inhalts von Punktmengen erwähnt werden.
+    </p>
+    <p>
+        Die Quellenangaben sind in einen <xref ref="appendix" text="custom">Anhang</xref> verwiesen, der außerdem
+        einige nicht unwesentliche Nachträge bringt. Ich glaubte jene
+        in Grenzen halten zu dürfen, die man in unserem historisch-philologischen
+        Zeitalter entschieden eng finden wird, und zwar nicht nur
+        aus äußeren Gründen, sondern weil auch eine innere Schwierigkeit
+        bestand, Keime und Anregungen, die sich im Laufe der Darstellung
+        bisweilen erheblich umgeformt hatten, nachträglich zu rekonstruieren.
+        Insbesondere sind durch die Axiomatisierung der Punktmengentheorie
+        viele Sätze über lineare Punktmengen so verwandelt, verallgemeinert,
+        zerlegt und in einem andern Zusammenhang wieder verknüpft
+        worden, daß ein einfaches Zitat kein richtiges Bild geben kann.
+    </p>
+    <p>
+        Herr <em>J. O. Müller</em> (Bonn) hat sich der aufopferungsvollen
+        Mühe unterzogen, eine Korrektur des Buches mitzulesen, und Herr
+        <em>W. Blaschke</em> (Prag) den größten Teil der Figuren gezeichnet; beiden
+        Kollegen fühle ich mich zu herzlichem Danke verpflichtet.
+    </p>
+    <!-- Dateline: "Greifswald" is letterspaced on the page, as are the names above (PDF 12). -->
+    <p>
+        <em>Greifswald</em>, 15. März 1914.
+    </p>
+    <!-- Signature: set in bold, flush right, with a closing full stop (PDF 12). -->
+    <attribution>Felix Hausdorff.</attribution>
 </preface>
