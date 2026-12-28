@@ -1,8 +1,2577 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: IX. Abbildungen oder Funktionen -->
+<!-- Original: Neuntes Kapitel. Abbildungen oder Funktionen. -->
 <chapter xml:id="ch9" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Abbildungen oder Funktionen</title>
+
+<!-- page 358 (PDF 372): the chapter begins in mid-page, below the end of Chapter VIII -->
+<!-- Small type: as in Chapters VII and VIII, passages Hausdorff sets in smaller type are marked -->
+<!-- by the comments "small type begins" and "small type ends".                                 -->
+<!-- Spaced-out (gesperrt) type is rendered as <em>; in the statements of theorems, which are     -->
+<!-- spaced throughout, it is left plain, since PreTeXt sets them in italics itself.             -->
+<!-- Original: § 1. Stetige Funktionen. -->
+<section xml:id="ch9-sec-stetige-funktionen">
+    <title>Stetige Funktionen</title>
+
     <p>
-        Not yet transcribed (printed pages 358-399).
+        Der allgemeine Formalismus funktionaler Beziehungen zwischen Mengen ist uns aus
+        <xref ref="ch2-sec-nichteindeutige-funktionen" text="custom">Kap. II, § 4</xref> bekannt;
+        wir beschränken uns hier auf <em>eindeutige</em> Funktionen und deren Umkehrungen.
+        Jedem Punkt <m>x</m> einer Menge <m>A</m> entspreche ein und nur ein Punkt
+        <m>y = f(x)</m>, den wir das <em>Bild</em> von <m>x</m> nennen; damit ist in <m>A</m>
+        <em>eine (eindeutige) Funktion <m>f(x)</m></em> definiert.
+        Die Menge dieser Bilder sei <m>B</m>; jedem Punkt <m>y</m> von <m>B</m> entsprechen ein oder
+        mehrere Punkte <m>x = \varphi(y)</m> von <m>A</m>, deren Bild <m>y</m> ist und die wir
+        <em>Urbilder</em> von <m>y</m> nennen; die inverse Funktion <m>\varphi(y)</m> ist also im
+        allgemeinen mehrdeutig.
+        Ist auch <m>\varphi(y)</m> eindeutig, d. h. hat jeder Punkt <m>y</m> ein einziges Urbild, so
+        heißt jede der beiden Funktionen <em>umkehrbar eindeutig</em> (eineindeutig).
+        Ist <m>P</m> eine beliebige Menge <m>\subseteq A</m>, so bezeichnen wir die Menge
+        <m>F(P)</m> der <em>Bilder aller</em> Punkte von <m>P</m> als das
+        <em>Bild</em><!-- Original: footnote 1 --><fn xml:id="ch9-fn-bildpunkte">Nötigenfalls können die Bilder von Punkten und Mengen als <em>Bildpunkte</em> und <em>Bildmengen</em> unterschieden werden.</fn>
+        von <m>P</m>; ebenso sei, für <m>Q \subseteq B</m>, <m>\Phi(Q)</m> die Menge <em>aller
+        Urbilder aller</em> Punkte von <m>Q</m>, das Urbild von <m>Q</m>.
+        Wir erinnern an die damaligen Formeln:
+        <md>
+            <mrow xml:id="ch9-eq-1-1" number="yes">\Phi\bigl(F(P)\bigr) \supseteq P, \quad F\bigl(\Phi(Q)\bigr) = Q;</mrow>
+        </md>
+        <md>
+            <mrow xml:id="ch9-eq-1-2" number="yes">\left\{ \begin{array}{l} F\bigl(\mathfrak{S}(P_1, P_2, \ldots)\bigr) = \mathfrak{S}\bigl(F(P_1), F(P_2), \ldots\bigr), \\ F\bigl(\mathfrak{D}(P_1, P_2, \ldots)\bigr) \subseteq \mathfrak{D}\bigl(F(P_1), F(P_2), \ldots\bigr), \\ \Phi\bigl(\mathfrak{S}(Q_1, Q_2, \ldots)\bigr) = \mathfrak{S}\bigl(\Phi(Q_1), \Phi(Q_2), \ldots\bigr), \\ \Phi\bigl(\mathfrak{D}(Q_1, Q_2, \ldots)\bigr) = \mathfrak{D}\bigl(\Phi(Q_1), \Phi(Q_2), \ldots\bigr). \end{array} \right.</mrow>
+        </md>
+        Bisweilen ist die ausdrückliche Angabe, daß <m>x</m> die Menge <m>A</m> durchlaufen soll,
+        erwünscht; wir schreiben dann <m>f(x|A)</m> statt <m>f(x)</m>.
+        Läßt man <m>x</m> nur eine Teilmenge <m>A'</m> von <m>A</m> durchlaufen, so ist hiermit eine
+        <em>Teilfunktion</em> <m>f(x|A')</m> aus der Gesamtfunktion ausgesondert.
     </p>
+
+    <!-- page 359 (PDF 373) -->
+    <p>
+        Bekanntlich nennt man eine reelle Funktion <m>f(x)</m> einer reellen Variablen an der Stelle
+        <m>a</m> <em>stetig</em>, wenn sich zu jedem vorgeschriebenen <m>\sigma \gt 0</m> ein
+        <m>\rho \gt 0</m> derart wählen läßt, daß aus <m>|x - a| \lt \rho</m> stets
+        <m>|f(x) - f(a)| \lt \sigma</m> folgt.
+        Diese beiden Ungleichungen definieren die <em>Umgebung</em> <m>U_a</m> des Punktes <m>a</m>
+        mit dem Radius <m>\rho</m> und einen Teil der Umgebung <m>V_b</m> des Punktes
+        <m>b = f(a)</m> mit dem Radius <m>\sigma</m>; die Stetigkeitsforderung besagt also, daß zu
+        gegebenem <m>V_b</m> ein <m>U_a</m> so gewählt werden kann, daß die Bilder aller Punkte von
+        <m>U_a</m> in <m>V_b</m> liegen.
+        Dies nehmen wir ebenfalls zur allgemeinen Definition der Stetigkeit, wobei zunächst also
+        <m>A</m>, <m>B</m> nur als topologische Räume vorausgesetzt zu werden brauchen, in denen die
+        Umgebungsaxiome gelten.
+    </p>
+
+    <!-- Original: "Definition." in spaced type, run in; the whole statement spaced -->
+    <definition xml:id="ch9-def-stetig">
+        <statement>
+            <p>
+                Die Funktion <m>y = f(x)</m> heißt im Punkte <m>a</m> stetig, wenn zu jeder Umgebung
+                <m>V_b</m> des Punktes <m>b = f(a)</m> eine Umgebung <m>U_a</m> des Punktes <m>a</m>
+                existiert, deren Bild in <m>V_b</m> liegt: <m>F(U_a) \subseteq V_b</m>.
+            </p>
+        </statement>
+    </definition>
+
+    <p>
+        Eine prinzipielle Bemerkung ist hier vorauszuschicken: wenn wir <m>A</m>, <m>B</m> selbst als
+        die von <m>x</m>, <m>y</m> durchlaufenen Räume ansehen, so kümmern wir uns nicht um etwaige
+        sonst vorhandene Punkte; <m>U_a</m> bedeutet eine Teilmenge von <m>A</m>, <m>V_b</m> eine von
+        <m>B</m>.
+        Andererseits kann es, z. B. bei Betrachtung mehrerer Funktionen, notwendig werden, <m>A</m>
+        als Teilmenge eines Raumes <m>E_x</m>, <m>B</m> als Teilmenge desselben oder eines andern
+        Raumes <m>E_y</m> aufzufassen, womit unsere gegenwärtige Betrachtung zu einer
+        <em>Relativtheorie</em> bezüglich <m>A</m> und <m>B</m> wird
+        (<xref ref="ch7-sec-relativbegriffe" text="custom">Kap. VII, § 6</xref>); unter <m>U_a</m>
+        ist also dann eine Relativumgebung, d. h. der Durchschnitt einer absoluten (in <m>E_x</m>
+        liegenden) Umgebung mit <m>A</m> zu verstehen, unter einer abgeschlossenen Teilmenge von
+        <m>A</m> eine in <m>A</m> abgeschlossene Menge usw.
+        Um unsere Sätze so zu formulieren, daß sie in dieser Hinsicht keinem Mißverständnis
+        ausgesetzt sind, wollen wir an Stellen, wo es wünschenswert erscheint, den entsprechenden
+        Relativitätsvermerk (in <m>A</m> abgeschlossen usw.) beifügen.
+    </p>
+
+    <p>
+        In einem <em>isolierten</em> Punkt <m>a</m> von <m>A</m> ist jede Funktion stetig, denn es
+        gibt hier eine Umgebung <m>U_a = \{a\}</m>, die aus <m>a</m> allein besteht, und deren Bild
+        <m>\{b\}</m> in jedem <m>V_b</m> liegt.
+        Nur ein Häufungspunkt von <m>A</m> legt also einer daselbst stetigen Funktion eine
+        Beschränkung auf.
+    </p>
+
+    <p>
+        Ist <m>A'</m> eine den Punkt <m>a</m> enthaltende Teilmenge von <m>A</m> und ist die
+        Gesamtfunktion <m>f(x|A)</m> in <m>a</m> stetig, so ist auch die Teilfunktion
+        <m>f(x|A')</m> in <m>a</m> stetig.
+    </p>
+
+    <p>
+        Ist <m>z = g(y)</m> eine in <m>B' \supseteq B</m> definierte Funktion, so ist
+        <md>
+            <mrow>z = h(x) = g\bigl(f(x)\bigr)</mrow>
+        </md>
+        eine in <m>A</m> definierte Funktion; man kann hierbei offenbar <m>B' = B</m> annehmen, da
+        nur die Teilfunktion <m>g(y|B)</m> in Betracht kommt.
+        Ist <!-- page 360 (PDF 374) --><m>f(x)</m> in <m>a</m> und <m>g(y)</m> in <m>b = f(a)</m>
+        stetig, so ist die zusammengesetzte Funktion <m>h(x)</m> in <m>a</m> stetig; denn einer
+        beliebigen Umgebung <m>W_c</m> entspricht eine Umgebung <m>V_b</m> und dieser eine Umgebung
+        <m>U_a</m> derart, daß
+        <md>
+            <mrow>G(V_b) \subseteq W_c, \quad F(U_a) \subseteq V_b, \quad H(U_a) = G\bigl(F(U_a)\bigr) \subseteq W_c.</mrow>
+        </md>
+        Kurz ausgedrückt: eine stetige Funktion einer stetigen Funktion ist wieder eine stetige
+        Funktion.
+    </p>
+
+    <p>
+        Die Stetigkeitsforderung <m>F(U_a) \subseteq V_b</m> ist nach
+        <xref ref="ch9-eq-1-1" text="custom">(1)</xref> mit <m>U_a \subseteq \Phi(V_b)</m>
+        gleichbedeutend; denn aus der ersten Formel folgt
+        <md>
+            <mrow>U_a \subseteq \Phi\bigl(F(U_a)\bigr) \subseteq \Phi(V_b)</mrow>
+        </md>
+        und aus der zweiten <m>F(U_a) \subseteq F\bigl(\Phi(V_b)\bigr) = V_b</m>.
+        Sie besagt in dieser neuen Form, daß das Urbild jeder Umgebung <m>V_b</m> den Punkt <m>a</m>
+        zum inneren Punkt haben soll, oder:
+    </p>
+
+    <!-- Original: I. (spaced type) -->
+    <theorem xml:id="ch9-thm-1-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Die Funktion <m>f(x)</m> ist in <m>a</m> stetig dann und nur dann, wenn jeder
+                Teilmenge <m>Q</m> von <m>B</m>, die den Punkt <m>b = f(a)</m> zum inneren Punkt hat,
+                eine Urbildmenge <m>\Phi(Q)</m> entspricht, die den Punkt <m>a</m> zum inneren Punkt
+                hat.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Umgekehrt läßt sich dies wieder auf folgende Form bringen:
+    </p>
+
+    <!-- Original: II. (spaced type) -->
+    <theorem xml:id="ch9-thm-1-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Die Funktion <m>f(x)</m> ist in <m>a</m> stetig dann und nur dann, wenn jeder
+                Teilmenge <m>P</m> von <m>A</m>, die den Punkt <m>a</m> zum <m>\alpha</m>-Punkt hat,
+                eine Bildmenge <m>F(P)</m> entspricht, die den Punkt <m>b = f(a)</m> zum
+                <m>\alpha</m>-Punkt hat.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Um dies zu beweisen, ist die Gleichwertigkeit der <m>Q</m>-Bedingung in
+        <xref ref="ch9-thm-1-I" text="custom">I</xref> und der <m>P</m>-Bedingung in
+        <xref ref="ch9-thm-1-II" text="custom">II</xref> zu zeigen.
+    </p>
+
+    <p>
+        Ist die <m>Q</m>-Bedingung erfüllt, so sei <m>P</m> eine Menge, die <m>a</m> zum
+        <m>\alpha</m>-Punkt hat.
+        Wir setzen <m>Q = F(P)</m>; nach <xref ref="ch9-eq-1-2" text="custom">(2)</xref> ist
+        <md>
+            <mrow>A = \Phi(B) = \Phi(Q) + \Phi(B - Q)</mrow>
+        </md>
+        und nach <xref ref="ch9-eq-1-1" text="custom">(1)</xref> ist <m>\Phi(Q) \supseteq P</m>,
+        also <m>\Phi(B - Q) \subseteq A - P</m>.
+        Wäre nun <m>b</m> kein <m>\alpha</m>-Punkt von <m>Q</m>, so wäre er innerer Punkt von
+        <m>B - Q</m>, also <m>a</m> innerer Punkt von <m>\Phi(B - Q)</m> oder von <m>A - P</m> und
+        demgemäß kein <m>\alpha</m>-Punkt von <m>P</m>.
+        Also ist <m>b</m> ein <m>\alpha</m>-Punkt von <m>Q</m>; die <m>P</m>-Bedingung folgt aus der
+        <m>Q</m>-Bedingung.
+    </p>
+
+    <p>
+        Ist die <m>P</m>-Bedingung erfüllt, so sei <m>Q</m> eine Menge, die <m>b</m> zum inneren
+        Punkt hat.
+        Wir setzen <m>P = \Phi(Q)</m>, also <m>A - P = \Phi(B - Q)</m> und nach
+        <xref ref="ch9-eq-1-1" text="custom">(1)</xref> wieder <m>F(A - P) = B - Q</m>.
+        Wäre nun <m>a</m> kein innerer Punkt von <m>P</m>, so wäre er <m>\alpha</m>-Punkt von
+        <m>A - P</m>, also <m>b</m> wäre <m>\alpha</m>-Punkt von <m>B - Q</m> und kein innerer Punkt
+        von <m>Q</m>.
+        Also ist <m>a</m> innerer Punkt von <m>P</m>; die <m>Q</m>-Bedingung folgt aus der
+        <m>P</m>-Bedingung.
+    </p>
+
+    <p>
+        Man nennt die Funktion <m>f(x)</m> schlechthin <em>stetig</em> (genauer: in <m>A</m>
+        stetig), wenn sie in allen Punkten von <m>A</m> stetig ist; <m>B</m> heiße dann ein
+        <em>stetiges Bild</em> von <m>A</m>.
+        Dazu ist also notwendig und hinreichend:
+    </p>
+
+    <!-- page 361 (PDF 375) -->
+    <p>
+        nach <xref ref="ch9-thm-1-I" text="custom">I</xref>, daß die Urbilder der inneren Punkte von
+        <m>Q</m> innere Punkte des Urbilds <m>\Phi(Q)</m> seien, für jede Teilmenge <m>Q</m> von
+        <m>B</m>, also
+        <md>
+            <mrow xml:id="ch9-eq-1-3" number="yes">\Phi(Q_i) \subseteq \Phi(Q)_i;</mrow>
+        </md>
+    </p>
+
+    <p>
+        nach <xref ref="ch9-thm-1-II" text="custom">II</xref>, daß die Bilder der
+        <m>\alpha</m>-Punkte von <m>P</m> <m>\alpha</m>-Punkte des Bildes <m>F(P)</m> seien, für jede
+        Teilmenge <m>P</m> von <m>A</m>, also
+        <md>
+            <mrow xml:id="ch9-eq-1-4" number="yes">F(P_\alpha) \subseteq F(P)_\alpha.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Dies gestattet folgende bequemere Formulierung:
+    </p>
+
+    <!-- Original: III. (spaced type) -->
+    <theorem xml:id="ch9-thm-1-III">
+        <title>III</title>
+        <statement>
+            <p>
+                Die Funktion <m>f(x)</m> ist dann und nur dann stetig, wenn jedem Relativgebiet von
+                <m>B</m> als Urbild ein Relativgebiet von <m>A</m>, oder jeder in <m>B</m>
+                abgeschlossenen Menge als Urbild eine in <m>A</m> abgeschlossene Menge entspricht.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Ist nämlich <m>f(x)</m> stetig und <m>Q = Q_i</m> ein Gebiet, so ist
+        <m>\Phi(Q) \subseteq \Phi(Q)_i</m> oder <m>\Phi(Q) = \Phi(Q)_i</m>, also auch <m>\Phi(Q)</m>
+        ein Gebiet.
+        Wenn umgekehrt jedem Gebiet <m>Q</m> ein Gebiet <m>\Phi(Q)</m> entspricht, so ist, für eine
+        beliebige Menge <m>Q</m>, <m>\Phi(Q_i)</m> ein in <m>\Phi(Q)</m> enthaltenes Gebiet, also
+        <m>\Phi(Q_i) \subseteq \Phi(Q)_i</m>, <m>f(x)</m> stetig.
+        Die zweite Form des Satzes folgt durch Komplementbildung wegen
+        <m>\Phi(B - Q) = A - \Phi(Q)</m>, oder aus der Formel
+        <xref ref="ch9-eq-1-4" text="custom">(4)</xref>.
+        Man beachte wohl: die Bedingung lautet nicht so, daß einer in <m>A</m> abgeschlossenen Menge
+        als Bild eine in <m>B</m> abgeschlossene entsprechen soll, sondern umgekehrt.
+    </p>
+
+    <p>
+        Wir geben von dem Satze <xref ref="ch9-thm-1-III" text="custom">III</xref> eine
+        <em>Anwendung auf reelle Funktionen</em> (vgl. auch
+        <xref ref="ch9-sec-funktionenklassen" text="custom">§ 5</xref>).
+        <m>f(x)</m> sei eine reelle, in <m>A</m> stetige Funktion, <m>b</m> eine reelle Zahl und
+        <m>L</m>, <m>M</m>, <m>N</m> seien die Mengen derjenigen Punkte <m>x</m> von <m>A</m>, wo
+        <m>f(x)</m> kleiner, gleich, größer als <m>b</m> ist (<m>A = L + M + N</m>).
+        Dann folgt aus <xref ref="ch9-thm-1-III" text="custom">III</xref>, daß die Mengen <m>M</m>,
+        <m>L + M</m>, <m>M + N</m> in <m>A</m> abgeschlossen sind; denn es ist z. B. <m>L + M</m>
+        das Urbild der Menge derjenigen zu <m>B = F(A)</m> gehörigen reellen Zahlen, die
+        <m>\leqq b</m> sind, und diese Menge ist in <m>B</m> abgeschlossen.
+        Nehmen wir <m>A</m> als den Raum der Punkte <m>x</m> und unterdrücken den
+        Relativitätsvermerk, so sind die obengenannten Mengen (absolut) abgeschlossen, ihre
+        Komplemente <m>L</m>, <m>N</m>, <m>L + N</m> sind
+        Gebiete.<!-- Original: footnote 1 --><fn xml:id="ch9-fn-unstetige">Abgesehen von diesem durch die Stetigkeit von <m>f(x)</m> bedingten Charakter der auftretenden Mengen gilt das Folgende auch für unstetige Funktionen.</fn>
+        Ein Punkt <m>a</m> von <m>M</m>, wo also <m>f(a) = b</m>, heißt eine
+        <em>Konstanzstelle</em> der Funktion, wenn eine Umgebung <m>U_a</m> existiert, wo durchweg
+        <m>f(x) = b</m>, also wenn <m>a</m> innerer Punkt von <m>M</m> ist; die Menge der zu diesem
+        Funktionswerte gehörigen Konstanzstellen ist das Gebiet <m>M_i</m>.
+        Ferner heißt <m>a</m> eine <em>Maximalstelle</em>, wenn eine Umgebung <m>U_a</m> vorhanden
+        ist, in der <m>f(x) \leqq b</m>, aber nicht durchweg <m>f(x) = b</m>; insbesondere eine
+        <em>eigentliche Maximalstelle</em>, wenn eine Umgebung <m>U_a</m> existiert, in der, für
+        <m>x \neq a</m>, <m>f(x) \lt b</m>.
+        Entsprechendes gilt für Minima.
+        Um die <!-- page 362 (PDF 376) -->Mengen dieser (zum Funktionswert <m>b</m> gehörigen) Punkte
+        darzustellen, setzen wir
+        <md>
+            <mrow>L_1 = \mathfrak{D}(M, L_\beta), \quad M_1 = \mathfrak{D}(M, M_\beta), \quad N_1 = \mathfrak{D}(M, N_\beta),</mrow>
+            <mrow>\begin{array}{rcccl} M \amp = L_1 + L_2 \amp = M_1 + M_2 \amp = N_1 + N_2 \amp \\ \amp = L_0 \amp = M_0 \amp = N_0 \amp \end{array}</mrow>
+        </md>
+        und
+        <md>
+            <!-- The middle subscript on the left is printed as an italic u (PDF 376, at 600 dpi), not mu as in M_mu and in the parenthesis; kept as printed -->
+            <mrow>M_{\lambda u \nu} = \mathfrak{D}(L_\lambda, M_\mu, N_\nu) \qquad (\lambda, \mu, \nu = 0, 1, 2).</mrow>
+        </md>
+        Dann ist:
+        <!-- The list is set as a table, the repeated words given by ditto marks (written ,,) as printed -->
+        <md>
+            <mrow>\begin{array}{llllll}
+                M_{122} \amp \text{die} \amp \text{Menge} \amp \text{der} \amp \text{eigentlichen} \amp \text{Maximalstellen,} \\
+                M_{112} \amp \text{,,} \amp \text{,,} \amp \text{,,} \amp \text{uneigentlichen} \amp \text{,,} \\
+                M_{102} \amp \text{,,} \amp \text{,,} \amp \text{,,} \amp \text{sämtlichen} \amp \text{,,} \\
+                M_{221} \amp \text{,,} \amp \text{,,} \amp \text{,,} \amp \text{eigentlichen} \amp \text{Minimalstellen,} \\
+                M_{211} \amp \text{,,} \amp \text{,,} \amp \text{,,} \amp \text{uneigentlichen} \amp \text{,,} \\
+                M_{201} \amp \text{,,} \amp \text{,,} \amp \text{,,} \amp \text{sämtlichen} \amp \text{,,} \\
+                M_{202} \amp \text{,,} \amp \text{,,} \amp \text{,,} \amp \text{Konstanzstellen,} \amp \\
+                M_{101} \amp \text{,,} \amp \text{,,} \amp \text{,,} \amp \text{gewöhnlichen} \amp \text{Stellen,}
+            \end{array}</mrow>
+        </md>
+        <!-- The footnote mark 1 stands after "Konstanzstellen" in the table; PreTeXt allows no footnote inside mathematics, so the note hangs here, after the table -->
+        <fn xml:id="ch9-fn-konstanzstellen">Daß dies mit <m>M_i</m> übereinstimmt, ist leicht zu sehen.</fn>
+        d. h. derer, die weder Maximal- noch Minimal- noch Konstanzstellen sind.
+        In der Tat sind die eigentlichen Maximalstellen diejenigen Punkte von <m>M</m>, die
+        Häufungspunkte von <m>L</m>, aber nicht von <m>M</m> und <m>N</m> sind (die also gleichzeitig
+        zu <m>L_1</m>, <m>M_2</m>, <m>N_2</m> gehören); die uneigentlichen Maximalstellen sind
+        Häufungspunkte von <m>L</m> und <m>M</m>, aber nicht von <m>N</m>; die Maximalstellen
+        überhaupt Häufungspunkte von <m>L</m>, aber nicht von <m>N</m>; die Konstanzstellen
+        Häufungspunkte weder von <m>L</m> noch von <m>N</m>, die gewöhnlichen Stellen Häufungspunkte
+        sowohl von <m>L</m> als auch von <m>N</m>.
+        (Zu den Konstanzstellen werden natürlich auch etwaige in <m>M</m> liegende isolierte Punkte
+        von <m>A</m> gerechnet.)
+        Alle diese Mengen sind <em>Differenzen abgeschlossener Mengen</em>; denn die Mengen mit dem
+        Index 1 sind abgeschlossen (in <m>M</m> oder absolut), die mit dem Index 2 Relativgebiete von
+        <m>M</m>; also ist, wenn wie immer <m>F</m> abgeschlossene Mengen und <m>G</m> Gebiete
+        bedeutet, <m>M_{\lambda\mu\nu}</m> entweder ein <m>F</m> oder von der Form
+        <m>\mathfrak{D}(F, G) = F - F'</m>.
+        Auch die Menge aller <em>Extremalstellen</em>
+        <md>
+            <mrow>M_{102} + M_{201} = \mathfrak{D}(L_1, N_2) + \mathfrak{D}(L_2, N_1) = \mathfrak{S}(L_1, N_1) - \mathfrak{D}(L_1, N_1)</mrow>
+        </md>
+        und noch andere Mengen, die man durch Zusammenfassung der obengenannten bilden kann, sind
+        Differenzen abgeschlossener Mengen.
+    </p>
+
+    <p>
+        Dies alles bezog sich auf einen einzigen Funktionswert <m>b</m>, und die definierten Mengen
+        können natürlich auch teilweise oder sämtlich (wenn <m>M = 0</m>) verschwinden.
+        Nur wenn es wirklich eine Maximalstelle <m>a</m> mit <m>f(a) = b</m> gibt, also
+        <m>M_{102}</m> nicht verschwindet, nennen wir <m>b</m> einen Maximalwert oder ein Maximum der
+        Funktion, und entsprechend einen Konstanzwert, einen eigentlichen Maximalwert usw.
+        <!-- page 363 (PDF 377) -->Nun ist leicht zu sehen, daß die Menge der Maximalwerte der
+        Funktion <em>höchstens abzählbar</em> ist, falls im Raume <m>A</m> das zweite
+        Abzählbarkeitsaxiom gilt.
+        Denn sind <m>b_1</m> und <m>b_2</m> zwei verschiedene Maximalwerte, <m>a_1</m> und
+        <m>a_2</m> zwei zugehörige Maximalstellen und <m>U_{a_1}</m>, <m>U_{a_2}</m> solche
+        Umgebungen von diesen, daß in ihnen resp. <m>f(x) \leqq b_1</m> und
+        <m>f(x) \leqq b_2</m>, so müssen diese Umgebungen verschieden sein, da andernfalls
+        <m>a_1</m> zu <m>U_{a_2}</m> gehören, also <m>b_1 = f(a_1) \leqq b_2</m> und ebenso
+        gleichzeitig <m>b_2 \leqq b_1</m>, also <m>b_1 = b_2</m> sein müßte.
+        Es läßt sich also jedem Maximalwert <m>b</m> eine Umgebung <m>U_a</m> in <m>A</m> so
+        zuordnen, daß verschiedenen Maximalwerten verschiedene Umgebungen entsprechen, und die Menge
+        der <m>b</m> ist höchstens abzählbar.
+        <em>Die Menge aller Maximalstellen</em> von <m>f(x)</m> ist demnach eine Summe von höchstens
+        abzählbar vielen Differenzen abgeschlossener Mengen (in einem metrischen Raume ein
+        <m>F_\sigma</m>), und das gleiche gilt von den eigentlichen Maximalstellen, Konstanzstellen
+        usw.
+        Die Menge der gewöhnlichen Stellen ist, wenn <m>A</m> metrisch ist, ein <m>G_\delta</m>.
+    </p>
+
+    <p>
+        Kehren wir nach diesem Exkurse zur allgemeinen Theorie zurück.
+    </p>
+
+    <!-- Original: IV. (spaced type) -->
+    <theorem xml:id="ch9-thm-1-IV">
+        <title>IV</title>
+        <statement>
+            <p>
+                Das stetige Bild einer zusammenhängenden Menge ist wieder zusammenhängend.
+                Das stetige Bild einer beliebigen Menge hat nicht mehr Komponenten und
+                Quasikomponenten als diese.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Ist <m>f(x)</m> stetig, so muß einer Zerlegung <m>B = Q + Q'</m> in zwei relativ
+        abgeschlossene, nichtverschwindende Teilmengen eine ebensolche
+        <m>A = \Phi(Q) + \Phi(Q') = P + P'</m> entsprechen; ist also <m>A</m> zusammenhängend, d. h.
+        keine solche Zerlegung möglich, so ist auch <m>B</m> zusammenhängend.
+        Da <m>f(x)</m> eine stetige Funktion bleibt, wenn man <m>x</m> nur eine Teilmenge von
+        <m>A</m> durchlaufen läßt, so entspricht jeder zusammenhängenden Menge <m>\subseteq A</m>
+        eine ebensolche <m>\subseteq B</m>; einer Komponente <m>P</m> von <m>A</m> entspricht ein
+        Bild <m>Q = F(P)</m>, das ganz in eine Komponente von <m>B</m> fällt, während natürlich recht
+        wohl mehrere solche Bilder derselben Komponente von <m>B</m> angehören können; die
+        Komponentenzahl von <m>B</m> ist also
+        höchstens<!-- Original: footnote 1 --><fn xml:id="ch9-fn-komponentenzahl">Sie kann natürlich kleiner und insbesondere das stetige Bild einer unzusammenhängenden Menge auch zusammenhängend sein; z. B. wenn <m>f(x)</m> konstant ist, <m>B</m> sich auf einen Punkt reduziert.</fn>
+        gleich der von <m>A</m>.
+        Gehören zwei Punkte <m>q</m>, <m>q'</m> von <m>B</m> verschiedenen Quasikomponenten an,
+        sodaß, bei einer der obigen Zerlegungen <m>B = Q + Q'</m>, <m>q</m> zu <m>Q</m> und
+        <m>q'</m> zu <m>Q'</m> gehört, so gehört jedes Urbild <m>p = \varphi(q)</m> zu <m>P</m> und
+        jedes <m>p' = \varphi(q')</m> zu <m>P'</m>; <m>p</m> und <m>p'</m> gehören zu verschiedenen
+        Quasikomponenten von <m>A</m>.
+        Das Bild einer Quasikomponente von <m>A</m> fällt also in eine Quasikomponente von <m>B</m>;
+        <m>B</m> hat nicht mehr Quasikomponenten als <m>A</m>.
+    </p>
+
+    <!-- page 364 (PDF 378) -->
+    <p>
+        Ein spezieller Fall von <xref ref="ch9-thm-1-IV" text="custom">IV</xref> ist der bekannte
+        Satz, daß eine, in einer zusammenhängenden Menge <m>A</m> (z. B. in einem reellen
+        Zahlenintervall) stetige <em>reelle</em> Funktion <m>f(x)</m> jeden Wert zwischen zweien
+        ihrer Werte annimmt; denn die zusammenhängende Menge <m>B</m> reeller Zahlen hat diese
+        Eigenschaft (S. 259<!-- XREF: ch7, § 9, page 259 (PDF 273), the paragraph after the theorem that an interval of real numbers is connected: a connected set of reals contains every number between two of its points -->).
+    </p>
+
+    <p>
+        Ist <m>f(x)</m> umkehrbar eindeutig und <em>beiderseits stetig</em> (d. h. <m>f(x)</m> und
+        <m>\varphi(y)</m> stetig), so entspricht jeder Komponente von <m>A</m> eine Komponente von
+        <m>B</m> und umgekehrt, ebenso jeder Quasikomponente; beide Mengen haben die gleiche
+        Komponenten- und Quasikomponentenzahl.
+    </p>
+
+    <!-- Original: V. (spaced type) -->
+    <theorem xml:id="ch9-thm-1-V">
+        <title>V</title>
+        <statement>
+            <p>
+                Das stetige Bild einer in sich kompakten Menge ist wieder in sich kompakt.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        <m>A</m> sei kompakt (im Raume <m>A</m>, d. h. in sich; jede unendliche Teilmenge von
+        <m>A</m> hat einen Häufungspunkt in <m>A</m>).
+        Ist <m>Q</m> eine unendliche Teilmenge von <m>B</m>, so betrachten wir von jedem ihrer
+        Punkte <m>q</m> ein einziges Urbild <m>p = \varphi(q)</m>; diese bilden die eineindeutig auf
+        <m>Q</m> bezogene Menge <m>P</m>, wobei <m>Q = F(P)</m>.
+        Nun hat <m>P</m> einen Häufungspunkt <m>a</m>; dieser ist <m>\alpha</m>-Punkt von <m>P</m>
+        und jeder durch Weglassung endlich vieler Punkte daraus entstehenden Teilmenge <m>P'</m>.
+        Nach <xref ref="ch9-thm-1-II" text="custom">II</xref> hat <m>b = f(a)</m> die gleiche
+        Eigenschaft gegenüber <m>Q</m>, ist also Häufungspunkt von <m>Q</m>.
+        (Oder, auf Grund der ursprünglichen Stetigkeitsdefinition: ist <m>V_b</m> beliebig und
+        <m>F(U_a) \subseteq V_b</m>, so liegen in <m>U_a</m> unendlich viele Punkte von <m>P</m>,
+        also in <m>V_b</m> unendlich viele Punkte von <m>Q</m>.)
+        <m>B</m> ist also in sich kompakt.
+    </p>
+
+    <p>
+        Ist z. B. <m>f(x)</m> eine reelle stetige Funktion, <m>A</m> eine in sich kompakte (d. h.
+        abgeschlossene und beschränkte) Menge im euklidischen Raum, so ist <m>B</m> eine in sich
+        kompakte (d. h. abgeschlossene und beschränkte) Menge reeller Zahlen, hat also ein Maximum
+        und ein Minimum (<em>Weierstrass</em>).
+    </p>
+
+    <p>
+        Nehmen wir jetzt für die Räume <m>A</m>, <m>B</m> das <em>erste Abzählbarkeitsaxiom</em>
+        (<xref ref="ch8-sec-erstes-axiom" text="custom">Kap. VIII, § 2</xref>) hinzu, so werden die
+        <m>\alpha</m>-Punkte einer Menge mit den Limites konvergenter Punktfolgen aus dieser Menge
+        identisch, und wir können den bisweilen als <em>Definition</em> der Stetigkeit verwendeten
+        Satz aussprechen:
+    </p>
+
+    <!-- Original: VI. (spaced type) -->
+    <theorem xml:id="ch9-thm-1-VI">
+        <title>VI</title>
+        <statement>
+            <p>
+                Die Funktion <m>f(x)</m> ist in <m>a</m> stetig dann und nur dann, wenn jeder nach
+                <m>a</m> konvergenten Folge von Punkten <m>a_n</m> eine nach <m>b = f(a)</m>
+                konvergente Folge von Bildpunkten <m>b_n = f(a_n)</m> entspricht.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Denn mit dieser Limesbedingung ist auch die in <xref ref="ch9-thm-1-II" text="custom">II</xref>
+        erfüllt; ist andererseits <m>f(x)</m> in <m>a</m> stetig und <m>\lim a_n = a</m>, so ist
+        <m>a</m> ein <m>\alpha</m>-Punkt der Folge <m>a_n</m> und jeder Teilfolge, also <m>b</m>
+        ebenfalls <m>\alpha</m>-Punkt der Folge <m>b_n</m> und jeder Teilfolge, d. h.
+        <m>b = \lim b_n</m> (oder: ist <m>V_b</m> eine <!-- page 365 (PDF 379) -->beliebige Umgebung
+        und <m>F(U_a) \subseteq V_b</m>, so liegen fast alle <m>a_n</m> in <m>U_a</m>, also fast alle
+        <m>b_n</m> in <m>b</m>).<!-- As printed (PDF 379, at 600 dpi): "in b)", an italic b on the line; the sense asks for V_b -->
+    </p>
+
+    <!-- Original: VII. (spaced type) -->
+    <theorem xml:id="ch9-thm-1-VII">
+        <title>VII</title>
+        <statement>
+            <p>
+                Eine in <m>A</m> stetige Funktion <m>f(x)</m> ist bekannt, wenn man die Bilder der
+                Punkte einer in <m>A</m> dichten Teilmenge <m>P</m> kennt.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Denn wegen <m>A = P_\alpha</m> kann man jeden Punkt von <m>A</m> als Limes einer konvergenten
+        Folge von Punkten aus <m>P</m> darstellen (<m>a = \lim p_n</m>); dann ist
+        <m>f(a) = \lim f(p_n)</m> eindeutig bestimmt.
+    </p>
+
+    <p>
+        Z. B. ist eine stetige Funktion einer reellen Variablen durch ihre Werte an den rationalen
+        Stellen bestimmt.
+    </p>
+
+    <p xml:id="ch9-p-maechtigkeit-stetige">
+        Haben <m>A</m> und <m>P</m> die Mächtigkeiten <m>\mathfrak{a}</m>, <m>\mathfrak{p}</m>, und
+        werden alle in <m>A</m> definierten Funktionen <m>f(x)</m> in Betracht gezogen, bei denen
+        <m>f(x)</m> Element einer Menge <m>C</m> von der Mächtigkeit <m>\mathfrak{c}</m> ist, so hat
+        die Gesamtheit dieser Funktionen die Mächtigkeit <m>\mathfrak{c}^\mathfrak{a}</m>, die der
+        stetigen Funktionen aber nur eine Mächtigkeit <m>\leqq \mathfrak{c}^\mathfrak{p}</m> (nicht
+        jede in <m>P</m> definierte Funktion <m>f(x)</m> braucht ja zu einer in <m>A</m> stetigen
+        Funktion erweiterungsfähig zu sein; eine notwendige Bedingung dafür ist jedenfalls, daß
+        <m>f(x)</m> in <m>P</m> stetig sei).
+        In einem Raum <m>A</m> mit abzählbarer dichter Teilmenge hat die Menge aller in <m>A</m>
+        stetigen Funktionen also höchstens die Mächtigkeit <m>\mathfrak{c}^{\aleph_0}</m>.
+        So hat die Menge aller reellen stetigen Funktionen einer reellen Variablen nur die
+        Mächtigkeit <m>\aleph^{\aleph_0} = \aleph</m> (<m>\aleph</m> Mächtigkeit des Kontinuums),
+        die aller Funktionen (selbst solcher, die nur zwei Werte annehmen können) die Mächtigkeit
+        <m>\aleph^\aleph = 2^\aleph \gt \aleph</m>.
+        Stetigkeit ist für Funktionen also eine analoge Beschränkung wie Abgeschlossenheit für
+        Mengen.
+    </p>
+
+    <!-- Original: VIII. (spaced type) -->
+    <theorem xml:id="ch9-thm-1-VIII">
+        <title>VIII</title>
+        <statement>
+            <p>
+                Ist <m>B</m> umkehrbar eindeutiges, stetiges Bild der in sich kompakten Menge
+                <m>A</m>, so ist auch <m>A</m> stetiges Bild von <m>B</m>.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Denn sind <m>y = f(x)</m> und <m>x = \varphi(y)</m> eindeutige Funktionen und <m>A</m>
+        kompakt, so entspricht jeder abgeschlossenen, folglich in sich kompakten Teilmenge <m>P</m>
+        von <m>A</m> nach <xref ref="ch9-thm-1-V" text="custom">V</xref> eine in sich kompakte,
+        folglich abgeschlossene Teilmenge <m>Q</m> von <m>B</m> (vgl. S. 264<!-- XREF: ch8, § 2, page 264 (PDF 278), the paragraph "Aus II folgt auch, daß eine in sich kompakte Menge B ... abgeschlossen ist" -->),
+        und nach <xref ref="ch9-thm-1-III" text="custom">III</xref> ist daher die Funktion
+        <m>\varphi(y)</m> stetig.
+    </p>
+
+    <p>
+        Sind <m>A</m>, <m>B</m> <em>metrische Räume</em>, wie wir von jetzt an voraussetzen, so ist
+        die Bedingung für Stetigkeit in <m>a</m> diese, daß zugleich mit der Entfernung
+        <m>\overline{ax_n}</m> die Entfernung <m>\overline{by_n}</m> der Bilder nach Null konvergiert.
+        Ist dies für jedes <m>a</m> der Fall, so ist die Funktion in <m>A</m> stetig; ist es nicht
+        nur bei festgehaltenem, sondern auch bei variablem <m>a</m> der Fall, d. h. konvergiert mit
+        <m>\overline{a_n x_n}</m> auch <m>\overline{b_n y_n}</m> nach Null, so ist <m>f(x)</m>
+        <em>gleichmäßig stetig</em> (s. unten).
+        Dies trifft ein, wenn man eine Relation der Form
+        <m>\overline{by} \leqq \sigma(\overline{ax})</m> beweisen kann, wo <m>\sigma(\xi)</m> eine
+        <!-- page 366 (PDF 380) -->positive, mit der positiven Variablen <m>\xi</m> nach 0
+        konvergierende Funktion ist, z. B. <m>\sigma(\xi) = \xi</m>, <m>2\xi</m>,
+        <m>\sqrt{\xi}</m> u. dgl.
+    </p>
+
+    <!-- small type begins -->
+    <p>
+        <em>Beispiele.</em>
+        Denken wir uns <m>A</m>, <m>B</m> als Teilmengen metrischer Räume <m>E_x</m>, <m>E_y</m>.
+        Die untere Entfernung <m>y = \delta(x, M)</m> eines Punktes <m>x</m> in <m>A</m> von einer
+        beliebigen nichtverschwindenden Menge <m>M \subseteq E_x</m> ist eine stetige Funktion von
+        <m>x</m>, denn nach <xref ref="ch8-eq-6-4" text="custom">§ 6, (4)</xref><!-- Kap. VIII, § 6, formula (4); the chapter is not named -->
+        ist
+        <md>
+            <mrow>\overline{yy'} = |y' - y| = |\delta(x', M) - \delta(x, M)| \leqq \overline{xx'}.</mrow>
+        </md>
+        Verschiedene frühere Sätze, die sich auf den Fall einer abgeschlossenen kompakten Menge
+        <m>A</m> beziehen, erscheinen hiernach als Spezialfälle von
+        <xref ref="ch9-thm-1-V" text="custom">V</xref>.
+    </p>
+
+    <p>
+        Im euklidischen Raume gibt die <em>senkrechte Projektion</em> einer Menge <m>A</m> auf eine
+        Gerade, Ebene usw. ein stetiges Bild von <m>A</m>, da auch hier
+        <m>\overline{yy'} \leqq \overline{xx'}</m> ist.
+        Jede rechtwinklige Koordinate des Punktes <m>x</m> ist eine stetige Funktion von <m>x</m>.
+    </p>
+
+    <p>
+        Ist <m>y = f(x)</m> stetig und <m>E_y</m> ein <m>n</m>-dimensionaler euklidischer Raum, so
+        werden die Koordinaten von <m>y</m> stetige Funktionen von <m>y</m>, also von <m>x</m>;
+        <m>y = f(x)</m> repräsentiert demnach <m>n</m> reelle stetige Funktionen von <m>x</m>
+        <md>
+            <mrow>y_1 = f_1(x), \ y_2 = f_2(x), \ \ldots, \ y_n = f_n(x).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Ist <m>y = f(x)</m> eine reelle stetige Funktion und <m>E_x</m> ein <m>m</m>-dimensionaler
+        euklidischer Raum, so fassen wir <m>f(x)</m> als Funktion des reellen Zahlenkomplexes
+        <m>x = (x_1, x_2, \ldots, x_m)</m> auf und nennen
+        <md>
+            <mrow>y = f(x_1, x_2, \ldots, x_m)</mrow>
+        </md>
+        eine in <m>A</m> definierte stetige Funktion der reellen Variablen
+        <m>x_1, x_2, \ldots, x_m</m>.
+        Geben wir den Variablen <m>x_2, \ldots, x_m</m> konstante Werte <m>a_2, \ldots, a_m</m>,
+        d. h. betrachten eine der ersten Koordinatenachse parallele Gerade <m>T</m>, so ist, falls
+        auf dieser Punkte von <m>A</m> liegen, <m>f(x_1, a_2, \ldots, a_m)</m> eine in
+        <m>A' = \mathfrak{D}(A, T)</m> definierte stetige Funktion von <m>x_1</m>; die Funktion ist
+        in jeder einzelnen Variablen <em>partiell</em> stetig.
+        Umgekehrt läßt sich aus der Stetigkeit in jeder einzelnen Variablen die totale Stetigkeit
+        nicht erschließen; denn daraus, daß bei geradliniger, den Achsen paralleler Konvergenz von
+        <m>x</m> nach <m>a</m> immer <m>f(x)</m> nach <m>f(a)</m> konvergiert, folgt natürlich
+        keineswegs, daß dies auch bei beliebiger Konvergenz von <m>x</m> nach <m>a</m> der Fall sein
+        wird.
+    </p>
+
+    <p>
+        Eine stetige Funktion <m>y = f(x)</m>, wo <m>E_x</m> <m>m</m>-dimensional und <m>E_y</m>
+        <m>n</m>-dimensional ist, repräsentiert <m>n</m> reelle stetige Funktionen von <m>m</m>
+        reellen Variablen.
+    </p>
+
+    <p>
+        Ist <m>E_x</m> ein <em>Hilbert</em>scher Raum, so erhalten wir stetige Funktionen von
+        abzählbar unendlich vielen reellen Variablen <m>x_1, x_2, \ldots</m>.
+        Aber auch der Fall, daß die Elemente von <m>E_x</m> Punktmengen oder Funktionen sind,
+        subsumiert sich unter unsere allgemeine Betrachtung; sind z. B. die <m>x = x(t)</m> reelle,
+        im Intervall <m>\alpha \leqq t \leqq \beta</m> definierte, stetige Funktionen der
+        <!-- page 367 (PDF 381) -->reellen Variablen <m>t</m> und definiert man
+        (S. 289<!-- XREF: ch8, § 5, page 289 (PDF 303), the distance of two continuous functions defined as the maximum of |x(t) - x'(t)| -->)
+        die Entfernung <m>\overline{xx'}</m> als Maximum von <m>|x(t) - x'(t)|</m>, so ist
+        <md>
+            <mrow>y = f(x) = \int\limits_\alpha^\beta x(t)\,dt</mrow>
+        </md>
+        eine stetige Funktion von <m>x</m>.
+        Denn man hat
+        <md>
+            <mrow>|y - y'| \leqq \int\limits_\alpha^\beta |x(t) - x'(t)|\,dt \leqq \overline{xx'} \cdot (\beta - \alpha),</mrow>
+        </md>
+        mit <m>\overline{xx'}</m> konvergiert also auch <m>\overline{yy'}</m> nach Null.
+    </p>
+    <!-- small type ends -->
+
+    <p>
+        <em>Gleichmäßige Stetigkeit.</em>
+        Sind <m>A</m>, <m>B</m> metrische Räume und <m>y = f(x)</m> eine stetige Funktion, so
+        ermöglicht die Vergleichbarkeit der Umgebungen verschiedener Punkte (nach dem Radius) eine
+        Vergleichung der Stetigkeit in verschiedenen Punkten.
+        Ist <m>\sigma</m> eine vorgegebene positive Zahl, so gibt es für jedes <m>x</m> eine
+        Umgebung <m>U_x</m>, vom Radius <m>\rho_x</m>, deren Bild in die Umgebung <m>V_y</m> vom
+        Radius <m>\sigma</m> fällt.
+        Dieser Radius <m>\rho_x</m> gibt ein Maß für den Grad der Stetigkeit, wenn man so sagen will,
+        im Punkte <m>x</m>: die Stetigkeit in <m>x</m> ist um so größer oder geringer, je größer
+        man, bei vorgeschriebenem <m>\sigma</m>, <m>\rho_x</m> wählen kann oder je kleiner man es
+        wählen muß.
+        Reicht man für alle Punkte <m>x</m> mit einem und demselben <m>\rho_x = \rho</m> aus, und
+        gilt dies für jedes <m>\sigma</m>, so heißt <m>f(x)</m> in <m>A</m> <em>gleichmäßig
+        stetig</em>; auf jedes vorgegebene <m>\sigma \gt 0</m> läßt sich also dann ein
+        <m>\rho \gt 0</m> derart finden, daß aus <m>\overline{xx'} \lt \rho</m> stets
+        <m>\overline{yy'} \lt \sigma</m> folgt, gleichviel welche Punkte <m>x</m>, <m>x'</m> von
+        <m>A</m> man wählen möge.
+        Es gilt der zu <xref ref="ch9-thm-1-VI" text="custom">VI</xref> analoge Satz:
+    </p>
+
+    <!-- Original: IX. (spaced type) -->
+    <theorem xml:id="ch9-thm-1-IX">
+        <title>IX</title>
+        <statement>
+            <p>
+                Die Funktion <m>f(x)</m> ist gleichmäßig stetig dann und nur dann, wenn jeder Folge
+                von Punktpaaren <m>x_n</m>, <m>x_n'</m>, deren Entfernung nach Null konvergiert, eine
+                Folge von Bildpaaren <m>y_n</m>, <m>y_n'</m> entspricht, deren Entfernung nach Null
+                konvergiert.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Es braucht nur bewiesen zu werden, daß diese Bedingung hinreichend ist.
+        Ist <m>f(x)</m> nicht gleichmäßig stetig, so gibt es zu einem gewissen <m>\sigma</m> kein
+        solches <m>\rho</m>, wie oben gefordert, d. h. für dieses <m>\sigma</m> und jedes
+        <m>\rho</m> gibt es mindestens ein Punktpaar <m>\overline{xx'} \lt \rho</m>, für dessen Bild
+        <m>\overline{yy'} \geqq \sigma</m>.
+        Es gibt also für jede natürliche Zahl <m>n</m> ein Punktpaar
+        <m>\overline{x_n x_n'} \lt \frac{1}{n}</m>, <m>\overline{y_n y_n'} \geqq \sigma</m>, und dann
+        ist zwar <m>\lim \overline{x_n x_n'} = 0</m>, hingegen nicht
+        <m>\lim \overline{y_n y_n'} = 0</m>.
+    </p>
+
+    <!-- Original: X. (spaced type) -->
+    <theorem xml:id="ch9-thm-1-X">
+        <title>X</title>
+        <statement>
+            <p>
+                Ist <m>A</m> in sich kompakt, so ist eine in <m>A</m> stetige Funktion gleichmäßig
+                stetig.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Nehmen wir eine Folge von Punktpaaren mit <m>\lim \overline{x_n x_n'} = 0</m>.
+        <!-- page 368 (PDF 382) -->Die Folge der <m>x_n</m> hat einen zu <m>A</m> gehörigen
+        Häufungspunkt <m>x</m>; für eine geeignete Teilfolge natürlicher Zahlen <m>p</m> ist
+        <m>\lim x_p = x</m>, also auch <m>\lim x_p' = x</m>.
+        Für die Bilder gilt dann <m>\lim y_p = \lim y_p' = y</m>,
+        <m>\lim \overline{y_p y_p'} = 0</m>.
+        Die Folge der <m>\overline{y_n y_n'}</m> hat also eine nach Null konvergente Teilfolge, und
+        da von jeder Teilfolge dasselbe gilt, so ist <m>\lim \overline{y_n y_n'} = 0</m>; nach
+        <xref ref="ch9-thm-1-IX" text="custom">IX</xref> ist <m>f(x)</m> in <m>A</m> gleichmäßig
+        stetig.
+    </p>
+
+    <p>
+        Z. B. ist eine in einem abgeschlossenen Zahlenintervall
+        (<m>\alpha \leqq x \leqq \beta</m>) stetige Funktion gleichmäßig stetig, was bekanntlich beim
+        Existenzbeweise des bestimmten Integrals eine Rolle spielt.
+        Die Funktion <m>f(x) = x^2</m> ist in der unbeschränkten Menge der reellen Zahlen, die
+        Funktion <m>f(x) = \frac{1}{x}</m> in dem nicht abgeschlossenen Intervall
+        <m>0 \lt x \leqq 1</m> stetig, aber nicht gleichmäßig.
+    </p>
+
+    <p>
+        Wir sahen (<xref ref="ch9-thm-1-VII" text="custom">VII</xref>), daß eine in <m>A</m> stetige
+        Funktion <m>f(a)</m> durch ihre Werte <m>f(p)</m> in den Punkten einer in <m>A</m> dichten
+        Teilmenge <m>P</m> (<m>P_\alpha = A</m>) bestimmt ist; fragen wir umgekehrt, wann eine in
+        <m>P</m> gegebene Funktion <m>f(p)</m> zu einer in <m>A = P_\alpha</m> stetigen Funktion
+        <m>f(a)</m> erweitert werden kann.
+        Dazu ist <em>notwendig</em>, daß <m>f(p)</m> in <m>P</m> stetig sei; <em>hinreichend</em>,
+        wie wir jetzt zeigen wollen, daß <m>f(p)</m> in <m>P</m> <em>gleichmäßig stetig</em> sei;
+        überdies ist auch diese zweite Bedingung notwendig, falls <m>A</m> in sich kompakt ist, weil
+        dann nach <xref ref="ch9-thm-1-X" text="custom">X</xref> die gesuchte Funktion in <m>A</m>
+        und natürlich in jeder Teilmenge gleichmäßig stetig ist.
+        Um zu zeigen, daß eine in <m>P</m> gleichmäßig stetige Funktion zu einer in <m>A</m> stetigen
+        erweitert werden kann, müssen wir den Raum <m>E_y</m>, in dem die Bildpunkte <m>q = f(p)</m>
+        liegen, als <em>vollständig</em> voraussetzen resp. zuvor zu einem solchen erweitern
+        (S. 315<!-- XREF: ch8, § 8, page 315 (PDF 329), the extension of a metric space to a complete one -->).
+        Ist <m>a = \lim p_n</m> ein beliebiger Punkt von <m>A</m>, so gilt für eine beliebige Folge
+        wachsender natürlicher Zahlen <m>\lambda_1 \lt \lambda_2 \lt \ldots</m>:
+        <m>\lim \overline{p_n p_{\lambda_n}} = 0</m>, also für die Bilder wegen der gleichmäßigen
+        Stetigkeit von <m>f(x)</m> in <m>P</m>: <m>\lim \overline{q_n q_{\lambda_n}} = 0</m>.
+        Die Folge <m>q_n</m> ist also eine Fundamentalfolge und hat nach dem
+        <em>Cauchy</em>schen Theorem im vollständigen Raume <m>E_y</m> einen Limes
+        <m>b = \lim q_n</m>; diesen definieren wir als Bild von <m>a</m>: <m>b = f(a)</m>.
+        Daß damit nur ein einziges <m>f(a)</m> definiert wird, folgt wieder aus der gleichmäßigen
+        Stetigkeit: ist gleichzeitig <m>a = \lim p_n'</m>, so ist
+        <m>\lim \overline{p_n p_n'} = 0</m>, also <m>\lim \overline{q_n q_n'} = 0</m>, also
+        <m>\lim q_n' = \lim q_n</m>.
+        Sollte <m>a = p</m> selbst der Menge <m>P</m> angehören, so ist
+        <m>\lim q_n = q = f(p)</m>, die neue Definition von <m>f(a)</m> stimmt also mit der alten
+        überein.
+        Damit ist also eine in <m>A</m> eindeutige Funktion <m>f(a)</m> definiert, von der
+        <m>f(p)</m> eine Teilfunktion ist.
+        Es bleibt die Stetigkeit von <m>f(a)</m> zu zeigen, d. h. daß für <m>\lim a_m = a</m> auch
+        <m>\lim b_m = b</m> ist.
+        Sei <m>a_m = \lim\limits_n p_{mn}</m>, <m>b_m = \lim\limits_n q_{mn}</m>.
+        Man kann dann, für jedes <m>m</m>, einen (von <m>m</m> abhängigen) Index <m>n</m> so angeben,
+        daß der Punkt <m>p_{mn} = p_m</m> <!-- page 369 (PDF 383) -->und sein Bild
+        <m>q_{mn} = q_m</m> gleichzeitig den Bedingungen
+        <m>\overline{a_m p_m} \lt \frac{1}{m}</m>, <m>\overline{b_m q_m} \lt \frac{1}{m}</m> genügen.
+        Dann ist <m>\lim \overline{a_m p_m} = \lim \overline{b_m q_m} = 0</m>, also
+        <md>
+            <mrow>a = \lim a_m = \lim p_m,</mrow>
+        </md>
+        demzufolge <m>b = \lim q_m = \lim b_m</m>.
+    </p>
+</section>
+
+<!-- Original: § 2. Kurven. Dimensionenzahl. -->
+<section xml:id="ch9-sec-kurven-dimensionenzahl">
+    <title>Kurven. Dimensionenzahl</title>
+
+    <p>
+        Wir setzen <m>A</m>, <m>B</m> als Punktmengen in euklidischen Räumen <m>E_x</m>, <m>E_y</m>
+        voraus.
+        Betrachten wir zunächst das stetige Bild einer <em>Strecke</em> <m>A</m>, die als das reelle
+        Zahlenintervall <m>0 \leqq x \leqq 1</m> angenommen werden kann; <m>y = f(x)</m> sei die
+        stetige Funktion, die bei Spaltung in Koordinaten <m>n</m> reelle in <m>A</m> stetige
+        Funktionen
+        <md>
+            <mrow xml:id="ch9-eq-2-1" number="yes">y_1 = f_1(x), \ \ldots, \ y_n = f_n(x)</mrow>
+        </md>
+        repräsentiert.
+        Das Streckenbild <m>B</m> ist nach den Sätzen von
+        <xref ref="ch9-sec-stetige-funktionen" text="custom">§ 1</xref> eine beschränkte,
+        abgeschlossene, zusammenhängende Menge, die also, falls sie nicht aus einem einzigen Punkt
+        besteht, perfekt ist.
+    </p>
+
+    <p>
+        Man pflegt eine solche Menge als <em>stetige Kurve</em> zu
+        bezeichnen.<!-- Original: footnote 1 --><fn xml:id="ch9-fn-kurve">Wir geben keine Definition des Begriffs Kurve: die Mengen, die herkömmlicherweise diesen Namen führen, sind von so heterogener Beschaffenheit, daß sie unter keinen vernünftigen Sammelbegriff fallen. Es wäre rationell, ebene Punktmengen jedenfalls nur dann Kurven zu nennen, wenn sie keine inneren Punkte haben; das stetige Bild einer Strecke ist dann im allgemeinen keine Kurve.</fn>
+        Aber dieser Begriff umfaßt eine Fülle der Gestalten, die sich von dem
+        elementargeometrischen Bilde einer <q>Kurve</q> himmelweit entfernen.
+        <em>Eine stetige Kurve kann Flächenstücke enthalten</em>: das ist eine der merkwürdigsten
+        Tatsachen der Mengenlehre, deren Entdeckung wir G. <em>Peano</em> verdanken.
+        Wir zeigen (der von D. <em>Hilbert</em> gegebenen geometrischen Darstellung folgend), daß das
+        eindeutige stetige Bild einer Strecke z. B. ein ganzes Quadrat sein kann.
+    </p>
+
+    <p>
+        Es sei <m>B</m> ein Quadrat von der Seitenlänge 1 (hier und im folgenden ist unter einem
+        Quadrat die abgeschlossene Fläche, Inneres und Rand, unter einer Strecke eine abgeschlossene
+        Strecke zu verstehen).
+        Durch Halbierung der Seiten erhalten wir vier Teilquadrate, die wir so numerieren, daß in der
+        Anordnung <m>B_1 \ B_2 \ B_3 \ B_4</m> nebeneinanderstehende Quadrate <em>benachbart</em> sind,
+        d. h. eine Seite gemein haben.
+        Jedes <m>B_i</m> wird wieder durch Seitenhalbierung in vier Quadrate <m>B_{ik}</m> geteilt so,
+        daß bei der lexikographischen Anordnung
+        <md>
+            <mrow>B_{11} \ B_{12} \ B_{13} \ B_{14} \quad B_{21} \ B_{22} \ B_{23} \ B_{24} \quad B_{31} \ B_{32} \ B_{33} \ B_{34} \quad B_{41} \ B_{42} \ B_{43} \ B_{44}</mrow>
+        </md>
+        nebeneinanderstehende Quadrate benachbart sind; jedes <m>B_{ik}</m> wieder
+        <!-- page 370 (PDF 384) -->in vier Quadrate <m>B_{ikl}</m> derart, daß bei der
+        lexikographischen Anordnung der 64 <m>B_{ikl}</m> nebeneinanderstehende Quadrate benachbart
+        sind usw.
+    </p>
+
+    <p>
+        Die Figuren zeigen in der oberen Reihe die Numerierung bei den ersten beiden Teilungen durch
+        hineingesetzte Ziffern, in der unteren Reihe bei den ersten drei Teilungen durch einen die
+        Quadratmittelpunkte verbindenden Streckenzug an.
+    </p>
+
+    <!-- Original: Figs. 41 and 42 side by side, Figs. 43, 44, 45 in a row below them (PDF 384); no captions beyond the labels -->
+    <figure xml:id="ch9-fig-41">
+        <caption/>
+        <image source="ch9-figure-41" width="30%">
+            <description><p>
+                A square divided into four equal quarters, numbered 1 (lower left), 2 (upper left),
+                3 (upper right) and 4 (lower right).
+            </p></description>
+        </image>
+    </figure>
+
+    <figure xml:id="ch9-fig-42">
+        <caption/>
+        <image source="ch9-figure-42" width="28%">
+            <description><p>
+                A square divided into sixteen equal squares, each numbered with two digits. From top
+                to bottom the rows read 22, 23, 32, 33; 21, 24, 31, 34; 14, 13, 42, 41; 11, 12, 43, 44.
+            </p></description>
+        </image>
+    </figure>
+
+    <figure xml:id="ch9-fig-43">
+        <caption/>
+        <image source="ch9-figure-43" width="25%">
+            <description><p>
+                A square divided into four quarters, with a polygonal path joining the centres of the
+                quarters: up from the lower left quarter, across to the upper right, and down to the
+                lower right quarter, ending in an arrow.
+            </p></description>
+        </image>
+    </figure>
+
+    <figure xml:id="ch9-fig-44">
+        <caption/>
+        <image source="ch9-figure-44" width="25%">
+            <description><p>
+                A square divided into sixteen squares, with a polygonal path joining their centres in
+                the order of the numbering of the previous figure, beginning at the lower left square
+                and ending with an arrow at the lower right square.
+            </p></description>
+        </image>
+    </figure>
+
+    <figure xml:id="ch9-fig-45">
+        <caption/>
+        <image source="ch9-figure-45" width="25%">
+            <description><p>
+                A square divided into sixty-four squares, with a polygonal path joining their centres
+                in the order of the third division, beginning at the lower left square and ending with
+                an arrow at the lower right square.
+            </p></description>
+        </image>
+    </figure>
+
+    <p>
+        Daß bei unbegrenzter Fortsetzung des Verfahrens die vorgeschriebene Numerierung immer möglich
+        ist, bedarf kaum eines Nachweises.
+        Wenn von den vier Teilquadraten eines Quadrats <m>Q</m> das erste <m>Q_1</m> vorgeschrieben
+        ist, so sind noch zwei Numerierungen möglich, bei denen <m>Q_4</m> entweder in derselben
+        Horizontal- oder Vertikalreihe wie <m>Q_1</m> liegt; soll damit Anschluß an ein gegebenes
+        Nachbarquadrat <m>R</m> erreicht werden, so ist von diesen beiden Numerierungen nur eine
+        zulässig und damit auch <m>R_1</m> bestimmt.
+        (In den Figuren liegt <m>R</m> rechts neben <m>Q</m>; andernfalls denke man sie sich
+        entsprechend gedreht.)
+        Wir haben also für <m>B_1, B_{11}, B_{111}, \ldots</m> jedesmal die Wahl unter vier und dann
+        noch für <m>B_{44}, B_{444}, \ldots</m> die Wahl unter zwei möglichen Fällen; die ersten
+        Quadrate können links unten, die letzten rechts unten gewählt werden.
+    </p>
+
+    <!-- Original: Fig. 46, set in the middle of the preceding paragraph (PDF 384) -->
+    <figure xml:id="ch9-fig-46">
+        <caption/>
+        <image source="ch9-figure-46" width="60%">
+            <description><p>
+                Four small diagrams side by side. Each shows a square Q, divided into four quarters,
+                with a neighbouring square R to its right, whose lower or upper left quarter is
+                marked. The quarters of Q are numbered: 2, 3 above 1, 4 with 1 in R below; 1, 4 above
+                2, 3 with 1 in R above; 2, 1 above 3, 4 with 1 in R below; 3, 4 above 2, 1 with 1 in R
+                above.
+            </p></description>
+        </image>
+    </figure>
+
+    <!-- page 371 (PDF 385) -->
+    <p>
+        Die Strecke <m>A</m> teilen wir in vier gleiche Teilstrecken
+        <m>A_1 \ A_2 \ A_3 \ A_4</m>, die wir einfach von links nach rechts aufeinander folgen
+        lassen, ebenso jedes <m>A_i</m> von links nach rechts in
+        <m>A_{i1} \ A_{i2} \ A_{i3} \ A_{i4}</m> usw.
+    </p>
+
+    <p>
+        Ist jetzt <m>x</m> ein Punkt von <m>A</m>, und zwar zuerst ein solcher, der nicht zu den
+        Teilpunkten gehört (<m>x</m> also keine dyadisch rationale Zahl zwischen 0 und 1), so gehört
+        <m>x</m> einer bestimmten Strecke <m>A_i</m>, dann einer bestimmten <m>A_{ik}</m>, dann
+        einer bestimmten <m>A_{ikl}</m> an usw.; <m>x</m> bestimmt also eine gewisse Zahlenfolge
+        <m>i, k, l, \ldots</m> aus den Ziffern 1, 2, 3, 4 derart, daß
+        <md>
+            <mrow>\{x\} = \mathfrak{D}(A_i, A_{ik}, A_{ikl}, \ldots);</mrow>
+        </md>
+        denn diese Strecken haben, weil ihre Längen nach 0 konvergieren, nur den einen Punkt
+        <m>x</m> gemein.
+        Die entsprechenden Quadrate <m>B_i, B_{ik}, B_{ikl}, \ldots</m> bilden eine absteigende Folge
+        beschränkter abgeschlossener Mengen, haben also nach dem <em>Cantor</em>schen Satze
+        (S. 230<!-- XREF: ch7, § 4, page 230 (PDF 244), Cantor's theorem on a descending sequence of nonvanishing closed compact sets -->,
+        vgl. auch S. 318<!-- XREF: ch8, § 9, page 318 (PDF 332), the same theorem for complete spaces -->)
+        einen und, weil ihre Seiten nach 0 konvergieren, nur einen Punkt <m>y</m> gemein,
+        <md>
+            <mrow>\{y\} = \mathfrak{D}(B_i, B_{ik}, B_{ikl}, \ldots).</mrow>
+        </md>
+        Diesen Punkt definieren wir als Bild von <m>x</m>, <m>y = f(x)</m>.
+    </p>
+
+    <p>
+        Ist <m>x</m> ein Teilpunkt (also dyadisch rational, excl. 0 und 1, für welche die vorige
+        Betrachtung gilt), so gehört er von einer gewissen Teilung an zu zwei benachbarten Strecken,
+        z. B. der Punkt <m>\frac{3}{16}</m> zu
+        <md>
+            <mrow>A_1, \quad A_{13} \ A_{14}, \quad A_{134} \ A_{141}, \quad A_{1344} \ A_{1411}, \quad A_{13444} \ A_{14111}, \quad \ldots .</mrow>
+        </md>
+        Er liefert dann zwei solche Zahlenfolgen <m>i, k, l, \ldots</m>, von denen die eine mit
+        lauter Vieren, die andere mit lauter Einsen endigt.
+        Trotzdem gibt die obige Bestimmung auch hier nur einen Punkt <m>y</m>, denn die zugehörigen
+        Paare von Quadraten sind benachbart, bilden also Rechtecke, die wieder in absteigender Folge
+        auftreten und wegen ihrer nach 0 konvergierenden Seiten einen einzigen Durchschnittspunkt
+        haben.
+        Die Funktion <m>y = f(x)</m> ist also eindeutig.
+    </p>
+
+    <p>
+        Dabei durchläuft <m>y</m> das ganze Quadrat, denn umgekehrt bestimmt jeder Punkt <m>y</m>
+        mindestens ein ihn enthaltendes <m>B_i, B_{ik}, B_{ikl}, \ldots</m> und danach ein
+        <m>x = \varphi(y)</m>.
+        Indessen ist diese inverse Funktion mehrdeutig, da benachbarten Quadraten nicht immer
+        benachbarte Strecken entsprechen.
+        Eine nähere, ganz einfache Betrachtung zeigt, daß <m>\varphi(y)</m> einen, zwei oder vier
+        Werte haben kann.
+    </p>
+
+    <p>
+        Die Funktion <m>y = f(x)</m> ist <em>stetig</em>: wir zeigen, daß mit <m>\overline{xx'}</m>
+        auch <m>\overline{yy'}</m> nach Null konvergiert.
+        Nehmen wir bereits <m>\overline{xx'} \lt \frac{1}{4}</m> an und wählen die natürliche Zahl
+        <m>n</m> so, daß <m>\frac{1}{4^n} \gt \overline{xx'} \geqq \frac{1}{4^{n+1}}</m>.
+        Bei der <m>n^{\text{ten}}</m> Teilung haben die Teilstrecken die Länge <m>\frac{1}{4^n}</m>,
+        die Strecke <m>(x, x')</m> kann also höchstens mit zwei solchen (benachbarten) Teilstrecken
+        <!-- page 372 (PDF 386) -->Punkte gemein haben, und ihr Bild höchstens mit zwei benachbarten
+        Teilquadraten von der Seitenlänge <m>\frac{1}{2^n}</m>.
+        Folglich ist <m>\overline{yy'}</m> höchstens gleich der Diagonale in einem aus zwei solchen
+        Quadraten gebildeten Rechteck, <m>\overline{yy'} \leqq \frac{\sqrt{5}}{2^n}</m>, also
+        <md>
+            <mrow>\overline{yy'}^{\,2} \leqq \frac{5}{4^n} = \frac{20}{4^{n+1}} \leqq 20 \cdot \overline{xx'}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Damit ist gezeigt, daß das Quadrat stetiges Bild der Strecke sein kann; deuten wir <m>x</m>
+        als Zeit, so kann ein Punkt bei stetiger Bewegung eine Bahn beschreiben, die eine ganze
+        Fläche ausfüllt.<!-- Original: footnote 1 --><fn xml:id="ch9-fn-projektion">Projiziert man das Quadrat auf eine seiner Seiten, so erhält man eine Bewegung, bei der eine Strecke beschrieben, aber jeder ihrer Punkte <m>\aleph</m>-mal durchlaufen wird (<m>\aleph</m> die Mächtigkeit des Kontinuums).</fn>
+    </p>
+
+    <p>
+        Man kann diese Betrachtung dadurch modifizieren, daß man die Quadratseiten statt in 2, in 3
+        oder mehr Teile teilt (Teilung in eine ungerade Anzahl führt sogar zu einer relativ einfachen
+        arithmetischen Darstellung der Funktion <m>f(x)</m>, auf die wir nicht eingehen wollen); auch
+        ist evident, daß man an Stelle des Quadrats den drei- oder mehrdimensionalen
+        <em>Würfel</em> setzen kann.
+    </p>
+
+    <p>
+        Ganz anders liegen die Verhältnisse, wenn wir <m>B</m> als <em>umkehrbar eindeutiges</em>,
+        stetiges Bild der Strecke <m>A</m>
+        voraussetzen.<!-- Original: footnote 2 --><fn xml:id="ch9-fn-gleichungen">Bei den Funktionen <xref ref="ch9-eq-2-1" text="custom">(1)</xref> ist dann zu verlangen, daß die sämtlichen Gleichungen <m>f_1(x') = f_1(x), \ldots, f_n(x') = f_n(x)</m> nur für <m>x' = x</m> zusammen bestehen.</fn>
+        Nach <xref ref="ch9-thm-1-VIII" text="custom">§ 1, VIII</xref> ist dann auch <m>A</m>
+        stetiges Bild von <m>B</m>; jeder zusammenhängenden Teilmenge der einen Menge entspricht
+        eine zusammenhängende Teilmenge der andern.
+        Da <m>A</m> durch Weglassung eines Punktes (mit Ausnahme eines der beiden Endpunkte)
+        unzusammenhängend wird, so gilt dasselbe von <m>B</m>; diese Menge hat also, als Menge in
+        einem mindestens zweidimensionalen Raume betrachtet, keine inneren Punkte
+        (<xref ref="ch8-p-tilgung-innerer-punkt" text="custom">S. 333</xref>).
+        Sie wird als <em>ungeschlossene Jordansche Kurve</em> oder auch als <em>Jordanscher
+        Kurvenbogen</em> bezeichnet; zwei solche Kurvenbögen sind eindeutige stetige Bilder von
+        einander.
+    </p>
+
+    <p>
+        Das eineindeutige stetige Bild <m>B</m> eines Polygons oder
+        Kreises<!-- Original: footnote 3 --><fn xml:id="ch9-fn-periodisch">Die Gleichungen der vorigen Anmerkung dürfen dann nur für <m>x' = x</m> und außerdem für die Intervallendpunkte <m>x = 0</m>, <m>x' = 1</m> zusammen bestehen. Man kann dann in ersichtlicher Weise die Funktionen <m>f_1(x), \ldots, f_n(x)</m> als <em>periodische</em> Funktionen (mit der Periode 1) für alle reellen <m>x</m> fortsetzen; sie müssen überall stetig und für <m>0 \leqq x \lt 1</m> eindeutig umkehrbar sein.</fn>
+        <m>A</m> heißt eine <em>geschlossene Jordansche Kurve</em>; auch hier ist <m>A</m> stetiges
+        Bild von <m>B</m>, und <m>B</m> ist beschränkt.
+        <m>B</m> kann keine lineare Menge sein, da sie sonst schon durch Tilgung <em>eines</em>
+        geeigneten (zwischen zwei andern liegenden) Punktes unzusammenhängend würde;
+        <!-- page 373 (PDF 387) -->sie gehört also einem <m>E_n</m> (<m>n \geqq 2</m>) an.
+        Da <m>B</m> durch Tilgung zweier Punkte unzusammenhängend wird, hat sie keine inneren Punkte.
+        Jeder abgeschlossenen und jeder zusammenhängenden Teilmenge von <m>A</m> entspricht eine
+        ebensolche von <m>B</m> und umgekehrt, und damit sind die Voraussetzungen verwirklicht, auf
+        die wir im Falle der Ebene den Beweis des <em>Jordan</em>schen Satzes
+        (<xref ref="ch8-thm-11-XIV" text="custom">S. 354</xref>) gegründet haben.
+        <em>Für eine in der Ebene <m>E</m> liegende geschlossene Jordansche Kurve <m>B</m> zerfällt
+        also <m>E - B</m> in zwei zusammenhängende Gebiete, deren gemeinsame Grenze <m>B</m>
+        ist.</em>
+    </p>
+
+    <p>
+        Für einen <em>Jordan</em>schen Kurvenbogen <m>B</m> ist <m>E - B</m> ein zusammenhängendes
+        Gebiet mit der Grenze <m>B</m>.
+    </p>
+
+    <p>
+        Wir heben ausdrücklich hervor, daß nicht jede geschlossene Kurve eine <em>Jordan</em>sche
+        ist.
+        Der in der untenstehenden Figur veranschaulichte Streckenzug
+        <md>
+            <!-- The comma after a_2 shows as a semicolon-like mark (PDF 387), a worn comma; read as the comma -->
+            <mrow>S = (a_0, a_1, a_2, a_3, a_4, b_1, c_1, c_2, b_2, b_3, c_3, c_4, b_4, \ldots),</mrow>
+        </md>
+        bestehend aus abzählbar unendlich vielen Strecken, deren Endpunkte die rechtwinkligen
+        Koordinaten haben:
+        <md>
+            <mrow>\begin{array}{lccccccc} \text{Punkt:} \amp a_0 \amp a_1 \amp a_2 \amp a_3 \amp a_4 \amp b_n \amp c_n \\ \text{Abszisse:} \amp 0 \amp 0 \amp 0 \amp 2 \amp 2 \amp \frac{1}{n} \amp \frac{1}{n} \\ \text{Ordinate:} \amp 0 \amp 1 \amp 2 \amp 2 \amp 0 \amp 0 \amp 1 \end{array}</mrow>
+        </md>
+        ist eine geschlossene Kurve; das Innengebiet ist die obere Hälfte vom Innern des Quadrats
+        <m>a_0 \, a_2 \, a_3 \, a_4</m> nebst den nach unten angefügten rechteckigen Zungen (wie
+        <m>c_2 \, b_2 \, b_3 \, c_3</m>), das Außengebiet das Äußere des Quadrats mit den nach oben
+        reichenden Zungen (wie <m>b_1 \, c_1 \, c_2 \, b_2</m>), und jeder Punkt von <m>S</m> ist
+        Grenzpunkt von beiden Gebieten.
+        Aber <m>S</m> ist keine <em>Jordan</em>sche Kurve, da sie nach Tilgung der beiden Punkte
+        <m>a_0</m>, <m>a_1</m> oder, allgemeiner, beliebig vieler Punkte der Strecke
+        <m>T = (a_0, a_1)</m> zusammenhängend bleibt.
+        Denn <m>S - T</m>, der Streckenzug <m>(a_1, a_2, \ldots)</m> ohne den Punkt <m>a_1</m>, ist
+        noch zusammenhängend und hat die Punkte von <m>T</m> zu Häufungspunkten, also ist
+        <m>(S - T)_\alpha = S</m> und jede Menge zwischen <m>S - T</m> und <m>S</m>
+        zusammenhängend.<!-- Original: footnote 1 --><fn xml:id="ch9-fn-erreichbar">Dies steht damit in Beziehung, daß die Punkte der Strecke <m>T</m>, abgesehen von <m>a_1</m>, von dem Innengebiet aus nicht erreichbar sind (S. 347<!-- XREF: ch8, § 11, page 347 (PDF 361), accessibility of boundary points from a region -->). A. <em>Schoenflies</em> hat, allerdings mit einem etwas spezieller erklärten Erreichbarkeitsbegriff, bewiesen, daß eine geschlossene Kurve dann und nur dann eine <em>Jordan</em>sche ist, wenn alle ihre Punkte sowohl vom inneren wie vom äußeren Gebiet aus erreichbar sind.</fn>
+    </p>
+
+    <!-- Original: Fig. 47, set to the right of the preceding paragraph (PDF 387) -->
+    <figure xml:id="ch9-fig-47">
+        <caption/>
+        <image source="ch9-figure-47" width="30%">
+            <description><p>
+                The closed polygonal path S. A square with corners a0 (lower left), a2 (upper left),
+                a3 (upper right) and a4 (lower right), with a1 marked halfway up the left side. From
+                the bottom side rise narrow rectangular tongues, ever thinner and closer together
+                towards the left side, reaching up to the height of a1; their lower corners are
+                b1, b2, b3, b4 and their upper corners c1, c2, c3, c4, from right to left.
+            </p></description>
+        </image>
+    </figure>
+
+    <!-- page 374 (PDF 388) -->
+    <p>
+        Ändert man das Beispiel so ab, daß man <m>c_n</m> die Koordinaten <m>\frac{1}{n}</m>,
+        <m>\frac{1}{n}</m> gibt, so wird <m>S</m> eine <em>Jordan</em>sche Kurve, die man (indem man
+        <m>(b_1, c_1, c_2, b_2)</m> durch <m>(b_1, b_2)</m> usw. ersetzt) umkehrbar eindeutig und
+        stetig auf das Quadrat <m>(a_0, a_2, a_3, a_4, a_0)</m> abbilden kann.
+    </p>
+
+    <!-- Original: Figs. 48 and 49 side by side (PDF 388) -->
+    <figure xml:id="ch9-fig-48">
+        <caption/>
+        <image source="ch9-figure-48" width="30%">
+            <description><p>
+                The modified path: the same square a0, a2, a3, a4, but the tongues rising from the
+                bottom side between b1, b2, b3, b4 now reach only up to the points c1, c2, c3, c4,
+                which lie on a slanting line through a0, so that the tongues grow shorter towards the
+                left.
+            </p></description>
+        </image>
+    </figure>
+
+    <figure xml:id="ch9-fig-49">
+        <caption/>
+        <image source="ch9-figure-49" width="30%">
+            <description><p>
+                The square a0, a2, a3, a4 alone, with the points b1, b2, b3, b4 marked on its bottom
+                side, accumulating towards a0.
+            </p></description>
+        </image>
+    </figure>
+
+    <p>
+        <em>Es gibt Jordansche Kurven und Kurvenbögen, die positives Flächenmaß
+        haben.</em><!-- Original: footnote 1 --><fn xml:id="ch9-fn-flaechenmass">Daß eine <em>Jordan</em>sche Kurve ein Innengebiet mit positivem Flächenmaß begrenzt, versteht sich von selbst; aber hier ist gemeint, daß die Kurve selbst, obwohl ohne innere Punkte, positives Flächenmaß haben kann.</fn>
+        Wir zeigen dies, indem wir durch die <xref ref="ch8-fig-12" text="custom">S. 326</xref>
+        (<xref ref="ch8-fig-12" text="custom">Fig. 12</xref>) konstruierte punkthafte Menge, der man
+        ja positives Flächenmaß geben kann, einen Kurvenbogen legen.
+        In das Quadrat <m>B</m> setzen wir vier, ein Kreuz freilassende Quadrate, die wir jetzt (in
+        der Reihenfolge links unten, links oben, rechts unten, rechts oben) mit
+        <m>B_1, B_3, B_5, B_7</m> bezeichnen; verbinden wir noch den rechten oberen Eckpunkt eines
+        Quadrats mit dem linken unteren des nächsten, so erhalten wir drei Strecken
+        <m>B_2, B_4, B_6</m>, die bis auf die Endpunkte in dem kreuzförmigen Gebiet
+        verlaufen.<!-- Original: footnote 2 --><fn xml:id="ch9-fn-abgeschlossene-strecken">Unter den Strecken sind abgeschlossene Strecken, unter den Quadraten abgeschlossene Quadratflächen verstanden.</fn>
+        Um dies Verfahren fortzusetzen, verabreden wir, daß <m>p, q, r, \ldots</m> die Ziffern
+        <!-- page 375 (PDF 389) -->1, 3, 5, 7 durchlaufen sollen, <m>t</m> die Ziffern 2, 4, 6,
+        endlich <m>i, k, l, \ldots</m> alle Ziffern <m>1, 2, \ldots, 7</m>.
+        In jedes Quadrat <m>B_p</m> werden vier kleinere Quadrate <m>B_{pq}</m>, mit freibleibendem
+        Mittelkreuz, nebst den drei Verbindungsstrecken <m>B_{pt}</m> gesetzt, in jedes Quadrat
+        <m>B_{pq}</m> vier Quadrate <m>B_{pqr}</m> mit den drei Verbindungsstrecken <m>B_{pqt}</m>
+        usw.
+        Außerdem teilen wir jede Strecke <m>B_t</m> in sieben gleiche Teilstrecken <m>B_{tk}</m>, die
+        wir, vom Schnittpunkt mit <m>B_{t-1}</m> nach dem Schnittpunkte mit <m>B_{t+1}</m> zählend,
+        mit <m>B_{t1}, B_{t2}, \ldots, B_{t7}</m> bezeichnen, ebenso jede Strecke <m>B_{pt}</m> und
+        <m>B_{tk}</m> in sieben Strecken <m>B_{ptl}</m> und <m>B_{tkl}</m> usw.
+        Der Durchschnitt
+        <md>
+            <mrow>Y = \mathfrak{D}(\mathfrak{S} B_i, \mathfrak{S} B_{ik}, \mathfrak{S} B_{ikl}, \ldots),</mrow>
+        </md>
+        der die punkthafte perfekte Menge
+        <md>
+            <mrow>\mathfrak{D}(\Sigma B_p, \Sigma B_{pq}, \Sigma B_{pqr}, \ldots)</mrow>
+        </md>
+        umfaßt, ist dann ein <em>Jordan</em>scher Kurvenbogen.
+        Um ihn auf die Einheitsstrecke <m>A</m> abzubilden, teilen wir diese in sieben gleiche
+        Teilstrecken <m>A_i</m> (von links nach rechts: <m>A_1, \ldots, A_7</m>), jede davon wieder in
+        sieben Teilstrecken <m>A_{ik}</m> usw.
+        Nun beachten wir: die Mengen <m>B_i</m> sind paarweise fremd, bis auf zwei lexikographisch
+        benachbarte (<m>B_i</m> und <m>B_{i+1}</m>), die genau einen Punkt gemein haben, ebenso die
+        Mengen <m>B_{ik}</m> bis auf zwei lexikographisch benachbarte (<m>B_{ik}</m> und
+        <m>B_{i(k+1)}</m> oder <m>B_{i7}</m> und <m>B_{(i+1)1}</m>) usw.
+        Bezeichnet man die Diagonalenlänge des Quadrats <m>B</m> mit <m>\frac{\delta}{2}</m>, so
+        sind die Breiten der Mengen <m>B_i, B_{ik}, B_{ikl}, \ldots</m> kleiner als
+        <m>\frac{\delta}{2}, \frac{\delta}{2^2}, \frac{\delta}{2^3}, \ldots</m>.<!-- The commas after B_i and after delta/2^2 are worn (PDF 389); read as commas -->
+        Lassen wir demnach dem Durchschnittspunkt <m>x</m> einer Folge
+        <m>A_i, A_{ik}, A_{ikl}, \ldots</m> den Durchschnittspunkt <m>y</m> der Folge
+        <m>B_i, B_{ik}, B_{ikl}, \ldots</m> als Bild entsprechen, so ist diese Beziehung umkehrbar
+        eindeutig, auch für die Punkte, die zwei solchen, lexikographisch benachbarten Mengenfolgen
+        angehören (z. B. gehört der linke untere Eckpunkt des Quadrats <m>B_3</m> den Mengenfolgen
+        <m>B_2, B_{27}, B_{277}, \ldots</m> und <m>B_3, B_{31}, B_{311}, \ldots</m> an, entspricht
+        also dem linken Endpunkt der Strecke <m>A_3</m>).
+        Schließlich ist die Funktion <m>y = f(x)</m> stetig; denn ist
+        <m>\frac{1}{7^n} \gt \overline{xx'} \geqq \frac{1}{7^{n+1}}</m>, so gehören <m>y, y'</m>
+        einer oder zwei benachbarten Mengen <m>B_{ikl\ldots}</m> mit <m>n</m> Ziffern an, ihre
+        Entfernung ist höchstens gleich der Breitensumme zweier solcher Mengen, also
+        <m>\overline{yy'} \lt \frac{2\delta}{2^n}</m> und
+        <md>
+            <mrow>\overline{yy'}^{\,3} \lt \frac{8\delta^3}{8^n} \lt 56\,\delta^3\, \overline{xx'}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Figs. 50 and 51 side by side, set in the middle of the preceding paragraph (PDF 388) -->
+    <figure xml:id="ch9-fig-50">
+        <caption/>
+        <image source="ch9-figure-50" width="30%">
+            <description><p>
+                A square containing four smaller squares that leave a cross free: B1 lower left, B3
+                upper left, B5 lower right, B7 upper right. Three straight segments B2, B4, B6 run
+                through the cross, each joining the upper right corner of one square to the lower left
+                corner of the next (B1 to B3, B3 to B5, B5 to B7).
+            </p></description>
+        </image>
+    </figure>
+
+    <figure xml:id="ch9-fig-51">
+        <caption/>
+        <image source="ch9-figure-51" width="30%">
+            <description><p>
+                The next step of the construction: in each of the four squares of the previous figure
+                four smaller squares leaving a cross free, joined in the same way by three segments,
+                together with the three segments of the first step.
+            </p></description>
+        </image>
+    </figure>
+
+    <p>
+        Um die Bedeutung des <em>Jordan</em>schen Satzes richtig zu beurteilen, bemerken wir: wenn
+        <em>zwei ganze Ebenen <m>E_x</m>, <m>E_y</m> eindeutige stetige Bilder von einander</em> sind,
+        so ist für diese Abbildung der <em>Jordan</em>sche Satz und noch vieles darüber hinaus eine
+        <!-- page 376 (PDF 390) -->Selbstverständlichkeit.
+        Jeder abgeschlossenen Menge der einen Ebene entspricht eine abgeschlossene der
+        andern,<!-- Original: footnote 1 --><fn xml:id="ch9-fn-abgeschlossene-menge">Daß einer abgeschlossenen Menge <m>\subseteq E_x</m> eine abgeschlossene <m>\subseteq E_y</m> entspricht, folgt aus der Stetigkeit der Funktion <m>\varphi(y)</m> nach <xref ref="ch9-thm-1-III" text="custom">§ 1, III</xref>; aus der Stetigkeit von <m>f(x)</m> würde es nach <xref ref="ch9-thm-1-V" text="custom">§ 1, V</xref> nur für beschränkte abgeschlossene Mengen folgen.</fn>
+        jedem Gebiet der einen ein Gebiet der andern; Zusammenhang und Komponentenzahl bleiben
+        ungeändert.
+        Das Bild eines <m>k</m>-fach zusammenhängenden Gebiets ist ein ebensolches, das Bild einer
+        geschlossenen Kurve wieder eine geschlossene Kurve u. dgl.
+        Dies alles gilt entsprechend auch für umkehrbar eindeutige, beiderseits stetige Abbildung
+        beliebiger euklidischer Räume.
+    </p>
+
+    <p>
+        Viel schwieriger ist es, Sätze von folgendem Charakter zu beweisen: das umkehrbar
+        eindeutige, stetige Bild einer Menge <m>A</m> von gewisser Beschaffenheit ist eine Menge
+        <m>B</m> von gewisser Beschaffenheit; wobei also nur eine in <m>A</m> selbst (nicht in der
+        ganzen Ebene <m>E_x</m>) stetige, eineindeutige Funktion <m>f(x)</m> vorausgesetzt wird und
+        unter Umständen das Problem hinzutritt, auch die Stetigkeit der inversen Funktion
+        <m>\varphi(y)</m> zu beweisen (vgl. den Satz
+        <xref ref="ch9-thm-1-VIII" text="custom">§ 1, VIII</xref> und in diesem Paragraphen den Satz
+        <xref ref="ch9-thm-2-II" text="custom">II</xref>).
+        Von diesem Charakter ist der <em>Jordan</em>sche Satz, der nur eine auf dem Kreise stetige,
+        umkehrbar eindeutige Funktion als gegeben annimmt, und von gleicher Art werden auch die
+        obigen Sätze über Invarianz des Gebietes, des <m>k</m>-fach zusammenhängenden
+        Gebiets,<!-- Original: footnote 2 --><fn xml:id="ch9-fn-unbeschraenkte">Hierbei sind für unbeschränkte Gebiete besondere Vereinbarungen zu treffen.</fn>
+        der geschlossenen Kurve usw., wenn man eben nur diese Mengen selbst, nicht die ganze Ebene,
+        einer eineindeutigen stetigen Abbildung unterwirft.
+        Man pflegt die Betrachtung solcher Eigenschaften und Beziehungen von Punktmengen, die bei
+        umkehrbar eindeutiger und (beiderseits) stetiger Abbildung invariant bleiben, als
+        <em>Analysis situs</em> zu bezeichnen; schreibt man Mengen, die eindeutige stetige Bilder
+        von einander sind, denselben <em>geometrischen Typus</em> zu, genau wie man ähnlich
+        geordneten Mengen denselben Ordnungstypus zuschreibt, so ist Analysis situs die Theorie der
+        geometrischen Typen, deren Aufzählung, Klassifikation usw. ihr obliegt.
+        Aber diese Theorie befindet sich nach unserer Meinung noch durchaus nicht in dem erwünschten
+        Zustande von Einfachheit und Vollständigkeit; wir können hier nicht sehr tief in sie
+        eindringen und werden auch von den oben behaupteten Invarianzen nur einen Teil beweisen,
+        wobei sich Gelegenheit zu Anwendungen des <em>Jordan</em>schen Satzes ergeben wird.
+    </p>
+
+    <p>
+        Die wichtigste dieser Anwendungen ist der Beweis der <em>Invarianz der Dimensionenzahl</em>
+        gegenüber umkehrbar eindeutiger, beiderseits <!-- page 377 (PDF 391) -->stetiger Abbildung.
+        Wir erinnern zunächst daran, daß gerade Linie, Ebene, Raum, Strecke, Quadrat, Würfel usw.
+        von gleicher Mächtigkeit <m>\aleph</m> (der des Kontinuums) sind, also umkehrbar eindeutig
+        auf einander abgebildet werden können.
+        In <xref ref="ch3-sec-maechtigkeiten" text="custom">Kap. III, § 5</xref> haben wir eine
+        solche (im Prinzip von G. <em>Cantor</em> herrührende) Abbildung des Quadrats
+        (<m>0 \lt x, y \leqq 1</m>) auf die Strecke (<m>0 \lt z \leqq 1</m>) mit Hilfe der Formeln
+        <md>
+            <mrow>z = [c_1, c_2, c_3, c_4, \ldots] = (\tfrac{1}{2})^{c_1} + (\tfrac{1}{2})^{c_1 + c_2} + (\tfrac{1}{2})^{c_1 + c_2 + c_3} + \ldots,</mrow>
+            <mrow>x = [c_1, c_3, c_5, \ldots], \quad y = [c_2, c_4, c_6, \ldots]</mrow>
+        </md>
+        angegeben.
+        Aber diese Funktionen <m>x = f(z)</m>, <m>y = g(z)</m>, <m>z = \varphi(x, y)</m> sind keineswegs
+        stetig.
+        Z. B. für <m>z_0 = \frac{1}{2} = [2, 1, 1, 1, \ldots]</m> wird <m>x_0 = \frac{1}{2}</m>,
+        <m>y_0 = 1</m>.
+        Für <m>z \gt \frac{1}{2}</m>, <m>z = [1, c_2, c_3, \ldots]</m> wird
+        <m>x = [1, c_3, c_5, \ldots]</m>, <m>y = [c_2, c_4, c_6, \ldots]</m>.
+        Läßt man hier <m>z</m> abnehmend nach <m>\frac{1}{2}</m> konvergieren, so wächst <m>c_2</m>
+        über alle Grenzen, während <m>c_3, c_4, \ldots</m> ganz beliebig variieren können; dabei
+        konvergiert <m>y</m> nach 0, während <m>x</m> beliebig zwischen <m>\frac{1}{2}</m> (exkl.)
+        und 1 (inkl.) oszillieren kann, beide Funktionen sind an der Stelle <m>z = \frac{1}{2}</m>
+        unstetig.
+        Ähnliches wiederholt sich in jedem noch so kleinen Intervall für <m>z</m> und gilt auch für
+        die inverse Funktion <m>z = \varphi(x, y)</m>.
+    </p>
+
+    <p>
+        Andererseits zeigt die <em>Peano</em>sche Kurve, daß das Quadrat sogar eindeutiges, stetiges
+        Bild der Strecke sein kann; hier war aber die inverse Funktion nicht eindeutig.
+        Die <em>Cantor</em>sche und die <em>Peano</em>sche Abbildung zusammen legen die Vermutung
+        nahe, daß der ins Schwanken geratene Dimensionsbegriff sich wieder herstellen werde, wenn man
+        umkehrbar eindeutige, beiderseits stetige Abbildung verlangt.
+        Wir formulieren diese Vermutung präziser in dem folgenden Satz von der <em>Invarianz der
+        Dimensionenzahl</em>:
+    </p>
+
+    <!-- Original: I. (spaced type) -->
+    <theorem xml:id="ch9-thm-2-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Die Menge <m>A</m> gehöre einem <m>m</m>-dimensionalen euklidischen Raume an, die
+                Menge <m>B</m> einem <m>n</m>-dimensionalen (<m>n \gt m</m>) und habe innere Punkte.
+                Wenn dann <m>A</m> und <m>B</m> umkehrbar eindeutig auf einander abgebildet sind, so
+                ist jedenfalls <m>A</m> kein stetiges Bild von <m>B</m>.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Unsere Hilfsmittel setzen uns nur in den Stand, den Satz für die niedrigsten Fälle
+        <m>m = 1</m> und <m>m = 2</m> zu beweisen.
+    </p>
+
+    <p>
+        Für <m>m = 1</m> ist <m>A</m> eine lineare Menge oder eine Menge reeller Zahlen.
+        Seien <m>b, b_1, b_2</m> drei innere Punkte von <m>B</m> und <m>a, a_1, a_2</m> ihre Bilder;
+        der Größe nach sei <m>a_1 \lt a \lt a_2</m>.
+        Die Menge <m>B - \{b\}</m> ist noch zusammenhängend, die Menge <m>A - \{a\}</m> aber nicht,
+        also kann <m>A</m> nicht stetiges Bild von <m>B</m> sein.
+    </p>
+
+    <p>
+        Für <m>m = 2</m> ist <m>A</m> eine ebene Menge.
+        Betrachten wir einen inneren Punkt von <m>B</m> und eine in <m>B</m> enthaltene Umgebung
+        desselben; indem wir uns auf die Betrachtung dieser beschränken, können wir <m>B</m> selber als
+        Inneres einer drei- oder mehrdimensionalen Kugel <!-- page 378 (PDF 392) -->annehmen.
+        Indem wir <m>B</m> etwa mit einer Schar paralleler Ebenen schneiden, können wir
+        <em>unabzählbar</em> viele in <m>B</m> liegende, einander nicht treffende Kreislinien
+        <m>Q, Q_1, Q_2, \ldots</m> angeben.
+        Ihre Bilder <m>P, P_1, P_2, \ldots</m> würden, wenn <m>A</m> stetiges Bild von <m>B</m> wäre,
+        unabzählbar viele paarweise fremde <em>Jordan</em>sche Kurven einer Ebene sein.
+        Es ist unmöglich, daß keine von ihnen die übrigen trenne
+        (S. 346<!-- XREF: ch8, § 11, page 346 (PDF 360), the paragraph "Es ist leicht einzusehen ...": a set of pairwise disjoint closed curves none of which separates the others is at most countable -->);
+        möge also etwa <m>P_1</m> im Innern und <m>P_2</m> im Äußern von <m>P</m> liegen.
+        Die Menge <m>B - Q</m> ist offenbar noch zusammenhängend, die Menge <m>A - P</m> aber nicht,
+        denn sie zerfällt in zwei nichtverschwindende Relativgebiete <m>A_1</m> (Menge ihrer Punkte im
+        Innern von <m>P</m>) und <m>A_2</m> (Menge ihrer Punkte im Äußern von <m>P</m>).
+        Also kann <m>A</m> nicht stetiges Bild von <m>B</m> sein.
+    </p>
+
+    <p>
+        Die Übertragung dieses Beweises auf <m>m \gt 2</m> würde von der Übertragung des
+        <em>Jordan</em>schen Satzes auf den <m>m</m>-dimensionalen Raum abhängen.
+        Wir verweisen den Leser in dieser Hinsicht auf die Arbeiten von L. E. J. <em>Brouwer</em>.
+    </p>
+
+    <p>
+        Daß, unter den Voraussetzungen von <xref ref="ch9-thm-2-I" text="custom">I</xref>, <m>B</m>
+        sehr wohl stetiges Bild von <m>A</m> sein kann, zeigt eine leichte Modifikation der
+        <em>Peano</em>schen Abbildung.
+        Behält man dort von den Urbildern <m>a = \varphi(b)</m> eines Quadratpunktes <m>b</m> nur ein
+        einziges bei, so wird das Quadrat <m>B</m> stetiges und umkehrbar eindeutiges Bild einer
+        gewissen linearen Punktmenge <m>A'</m>.
+    </p>
+
+    <p>
+        Ist, unter den Voraussetzungen von <xref ref="ch9-thm-2-I" text="custom">I</xref>, <m>A</m>
+        abgeschlossen und beschränkt, so kann auch <m>B</m> kein stetiges Bild von <m>A</m> sein, da
+        nach <xref ref="ch9-thm-1-VIII" text="custom">§ 1, VIII</xref> sonst auch <m>A</m> stetiges
+        Bild von <m>B</m> wäre.
+        Bei eineindeutiger Abbildung der Strecke auf das Quadrat (beide abgeschlossen gedacht) ist
+        also keine Menge stetiges Bild der andern.
+    </p>
+
+    <p>
+        Um in der Theorie der Abbildung ebener Punktmengen noch einen Schritt weiterzugehen,
+        betrachten wir eine abgeschlossene <em>Kreisfläche</em> mit dem Mittelpunkt <m>a</m> und dem
+        Radius <m>\tau</m>, die umkehrbar eindeutig und stetig auf eine ebene Punktmenge abgebildet
+        wird.
+        <m>P_\rho</m> sei die <em>Kreislinie</em> mit dem Mittelpunkt <m>a</m> und dem Radius
+        <m>\rho \leqq \tau</m>; ihr Bild ist eine <em>Jordan</em>sche Kurve <m>Q_\rho = F(P_\rho)</m>,
+        die wegen der Stetigkeit für hinlänglich kleines <m>\rho</m> in beliebiger Nähe des
+        Bildpunktes <m>b = f(a)</m> verläuft: wir schließen daraus, daß <m>Q_\tau</m> für hinlänglich
+        kleines <m>\rho \lt \delta</m> außerhalb (im Außengebiet) von <m>Q_\rho</m>
+        liegt.<!-- Original: footnote 1 --><fn xml:id="ch9-fn-kleiner-kreis">Man ziehe um <m>b</m> als Mittelpunkt einen kleinen Kreis, außerhalb dessen <m>Q_\tau</m> liegt; <m>Q_\rho</m> liegt aber schließlich innerhalb dieses Kreises.</fn>
+        Andererseits dürfen, für <m>\rho \lt \sigma \lt \tau</m>, <m>Q_\sigma</m> und <m>Q_\tau</m>
+        durch <m>Q_\rho</m> nicht getrennt werden; denn <m>P_\sigma</m> und <m>P_\tau</m> lassen sich
+        durch eine zusammenhängende Menge (etwa das Stück eines Radius) verbinden, die <m>P_\rho</m>
+        nicht trifft, und dasselbe gilt für ihre Bilder.
+        <m>Q_\sigma</m> und <m>Q_\tau</m> liegen also auf derselben Seite von <m>Q_\rho</m>, beide
+        außerhalb oder beide innerhalb; <!-- page 379 (PDF 393) -->für
+        <m>\rho \lt \sigma \lt \delta</m> liegt also auch <m>Q_\sigma</m> außerhalb <m>Q_\rho</m>.
+        Aus demselben Grunde liegen <m>b</m> und <m>Q_\rho</m> auf derselben Seite von
+        <m>Q_\sigma</m>.
+        Läge nun <m>b</m> außerhalb aller jener <em>Jordan</em>schen Kurven, so würde auch
+        <m>Q_\rho</m> außerhalb <m>Q_\sigma</m> liegen, und wir hätten unabzählbar viele
+        <em>Jordan</em>sche Kurven, deren jede außerhalb der übrigen liegt; da dies nicht sein darf
+        (S. 346<!-- XREF: ch8, § 11, page 346 (PDF 360), the paragraph "Es ist leicht einzusehen ...": a set of pairwise disjoint closed curves none of which separates the others is at most countable -->),
+        so muß es <em>mindestens ein <m>Q_\rho</m> geben, innerhalb dessen <m>b</m> liegt</em>.
+        Wenn wir bei dieser Überlegung <m>\tau</m> durch einen kleineren Wert ersetzen, so sieht man,
+        daß es solche <m>Q_\rho</m> mit beliebig kleinem <m>\rho</m> gibt.
+    </p>
+
+    <p>
+        Nach dieser Vorbetrachtung zeigen wir, daß die <em>inneren</em> Punkte einer solchen
+        Kreisfläche auf innere Punkte der Bildmenge abgebildet werden.
+        Mit etwas geänderter Bezeichnung sei <m>A = P + M</m> eine Kreisfläche, <m>P</m> die sie
+        begrenzende Kreislinie, <m>M</m> das Innere; durch eine in <m>A</m> stetige, umkehrbar
+        eindeutige Funktion <m>f(x)</m> erhalte man daraus die ebenen Punktmengen
+        <md>
+            <mrow>B = F(A), \quad Q = F(P), \quad N = F(M); \qquad B = Q + N.</mrow>
+        </md>
+        <m>B</m> ist beschränkt und abgeschlossen, ihr Rand <m>B_r</m> die Grenze des Gebietes
+        <m>E - B = G + G' + \ldots</m>, dessen Komponenten wir hiermit ersichtlich machen; werden deren
+        Grenzen mit <m>H, H', \ldots</m> bezeichnet und <m>S = \mathfrak{S}(H, H', \ldots)</m> gesetzt,
+        so ist (S. 332<!-- XREF: ch8, § 10, page 332 (PDF 346), the boundary of a set as the closure of the sum of the boundaries of the components of its complement -->)
+        <m>B_r = S_\alpha</m>.
+        Wir zeigen zunächst, daß <m>N</m> und <m>H</m> keinen Punkt gemein haben.
+        Wäre <m>b = f(a)</m> ein solcher Punkt, also <m>a</m> ein Punkt von <m>M</m>, so betrachte man
+        eine in <m>M</m> enthaltene abgeschlossene Kreisfläche mit dem Mittelpunkt <m>a</m> und die in
+        ihr verlaufenden konzentrischen Kreise <m>P_\rho</m>; unter deren Bildern gibt es, nach der
+        zuvor angestellten Überlegung, eine beliebig nahe an <m>b</m> verlaufende, der Menge <m>N</m>
+        angehörige <em>Jordan</em>sche Kurve <m>Q_\rho</m>, die <m>b</m> im Innern enthält.
+        Da <m>b</m> Häufungspunkt des zusammenhängenden Gebietes <m>G</m> ist und man <m>\rho</m> so
+        klein wählen kann, daß <m>G</m> nicht mehr innerhalb <m>Q_\rho</m> liegt, während doch gewiß
+        Punkte von <m>G</m> innerhalb <m>Q_\rho</m> liegen, so müßte <m>G</m> die Kurve <m>Q_\rho</m>
+        treffen, was wegen <m>Q_\rho \subseteq N \subseteq B</m> ein Widerspruch ist.
+        Also haben <m>H</m> und <m>N</m> keinen Punkt gemein, und da <m>H</m> dem Rande von
+        <m>B = Q + N</m> angehört, ist <m>H \subseteq Q</m>.
+        Dasselbe gilt für <m>H', H'', \ldots</m>, also folgt <m>S \subseteq Q</m>,
+        <m>S_\alpha \subseteq Q</m> (<m>Q</m> ist abgeschlossen), <m>B_r \subseteq Q</m> und
+        <m>B_i \supseteq N</m>, die Punkte von <m>N</m> oder die Bildpunkte des Kreisinnern sind
+        innere Punkte des Bildes <m>B</m>.
+    </p>
+
+    <!-- Original: Fig. 52, set to the right of the preceding paragraph (PDF 393) -->
+    <figure xml:id="ch9-fig-52">
+        <caption/>
+        <image source="ch9-figure-52" width="25%">
+            <description><p>
+                A circle labelled Q with subscript rho around a point b; b lies on the curved
+                boundary of a shaded region G, which cuts across the right part of the circle.
+            </p></description>
+        </image>
+    </figure>
+
+    <p>
+        Hieraus folgt unmittelbar:
+    </p>
+
+    <!-- Original: II. (Satz von E. Jürgens.) (spaced type) -->
+    <theorem xml:id="ch9-thm-2-II">
+        <title>II (Satz von E. Jürgens)</title>
+        <statement>
+            <p>
+                Ist die ebene Punktmenge <m>B</m> umkehrbar eindeutiges, stetiges Bild des ebenen
+                Gebietes <m>A</m>, so ist auch <m>B</m> ein Gebiet und <m>A</m> stetiges Bild von
+                <m>B</m>.
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- page 380 (PDF 394) -->
+    <p>
+        Denn umgibt man einen beliebigen Punkt <m>a</m> von <m>A</m> mit einer abgeschlossenen
+        Kreisfläche <m>A' \subseteq A</m>, so wird sein Bildpunkt <m>b</m> innerer Punkt von
+        <m>B'</m>, also auch von <m>B</m>.
+        Da nun auch jedem Relativgebiet von <m>A</m> (nämlich jedem Gebiet <m>\subseteq A</m>) wieder
+        ein Relativgebiet von <m>B</m> entspricht, so ist nach
+        <xref ref="ch9-thm-1-III" text="custom">§ 1, III</xref> auch <m>A</m> stetiges Bild von
+        <m>B</m>.
+    </p>
+
+    <p>
+        Im Anschluß daran läßt sich leicht die Invarianz gewisser anderer Figuren feststellen, z. B.:
+        <em>eine Jordansche Kurve und ihr Inneres geht bei umkehrbar eindeutiger, stetiger Abbildung
+        (auf eine ebene Punktmenge) wieder in eine Jordansche Kurve und ihr Inneres über</em>.
+        Denn ist <m>P + M</m> eine <em>Jordan</em>sche Kurve und ihr Inneres, <m>Q + N</m>
+        eineindeutiges, stetiges Bild dieser Menge, so ist <m>Q</m> eine <em>Jordan</em>sche Kurve,
+        <m>N</m> ein zusammenhängendes Gebiet; ferner seien <m>N_1</m>, <m>N_2</m> das Innen- und
+        Außengebiet von <m>Q</m>, in irgendwelcher Reihenfolge.
+        <m>N</m> muß ganz dem einen oder andern dieser Gebiete angehören, etwa
+        <m>N \subseteq N_1</m>; da nun <m>Q + N</m> abgeschlossen ist
+        (<xref ref="ch9-thm-1-V" text="custom">§ 1, V</xref>), so ist
+        <m>\mathfrak{D}(N_1, Q + N) = N</m> in <m>N_1</m> abgeschlossen, <m>N_1 - N</m> Relativgebiet
+        von <m>N_1</m> oder absolutes Gebiet, und die Zerlegung <m>N_1 = N + (N_1 - N)</m> in zwei
+        Gebiete zeigt wegen des Zusammenhangs von <m>N_1</m>, daß der zweite Summand verschwinden muß.
+        Also ist <m>N = N_1</m>, <m>N</m> ist eins der von <m>Q</m> übriggelassenen Gebiete, und zwar
+        das Innengebiet, da <m>Q + N</m> beschränkt ist. <mdash/>
+        Für eine <em>Jordan</em>sche Kurve und ihr Äußeres gilt der Satz nicht, weil die Bildmenge
+        <m>Q + N</m> dann nicht abgeschlossen zu sein braucht; z. B. läßt sich ja durch
+        <em>Inversion</em> ein Kreis und sein Äußeres eineindeutig stetig auf denselben Kreis und
+        sein Inneres ohne den Mittelpunkt abbilden.
+    </p>
+
+    <p>
+        Ganz ähnlich zeigt man, daß zwei <em>Jordan</em>sche Kurven, von denen eine im Innern der
+        andern liegt, und das von ihnen begrenzte ringförmige Zwischengebiet bei eineindeutiger
+        stetiger Abbildung wieder in eine solche Figur übergehen.
+        Denn wenn <m>P_1 + P_2 + M</m> in <m>Q_1 + Q_2 + N</m> übergeht, so ist wieder <m>N</m> ein
+        zusammenhängendes Gebiet, während die beiden <em>Jordan</em>schen Kurven <m>Q_1</m>,
+        <m>Q_2</m> drei zusammenhängende Gebiete <m>N_1</m>, <m>N_2</m>, <m>N_3</m> übrig lassen
+        (S. 338<!-- XREF: ch8, § 11, page 338 (PDF 352), the regions left by two disjoint polygons -->,
+        346<!-- XREF: ch8, § 11, page 346 (PDF 360), the same for closed curves -->); wie zuvor ist
+        <m>N</m> mit einem von diesen identisch.
+        Und zwar muß <m>N</m> das Zwischengebiet sein, da beide <em>Jordan</em>sche Kurven
+        <m>Q_1</m>, <m>Q_2</m> seine Grenze bilden, und weil <m>N</m> beschränkt ist, muß eine dieser
+        Kurven im Innern der andern liegen.
+    </p>
+
+    <!-- Original: III. (spaced type) -->
+    <theorem xml:id="ch9-thm-2-III">
+        <title>III</title>
+        <statement>
+            <p>
+                Das ebene, beschränkte, umkehrbar eindeutige, stetige Bild eines ebenen,
+                beschränkten, <m>k</m>-fach zusammenhängenden Gebietes ist wieder ein <m>k</m>-fach
+                zusammenhängendes Gebiet.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Die fraglichen Gebiete<!-- Original: footnote 1 --><fn xml:id="ch9-fn-dieselbe-ebene">Wir können sie derselben Ebene <m>E</m> angehörig annehmen.</fn>
+        seien <m>A</m>, <m>B</m>; wir haben zu zeigen, daß <!-- page 381 (PDF 395) -->ihre
+        (beschränkten) Grenzen <m>C</m>, <m>D</m> gleichviele Komponenten haben.
+        Zunächst ergibt sich nun zwischen den Punkten <m>c</m>, <m>d</m> dieser Grenzen eine, im
+        allgemeinen beiderseits mehrdeutige Beziehung folgendermaßen.
+        Bestimmen wir zu einem Grenzpunkt <m>c</m> eine nach ihm konvergente, dem Gebiet <m>A</m>
+        angehörige Menge <m>X = \{a_1, a_2, \ldots\}</m>.
+        Die Bildmenge <m>Y = \{b_1, b_2, \ldots\}</m>, dem beschränkten Gebiete <m>B</m> angehörig, hat
+        mindestens einen Häufungspunkt, der zu <m>B_\alpha</m> gehört; er kann aber kein Punkt
+        <m>b</m> des Gebietes <m>B</m> selbst sein, da diesem ein Punkt <m>a</m> von <m>A</m>
+        entsprechen würde, der (weil auch <m>A</m> nach
+        <xref ref="ch9-thm-2-II" text="custom">II</xref> stetiges Bild von <m>B</m> ist)
+        Häufungspunkt von <m>X</m> sein müßte.
+        Also ist der genannte Häufungspunkt ein Punkt <m>d</m> der Grenze <m>D</m>, und für eine
+        geeignete Teilfolge ist <m>c = \lim a_p</m>, <m>d = \lim b_p</m>.
+        Mit andern Worten: jedem Punkt <m>c</m> entspricht mindestens ein Punkt <m>d = f(c)</m>
+        derart, daß gleichzeitig eine Menge <m>X \subseteq A</m> nach <m>c</m> und ihre Bildmenge
+        <m>Y \subseteq B</m> nach <m>d</m> konvergiert, und umgekehrt entspricht einem Punkt
+        <m>d</m> in gleicher Weise mindestens ein Punkt <m>c = \varphi(d)</m>: aber beide Funktionen
+        sind im allgemeinen
+        mehrdeutig.<!-- Original: footnote 1 --><fn xml:id="ch9-fn-polarkoordinaten">Bildet man das Innere eines Kreises vom Radius 1 auf das eines andern durch die Gleichungen in Polarkoordinaten <m>r' = r, \ \varphi' = \varphi + \frac{r}{1 - r}</m> ab, so entsprechen jedem Punkte der einen Kreisperipherie alle Punkte der andern.<!-- The equations are set on a line of their own in the footnote (PDF 395); the schema allows no md inside fn, so they are inline here --></fn>
+        Nun ist aber das Charakteristische, daß die <em>Komponenten</em> beider Grenzen einander
+        eineindeutig zugeordnet werden, auf Grund folgender zunächst zu beweisender Tatsache:
+        <em>wenn <m>c_1</m>, <m>c_2</m> zwei verschiedenen Komponenten von <m>C</m> angehören, so
+        gehören irgend zwei entsprechende Punkte <m>d_1</m>, <m>d_2</m> verschiedenen Komponenten
+        von <m>D</m> an</em>.
+        In der Tat gibt es nach dem Satze <xref ref="ch8-thm-11-VII" text="custom">VII in Kap. VIII,
+        § 11</xref> ein in <m>A</m> verlaufendes Polygon <m>P</m>, das <m>c_1</m> und <m>c_2</m>
+        trennt; es seien <m>M_1</m>, <m>M_2</m> die Komponenten von <m>E - P = M_1 + M_2</m>, und
+        <m>c_1</m> liege in <m>M_1</m>, <m>c_2</m> in <m>M_2</m>.
+        Bei der Zerlegung
+        <md>
+            <mrow>A - P = A_1 + A_2 = \mathfrak{D}(A, M_1) + \mathfrak{D}(A, M_2)</mrow>
+        </md>
+        sind die beiden Gebiete <m>A_1</m>, <m>A_2</m> zusammenhängend
+        (S. 338<!-- XREF: ch8, § 11, page 338 (PDF 352), the regions into which a polygon divides a connected region -->),
+        und dies würde nach S. 346<!-- XREF: ch8, § 11, page 346 (PDF 360), closed curves behave like polygons with respect to the division of the plane -->
+        auch richtig bleiben, wenn man das Polygon durch eine geschlossene Kurve, z. B. eine
+        <em>Jordan</em>sche ersetzt.
+        Das Bild von <m>P</m> ist eine <em>Jordan</em>sche Kurve <m>Q</m> in <m>B</m>, und diese
+        bewirkt also die analoge Zerlegung
+        <md>
+            <mrow>B - Q = B_1 + B_2 = \mathfrak{D}(B, N_1) + \mathfrak{D}(B, N_2),</mrow>
+        </md>
+        wo <m>N_1</m>, <m>N_2</m> die Komponenten von <m>E - Q = N_1 + N_2</m> sind; überdies folgt,
+        daß die Zerlegungen <m>B_1 + B_2 = F(A_1) + F(A_2)</m> in zwei zusammenhängende Gebiete
+        identisch sein müssen, und bei passender <!-- page 382 (PDF 396) -->Numerierung sind also
+        <m>B_1</m>, <m>B_2</m> die Bilder von <m>A_1</m>, <m>A_2</m>.
+        Endlich seien nun <m>X_1, X_2, Y_1, Y_2</m> Mengen, die nach <m>c_1, c_2, d_1, d_2</m>
+        konvergieren.
+        <m>X_1</m> liegt, bis auf endlich viele Punkte, auf derselben Seite von <m>P</m> wie
+        <m>c_1</m>, also in <m>M_1</m> und in <m>A_1</m>; bei eventueller Weglassung von endlich
+        vielen Punkten können wir also <m>X_1 \subseteq A_1</m>, <m>X_2 \subseteq A_2</m> annehmen.
+        Dann liegen die Bildmengen <m>Y_1</m>, <m>Y_2</m> in <m>B_1</m>, <m>B_2</m>, also in
+        <m>N_1</m>, <m>N_2</m>.
+        Der Limes <m>d_1</m> von <m>Y_1</m> liegt in <m>N_{1\alpha} = N_1 + Q</m>, also in <m>N_1</m>,
+        da <m>Q</m> und <m>D</m> einander nicht treffen; ebenso liegt <m>d_2</m> in <m>N_2</m>, und
+        hiermit ist
+        <md>
+            <mrow>D = \mathfrak{D}(D, N_1) + \mathfrak{D}(D, N_2) = D_1 + D_2</mrow>
+        </md>
+        in zwei Relativgebiete oder zwei abgeschlossene Mengen zerlegt, deren eine <m>d_1</m>, die
+        andere <m>d_2</m> enthält.
+        Demnach gehören <m>d_1</m> und <m>d_2</m> verschiedenen Komponenten von <m>D</m> an.
+    </p>
+
+    <p>
+        Wenn also <m>c_1</m>, <m>c_2</m> verschiedenen Komponenten von <m>C</m> angehören, so
+        <m>d_1</m>, <m>d_2</m> verschiedenen Komponenten von <m>D</m>, und umgekehrt (da auch
+        <m>A</m> stetiges Bild von <m>B</m> ist).
+        Damit sind also die Komponenten beider Grenzen in eineindeutige Beziehung gebracht und der
+        Satz <xref ref="ch9-thm-2-III" text="custom">III</xref> bewiesen, in dem <m>k</m> endlich
+        oder <m>\aleph_0</m> oder <m>\aleph</m> sein kann.
+        Auf die Modifikationen (Adjunktion eines Punktes <m>\infty</m>), die notwendig sind, um den
+        Satz auch für unbeschränkte Gebiete aufrechtzuerhalten, gehen wir nicht ein.
+    </p>
+</section>
+
+<!-- Original: § 3. Unstetige Funktionen. -->
+<section xml:id="ch9-sec-unstetige-funktionen">
+    <title>Unstetige Funktionen</title>
+
+    <p>
+        Je nachdem die in <m>A</m> definierte Funktion <m>f(x)</m> im Punkte <m>a</m> stetig ist oder
+        nicht, wird <m>a</m> ein Stetigkeitspunkt oder Unstetigkeitspunkt genannt; die Menge der
+        Stetigkeitspunkte heiße <m>C</m>, die der Unstetigkeitspunkte <m>D</m>, also
+        <m>A = C + D</m>.
+        Bisher behandelten wir den Fall, daß <m>f(x)</m> in <m>A</m> überall stetig ist
+        (<m>C = A</m>, <m>D = 0</m>); das andere Extrem wäre, daß <m>f(x)</m> überall unstetig ist
+        (<m>C = 0</m>, <m>D = A</m>), z. B. die <em>Dirichlet</em>sche Funktion einer reellen
+        Variablen, die an den rationalen Stellen <m>= 1</m> und an den irrationalen <m>= 0</m> ist
+        (S. 267<!-- XREF: ch8, § 2, page 267 (PDF 281), the function equal to 1 at the rational and 0 at the irrational points, as a limit of limits of continuous functions -->).
+        Dazwischen liegen die Fälle, wo sowohl Stetigkeits- als Unstetigkeitspunkte auftreten.
+        Wenn die Menge der Stetigkeitspunkte in <m>A</m> dicht ist, so heißt die Funktion in
+        <m>A</m> (höchstens) <em>punktweise unstetig</em>; dazu ist auch der Fall einer in <m>A</m>
+        stetigen Funktion zu rechnen.
+    </p>
+
+    <p>
+        Wenn <m>f(x)</m> in <m>a</m> stetig ist, so gibt es für jede Umgebung <m>V_b</m> des
+        Bildpunktes <m>b = f(a)</m> eine Umgebung <m>U_a</m>, deren Bild in <m>V_b</m> liegt, oder,
+        wenn wir metrische Räume voraussetzen (wenigstens soll die Bildmenge <m>B</m> metrisch sein),
+        so gibt es zu jedem positiven <m>\varepsilon</m> ein <m>U_a</m>, für dessen
+        sämtliche<!-- Original: footnote 1 --><fn xml:id="ch9-fn-zugrunde-liegende-raeume">Wir sehen wieder <m>A</m>, <m>B</m> als die zugrunde liegenden Räume an.</fn>
+        Punkte <m>x</m> die Entfernung <m>\overline{by} \lt \varepsilon</m> ist.
+        Für <!-- page 383 (PDF 397) -->irgend zwei zu <m>U_a</m> gehörige Punkte <m>x</m>, <m>x'</m>
+        ist dann die Entfernung der Bilder <m>\overline{yy'} \lt 2\varepsilon</m>, und wir können
+        daher die Stetigkeit in <m>a</m> auch so formulieren, daß zu jedem <m>\varepsilon</m> ein
+        <m>U_a</m> existiert, dessen sämtliche Punktpaare Bilder mit einer Entfernung
+        <m>\lt \varepsilon</m> haben.
+        Bezeichnen wir die Menge derjenigen Punkte <m>a</m> von <m>A</m>, die für ein bestimmtes
+        <m>\varepsilon</m> eine solche Umgebung <m>U_a</m> haben, mit <m>A(\varepsilon)</m>, so ist
+        die Menge <m>C</m> der Stetigkeitspunkte der Durchschnitt aller <m>A(\varepsilon)</m>, wenn
+        <m>\varepsilon</m> alle positiven Zahlen durchläuft; da aber offenbar
+        <m>A(\varepsilon) \subseteq A(\varepsilon')</m> für <m>\varepsilon \lt \varepsilon'</m>, so
+        genügt es, <m>\varepsilon</m> eine abnehmende, nach Null konvergente Folge durchlaufen zu
+        lassen, z. B.
+        <md>
+            <mrow>C = \mathfrak{D}\bigl(A(1), A(\tfrac{1}{2}), A(\tfrac{1}{3}), \ldots\bigr).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Nun ist unmittelbar ersichtlich, daß jedes <m>A(\varepsilon)</m> ein Gebiet (Relativgebiet in
+        <m>A</m>) ist; denn ist <m>a</m> ein Punkt von <m>A(\varepsilon)</m> und <m>U_a</m> seine wie
+        oben bestimmte Umgebung, so ist für einen Punkt <m>x</m> von <m>U_a</m> eine Umgebung
+        <m>U_x \subseteq U_a</m> angebbar, deren Punktpaare ebenfalls Bilder mit einer Entfernung
+        <m>\lt \varepsilon</m> haben, d. h. <m>x</m> ist selber Punkt von <m>A(\varepsilon)</m> oder
+        <m>a</m> ein innerer Punkt von <m>A(\varepsilon)</m>.
+        Die vorangehende Formel für <m>C</m>, und die für das Komplement <m>D = A - C</m>, ergeben
+        also den Satz:
+    </p>
+
+    <!-- Original: unnumbered statement in spaced type -->
+    <theorem xml:id="ch9-thm-stetigkeitspunkte">
+        <statement>
+            <p>
+                Die Menge der Stetigkeitspunkte einer in <m>A</m> definierten Funktion ist (in bezug
+                auf den Raum <m>A</m>) Durchschnitt einer Folge von Gebieten, die Menge der
+                Unstetigkeitspunkte Summe einer Folge abgeschlossener Mengen.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Also <m>C</m> ist ein <m>G_\delta</m>, <m>D</m> ein <m>F_\sigma</m> in unserer gewohnten
+        Bezeichnung; will man sich, statt auf <m>A</m>, auf einen Raum <m>E_x \supseteq A</m>
+        beziehen, so ist <m>C</m> eine Menge der Form <m>\mathfrak{D}(A, G_\delta)</m>, <m>D</m> eine
+        Menge der Form <m>\mathfrak{D}(A, F_\sigma)</m>.
+    </p>
+
+    <p>
+        Für eine <em>punktweise unstetige</em> Funktion schließen sich hieran die Betrachtungen von
+        <xref ref="ch8-sec-vollstaendige-raeume" text="custom">Kap. VIII, § 9</xref> am Ende.
+        Danach ist in diesem Fall <m>C</m> in <m>A</m> dicht, also <m>D</m> in bezug auf <m>A</m> eine
+        Menge <em>erster Kategorie</em>, d. h. die Summe einer Folge von Mengen, die in <m>A</m>
+        nirgendsdicht sind.
+        Ist daher <m>A</m> in bezug auf sich selbst von zweiter Kategorie, etwa eine Menge von der Form
+        <m>G_\delta</m> in einem vollständigen Raume (z. B. ein Gebiet oder eine abgeschlossene Menge
+        im euklidischen Raume), so ist <m>C</m> ebenfalls von <em>zweiter Kategorie</em> in bezug auf
+        <m>A</m>; die Mengen der Stetigkeits- und der Unstetigkeitspunkte sind also von ganz
+        verschiedenem Charakter.
+        Z. B. kann eine Funktion einer reellen Variablen wohl an den rationalen Stellen unstetig, an
+        den irrationalen stetig sein, nicht aber umgekehrt; denn die Menge der rationalen Zahlen ist
+        ein <m>F_\sigma</m> und von erster Kategorie, die der irrationalen Zahlen ein
+        <m>G_\delta</m> und von zweiter Kategorie in bezug auf die Menge der reellen Zahlen.
+        Als Beispiel definiere man etwa, für irrationales <m>x</m>, <m>f(x) = 0</m>; für
+        <!-- page 384 (PDF 398) -->rationales <m>x = \frac{p}{q}</m>, wo <m>p</m>, <m>q</m>
+        teilerfremd und <m>q</m> positiv ist, <m>f(x) = \frac{1}{q}</m>.
+        Ein anderes Beispiel ist das von <em>Riemann</em> angegebene
+        <md>
+            <mrow>f(x) = \frac{(x)}{1^2} + \frac{(2x)}{2^2} + \frac{(3x)}{3^2} + \ldots,</mrow>
+        </md>
+        wo <m>(x)</m> der Überschuß von <m>x</m> über die größte ganze Zahl <m>\leqq x</m> ist.
+    </p>
+</section>
+
+<!-- Original: § 4. Konvergente Folgen von Funktionen. -->
+<section xml:id="ch9-sec-konvergente-folgen">
+    <title>Konvergente Folgen von Funktionen</title>
+
+    <p>
+        Es sei eine Folge von Funktionen <m>y_n = f_n(x)</m> gegeben, sämtlich in derselben Menge
+        <m>A</m> definiert, während alle Bildpunkte demselben metrischen Raume <m>E_y</m> angehören.
+        Für jedes <m>x</m> sei die Folge der Bildpunkte konvergent und
+        <md>
+            <mrow xml:id="ch9-eq-4-1" number="yes">y = f(x) = \lim y_n = \lim f_n(x),</mrow>
+        </md>
+        wodurch eine neue Funktion <m>y = f(x)</m> in <m>A</m> definiert ist.
+        Wir betrachten gleichzeitig die Folge der reellen (nichtnegativen) Funktionen, nämlich der
+        Entfernungen
+        <md>
+            <mrow xml:id="ch9-eq-4-2" number="yes">\eta_n = \varphi_n(x) = \overline{yy_n},</mrow>
+        </md>
+        die in der ganzen Menge <m>A</m> nach <m>\lim \varphi_n(x) = 0</m> konvergiert.
+    </p>
+
+    <p>
+        Hier erhebt sich vor allem die Frage, ob man aus der Stetigkeit aller Funktionen
+        <m>f_n(x)</m> auf die Stetigkeit der Limesfunktion <m>f(x)</m> schließen darf.
+        Bekannte einfache Beispiele, wie etwa <m>f_n(x) = \frac{1}{1 + nx^2}</m> für reelles
+        <m>x</m>, wobei <m>f(x) = 0</m> für <m>x \neq 0</m> und <m>f(0) = 1</m>, zeigen, daß diese
+        Frage zu verneinen ist.
+        Wir werden aber sehen, daß unter gewissen Annahmen über <m>A</m> die Funktion <m>f(x)</m>
+        höchstens punktweise unstetig ist.
+    </p>
+
+    <p>
+        Wir erinnern zunächst an den Begriff der <em>gleichmäßigen Konvergenz</em>.
+        Auf Grund der Konvergenz von <m>\eta_n</m> nach 0 existiert zu jedem positiven
+        <m>\varepsilon</m> und jedem <m>x</m> eine natürliche Zahl <m>\nu_x</m> derart, daß
+        <m>\eta_n \lt \varepsilon</m> für <m>n \geqq \nu_x</m>.
+        Reicht man für alle <m>x</m> mit demselben <m>\nu_x = \nu</m> aus, ist also
+        <md>
+            <mrow xml:id="ch9-eq-4-3" number="yes">\eta_n \lt \varepsilon \text{ für } n \geqq \nu \text{ und alle } x,</mrow>
+        </md>
+        und läßt sich für jedes <m>\varepsilon</m> ein solches <m>\nu</m> finden, so heißt die
+        Funktionenfolge in <m>A</m> gleichmäßig konvergent.
+    </p>
+
+    <p>
+        Weniger verlangt folgende Bedingung, die wir in Ermanglung eines allgemein akzeptierten
+        Namens als <em>uniforme</em> Konvergenz bezeichnen wollen.
+        Die Funktionenfolge<!-- Original: footnote 1 --><fn xml:id="ch9-fn-uniform">Sie wird hier und im folgenden stets in <m>A</m> konvergent angenommen; an sich ist z. B. die Bedingung <xref ref="ch9-eq-4-4" text="custom">(4)</xref> schon erfüllt, wenn <m>f(x) = f_1(x)</m>, gleichviel wie sich die übrigen Funktionen verhalten. Der obige Sprachgebrauch kollidiert übrigens mit dem französischen usw., wo uniform = gleichmäßig ist.</fn>
+        heiße in <m>A</m> uniform konvergent, wenn für jedes <m>\varepsilon</m>
+        <!-- page 385 (PDF 399) -->wenigstens eine natürliche Zahl <m>\nu</m> derart existiert, daß
+        <md>
+            <mrow xml:id="ch9-eq-4-4" number="yes">\eta_\nu \lt \varepsilon \text{ für alle } x.</mrow>
+        </md>
+        Es ist evident, daß die gleichmäßige Konvergenz ein spezieller Fall der uniformen ist.
+    </p>
+
+    <p>
+        Wir übertragen diese Begriffe von der ganzen Menge <m>A</m> auf ihre einzelnen Punkte.
+        Die Funktionenfolge heißt im Punkte <m>a</m> gleichmäßig konvergent (oder <m>a</m> ein Punkt
+        gleichmäßiger Konvergenz), wenn für jedes positive <m>\varepsilon</m> eine Umgebung
+        <m>U_a</m> und eine natürliche Zahl <m>\nu</m> derart existiert, daß
+        <md>
+            <mrow xml:id="ch9-eq-4-5" number="yes">\eta_n \lt \varepsilon \text{ für } n \geqq \nu \text{ und alle } x \text{ in } U_a;</mrow>
+        </md>
+        sie heißt in <m>a</m> uniform konvergent (<m>a</m> ein Punkt uniformer Konvergenz), wenn für
+        jedes positive <m>\varepsilon</m> eine Umgebung <m>U_a</m> und eine natürliche Zahl
+        <m>\nu</m> derart existiert, daß
+        <md>
+            <mrow xml:id="ch9-eq-4-6" number="yes">\eta_\nu \lt \varepsilon \text{ für alle } x \text{ in } U_a.</mrow>
+        </md>
+        Die Punkte gleichmäßiger Konvergenz sind zugleich Punkte uniformer Konvergenz.
+        Aus diesen Definitionen folgt nun genau wie für die Menge der Stetigkeitspunkte einer
+        Funktion, daß auf den Raum <m>A</m> bezogen sowohl die Menge der Punkte gleichmäßiger wie die
+        der Punkte uniformer Konvergenz von der Form <m>G_\delta</m> ist.
+        Bezeichnen wir nämlich die Menge der Punkte <m>a</m>, für die bei festem <m>\varepsilon</m>
+        die Bedingung <xref ref="ch9-eq-4-5" text="custom">(5)</xref> erfüllbar ist, mit
+        <m>A(\varepsilon)</m>, so ist wie in <xref ref="ch9-sec-unstetige-funktionen" text="custom">§ 3</xref>
+        <md>
+            <mrow>\mathfrak{D}\bigl(A(1), A(\tfrac{1}{2}), A(\tfrac{1}{3}), \ldots\bigr)</mrow>
+        </md>
+        die Menge der Punkte gleichmäßiger Konvergenz, und wie dort ist leicht ersichtlich, daß jedes
+        <m>x</m> von <m>U_a</m> selbst ein Punkt von <m>A(\varepsilon)</m>, <m>a</m> also ein innerer
+        Punkt dieser Menge und <m>A(\varepsilon)</m> daher ein Gebiet ist.
+        Das Gleiche gilt von der uniformen Konvergenz.
+        Wir bemerken also:
+    </p>
+
+    <!-- Original: I. (spaced type) -->
+    <theorem xml:id="ch9-thm-4-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Die Menge der Punkte gleichmäßiger und die der Punkte uniformer Konvergenz sind
+                Durchschnitte von Gebietsfolgen, die der Punkte ungleichmäßiger und die der Punkte
+                nichtuniformer Konvergenz sind Summen von Folgen abgeschlossener Mengen.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Hier wie bei der Trennung von Stetigkeits- und Unstetigkeitspunkten spaltet sich also
+        <m>A</m> in zwei <em>Borel</em>sche Mengen
+        (<xref ref="ch8-p-borel-systeme" text="custom">S. 305</xref>):
+        <m>A = G_\delta + F_\sigma</m>.
+        Wenn die Funktionenfolge in <m>A</m> gleichmäßig konvergiert, so sind alle Punkte von
+        <m>A</m> Punkte gleichmäßiger Konvergenz.
+        Das Umgekehrte ist nicht richtig; man darf nicht einmal schließen, daß zu einem Punkt
+        <m>a</m> gleichmäßiger Konvergenz eine <!-- page 386 (PDF 400) -->Umgebung <m>U_a</m> gehöre,
+        in der <m>f_n(x)</m> gleichmäßig konvergiert, denn natürlich kann in der Formel
+        <xref ref="ch9-eq-4-5" text="custom">(5)</xref> bei abnehmendem <m>\varepsilon</m> auch die
+        zugehörige Umgebung <m>U_a</m> unbegrenzt abnehmen so, daß der Durchschnitt aller <m>U_a</m>
+        nur aus dem Punkte <m>a</m> besteht.
+        Das Gleiche gilt für uniforme Konvergenz.
+    </p>
+
+    <p>
+        Wenn indessen die Menge <m>A</m> in sich kompakt ist und eine abzählbare dichte Teilmenge
+        hat, so läßt sich auf Grund des <em>Borel</em>schen Satzes behaupten, daß <em>die
+        Funktionenfolge in <m>A</m> gleichmäßig konvergiert, falls sie in jedem Punkte von <m>A</m>
+        gleichmäßig konvergiert</em>.
+        Denn von den Umgebungen <m>U_a</m>, die bei gegebenem <m>\varepsilon</m> die Ungleichung
+        <xref ref="ch9-eq-4-5" text="custom">(5)</xref> erfüllen, schließt eine endliche Summe die
+        Menge <m>A</m> ein; wählt man von den zugehörigen endlich vielen Zahlen <m>\nu</m> die größte
+        und bezeichnet sie mit <m>\nu</m>, so gilt die Ungleichung
+        <xref ref="ch9-eq-4-3" text="custom">(3)</xref>, also konvergiert die Funktionenfolge in
+        <m>A</m> gleichmäßig.
+        Für uniforme Konvergenz läßt sich der entsprechende Schluß nicht ziehen, sondern nur
+        behaupten, daß (falls jeder Punkt von <m>A</m> ein Punkt uniformer Konvergenz ist) die
+        Ungleichung <m>\eta_\nu \lt \varepsilon</m> bei vorgeschriebenem <m>\varepsilon</m> für alle
+        <m>x</m> durch eine endliche Menge von Zahlen <m>\nu</m> bewirkt wird.
+    </p>
+
+    <p>
+        Nach diesen Vorbereitungen können wir die Frage, ob eine Folge stetiger Funktionen nach einer
+        wieder stetigen Funktion konvergiert, durch den folgenden, im Prinzip von C. <em>Arzelà</em>
+        herrührenden Satz beantworten:
+    </p>
+
+    <!-- Original: II. (spaced type) -->
+    <theorem xml:id="ch9-thm-4-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Sind alle <m>f_n(x)</m> in <m>a</m> stetig, so ist <m>f(x)</m> in <m>a</m> stetig
+                dann und nur dann, wenn <m>a</m> ein Punkt uniformer Konvergenz ist.
+            </p>
+        </statement>
+        <!-- Original: "Beweis." -->
+        <proof>
+            <p>
+                Wir setzen wie immer
+                <md>
+                    <mrow>b = f(a), \quad y = f(x), \quad b_n = f_n(a), \quad y_n = f_n(x).</mrow>
+                </md>
+            </p>
+
+            <p>
+                Ist nun <m>a</m> ein Punkt uniformer Konvergenz, so gibt es zu vorgeschriebenem
+                <m>\varepsilon</m> ein <m>\nu</m> und ein <m>U_a</m> derart, daß, für jedes <m>x</m>
+                in <m>U_a</m>, <m>\eta_\nu</m> oder <m>\overline{yy_\nu} \lt \varepsilon</m>,
+                insbesondere auch <m>\overline{bb_\nu} \lt \varepsilon</m>.
+                Wegen der Stetigkeit von <m>f_\nu(x)</m> in <m>a</m> kann man, indem man eventuell
+                <m>U_a</m> verkleinert, annehmen, daß auch <m>\overline{b_\nu y_\nu} \lt \varepsilon</m>.
+                Aus diesen drei Ungleichungen folgt <m>\overline{by} \lt 3\varepsilon</m>, wenn
+                <m>x</m> in <m>U_a</m> liegt, also ist <m>f(x)</m> in <m>a</m> stetig.
+            </p>
+
+            <p>
+                Umgekehrt, ist <m>f(x)</m> in <m>a</m> stetig, so bestimme man auf Grund der
+                Konvergenz zunächst ein <m>\nu</m> so, daß <m>\overline{bb_\nu} \lt \varepsilon</m>,
+                sodann, auf Grund der Stetigkeit von <m>f(x)</m> und <m>f_\nu(x)</m>, eine Umgebung
+                <m>U_a</m>, für deren Punkte <m>\overline{by} \lt \varepsilon</m> und
+                <m>\overline{b_\nu y_\nu} \lt \varepsilon</m>.
+                Aus diesen drei Ungleichungen folgt <m>\overline{yy_\nu} \lt 3\varepsilon</m>, wenn
+                <m>x</m> in <m>U_a</m> liegt, d. h. die uniforme Konvergenz in <m>a</m>.
+            </p>
+        </proof>
+    </theorem>
+
+    <p>
+        Sind die <m>f_n(x)</m> in der ganzen Menge <m>A</m> stetig, so ist also die Limesfunktion
+        <m>f(x)</m> in den Punkten uniformer Konvergenz und nur <!-- page 387 (PDF 401) -->in diesen
+        stetig; wir machen auf die Bestätigung des Satzes von
+        <xref ref="ch9-thm-stetigkeitspunkte" text="custom">§ 3</xref> durch den gegenwärtigen Satz
+        <xref ref="ch9-thm-4-I" text="custom">I</xref> aufmerksam, hinsichtlich der Form
+        <m>G_\delta</m> für die Menge der Stetigkeitspunkte wie für die Menge der Punkte uniformer
+        Konvergenz.
+        Spezielle Fälle des Satzes <xref ref="ch9-thm-4-II" text="custom">II</xref>, die aber nur
+        hinreichende, nicht notwendige Kriterien liefern, sind:
+    </p>
+
+    <!-- Original: III. (spaced type) -->
+    <theorem xml:id="ch9-thm-4-III">
+        <title>III</title>
+        <statement>
+            <p>
+                Sind die <m>f_n(x)</m> in <m>A</m> stetig, so ist <m>f(x)</m> ebenfalls in <m>A</m>
+                stetig, wenn zu jedem Punkt <m>a</m> eine Umgebung <m>U_a</m> gehört, in der die
+                Funktionenfolge uniform (im speziellen gleichmäßig) konvergiert; oder wenn die
+                Funktionenfolge in <m>A</m> uniform (im speziellen gleichmäßig) konvergiert.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Diese Kriterien, meistens das allerspeziellste der gleichmäßigen Konvergenz in der ganzen
+        Menge <m>A</m>, dienen in der Regel zur Feststellung der Stetigkeit einer durch eine
+        konvergente Folge stetiger Funktionen definierten Limesfunktion.
+        Anwendungen davon sind dem Leser aus den Elementen der Differentialrechnung und
+        Funktionentheorie geläufig.
+    </p>
+
+    <p>
+        Wir nehmen jetzt an, daß die Menge <m>A</m>, in der die Funktionen <m>f_n(x)</m> definiert
+        sind, eine Menge <m>G_\delta</m> in einem vollständigen Raume <m>E_x</m>
+        sei,<!-- Original: footnote 1 --><fn xml:id="ch9-fn-umgebungen-in-a">Aber die Umgebungen <m>U_a</m>, von denen weiterhin die Rede ist, beziehen sich wie immer auf <m>A</m> (nicht <m>E_x</m>) als umfassenden Raum.</fn>
+        also nach <xref ref="ch8-sec-vollstaendige-raeume" text="custom">Kap. VIII, § 9</xref> am
+        Ende eine Menge zweiter Kategorie in bezug auf sich selbst, d. h. <m>A</m> ist nicht die
+        Summe einer Folge von Mengen, die in <m>A</m> nirgendsdicht sind.
+        Wir wollen dann zeigen, daß, falls alle <m>f_n(x)</m> in <m>A</m> stetig sind, die
+        Limesfunktion <m>f(x)</m> höchstens punktweise unstetig ist, oder daß die Menge der Punkte
+        uniformer Konvergenz in <m>A</m> dicht ist.
+        Wir zeigen sogar, daß schon die Menge der Punkte gleichmäßiger Konvergenz in <m>A</m> dicht
+        ist.
+    </p>
+
+    <p>
+        Es sei, bei einem bestimmten positiven <m>\varepsilon</m>, <m>A_\nu</m> die Menge der Punkte
+        <m>x</m> von <m>A</m>, in denen <m>\eta_n \lt \varepsilon</m> für <m>n \geqq \nu</m>.
+        Es ist <m>A_1 \subseteq A_2 \subseteq A_3 \subseteq \ldots</m>, und jedes <m>x</m> gehört
+        einmal einer Menge <m>A_\nu</m> (und allen folgenden) an, also
+        <md>
+            <mrow>A = \mathfrak{S}(A_1, A_2, A_3, \ldots).</mrow>
+        </md>
+        Nach der Voraussetzung ist es ausgeschlossen, daß alle Mengen <m>A_\nu</m> in <m>A</m>
+        nirgendsdicht seien; es sei also <m>A_\nu</m> nicht in <m>A</m> nirgendsdicht, d. h.
+        <m>A_\nu</m> zu einem von Null verschiedenen Relativgebiet <m>A'</m> von <m>A</m> dicht,
+        sodaß in jeder Umgebung <m>U_a</m> eines Punktes <m>a</m> von <m>A'</m> sich Punkte von
+        <m>A_\nu</m> befinden.
+    </p>
+
+    <p>
+        Ist <m>a</m> ein Punkt von <m>A'</m>, so gibt es wegen der Konvergenz der Funktionenfolge eine
+        natürliche Zahl <m>p \geqq \nu</m> so, daß <m>\overline{bb_p} \lt \varepsilon</m>.
+        Ist ferner <m>n</m> eine beliebige natürliche Zahl <m>\geqq \nu</m>, so läßt sich wegen der
+        Stetigkeit von <m>f_p(x)</m> und <m>f_n(x)</m> eine Umgebung <m>U_a</m> angeben, für
+        <!-- page 388 (PDF 402) -->deren Punkte <m>\overline{b_p y_p} \lt \varepsilon</m> und
+        <m>\overline{b_n y_n} \lt \varepsilon</m>.
+        Insbesondere wählen wir für <m>x</m> einen in <m>U_a</m> liegenden Punkt von <m>A_\nu</m>,
+        dann ist zugleich <m>\overline{yy_p} \lt \varepsilon</m> und
+        <m>\overline{yy_n} \lt \varepsilon</m>.
+        Aus diesen fünf Ungleichungen folgt <m>\overline{bb_n} \lt 5\varepsilon</m>.
+    </p>
+
+    <p>
+        Vertauschen wir <m>\varepsilon</m> mit <m>\frac{1}{5}\varepsilon</m>, so läßt sich also zu
+        gegebenem <m>\varepsilon</m> eine natürliche Zahl <m>\nu</m> und ein nichtverschwindendes
+        Relativgebiet <m>A'</m> von <m>A</m> angeben, für dessen sämtliche Punkte
+        <m>\overline{bb_n} \lt \varepsilon</m> ist, sobald <m>n \geqq \nu</m>.
+        Da auch alle Punkte einer hinlänglich kleinen Umgebung <m>U_a</m> (nämlich für
+        <m>U_a \subseteq A'</m>) dieselbe Eigenschaft haben, so ist <m>a</m> ein Punkt der Menge
+        <m>A(\varepsilon)</m>, für deren Punkte die Bedingung
+        <xref ref="ch9-eq-4-5" text="custom">(5)</xref> erfüllbar ist.
+        Diese Menge ist also jedenfalls, bei beliebigem <m>\varepsilon</m>, von Null verschieden.
+    </p>
+
+    <p>
+        Wenden wir dasselbe Raisonnement, statt auf <m>A</m>, auf irgend ein nichtverschwindendes
+        Relativgebiet von <m>A</m> an, das ja wieder eine Menge <m>G_\delta</m> in <m>E_x</m> ist, so
+        folgt, daß auch dieses mindestens einen Punkt von <m>A(\varepsilon)</m> enthält, d. h. die
+        Menge <m>A(\varepsilon)</m> ist in <m>A</m> dicht.
+        Nach <xref ref="ch8-thm-9-VII" text="custom">Kap. VIII, § 9, VII</xref> ist dann auch der
+        Durchschnitt
+        <md>
+            <mrow>\mathfrak{D}\bigl(A(1), A(\tfrac{1}{2}), A(\tfrac{1}{3}), \ldots\bigr),</mrow>
+        </md>
+        d. h. die Menge der Punkte gleichmäßiger Konvergenz, immer noch in <m>A</m> dicht.
+        Damit ist unser Ziel erreicht und der Satz bewiesen:
+    </p>
+
+    <!-- Original: IV. (spaced type) -->
+    <theorem xml:id="ch9-thm-4-IV">
+        <title>IV</title>
+        <statement>
+            <p>
+                Ist <m>A</m> eine Menge <m>G_\delta</m> in einem vollständigen Raume, und konvergiert
+                die Folge der in <m>A</m> stetigen Funktionen <m>f_n(x)</m> nach <m>f(x)</m>, so ist
+                die Menge der Punkte gleichmäßiger Konvergenz in <m>A</m> dicht.
+                Um so mehr ist also die Menge der Punkte uniformer Konvergenz in <m>A</m> dicht, d. h.
+                die Funktion <m>f(x)</m> höchstens punktweise unstetig.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Danach ist eine in <m>A</m> überall unstetige Funktion, z. B. die <em>Dirichlet</em>sche
+        Funktion einer reellen Variablen, die für rationales <m>x</m> gleich Eins und für
+        irrationales gleich Null ist, nicht durch eine konvergente Folge stetiger Funktionen
+        darstellbar.
+    </p>
+
+    <p>
+        Ohne die Voraussetzung, daß <m>A</m> ein <m>G_\delta</m> eines vollständigen Raumes sei,
+        braucht der Satz nicht zuzutreffen.
+        Es sei z. B. <m>A = \{a_1, a_2, \ldots\}</m> die Menge der rationalen Zahlen, also kein
+        solches <m>G_\delta</m>
+        (S. 321<!-- XREF: ch8, § 9, page 321 (PDF 335), the set of rational numbers is not a G_delta -->).
+        Jede beliebige (reelle) Funktion <m>f(x)</m> läßt sich hier als Limes einer Folge stetiger
+        Funktionen darstellen, denn ist <m>f(a_p) = b_p</m> beliebig vorgeschrieben, so kann man
+        immer eine stetige Funktion <m>f_n(x)</m>, z. B. ein Polynom, wählen, die für
+        <m>x = a_1, a_2, \ldots, a_n</m> die Werte <m>b_1, b_2, \ldots, b_n</m> annimmt.
+        Es ist dann <m>f_n(a_p) = b_p</m> für <m>n \geqq p</m>, also <m>\lim f_n(a_p) = b_p</m>.
+        Dabei kann <m>f(x)</m> in <m>A</m> überall unstetig gemacht werden, z. B. indem man an den
+        dyadisch rationalen Stellen <m>f(x) = 0</m>, an den übrigen <m>f(x) = 1</m> vorschreibt.
+    </p>
+
+    <p>
+        Für die Darstellbarkeit von <m>f(x)</m> als Limes einer Folge stetiger
+        <!-- page 389 (PDF 403) -->Funktionen ist nach <xref ref="ch9-thm-4-IV" text="custom">IV</xref>
+        (unter der über <m>A</m> gemachten Voraussetzung) <em>notwendig</em>, daß <m>f(x)</m>
+        höchstens punktweise unstetig sei.
+        Daß diese Bedingung keinesfalls hinreicht, geht schon aus einer einfachen
+        Mächtigkeitsbetrachtung hervor.
+        Wenn <m>A</m> unendlich und der Raum <m>E_x \supseteq A</m> sowie der Bildraum <m>E_y</m>, dem
+        die Funktionswerte angehören, euklidisch ist, so ist die Menge der in <m>A</m> stetigen
+        Funktionen von der Mächtigkeit <m>\aleph</m> des Kontinuums
+        (<xref ref="ch9-p-maechtigkeit-stetige" text="custom">S. 365</xref>); es gibt dann auch nur
+        <m>\aleph^{\aleph_0} = \aleph</m> Folgen stetiger Funktionen und <m>\aleph</m>
+        Limesfunktionen konvergenter Folgen stetiger Funktionen.
+        Andererseits gibt es aber, bei geeignetem <m>A</m>, <m>2^\aleph \gt \aleph</m> punktweise
+        unstetige Funktionen.
+        Sei z. B. <m>A = E_x</m>, <m>F</m> eine nirgendsdichte, abgeschlossene Menge von der
+        Mächtigkeit <m>\aleph</m> und <m>G</m> das komplementäre, dichte
+        Gebiet;<!-- Original: footnote 1 --><fn xml:id="ch9-fn-triadisch">Z. B. <m>A</m> die Menge der reellen Zahlen und <m>F</m> die Menge der Zahlen, deren triadische Entwicklung nur Nullen und Zweien aufweist (vgl. S. 254<!-- XREF: ch7, § 8, page 254 (PDF 268), the set of numbers whose triadic expansion has no digit 1 -->).</fn>
+        definieren wir dann eine Funktion <m>f(x)</m>, die in <m>G</m> Null und in <m>F</m> von Null
+        verschieden ist, so ist <m>f(x)</m> in den Punkten von <m>G</m> stetig, in denen von <m>F</m>
+        unstetig (letzteres, weil jeder Punkt von <m>F</m> Häufungspunkt von <m>G</m> ist).
+        Die Funktion ist also punktweise unstetig, und da ihre Werte in <m>F</m> beliebig sind, so
+        gibt es <m>2^\aleph</m> solcher Funktionen.
+    </p>
+
+    <p>
+        Wir können auch die notwendigen Bedingungen dafür, daß <m>f(x)</m> Limes stetiger Funktionen
+        sei, leicht verschärfen.
+        Ist <m>P</m> in <m>A</m> abgeschlossen, also ebenfalls von der Form <m>G_\delta</m>, und
+        beschränkt man die Variabilität von <m>x</m> auf <m>P</m>, so darf diese Teilfunktion
+        <m>f(x|P)</m> offenbar in <m>P</m> ebenfalls nur punktweise unstetig sein, und das muß für
+        jede solche Menge <m>P</m> gelten.
+        Daß diese Bedingung dann auch hinreichend ist, hat <mdash/> allerdings unter weniger
+        allgemeinen Voraussetzungen als den unserigen <mdash/> R. <em>Baire</em> bewiesen.
+    </p>
+
+    <p>
+        Von <em>Baire</em> stammt auch die nachstehende, den <em>Cantor</em>schen Ordnungszahlen
+        folgende Klassifikation der durch Limesbildung entstehenden Funktionen.
+        Denken wir uns ein System <m>\Phi</m> von Funktionen <m>y = f(x)</m>, sämtlich in derselben
+        Menge <m>A</m> definiert, während <m>y</m> Punkt eines Raumes <m>E_y</m> ist.
+        Dies System sei in dem Sinne <em>abgeschlossen</em>, daß der Limes
+        <m>f(x) = \lim f_n(x)</m> einer konvergenten Folge von Funktionen des Systems wieder dem
+        System angehört, und zwar sei <m>\Phi</m> das <em>kleinste</em> abgeschlossene System über
+        dem System <m>\Phi_0</m> der stetigen Funktionen.
+        (Es gibt abgeschlossene Systeme, z. B. das aller Funktionen, und der Durchschnitt aller
+        abgeschlossenen Systeme <m>\supseteq \Phi_0</m> ist das System <m>\Phi</m>.)
+        Dieses System ist nun, in derselben Art wie ein <m>(\sigma\delta)</m>-System von Mengen
+        (<xref ref="ch8-p-borel-systeme" text="custom">S. 305</xref>), folgendermaßen durch
+        transfinite Induktion aufzubauen: <m>\Phi_1</m> bestehe aus den Limesfunktionen von Folgen
+        stetiger Funktionen, <m>\Phi_2</m> aus den Limesfunktionen von Funktionen des Systems
+        <m>\Phi_1</m> usw.; allgemein bestehe, <!-- page 390 (PDF 404) -->für
+        <m>0 \lt \eta \lt \omega_1</m>, <m>\Phi_\eta</m> aus den Limesfunktionen konvergenter Folgen
+        von Funktionen des Systems <m>\FS_\xi \Phi_\xi</m> (<m>\xi \lt \eta</m>).
+        Dann ist <m>\Phi = \FS_\eta \Phi_\eta</m>, wobei indessen nicht ausgeschlossen ist, daß der
+        Prozeß schon an einer früheren Stelle abbricht und, für ein bestimmtes <m>\eta</m>, bereits
+        <m>\Phi_\eta = \Phi_{\eta+1} = \ldots = \Phi</m> ist.
+        Man bemerke übrigens, daß unter denselben Annahmen wie vorhin das System <m>\Phi</m> nur von
+        der Mächtigkeit des Kontinuums ist, also nur einen winzigen Bruchteil von der Menge aller
+        unstetigen Funktionen umfaßt.
+    </p>
+
+    <p xml:id="ch9-p-ableitung">
+        Z. B. gehört die Ableitung einer differenzierbaren Funktion <m>f(x)</m> zum System
+        <m>\Phi_1</m>, denn
+        <m>f'(x) = \lim n \left[ f\left(x + \frac{1}{n}\right) - f(x) \right]</m> ist Limes stetiger
+        Funktionen.
+        Die <em>Dirichlet</em>sche Funktion gehört zum System <m>\Phi_2 - \Phi_1</m>
+        (S. 267<!-- XREF: ch8, § 2, page 267 (PDF 281), the Dirichlet function as a limit of limits of continuous functions -->).
+    </p>
+
+    <p>
+        Die <em>Baireschen Funktionen</em>, wie wir die Funktionen des Systems <m>\Phi</m> nennen
+        wollen, haben, falls <m>A</m> wieder eine Menge <m>G_\delta</m> in einem vollständigen Raume
+        ist, die gemeinsame
+        Eigenschaft<!-- Original: footnote 1 --><fn xml:id="ch9-fn-lebesgue">Weitere Eigenschaften ähnlichen Charakters beruhen auf der <em>Lebesgue</em>schen Maßtheorie (<xref ref="ch10-sec-beispiele" text="custom">Kap. X, § 4</xref>).</fn>:
+        für jede existiert eine in <m>A</m> dichte Menge <m>P</m> der Form <m>G_\delta</m> derart,
+        daß die auf <m>P</m> beschränkte Teilfunktion <m>f(x|P)</m> stetig ist.
+        Da dies für die stetigen Funktionen offenbar zutrifft (mit <m>P = A</m>), so brauchen wir nur
+        zu zeigen, daß die genannte Eigenschaft bei Limesbildung erhalten bleibt.
+        Ist <m>f(x) = \lim f_n(x)</m> und <m>f_n(x|P_n)</m> stetig, wo <m>P_n</m> von der Form
+        <m>G_\delta</m> und in <m>A</m> dicht ist, so ist der Durchschnitt
+        <m>D = \mathfrak{D}(P_1, P_2, \ldots)</m> ebenfalls ein <m>G_\delta</m> und in <m>A</m> dicht
+        (<xref ref="ch8-thm-9-VI" text="custom">S. 326</xref>).
+        Ferner sind alle Funktionen <m>f_n(x|D)</m> stetig, also <m>f(x|D)</m> höchstens punktweise
+        unstetig, und die Menge <m>P</m> der Stetigkeitspunkte dieser Funktion ist ein in <m>D</m>
+        dichtes <m>G_\delta</m>.
+        Da <m>P</m> in <m>D</m>, <m>D</m> in <m>A</m> dicht ist, so ist auch <m>P</m> in <m>A</m>
+        dicht und <m>f(x|P)</m> stetig. <mdash/>
+        Z. B. ist die <em>Dirichlet</em>sche, überall unstetige Funktion bei Beschränkung auf die
+        irrationalen Stellen, die ja eine dichte Menge <m>G_\delta</m> bilden, konstant
+        <m>= 0</m>, also stetig.
+    </p>
+</section>
+
+<!-- Original: § 5. Funktionenklassen. -->
+<section xml:id="ch9-sec-funktionenklassen">
+    <title>Funktionenklassen</title>
+
+    <p>
+        Die Betrachtungen über konvergente Folgen lassen sich, zunächst für <em>reelle
+        Funktionen</em>, unmittelbar mit denen in
+        <xref ref="ch1-sec-folgen-reeller-zahlen" text="custom">Kap. I, § 11</xref> in Verbindung
+        bringen.
+        Wir nannten dort eine in <m>A</m> definierte reelle Funktion <m>f(x)</m> von der Klasse
+        <m>(M, N)</m>, wenn, für jedes reelle <m>u</m>, die Menge der Punkte <m>x</m>, wo
+        <m>f(x) \gt u</m>, eine Menge <m>M</m>, und die Menge der Punkte <m>x</m>, wo
+        <m>f(x) \geqq u</m>, eine Menge <m>N</m> ist; dabei dachten wir uns <m>M</m> und <m>N</m>
+        gewisse Mengensysteme durchlaufend.
+        Unter der auch im folgenden festzuhaltenden Annahme, <em>daß die <m>M</m> einen
+        <m>\sigma</m>-Ring, <!-- page 391 (PDF 405) -->die <m>N</m> einen <m>\delta</m>-Ring bilden
+        und daß sie Komplemente von einander sind</em> (<m>A - M</m> ist ein <m>N</m>,
+        <m>A - N</m> ein <m>M</m>), hatten wir gefunden, daß der Limes einer konvergenten Folge von
+        Funktionen der Klasse <m>(M, N)</m> seinerseits von der Klasse
+        <m>(N_\sigma, M_\delta)</m> ist.
+        Da die Mengen <m>N_\sigma</m>, <m>M_\delta</m> die über <m>M</m>, <m>N</m> gemachten
+        Voraussetzungen ebenfalls erfüllen, so ist der Limes einer konvergenten Folge von Funktionen
+        der Klasse <m>(N_\sigma, M_\delta)</m> eine Funktion der Klasse
+        <m>(M_{\delta\sigma}, N_{\sigma\delta})</m> usw.
+        Nun sind nach dem Satze <xref ref="ch9-thm-1-III" text="custom">§ 1, III</xref> die stetigen
+        Funktionen von der Klasse <m>(G, F)</m>, wo <m>G</m> ein Gebiet, <m>F</m> eine abgeschlossene
+        Menge (beides bezogen auf den Raum <m>A</m>) bedeutet; denn in der Menge <m>B</m> der reellen
+        Zahlen <m>f(x)</m> ist die Menge <m>B'</m> derer, die <m>\gt u</m> sind, ein Relativgebiet,
+        also ihr Urbild <m>A'</m>, d. h. die Menge der Punkte <m>x</m> von <m>A</m>, wo
+        <m>f(x) \gt u</m>, ein Relativgebiet in <m>A</m>, und das Entsprechende gilt bezüglich der
+        Ungleichung <m>f(x) \geqq u</m>.
+        Die Mengen <m>G</m>, <m>F</m> erfüllen die obigen Voraussetzungen über <m>M</m>, <m>N</m>;
+        demnach ist eine Limesfunktion stetiger Funktionen, d. h. eine <em>Baire</em>sche Funktion
+        des Systems <m>\Phi_1</m>, von der Klasse <m>(F_\sigma, G_\delta)</m>, eine Funktion des
+        Systems <m>\Phi_2</m> von der Klasse <m>(G_{\delta\sigma}, F_{\sigma\delta})</m> und so fort:
+        den <em>Baire</em>schen Funktionen entsprechen die <em>Borel</em>schen Mengen.
+        Es wäre von Interesse, zu untersuchen, ob diese Kriterien umkehrbar sind (daß eine Funktion
+        der Klasse <m>(G, F)</m> stetig ist, werden wir sogleich sehen).
+    </p>
+
+    <p>
+        Wir formen den Klassenbegriff etwas um, so daß er sich in dieser neuen Gestalt auf beliebige
+        Funktionen übertragen läßt.
+        Eine reelle Funktion ist dann und nur dann von der Klasse <m>(M, N)</m>, wenn jedem
+        Relativgebiet der Bildmenge <m>B</m> eine Menge <m>M</m>, jeder in <m>B</m> abgeschlossenen
+        Menge eine Menge <m>N</m> als Urbild entspricht.
+        Denn wenn <m>f(x)</m> von der Klasse <m>(M, N)</m> ist, so ist die Menge der <m>x</m>, wo
+        <md>
+            <mrow>f(x) \gt u, \quad f(x) \lt v, \quad u \lt f(x) \lt v,</mrow>
+        </md>
+        resp. ein <m>M</m>, ein <m>A - N = M</m>, ein <m>\mathfrak{D}(M, M) = M</m>; und da jedes
+        lineare Gebiet die Summe von offenen Strecken, eventuell Halbgeraden, in höchstens
+        abzählbarer Menge ist, so ist das Urbild jedes Relativgebietes von <m>B</m> eine Menge
+        <m>M</m> oder <m>M_\sigma = M</m>; das Urbild jeder in <m>B</m> abgeschlossenen Menge eine
+        Menge <m>A - M = N</m>.
+        Damit ist die Behauptung bewiesen; insbesondere folgt nach
+        <xref ref="ch9-thm-1-III" text="custom">§ 1, III</xref>, daß eine Funktion der Klasse
+        <m>(G, F)</m> stetig ist.
+    </p>
+
+    <p>
+        Demgemäß nennen wir eine beliebige Funktion <m>y = f(x)</m> von der Klasse <m>(M, N)</m>, wenn
+        jedem Relativgebiet der Bildmenge <m>B</m> eine Menge <m>M</m>, jeder in <m>B</m>
+        abgeschlossenen Menge eine Menge <m>N</m> als Urbild entspricht.
+        Die Funktionen der Klasse <m>(G, F)</m> sind die stetigen Funktionen.
+        Um das dem früheren analoge Resultat über den Limes einer konvergenten Folge abzuleiten,
+        nehmen wir an, daß alle Funktionswerte oder Bildpunkte einem <em>metrischen Raum <m>E_y</m>
+        mit (höchstens) abzählbarer dichter Teilmenge</em> angehören.
+        <!-- page 392 (PDF 406) -->Ist <m>a</m> ein fester, <m>x</m> ein variabler Punkt von
+        <m>A</m>, <m>f(x)</m> eine Funktion der Klasse <m>(M, N)</m>, so ist die als Funktion von
+        <m>x</m> betrachtete Entfernung der Bildpunkte <m>\varphi(x) = \overline{by}</m> offenbar von
+        derselben Klasse; denn die Ungleichung <m>\varphi(x) \gt u</m> definiert in <m>B</m> ein
+        Relativgebiet, also in <m>A</m> eine Menge <m>M</m> (analog für <m>\varphi(x) \geqq u</m>).
+        Umgekehrt aber: wenn die Funktion <m>\varphi(x)</m> stets, für jeden Punkt <m>a</m>, von der
+        Klasse <m>(M, N)</m> ist, so ist auch <m>f(x)</m> von dieser Klasse; denn da die Ungleichung
+        <m>\varphi(x) \lt u</m> mit positivem <m>u</m> in <m>A</m> eine Menge <m>M</m>, in <m>B</m>
+        eine Umgebung <m>V_b</m> definiert, so hat jedes <m>V_b</m> ein Urbild <m>M</m>, jedes
+        Relativgebiet von <m>B</m>, als Summe höchstens abzählbar vieler Umgebungen, ein Urbild
+        <m>M</m> oder <m>M_\sigma = M</m>.
+        Für den Limes <m>f(x) = \lim f_n(x)</m> einer konvergenten Folge von Funktionen der Klasse
+        <m>(M, N)</m> folgt demgemäß, wenn man die zugehörigen Funktionen
+        <md>
+            <mrow>\varphi(x) = \overline{by}, \quad \varphi_n(x) = \overline{b_n y_n}, \quad \varphi(x) = \lim \varphi_n(x)</mrow>
+        </md>
+        betrachtet, daß <m>f(x)</m> von der Klasse <m>(N_\sigma, M_\delta)</m> ist; die
+        <em>Baire</em>schen Funktionen sind also auch hier von den Klassen <m>(G, F)</m>,
+        <m>(F_\sigma, G_\delta)</m>, <m>(G_{\delta\sigma}, F_{\sigma\delta})</m>, <m>\ldots</m>.
+    </p>
+
+    <p xml:id="ch9-p-entfernung-klasse">
+        Wir fügen noch folgende Betrachtung hinzu (das Analogon derjenigen über die Summe zweier
+        Funktionen,
+        S. 29<!-- XREF: ch1, § 11, page 29 (PDF 43), the sum of two real functions of the class (M, N) -->).
+        Sind <m>y_1 = f_1(x)</m>, <m>y_2 = f_2(x)</m> zwei Funktionen der Klasse <m>(M, N)</m>, so ist
+        auch die als Funktion von <m>x</m> betrachtete Entfernung der Bildpunkte
+        <m>\varphi(x) = \overline{y_1 y_2}</m> von dieser Klasse, wieder vorausgesetzt, daß die
+        Bildmengen <m>B_1</m>, <m>B_2</m> einem metrischen Raume mit höchstens abzählbarer dichter
+        Teilmenge angehören, oder daß sie höchstens abzählbare dichte Teilmengen <m>C_1</m>,
+        <m>C_2</m> haben.
+        Wenn nämlich die Ungleichung <m>\overline{y_1 y_2} \gt u</m> besteht, so läßt sich eine
+        natürliche Zahl <m>n</m> und zwei Punkte <m>c_1</m>, <m>c_2</m> aus <m>C_1</m>, <m>C_2</m> so
+        bestimmen, daß
+        <md>
+            <mrow>\overline{c_1 y_1} \lt \frac{1}{n}, \quad \overline{c_2 y_2} \lt \frac{1}{n}, \quad \overline{c_1 c_2} \gt u + \frac{2}{n};</mrow>
+        </md>
+        zu diesem Zwecke wähle man zuerst <m>\frac{4}{n} \lt \overline{y_1 y_2} - u</m>, dann
+        <m>c_1</m> und <m>c_2</m> in Abständen <m>\lt \frac{1}{n}</m> von <m>y_1</m> und <m>y_2</m>,
+        und dann ist
+        <md>
+            <mrow>\overline{c_1 c_2} \geqq \overline{y_1 y_2} - \overline{c_1 y_1} - \overline{c_2 y_2} \gt u + \frac{4}{n} - \frac{1}{n} - \frac{1}{n}.</mrow>
+        </md>
+        Umgekehrt ziehen die drei obigen Ungleichungen die Ungleichung
+        <m>\overline{y_1 y_2} \gt u</m> nach sich.
+        Die Menge der Punkte <m>x</m>, wo <m>\varphi(x) \gt u</m>, wird also so gefunden: für irgend
+        einen Komplex <m>c_1, c_2, n</m> nehme man die Menge der Punkte <m>x</m>, wo gleichzeitig
+        <m>\overline{c_1 y_1} \lt \frac{1}{n}</m>, <m>\overline{c_2 y_2} \lt \frac{1}{n}</m>, das ist,
+        da diese Ungleichungen Relativgebiete in <m>B_1</m>, <m>B_2</m> definieren, der Durchschnitt
+        zweier Mengen <m>M</m> oder selbst ein <m>M</m>; sodann bilde
+        <!-- page 393 (PDF 407) -->man die Summe über alle Komplexe der Eigenschaft
+        <m>\overline{c_1 c_2} \gt u + \frac{2}{n}</m>, das gibt höchstens abzählbar viele Summanden
+        und demnach eine Menge <m>M_\sigma = M</m>.
+        In derselben Weise zeigt man, daß der Ungleichung <m>\varphi(x) \lt u</m> eine Menge
+        <m>M</m>, also der Ungleichung <m>\varphi(x) \geqq u</m> eine Menge <m>A - M = N</m>
+        entspricht: <m>\varphi(x)</m> ist von der Klasse <m>(M, N)</m>.
+    </p>
+
+    <p xml:id="ch9-p-entfernung-stetig">
+        Sind speziell die Funktionen <m>f_1(x)</m>, <m>f_2(x)</m> stetig, so ist weder das
+        vorstehende Raisonnement noch die Voraussetzung (der höchstens abzählbaren dichten
+        Teilmenge) über <m>E_y</m> nötig, um die Stetigkeit von <m>\varphi(x)</m> zu beweisen.
+        Zu jedem Punkte <m>a</m> und jedem <m>\varepsilon \gt 0</m> gibt es eine Umgebung
+        <m>U_a</m>, für deren Punkte <m>\overline{b_1 y_1} \lt \varepsilon</m>,
+        <m>\overline{b_2 y_2} \lt \varepsilon</m>, also
+        <m>|\overline{y_1 y_2} - \overline{b_1 b_2}| \lt 2\varepsilon</m>; <m>\varphi(x)</m> ist in
+        <m>a</m> stetig.
+    </p>
+
+    <p>
+        Wir fügen noch einige Betrachtungen über <em>reelle Funktionen</em> hinzu.
+        Wenn die Menge der Stellen <m>f(x) \gt u</m> stets ein <m>M</m> ist, so ist die Menge der
+        Stellen <m>f(x) \geqq u</m> jedenfalls ein <m>M_\delta</m> (als Durchschnitt der Mengen
+        <m>f(x) \gt u - 1, u - \frac{1}{2}, u - \frac{1}{3}, \ldots</m>); also in leicht
+        verständlicher Schreibweise: eine Funktion der Klasse <m>(M, {}^*)</m> ist von der Klasse
+        <m>(M, M_\delta)</m>, ebenso eine Funktion der Klasse <m>({}^*, N)</m> von der Klasse
+        <m>(N_\sigma, N)</m>.
+        Bilden die Funktionen <m>f_1(x), f_2(x), \ldots</m> von der Klasse <m>(M, {}^*)</m> für jedes
+        <m>x</m> eine nach oben beschränkte Zahlenfolge mit der oberen Schranke <m>f(x)</m>, so ist
+        auch <m>f(x)</m> von der Klasse <m>(M, {}^*)</m>; denn die Menge <m>f(x) \gt u</m> ist die
+        Summe der Mengen <m>f_1(x) \gt u, f_2(x) \gt u, \ldots</m>.
+        Dies gilt für beliebig (auch unabzählbar) viele Funktionen, falls die Summe beliebig vieler
+        <m>M</m> wieder ein <m>M</m> ist, insbesondere für Gebiete; <em>die obere Schranke beliebig
+        vieler Funktionen der Klasse <m>(G, {}^*)</m> ist wieder von der Klasse <m>(G, {}^*)</m>, die
+        untere Schranke von Funktionen der Klasse <m>({}^*, F)</m> wieder von der Klasse
+        <m>({}^*, F)</m></em>.
+    </p>
+
+    <p>
+        Die Stetigkeitsforderung für den Punkt <m>a</m> besagte, daß zu jedem positiven
+        <m>\varepsilon</m> eine Umgebung <m>U_a</m> existiert, in der
+        <md>
+            <mrow>-\varepsilon \lt f(x) - f(a) \lt \varepsilon.</mrow>
+        </md>
+        Die Funktionen, die nur die eine dieser beiden Ungleichungen erfüllen, werden nach
+        R. <em>Baire</em> <em>halbstetig</em> genannt, und zwar heißt <m>f(x)</m> an der Stelle
+        <m>a</m> <em>unterhalb stetig</em>, wenn für jedes positive <m>\varepsilon</m> und geeignetes
+        <m>U_a</m>
+        <md>
+            <mrow>f(x) \gt f(a) - \varepsilon;</mrow>
+        </md>
+        <em>oberhalb stetig</em>, wenn in demselben Sinne
+        <md>
+            <mrow>f(x) \lt f(a) + \varepsilon.</mrow>
+        </md>
+    </p>
+
+    <p>
+        <em>Die in <m>A</m> unterhalb stetigen Funktionen sind mit den Funktionen der Klasse
+        <m>(G, {}^*)</m>, die oberhalb stetigen mit denen der Klasse <m>({}^*, F)</m> identisch.</em>
+        Ist nämlich <m>f(x)</m> unterhalb stetig und <m>f(a) \gt u</m>, so ist auch noch in einer
+        gewissen Umgebung <m>U_a</m> <m>f(x) \gt u</m>, also <m>a</m> innerer Punkt der Menge
+        <m>f(x) \gt u</m> und diese Menge <!-- page 394 (PDF 408) -->ein Gebiet (wie immer auf den
+        Raum <m>A</m> bezogen).
+        Wenn umgekehrt <m>f(x)</m> von der Klasse <m>(G, {}^*)</m> ist, so ist die Menge der
+        <m>x</m>, wo <m>f(x) \gt f(a) - \varepsilon</m>, ein Gebiet, dem der Punkt <m>a</m> und also
+        eine gewisse Umgebung <m>U_a</m> angehört.
+        Das Entsprechende gilt für oberhalb stetige Funktionen.
+        Danach ist die obere Schranke von unterhalb stetigen Funktionen wieder unterhalb stetig, die
+        untere Schranke von oberhalb stetigen Funktionen wieder oberhalb stetig.
+    </p>
+
+    <p>
+        Das Verhalten einer Funktion <m>f(x)</m> in der Nachbarschaft der Stelle <m>a</m> gibt noch
+        zu folgenden Bestimmungen Anlaß.
+        Nennen wir <m>v</m> eine reelle Zahl, die alle Werte <m>f(x)</m> einer geeigneten Umgebung
+        <m>U_a</m> übertrifft, <m>u</m> eine Zahl, die das nicht tut.
+        Zahlen <m>u</m> gibt es jedenfalls, z. B. <m>f(a)</m>; wenn es auch Zahlen <m>v</m> gibt,
+        d. h. wenn <m>f(x)</m> in einer Umgebung <m>U_a</m> nach oben beschränkt ist, so ist
+        <m>u \lt v</m> und dieser Schnitt in der Zahlenmenge bestimmt eine Zahl
+        <m>\varphi(a) \geqq f(a)</m>, die wir die <em>obere Grenze</em> von <m>f(x)</m> im Punkte
+        <m>a</m> nennen
+        wollen.<!-- Original: footnote 1 --><fn xml:id="ch9-fn-obere-grenze">Wenn keine Zahlen <m>v</m> existieren, wird <m>\varphi(a)</m> nicht definiert oder allenfalls <m>\varphi(a) = +\infty</m> gesetzt. <m>\varphi(a)</m> ist nicht mit dem unter Ausschluß der Stelle <m>a</m> erklärten <m>\limsup\limits_{x=a} f(x)</m> identisch (vgl. unten).</fn>
+        Für jedes positive <m>\varepsilon</m> ist also ein <m>U_a</m> angebbar, in dem
+        <md>
+            <mrow>f(x) \lt \varphi(a) + \varepsilon,</mrow>
+        </md>
+        während andererseits in jedem <m>U_a</m> Punkte mit
+        <md>
+            <mrow>f(x) \gt \varphi(a) - \varepsilon</mrow>
+        </md>
+        vorhanden sind.
+        Entsprechend ist die <em>untere Grenze</em> <m>\psi(a) \leqq f(a)</m> von <m>f(x)</m> im Punkte
+        <m>a</m> zu erklären, falls <m>f(x)</m> in einer Umgebung von <m>a</m> nach unten beschränkt
+        ist.
+    </p>
+
+    <p>
+        Ist <m>f(x)</m> in <m>a</m> oberhalb stetig, so ist <m>\varphi(a) = f(a)</m> und vice versa;
+        die Differenz <m>\varphi(a) - \psi(a)</m>, die man die <em>Schwankung</em> der Funktion im
+        Punkte <m>a</m> nennt, ist Null oder positiv, je nachdem <m>a</m> ein Stetigkeits- oder
+        Unstetigkeitspunkt von <m>f(x)</m> ist.
+    </p>
+
+    <p>
+        Nehmen wir an, daß <m>\varphi(x)</m> überall in <m>A</m> existiert, so ist dies eine oberhalb
+        stetige Funktion.
+        Denn in einem geeigneten <m>U_a</m> ist
+        <md>
+            <mrow>f(x) \lt \varphi(a) + \varepsilon;</mrow>
+        </md>
+        ist ferner <m>U_x \subseteq U_a</m>, so gibt es in <m>U_x</m> einen Punkt <m>y</m> mit
+        <md>
+            <mrow>f(y) \gt \varphi(x) - \varepsilon,</mrow>
+        </md>
+        und da <m>f(y) \lt \varphi(a) + \varepsilon</m>, so folgt
+        <md>
+            <mrow>\varphi(x) \lt \varphi(a) + 2\varepsilon.</mrow>
+        </md>
+        Überdies ist <m>\varphi(x)</m> die <em>kleinste</em> oberhalb stetige Funktion
+        <m>\geqq f(x)</m>; denn soll <m>f'(x) \geqq f(x)</m> oberhalb stetig sein, so ist
+        <m>\varphi'(x) \geqq \varphi(x)</m>, d. h. <m>f'(x) \geqq \varphi(x)</m>.
+        Man kann auf diesem Wege auch zur Definition von <!-- page 395 (PDF 409) --><m>\varphi(x)</m>
+        gelangen; denn wenn überhaupt oberhalb stetige Funktionen <m>\geqq f(x)</m> existieren, so
+        ist deren untere Schranke wieder oberhalb stetig und also die kleinste oberhalb stetige
+        Funktion <m>\geqq f(x)</m>.
+    </p>
+
+    <p>
+        Ebenso ist <m>\psi(x)</m> die größte unterhalb stetige Funktion <m>\leqq f(x)</m>.
+        Die Differenz <m>\varphi(x) - \psi(x)</m> ist oberhalb stetig, also von der Klasse
+        <m>(F_\sigma, F)</m>; die Menge der Stellen <m>\varphi(x) - \psi(x) \gt 0</m>, d. h. der
+        Unstetigkeitspunkte von <m>f(x)</m>, ist also ein <m>F_\sigma</m>, die der Stetigkeitspunkte
+        ein <m>G_\delta</m>, wie wir schon wissen.
+    </p>
+
+    <p>
+        Dieselben Betrachtungen lassen sich auch für einen Punkt <m>a</m> anstellen, der gar nicht dem
+        Argument <m>A</m> der Funktion <m>f(x)</m> angehört, wohl aber Häufungspunkt von <m>A</m> in
+        einem Raume <m>E_x \supseteq A</m> ist.
+        Die Zahlen <m>\varphi(a)</m>, <m>\psi(a)</m> werden hier als
+        <md>
+            <mrow>\limsup_{x=a} f(x), \quad \liminf_{x=a} f(x)</mrow>
+        </md>
+        bezeichnet, im Falle der Gleichheit als <m>\lim\limits_{x=a} f(x)</m>, oder, um keinen
+        Zweifel zu lassen:
+    </p>
+
+    <p>
+        Es sei <m>U_a</m> der Durchschnitt einer Umgebung von <m>a</m> (im Raume <m>E_x</m>) mit der
+        Menge <m>A</m>: <m>U_a \subseteq A</m> enthält unendlich viele Punkte <m>x</m>, die sämtlich
+        von <m>a</m> verschieden sind.
+        <m>v</m> sei eine reelle Zahl, die alle Werte <m>f(x)</m> einer geeigneten Menge <m>U_a</m>
+        übertrifft, <m>u</m> eine Zahl, die das nicht tut.
+        Wenn es sowohl Zahlen <m>v</m> als auch Zahlen <m>u</m>
+        gibt,<!-- Original: footnote 1 --><fn xml:id="ch9-fn-limsup-unendlich">Hier ist auch die Existenz von Zahlen <m>u</m> nicht sicher. Wenn es kein <m>v</m> resp. kein <m>u</m> gibt, pflegt man <m>\limsup\limits_{x=a} f(x) = +\infty</m> resp. <m>-\infty</m> zu setzen.</fn>
+        so ist <m>u \lt v</m> und der Schnitt bestimmt definitionsgemäß die Zahl
+        <m>\limsup\limits_{x=a} f(x)</m>.
+    </p>
+
+    <p>
+        Endlich kann man, wenn <m>a</m> der Menge <m>A</m> angehört und zugleich Häufungspunkt ist,
+        einerseits mit <em>Einschluß</em> von <m>a</m> die Zahlen <m>\varphi(a)</m>,
+        <m>\psi(a)</m>, andererseits mit <em>Ausschluß</em> von <m>a</m>, also für die Teilfunktion
+        <m>f(x|A - \{a\})</m>, die Zahlen <m>\limsup\limits_{x=a} f(x)</m>,
+        <m>\liminf\limits_{x=a} f(x)</m> in Betracht ziehen, wobei offenbar
+        <md>
+            <mrow>\varphi(a) = \max f(a), \limsup f(x),</mrow>
+            <mrow>\psi(a) = \min f(a), \liminf f(x).</mrow>
+        </md>
+        Die Funktion ist in <m>a</m> oberhalb stetig für <m>f(a) \geqq \limsup f(x)</m>, unterhalb
+        stetig für <m>f(a) \leqq \liminf f(x)</m>, stetig für <m>f(a) = \lim f(x)</m>.
+    </p>
+
+    <p>
+        Wir wollen noch die Klasse der <em>Ableitungen</em> einer im abgeschlossenen Intervall
+        <m>(a, b)</m> stetigen Funktion <m>f(x)</m> bestimmen; wir denken uns die Funktion links von
+        <m>a</m> mit <m>f(x) = f(a)</m>, rechts von <m>b</m> mit <m>f(x) = f(b)</m> fortgesetzt und
+        lassen <m>x</m> alle reellen Zahlen durchlaufen.
+        Wenn <m>f(x)</m> differenzierbar ist, so hatten wir schon gesehen
+        <!-- page 396 (PDF 410) -->(<xref ref="ch9-p-ableitung" text="custom">S. 390</xref>), daß
+        <m>f'(x)</m> als Limes stetiger Funktionen von der Klasse <m>(F_\sigma, G_\delta)</m> ist.
+        Bezeichnen wir die Differenzenquotienten mit
+        <md>
+            <mrow>f(x, \xi) = \frac{f(\xi) - f(x)}{\xi - x}</mrow>
+        </md>
+        und verstehen unter <m>h</m> eine <em>positive</em> Variable, so werden die Zahlen
+        <md>
+            <mrow>\limsup_{h=0} f(x, x + h), \quad \liminf_{h=0} f(x, x + h),</mrow>
+        </md>
+        falls sie existieren, als <em>obere und untere rechte Ableitung</em> von <m>f(x)</m> an der
+        Stelle <m>x</m> bezeichnet, ebenso die Zahlen
+        <md>
+            <mrow>\limsup_{h=0} f(x, x - h), \quad \liminf_{h=0} f(x, x - h)</mrow>
+        </md>
+        als <em>obere und untere linke Ableitung</em>.
+        Stimmen die beiden rechten (linken) Ableitungen überein, so nennt man ihren gemeinsamen Wert
+        die rechte (linke) Ableitung; stimmen alle vier überein, so erhält man die Ableitung
+        schlechthin.
+    </p>
+
+    <p>
+        Betrachten wir etwa die obere rechte Ableitung
+        <md>
+            <mrow>g(x) = \limsup_{h=0} f(x, x + h);</mrow>
+        </md>
+        wir nehmen an, daß sie überall existiert.
+        Bei festem <m>x</m> ist also, für ein hinlänglich kleines (von <m>x</m> abhängiges) <m>k</m>,
+        <m>f(x, x + h)</m> für <m>h \lt k</m> nach oben beschränkt; da aber <m>f(x)</m> beschränkt,
+        <m>|f(x)| \leqq \mu</m> ist, so ist auch für <m>h \geqq k</m>
+        <m>|f(x, x + h)| \leqq \frac{2\mu}{k}</m> beschränkt, also <m>f(x, x + h)</m> bei festem
+        <m>x</m> für alle <m>h</m> nach oben beschränkt.
+        Sei hiernach <m>k</m> konstant, <m>F(x, k)</m> die obere Schranke von <m>f(x, x + h)</m> für
+        <m>h \lt k</m>, also, da bei festem <m>h</m> <m>f(x, x + h)</m> stetige Funktion von <m>x</m>
+        ist, <m>F(x, k)</m> eine unterhalb stetige Funktion von <m>x</m>, von der Klasse
+        <m>(G, G_\delta)</m>.
+        Schließlich ist, wie leicht zu sehen, <m>g(x)</m> die untere Schranke aller <m>F(x, k)</m>
+        für <m>k \gt 0</m> oder, da diese Funktion mit <m>k</m> monoton abnimmt,
+        <md>
+            <mrow>g(x) = \lim_n F\left(x, \frac{1}{n}\right)</mrow>
+        </md>
+        von der Klasse <m>(G_{\delta\sigma}, G_\delta)</m>.
+    </p>
+
+    <p>
+        Die beiden oberen Ableitungen sind also von der Klasse <m>(G_{\delta\sigma}, G_\delta)</m>, die
+        beiden unteren von der Klasse <m>(F_\sigma, F_{\sigma\delta})</m>.
+        Wenn eine rechte (linke) oder eine einzige Ableitung existiert, so ist sie von der Klasse
+        <m>(F_\sigma, G_\delta)</m>.
+        Dies gilt zunächst absolut, bezogen auf die Menge aller reellen Zahlen, und dann natürlich
+        relativ, bezogen auf das Intervall <m>(a, b)</m>.
+    </p>
+</section>
+
+<!-- Original: § 6. Die Konvergenzpunkte einer Funktionenfolge. -->
+<section xml:id="ch9-sec-konvergenzpunkte">
+    <title>Die Konvergenzpunkte einer Funktionenfolge</title>
+
+    <p>
+        Wenn die Folge der Funktionen <m>f_n(x)</m> in <m>A</m> nicht überall konvergiert, so sei
+        <m>C</m> die Menge der Punkte, wo sie konvergiert, <m>D</m> die Menge derer, wo sie nicht
+        konvergiert, also <m>A = C + D</m>.
+        Über diese <!-- page 397 (PDF 411) -->Mengen läßt sich im allgemeinen natürlich nichts
+        behaupten, da man ja jedem Punkt <m>x</m> eine beliebige Punktfolge <m>f_n(x)</m> zuordnen
+        kann.
+        Wenn indessen die Funktionen <m>f_n(x)</m> stetige oder <em>Baire</em>sche Funktionen sind,
+        so ist schon aus Mächtigkeitsgründen eine spezielle Beschaffenheit der Mengen <m>C</m>,
+        <m>D</m> vorauszusagen.
+    </p>
+
+    <p>
+        Für eine Folge <em>reeller</em> Funktionen von der Klasse <m>(M, N)</m> wissen wir aus
+        <xref ref="ch1-sec-folgen-reeller-zahlen" text="custom">Kap. I, § 11</xref>, unter
+        Festhaltung der bekannten Voraussetzungen über die Mengen <m>M</m> und <m>N</m>, daß <m>C</m>
+        ein <m>N_{\sigma\delta}</m> und <m>D</m> ein <m>M_{\delta\sigma}</m> ist.
+        <em>Für eine Folge reeller, in <m>A</m> stetiger Funktionen bilden also die
+        Konvergenzpunkte eine Menge <m>F_{\sigma\delta}</m>, die übrigen eine Menge
+        <m>G_{\delta\sigma}</m></em>, bezogen auf den Raum <m>A</m>.
+    </p>
+
+    <p>
+        Die naheliegende Frage, ob sich nicht dieses Resultat noch vereinfachen läßt, ist zu
+        verneinen, wie folgende Beispiele von Funktionen einer reellen Variablen lehren.
+    </p>
+
+    <p xml:id="ch9-bsp-6-alpha">
+        (<m>\alpha</m>) Die Folge
+        <md>
+            <mrow>y_1 = \sin 2\pi x, \ y_2 = \sin 4\pi x, \ y_3 = \sin 8\pi x, \ \ldots, \ y_n = \sin 2^n \pi x, \ \ldots</mrow>
+        </md>
+        konvergiert für alle dyadisch rationalen Zahlen <m>x</m>, indem dann von einem gewissen Index
+        ab <m>y_n = 0</m> wird.
+        Wir zeigen, daß sie für kein anderes <m>x</m> konvergiert.
+        Wegen
+        <md>
+            <mrow>y_{n+1}^{\,2} = 4 y_n^{\,2} (1 - y_n^{\,2}), \quad y_{n+2} = 2 y_{n+1} (1 - 2 y_n^{\,2})</mrow>
+        </md>
+        muß im Falle der Existenz von <m>y = \lim y_n</m>
+        <md>
+            <mrow>3y^2 - 4y^4 = 0, \quad y - 4y^3 = 0,</mrow>
+        </md>
+        also <m>y = 0</m> sein.
+        Ist nun <m>x</m> nicht dyadisch rational, so kommt in seiner dyadischen Entwicklung
+        <md>
+            <mrow>x = x_0 + \frac{x_1}{2} + \frac{x_2}{2^2} + \frac{x_3}{2^3} + \ldots</mrow>
+        </md>
+        jede der beiden Ziffern 0, 1 unendlich oft vor; also ist, für unendlich viele <m>n</m>,
+        gleichzeitig <m>x_{n+1} = 0</m> und <m>x_{n+2} = 1</m>, demnach
+        <md>
+            <mrow>2^n x = k + \frac{0}{2} + \frac{1}{2^2} + \frac{x_{n+3}}{2^3} + \ldots = k + \vartheta,</mrow>
+        </md>
+        wo <m>k</m> eine ganze Zahl und <m>\frac{1}{4} \lt \vartheta \lt \frac{1}{2}</m> ist.
+        Daraus folgt
+        <md>
+            <mrow>\sin 2^n \pi x = (-1)^k \sin \pi\vartheta, \quad |y_n| = \sin \pi\vartheta \gt \frac{1}{\sqrt{2}},</mrow>
+        </md>
+        und da diese Ungleichung unendlich oft erfüllt ist, so konvergiert <m>y_n</m> nicht nach 0,
+        also überhaupt nicht.
+    </p>
+
+    <p>
+        Hier ist also <m>C</m>, die Menge der Konvergenzstellen, die Menge der dyadisch rationalen
+        Zahlen, d. h. eine abzählbare insichdichte Menge, folglich keine Menge <m>G_\delta</m>, und
+        <m>D</m> ist kein <m>F_\sigma</m>.
+    </p>
+
+    <p xml:id="ch9-bsp-6-beta">
+        (<m>\beta</m>) Mit Benutzung des vorigen Beispiels sei
+        <md>
+            <mrow>z_n = (-1)^n : (1 + y_1^{\,2} + y_2^{\,2} + \cdots + y_n^{\,2}).</mrow>
+        </md>
+        <!-- page 398 (PDF 412) -->Ist <m>x</m> dyadisch rational, so wird für einen gewissen Index
+        <md>
+            <mrow>z_n = -z_{n+1} = z_{n+2} = -z_{n+3} = \ldots \neq 0,</mrow>
+        </md>
+        die Folge konvergiert nicht.
+        Ist <m>x</m> nicht dyadisch rational, so folgt aus dem unendlich häufigen Bestehen von
+        <m>y_n^{\,2} \gt \frac{1}{2}</m>, daß <m>\lim z_n = 0</m>.
+        Hier haben also <m>C</m> und <m>D</m> gegen vorhin die Rollen getauscht; <m>C</m> ist kein
+        <m>F_\sigma</m> und <m>D</m> kein <m>G_\delta</m>.
+    </p>
+
+    <p>
+        Die Menge der Konvergenzstellen braucht also keine Menge <m>F_\sigma</m> oder <m>G_\delta</m>
+        zu sein (natürlich erst recht keine abgeschlossene Menge <m>F</m> und kein Gebiet <m>G</m>),
+        und die Tatsache, daß sie stets ein <m>F_{\sigma\delta}</m> ist, dürfte sich kaum
+        vereinfachen lassen.
+    </p>
+
+    <p>
+        Für die Folgen von reellen <em>Baire</em>schen Funktionen des Systems <m>\Phi_1</m> ist die
+        Konvergenzmenge ein <m>G_{\delta\sigma\delta}</m> usw.
+    </p>
+
+    <p>
+        Um auch diese Ergebnisse von reellen Funktionen auf allgemeine zu übertragen, nehmen wir
+        zunächst an, daß die Bildpunkte <m>y_n = f_n(x)</m> einem <em>vollständigen</em> Raume
+        <m>E_y</m> angehören.
+        Unter dieser Voraussetzung erhalten wir folgende Darstellung der Konvergenzmenge <m>C</m>.
+        Es sei <m>\varphi_{mn}(x) = \overline{y_m y_n}</m>; ferner, für positives
+        <m>\varepsilon</m>, <m>A_{mn}(\varepsilon)</m> die Menge derjenigen Punkte <m>x</m>, wo
+        <m>\varphi_{mn}(x) \leqq \varepsilon</m>
+        ist;<!-- Original: footnote 1 --><fn xml:id="ch9-fn-gleichheitszeichen">Das Gleichheitszeichen nicht auszuschließen bringt hier eine Vereinfachung mit sich, wie wir sofort sehen werden.</fn>
+        sodann
+        <md>
+            <mrow>A_m(\varepsilon) = \FD_n A_{mn}(\varepsilon) \text{ für } n = m + 1, \ m + 2, \ \ldots</mrow>
+        </md>
+        und
+        <md>
+            <mrow>A(\varepsilon) = \mathfrak{S}\bigl(A_1(\varepsilon), A_2(\varepsilon), \ldots\bigr).</mrow>
+        </md>
+        Dann ist
+        <md>
+            <mrow>C = \mathfrak{D}\bigl(A(1), A(\tfrac{1}{2}), A(\tfrac{1}{3}), \ldots\bigr).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Dies ist nämlich in Formeln das <em>Cauchy</em>sche Konvergenzkriterium, wonach die Folge
+        <m>y_n</m> dann und nur dann konvergiert, wenn für jedes <m>\varepsilon</m> eine natürliche
+        Zahl <m>m</m> angebbar ist derart, daß <m>\overline{y_m y_n} \leqq \varepsilon</m> für
+        <m>n \gt m</m>
+        (vgl. S. 314<!-- XREF: ch8, § 8, page 314 (PDF 328), fundamental sequences and their convergence -->);
+        oder wenn für jedes <m>\varepsilon</m> der Punkt <m>x</m> zu einer Menge
+        <m>A_m(\varepsilon)</m>, also zu <m>A(\varepsilon)</m> gehört.
+        Demgemäß ist <m>C</m> der Durchschnitt aller <m>A(\varepsilon)</m>; da
+        <m>A(\varepsilon) \subseteq A(\varepsilon')</m> für <m>\varepsilon \lt \varepsilon'</m>, so
+        braucht wieder wie in früheren Fällen <m>\varepsilon</m> nicht alle positiven Zahlen, sondern
+        nur eine nach Null konvergente Folge zu durchlaufen.
+    </p>
+
+    <p>
+        Sind nun die Funktionen <m>f_n(x)</m> zunächst stetig, so ist (nach
+        <xref ref="ch9-p-entfernung-stetig" text="custom">S. 393</xref>) jedes
+        <m>\varphi_{mn}(x)</m> stetig; dann ist <m>A_{mn}(\varepsilon)</m> ein <m>F</m>,
+        <m>A_m(\varepsilon)</m> ein <m>F_\delta = F</m>, <m>A(\varepsilon)</m> ein <m>F_\sigma</m> und
+        <m>C</m> ein <m>F_{\sigma\delta}</m>.
+        Der Satz, daß für eine Folge in <m>A</m> stetiger Funktionen die Konvergenzpunkte ein
+        <m>F_{\sigma\delta}</m>, die übrigen ein <m>G_{\delta\sigma}</m> bilden, gilt also auch, wenn
+        die Funktionswerte einem vollständigen Raume angehören.
+    </p>
+
+    <p>
+        Hätten wir bei der Definition von <m>A_{mn}(\varepsilon)</m> die Ungleichung
+        <m>\varphi_{mn}(x) \lt \varepsilon</m> statt <m>\leqq \varepsilon</m> zugrunde gelegt, so
+        hätte sich diese Menge <!-- page 399 (PDF 413) -->als <m>G</m>, <m>A_m(\varepsilon)</m> als
+        <m>G_\delta</m>,<!-- the comma after G_delta is faint (PDF 413, a washed-out page); read as a comma -->
+        <m>A(\varepsilon)</m> als <m>G_{\delta\sigma}</m> und <m>C</m> als <m>G_{\delta\sigma\delta}</m>
+        ergeben: ein weniger präzises Resultat als das obige.
+    </p>
+
+    <p>
+        Sind die Funktionen <m>f_n(x)</m> von der Klasse <m>(M, N)</m> und gehören ihre Werte einem
+        vollständigen Raum mit höchstens abzählbarer dichter Teilmenge an, so folgt wiederum nach
+        <xref ref="ch9-p-entfernung-klasse" text="custom">S. 392</xref>, daß die Funktionen
+        <m>\varphi_{mn}(x)</m> von der Klasse <m>(M, N)</m> sind; dann ist
+        <m>A_{mn}(\varepsilon)</m> ein <m>N</m>, <m>A_m(\varepsilon)</m> ein <m>N_\delta = N</m>,
+        <m>A(\varepsilon)</m> ein <m>N_\sigma</m> und <m>C</m> ein <m>N_{\sigma\delta}</m>: die
+        Konvergenzpunkte bilden eine Menge <m>N_{\sigma\delta}</m>, die übrigen eine Menge
+        <m>M_{\delta\sigma}</m>, genau wie bei reellen Funktionen.
+    </p>
+</section>
 </chapter>
