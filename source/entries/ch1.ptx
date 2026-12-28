@@ -1193,7 +1193,7 @@
         </md>
         wobei rechterhand aber die Summe über alle <em>Folgen</em> natürlicher Zahlen
         <m>i, k, l, \ldots</m> zu erstrecken ist; die Menge dieser Folgen aber läßt sich nicht zu einer
-        einfachen Folge anordnen (Kap. III, § 5<!-- XREF: ch3, § 5 -->).
+        einfachen Folge anordnen (Kap. III, <xref ref="ch3-sec-maechtigkeiten" text="custom">§ 5</xref>).
         Die zweite Formel des distributiven Gesetzes entspringt auch in diesem Falle aus der ersten durch
         Dualität (Vertauschung von <m>\mathfrak{S}</m> und <m>\mathfrak{D}</m>).
     </p>
@@ -1623,7 +1623,7 @@
         </md>
         Diese Zahl <m>y_1</m>, die zu einer Zahlenfolge in derselben Beziehung steht wie das Minimum zu
         endlich vielen Zahlen, heißt die <em>untere
-        Schranke</em><!-- Original: footnote 1 --><fn xml:id="ch1-fn-pasch">Die Bezeichnungsweise ist die von <em>M. Pasch</em>; vgl. auch Kap. VII, § 9<!-- XREF: ch7, § 9 -->.</fn>
+        Schranke</em><!-- Original: footnote 1 --><fn xml:id="ch1-fn-pasch">Die Bezeichnungsweise ist die von <em>M. Pasch</em>; vgl. auch Kap. VII, <xref ref="ch7-sec-reelle-zahlen" text="custom">§ 9</xref>.</fn>
         der Zahlenfolge <m>x_1, x_2, \ldots</m>
         Überdies ist
         <md>
@@ -1855,7 +1855,7 @@
         Wenn wir für den Augenblick die Summe und den Durchschnitt <em>endlich</em> vieler Mengen
         <m>M</m> mit <m>M_s</m>, <m>M_d</m> bezeichnen, und wenn wir beachten, daß die genannten
         rationalen Zahlenpaare in eine Folge angeordnet werden können
-        (Kap. III, § 5<!-- XREF: ch3, § 5 -->), so ist also <m>X_{12}</m> ein <m>X_{d\sigma}</m> oder
+        (Kap. III, <xref ref="ch3-sec-maechtigkeiten" text="custom">§ 5</xref>), so ist also <m>X_{12}</m> ein <m>X_{d\sigma}</m> oder
         <m>\mathfrak{X}_{d\sigma}</m>, <m>\mathfrak{X}_{12}</m> ein <m>X_{s\delta}</m> oder
         <m>\mathfrak{X}_{s\delta}</m>.
     </p>

@@ -187,7 +187,7 @@
         abzählbar.
     </p>
 
-    <p>
+    <p xml:id="ch7-page-213">
         In einem metrischen Raume <m>E</m> verstehen wir unter einer <em>Umgebung</em> <m>U_x</m> des
         Punktes <m>x</m> die Menge der Punkte <m>y</m>, deren Entfernung von <m>x</m> kleiner als eine
         bestimmte positive Zahl <m>\rho</m> ist (<m>\overline{xy} \lt \rho</m>).
@@ -1249,7 +1249,7 @@
             <mrow>A_k \subseteq \mathfrak{D}(A, A_h, A_{hh}, A_{hhh}, \ldots)</mrow>
             <mrow>A_s \supseteq A_j + A_{hj} + A_{hhj} + A_{hhhj} + \cdots.</mrow>
         </md>
-        In Kap. VIII, § 4<!-- XREF: ch8, § 4 --> werden wir sehen, wie die <em>unendlich</em>
+        In Kap. VIII, <xref ref="ch8-sec-ordnungszahlen" text="custom">§ 4</xref> werden wir sehen, wie die <em>unendlich</em>
         <!-- page 227 (PDF 241) -->fortgesetzte Abspaltung der isolierten Punkte schließlich den Kern
         übrig läßt.<!-- Original: footnote 1 --><fn xml:id="ch7-fn-kohaerenz">G. <em>Cantor</em> nennt <m>A_h</m> die Kohärenz, <m>A_j</m> die Adhärenz von <m>A</m>; <m>A_{hh}</m> die zweite Kohärenz usw., sodaß <m>A_k</m> dann die <q>letzte Kohärenz</q> wird.<!-- The subscripts j and hh are worn in the print (PDF 241); read at 270 dpi as j and hh, which the sense confirms. --></fn>
     </p>
@@ -1457,7 +1457,7 @@
         Verdichtungspunkt (<m>A_\gamma = 0</m>) eine besondere Rolle spielen werden.
         Von den letzteren wollen wir indessen absehen, da sich
         <!-- page 230 (PDF 244) -->in den meisten von uns betrachteten Räumen ihre Nichtexistenz
-        herausstellen wird (Kap. VIII, § 3, I<!-- XREF: ch8, § 3, Satz I -->).
+        herausstellen wird (Kap. VIII, <xref ref="ch8-sec-zweites-axiom" text="custom">§ 3</xref>, I).
         <em>Eine unendliche Menge ohne Häufungspunkt</em> nennen wir
         <em>divergent</em>;<!-- Original: footnote 1 --><fn xml:id="ch7-fn-divergenz">Nach diesem Sprachgebrauch ist Divergenz nicht das kontradiktorische Gegenteil von Konvergenz (s. u.), sondern nur ein spezieller Fall von Nichtkonvergenz, den viele Autoren als eigentliche Divergenz bezeichnen. Die Menge der rationalen Punkte z. B. ist weder konvergent noch divergent.</fn>
         das ist ein Spezialfall einer unendlichen isolierten Menge
@@ -1472,12 +1472,12 @@
         Jede unendliche Teilmenge einer kompakten Menge <m>A</m> hat also mindestens einen (nicht
         notwendig zu <m>A</m> gehörigen) Häufungspunkt.
         Jede Teilmenge einer kompakten Menge ist kompakt; die Summe endlich vieler kompakter Mengen ist
-        wieder kompakt.<!-- Original: footnote 2 --><fn xml:id="ch7-fn-kompakt-beschraenkt">Im euklidischen Raume, der selbst nicht kompakt ist, wird sich zeigen, daß kompakte und beschränkte Mengen identisch sind (Kap. VIII, § 10<!-- XREF: ch8, § 10 -->).</fn>
+        wieder kompakt.<!-- Original: footnote 2 --><fn xml:id="ch7-fn-kompakt-beschraenkt">Im euklidischen Raume, der selbst nicht kompakt ist, wird sich zeigen, daß kompakte und beschränkte Mengen identisch sind (Kap. VIII, <xref ref="ch8-sec-euklidische-raeume" text="custom">§ 10</xref>).</fn>
     </p>
 
     <p>
         Wir schließen hieran zwei sehr wichtige Sätze, die sich auf <em>kompakte abgeschlossene</em>
-        Mengen beziehen.<!-- Original: footnote 3 --><fn xml:id="ch7-fn-extremal">Diese Mengen nennt M. <em>Fréchet</em> extremal, weil jede in ihnen definierte stetige reelle Funktion beschränkt ist und Extrema (Maximum und Minimum) hat (Kap. IX, § 1<!-- XREF: ch9, § 1 -->).</fn>
+        Mengen beziehen.<!-- Original: footnote 3 --><fn xml:id="ch7-fn-extremal">Diese Mengen nennt M. <em>Fréchet</em> extremal, weil jede in ihnen definierte stetige reelle Funktion beschränkt ist und Extrema (Maximum und Minimum) hat (Kap. IX, <xref ref="ch9-sec-stetige-funktionen" text="custom">§ 1</xref>).</fn>
     </p>
 
     <!-- Original: I. (Durchschnittssatz von Cantor), statement in spaced type -->
@@ -1734,7 +1734,7 @@
         <!-- page 234 (PDF 248) -->Menge <m>A</m> unendlich, so ist <m>A</m> eine konvergente Menge
         und <m>\lim A = \lim \mathfrak{A}</m>.
         Schreibt man umgekehrt eine konvergente
-        abzählbare<!-- Original: footnote 1 --><fn xml:id="ch7-fn-konvergent-abzaehlbar">Auf dem bisherigen Standpunkt folgt noch nicht, daß eine konvergente Menge stets abzählbar ist (vgl. Kap. VIII, § 2, I<!-- XREF: ch8, § 2, Satz I -->).</fn>
+        abzählbare<!-- Original: footnote 1 --><fn xml:id="ch7-fn-konvergent-abzaehlbar">Auf dem bisherigen Standpunkt folgt noch nicht, daß eine konvergente Menge stets abzählbar ist (vgl. Kap. VIII, <xref ref="ch8-sec-erstes-axiom" text="custom">§ 2</xref>, I).</fn>
         Menge <m>A</m> in Gestalt einer Folge <m>\mathfrak{A}</m>, indem man ihre Punkte umkehrbar
         eindeutig den natürlichen Zahlen zuordnet, so ist <m>\mathfrak{A}</m> eine konvergente Folge
         und <m>\lim \mathfrak{A} = \lim A</m>.
@@ -2420,7 +2420,7 @@
         Z. B. wird man <m>A</m> <em>in <m>M</m> kompakt</em> nennen, wenn jede unendliche Teilmenge von
         <m>A</m> einen Häufungspunkt in <m>M</m> hat (also kompakt schlechthin = kompakt in <m>E</m>);
         eine in <m>M</m> abgeschlossene und in <m>M</m> kompakte Menge ist <em>in sich selbst
-        kompakt</em> (über das Umgekehrte vgl. Kap. VIII, § 2<!-- XREF: ch8, § 2 -->).
+        kompakt</em> (über das Umgekehrte vgl. Kap. VIII, <xref ref="ch8-sec-erstes-axiom" text="custom">§ 2</xref>).
     </p>
 
     <p>
@@ -3336,7 +3336,7 @@
         Die beiden letzten Sätze übertragen sich unmittelbar von zwei auf eine endliche Anzahl von
         Mengen.
         Für abzählbar viele Mengen werden sich erst später beschränkte Analoga dieser Sätze ergeben
-        (Kap. VIII, § 9<!-- XREF: ch8, § 9 -->).
+        (Kap. VIII, <xref ref="ch8-sec-vollstaendige-raeume" text="custom">§ 9</xref>).
     </p>
 
     <!-- Original: unnumbered statement in spaced type -->
@@ -3646,7 +3646,7 @@
         Also ist die angenommene Zerlegung unmöglich, <m>C</m> zusammenhängend.
     </p>
 
-    <p>
+    <p xml:id="ch7-page-260">
         Nach <xref ref="ch7-thm-7-I" text="custom">§ 7, I</xref> ist eine Menge <m>C</m> reeller Zahlen
         zusammenhängend, wenn zwei verschiedene Punkte <m>a, b</m> von ihr in einem zu <m>C</m>
         gehörigen Intervall liegen, wenn also jede Zahl zwischen <m>a</m> und <m>b</m> ebenfalls zu

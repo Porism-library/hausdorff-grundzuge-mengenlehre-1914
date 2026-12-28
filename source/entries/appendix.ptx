@@ -231,8 +231,8 @@
             <m>\psi(A)</m> zugeordnet, nämlich <m>\varphi(A)</m> als untere Schranke der <m>f(P)</m> und
             <m>\psi(A)</m> als obere Schranke der <m>f(Q)</m>, wo <m>P \supseteq A</m> und
             <m>Q \subseteq A</m> Mengen aus <m>\mathfrak{M}</m> sind.
-            Diese äußeren und inneren Inhalte genügen den Symmetrie- oder Summenformeln Kap. X, § 2, (1),
-            (2), (3)<!-- XREF: ch10, § 2, (1), (2), (3) -->, jenachdem <m>\mathfrak{M}</m> ein Ring oder
+            Diese äußeren und inneren Inhalte genügen den Symmetrie- oder Summenformeln Kap. X, <xref ref="ch10-sec-peano-jordan" text="custom">§ 2</xref>, <xref ref="ch10-sec-problem" text="custom">(1)</xref>,
+            (2), <xref ref="ch10-sec-lebesgue-mass" text="custom">(3)</xref>, jenachdem <m>\mathfrak{M}</m> ein Ring oder
             ein Körper ist.
             Es sei dann <m>\mathfrak{F}_0</m> der Ring der abgeschlossenen Polygone, <m>\mathfrak{G}_0</m>
             der Ring der Polygongebiete, <m>\mathfrak{K}_0</m> der kleinste Körper über
@@ -423,7 +423,7 @@
             S. 70<!-- XREF: ch4, § 1, page 70 (PDF 84), ordering of a set by functions f(p) or Paarmengen P -->.
             Daß eine Menge stets geordnet werden kann, d. h. daß es Funktionen <m>f(p)</m> oder Paarmengen
             <m>P</m> der bezeichneten Art gibt, erscheint hier noch fraglich; später (Kap. V,
-            § 7<!-- XREF: ch5, § 7 -->) wird aber bewiesen, daß jede Menge sogar wohlgeordnet werden kann.
+            <xref ref="ch5-sec-wohlordnungssatz" text="custom">§ 7</xref>) wird aber bewiesen, daß jede Menge sogar wohlgeordnet werden kann.
         </p>
 
         <p xml:id="appendix-note-s79">
@@ -680,7 +680,7 @@
         <p xml:id="appendix-note-s234">
             S. 234<!-- XREF: ch7, § 5, page 234 (PDF 248), the limit constructions -->.
             Wir hoffen hier in die Limesbildungen etwas System gebracht zu haben; die abgeschlossenen
-            Limites (zu denen aber noch in Kap. VIII, § 6<!-- XREF: ch8, § 6 --> der metrische Limes
+            Limites (zu denen aber noch in Kap. VIII, <xref ref="ch8-sec-metrische-raeume" text="custom">§ 6</xref> der metrische Limes
             hinzutritt) sind, mehr oder minder klar, schon vielfach behandelt worden, z. B.
             <em>Schoenflies</em>, <pubtitle>Bericht</pubtitle> II, S. 109, während mir zu den
             Limesgebieten nur ein Ansatz von C. <em>Carathéodory</em> bekannt ist:
@@ -1252,7 +1252,7 @@
             <m>P = \mathfrak{S}(P_i, P_{i+1}, \ldots)</m>, so können wir mit eventueller Nummernänderung
             bereits <m>P_0</m> als unabzählbar annehmen.
             Es seien <m>x_1, x_2</m> zwei zu <m>P_0</m> gehörige Verdichtungspunkte von <m>P_0</m> (deren
-            Existenz durch § 3, I<!-- XREF: ch8, § 3, Satz I --> gesichert ist).
+            Existenz durch <xref ref="ch8-sec-zweites-axiom" text="custom">§ 3</xref>, I gesichert ist).
             Wir umgeben sie mit abgeschlossenen Kugeln <m>V_1, V_2</m>, die keinen Punkt gemein haben und
             dem Gebiet <m>G_1 = A_{01} \supseteq A_0 \supseteq P_0</m> angehören; <m>U_1, U_2</m> seien die
             entsprechenden Kugelgebiete mit gleichem Radius.
@@ -1362,7 +1362,7 @@
             S. 343<!-- XREF: ch8, § 11, page 343 (PDF 357), Satz VI -->.
             Ohne die Voraussetzungen über <m>F</m> kann der Satz VI<!-- XREF: ch8, § 11, Satz VI -->
             versagen.
-            Die Summe der Rechtecke Fig. 6<!-- XREF: ch7, Fig. 6 -->,
+            Die Summe der Rechtecke <xref ref="ch7-fig-6" text="custom">Fig. 6</xref>,
             S. 249<!-- XREF: ch7, page 249 (PDF 263), Fig. 6 --> (ohne die beiden Geraden) trennt einen
             rechts davon gelegenen Punkt von einem links gelegenen, obwohl es kein einzelnes Rechteck tut.
         </p>
@@ -1380,7 +1380,7 @@
             gegeben worden, vgl. <em>Schoenflies</em>, <pubtitle>Bericht</pubtitle> II, S. 168; Young,
             <pubtitle>Theory of sets</pubtitle>, S. 225.
             Der hier reproduzierte von L. E. J. <em>Brouwer</em>, <articletitle>Beweis des
-            <em>Jordanschen</em> Kurvensatzes</articletitle>, <pubtitle>Math. Ann.</pubtitle> 69 (1910);
+            <em>Jordanschen</em> Kurvensatzes</articletitle>, <url href="https://porism-library.org/mathematische-annalen-1910-v69/brouwer-1910.html" visual=""><pubtitle>Math. Ann.</pubtitle> 69 (1910)</url>;
             methodisch steht ihm am nächsten der von O. <em>Veblen</em>, <articletitle>Theory of plane curves
             in non-metrical analysis situs</articletitle>, <pubtitle>Trans. Amer. Math. Soc.</pubtitle> 6
             (1905).
@@ -1539,8 +1539,8 @@
             <pubtitle>Leçons sur les fonctions de variables réelles</pubtitle> (Paris 1905),<!-- The mark after "(Paris 1905)" is faint and may be a full stop (PDF 483); read as a comma, as in the other citations. -->
             S. 16.
             H. <em>Lebesgue</em>, <pubtitle>Intégrale, longueur, aire</pubtitle>, Thèse (Paris 1902) =
-            <pubtitle>Annali di Mat.</pubtitle> (3) 7 (1902); <pubtitle>Leçons sur
-            l'intégration</pubtitle> (Paris 1904).
+            <pubtitle>Annali di Mat.</pubtitle> (3) 7 (1902); <url href="https://porism-library.org/lebesgue-integration-1904/" visual=""><pubtitle>Leçons sur
+            l'intégration</pubtitle></url> (Paris 1904).
         </p>
 
         <p xml:id="appendix-note-s402">

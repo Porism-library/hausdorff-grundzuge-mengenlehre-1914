@@ -211,7 +211,7 @@
             <mrow>P = \mathfrak{S}(D_1,\ D_2,\ \ldots,\ D_n)</mrow>
         </md>
         endlich vieler solcher Dreiecke heiße ein (abgeschlossenes)
-        <em>Polygon</em>.<!-- Original: footnote 1 (PDF 417) --><fn xml:id="ch10-fn-polygon">Es kann in mehrere fremde Polygone zerfallen, in das Komplementärgebiet hineinragende Strecken enthalten und überhaupt noch sehr mannigfaltige Gestalten haben. Man bemerke, daß wir jetzt Polygonflächen, in <xref ref="ch8" text="custom">Kap. VIII</xref>, § 11<!-- XREF: ch8, § 11 --> Polygonumfänge als Polygone bezeichnen.</fn>
+        <em>Polygon</em>.<!-- Original: footnote 1 (PDF 417) --><fn xml:id="ch10-fn-polygon">Es kann in mehrere fremde Polygone zerfallen, in das Komplementärgebiet hineinragende Strecken enthalten und überhaupt noch sehr mannigfaltige Gestalten haben. Man bemerke, daß wir jetzt Polygonflächen, in <xref ref="ch8" text="custom">Kap. VIII</xref>, <xref ref="ch8-sec-euklidische-ebene" text="custom">§ 11</xref> Polygonumfänge als Polygone bezeichnen.</fn>
         Da der Durchschnitt zweier Dreiecke ein Polygon ist, so ist Summe und Durchschnitt zweier
         Polygone wieder ein Polygon; die Polygone bilden einen Ring.
         Die obige Darstellung ist insbesondere so möglich, daß die Dreiecke paarweise keine
@@ -1842,7 +1842,7 @@
         </md>
         definiert, die wir schon in <xref ref="ch1" text="custom">Kap. I</xref>,
         <xref ref="ch1-sec-folgen-reeller-zahlen" text="custom">§ 11</xref> und
-        <xref ref="ch9" text="custom">IX</xref>, § 5<!-- XREF: ch9, § 5 --> behandelt haben.
+        <xref ref="ch9" text="custom">IX</xref>, <xref ref="ch9-sec-funktionenklassen" text="custom">§ 5</xref> behandelt haben.
         Mit <em>Lebesgue</em> nennen wir die Funktion <m>f(x)</m> <em>meßbar</em>, wenn die Menge
         <m>A(y)</m> für jedes <m>y</m> meßbar ist.
         Es ist dann auch die ganze Menge

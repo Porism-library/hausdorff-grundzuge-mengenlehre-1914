@@ -632,7 +632,7 @@
 
     <p>
         Analog definieren wir das Produkt aus einer endlichen
-        Faktorenzahl.<!-- Original: footnote 1 --><fn xml:id="ch4-fn-folge-von-mengen">Selbst, wenn es sich um eine <em>Folge</em> von Mengen handelt, wäre das lexikographische Verfahren noch anwendbar. Wir verschieben diesen Fall indessen bis zur Entwicklung des allgemeinen Produktbegriffs (Kap. VI, § 3<!-- XREF: ch6, § 3 -->).</fn>
+        Faktorenzahl.<!-- Original: footnote 1 --><fn xml:id="ch4-fn-folge-von-mengen">Selbst, wenn es sich um eine <em>Folge</em> von Mengen handelt, wäre das lexikographische Verfahren noch anwendbar. Wir verschieben diesen Fall indessen bis zur Entwicklung des allgemeinen Produktbegriffs (Kap. VI, <xref ref="ch6-sec-produkte-potenzen" text="custom">§ 3</xref>).</fn>
         Wir ordnen den Zahlen <m>1, 2, \ldots, m</m> die Mengen <m>A_1, A_2, \ldots, A_m</m> zu,
         bilden also einen Mengenkomplex <m>(A_1, A_2, \ldots, A_m)</m> und ordnen die Menge der
         zugehörigen Elementenkomplexe <m>(a_1, a_2, \ldots, a_m)</m> lexikographisch, nämlich
@@ -2032,7 +2032,7 @@
         Wir werden später zu den Sätzen
         <xref ref="ch4-thm-aehnliche-teilmenge" text="custom">I</xref>,
         <xref ref="ch4-thm-abzaehlbar-dicht-aehnlich" text="custom">II</xref> zwar ein Analogon für
-        höhere Mächtigkeiten kennen lernen (Kap. VI, § 8<!-- XREF: ch6, § 8 -->), aber nur unter
+        höhere Mächtigkeiten kennen lernen (Kap. VI, <xref ref="ch6-sec-normaltypen" text="custom">§ 8</xref>), aber nur unter
         Hinzufügung weiterer Forderungen außer der Dichtigkeit.
         Daß es z. B. in der Typenklasse <m>T(\aleph)</m> sicher unendlich viele offene dichte Typen
         gibt, lehren schon die Beispiele

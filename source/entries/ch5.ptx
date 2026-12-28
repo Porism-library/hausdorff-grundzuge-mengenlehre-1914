@@ -629,7 +629,7 @@
             <mrow>\omega + 5 \amp = 2 \cdot (\omega + 2) \quad + 1,</mrow>
             <mrow>2 \amp = 1 \cdot 2.</mrow>
         </md>
-        Wir kommen auf diesen Kettenbruchprozeß später zurück (Kap. VI, § 9<!-- XREF: ch6, § 9 -->).
+        Wir kommen auf diesen Kettenbruchprozeß später zurück (Kap. VI, <xref ref="ch6-sec-rationale-ordnungszahlen" text="custom">§ 9</xref>).
     </p>
 
     <p xml:id="ch5-p-D-limesformeln">
@@ -1305,7 +1305,7 @@
         </md>
         ist.
         Das assoziative Gesetz für diese Multiplikation zu entwickeln verzichten wir, da wir es
-        später allgemein zu beweisen haben werden (Kap. VI, § 4<!-- XREF: ch6, § 4 -->).
+        später allgemein zu beweisen haben werden (Kap. VI, <xref ref="ch6-sec-assoziativ" text="custom">§ 4</xref>).
     </p>
 
     <p>
