@@ -1,7 +1,304 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="book-index" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Register</title>
+    <!-- page [474] (PDF 488) -->
+    <!-- The index is set in two columns; each letter group begins with a bold initial
+         and is separated from the next by space. Here each letter group is one list, read
+         column by column as printed. The numbers are the book's printed pages; they are
+         kept as printed text, not linked (see notes.md). -->
     <p>
-        Not yet transcribed (printed pages 474-476).
+        (Verweisung auf Seitenzahlen.)
+    </p>
+    <!-- A -->
+    <p>
+        <ul marker="">
+            <li>abgeschlossen 221.</li>
+            <!-- The first "einer" has a broken e, so it looks like "eincr"; read as "einer". -->
+            <li>Ableitung einer Menge 220, einer Funktion 395.</li>
+            <li>Abschnitt 103.</li>
+            <li>abzählbar 34, 47, 59, 97.</li>
+            <li>Abzählbarkeitsaxiome 263.</li>
+            <li>Adhärenz 227, 278.</li>
+            <li>ähnlich 73.</li>
+            <li>Alef 47, 122.</li>
+            <li>Analysis situs 376.</li>
+            <li>Anfangszahl 124, reguläre, singuläre 130.</li>
+            <li>Äquivalenz 33, 46, <mdash/>satz 48.</li>
+            <li>Argument 35, 147.</li>
+            <li>assoziatives Gesetz 6, 9, 19, 39, 76, 80, 158.</li>
+            <li>Ausfüllung 92.</li>
+            <li>äußerer Punkt 250.</li>
+            <li>Äußeres eines Polygons 336, einer geschlossenen Kurve 346.</li>
+        </ul>
+    </p>
+    <!-- B -->
+    <p>
+        <ul marker="">
+            <li>Bairesche Funktion 389.</li>
+            <li>benachbart 83, 87.</li>
+            <li>Berührungspunkt 219.</li>
+            <li>beschränkt 26, 256, 290, total <mdash/> 311.</li>
+            <li>Bild, <mdash/>menge 43, 358.</li>
+            <li>Borelsche Menge 305, <mdash/>r Satz 231, 272.</li>
+            <li>Breite 290.</li>
+        </ul>
+    </p>
+    <!-- C -->
+    <p>
+        <ul marker="">
+            <li>Charakter 143.</li>
+        </ul>
+    </p>
+    <!-- D -->
+    <p>
+        <ul marker="">
+            <li>Diagonalverfahren 18, 67.</li>
+            <li>dicht 84, 89, 249.</li>
+            <li>Differenz 4, <mdash/>enkette 8, 16.</li>
+            <li>Dimension 65, <mdash/>enzahl 377.</li>
+            <li>Dirichletsche Funktion 267.</li>
+            <li>Distanz 303.</li>
+            <li>distributives Gesetz 6, 19, 41, 80, 81.</li>
+            <!-- A speck stands after "divergent"; not a mark of the text. -->
+            <li>divergent 230.</li>
+            <li>Dreiecksaxiom 211.</li>
+            <li>Dualität 8.</li>
+            <li>Durchschnitt 5, 19, 36, <mdash/>ssatz 230, 318.</li>
+            <li>dyadisch 322.</li>
+        </ul>
+    </p>
+    <!-- E -->
+    <p>
+        <ul marker="">
+            <li>eindeutig 33, 358, umkehrbar <mdash/> 33.</li>
+            <li>Element 2, ausgezeichnetes 134, <mdash/>enkomplex 35.</li>
+            <li>Entfernung (obere, untere) 291, 293, <mdash/>saxiome 211.</li>
+            <li>erreichbar, geradlinig <mdash/> 347.</li>
+            <li>Exponent 150.</li>
+        </ul>
+    </p>
+    <!-- F -->
+    <p>
+        <ul marker="">
+            <li>fast alle 18.</li>
+            <li>finale Ordnung 191.</li>
+            <li>Folge 17.</li>
+            <li>fremd 5, paarweise <mdash/> 6, 19, 36.</li>
+            <li>Fundamentalfolge 314, <mdash/>menge 313.</li>
+            <li>Funktion 33, 43, 358.</li>
+        </ul>
+    </p>
+    <!-- G -->
+    <p>
+        <ul marker="">
+            <li>Gebiet 215.</li>
+            <li>geordnet 71, teilweise <mdash/> 139.</li>
+            <li>Geschlecht 144.</li>
+            <li>geschlossene Kurve 346.</li>
+            <li>gleichwertig 260.</li>
+            <li>Grad 157.</li>
+            <li>Grenze 218, obere, untere 26, 258, <mdash/>punkt 218.</li>
+        </ul>
+    </p>
+    <!-- H -->
+    <p>
+        <ul marker="">
+            <li>Häufungspunkt 219.</li>
+            <li>Hauptelement, <mdash/>komplex 153.</li>
+            <li>homogen 173.</li>
+        </ul>
+    </p>
+    <!-- page 475 (PDF 489) -->
+    <!-- I -->
+    <p>
+        <ul marker="">
+            <li>Index 35, 147.</li>
+            <li>Induktion 113.</li>
+            <li>Inhalt, äußerer 403, innerer 405.</li>
+            <li>initiale Ordnung 189.</li>
+            <li>innerer Punkt 214.</li>
+            <li>Inneres einer Menge 214, eines Polygons 336, einer geschl. Kurve 346.</li>
+            <li>insichdicht 221.</li>
+            <li>integrabel 431.</li>
+            <li>Integral (oberes, unteres) 431.</li>
+            <li>Intervall 84, 89.</li>
+            <li>inverse Funktion 33, <mdash/> Ordnung 71.</li>
+            <li>irrationaler Punkt 212.</li>
+            <li>isoliert 221, 222.</li>
+            <li>isomer 173.</li>
+        </ul>
+    </p>
+    <!-- J -->
+    <p>
+        <ul marker="">
+            <li>Jordansche Kurve 372, 374, <mdash/>r Satz 354.</li>
+        </ul>
+    </p>
+    <!-- K -->
+    <p>
+        <ul marker="">
+            <li>Kardinalzahl 46, 122.</li>
+            <li>Kategorie, Menge erster und zweiter 328.</li>
+            <li>Kern 220, 226, <mdash/>punkt 226.</li>
+            <li>Kettenbruch 65, 109, 185, 422.</li>
+            <li>Klasse einer Funktion 30, 390.</li>
+            <!-- As printed: no full stop after 215. -->
+            <li>Kogredienz 215</li>
+            <li>Kohärenz 227, 278.</li>
+            <li>koinitial 86.</li>
+            <li>Koinzidenzaxiom 211.</li>
+            <li>kommutatives Gesetz 6, 20, 38.</li>
+            <li>kompakt 230.</li>
+            <li>Komplement 4.</li>
+            <li>Komplex 35.</li>
+            <li>Komponente 245, 299.</li>
+            <li>konfinal 86.</li>
+            <li>kongruent 13, 96, 152, 250, 400.</li>
+            <li>Kontinuumproblem 65.</li>
+            <li>konvergent 21, 27, 232, 233, gleichmäßig <mdash/> 384, uniform <mdash/> 384.</li>
+            <li>konvex 245, 329.</li>
+            <li>Körper 15.</li>
+            <li>kritischer Index 148, 161, <mdash/>e Zahl 114.</li>
+        </ul>
+    </p>
+    <!-- L -->
+    <p>
+        <ul marker="">
+            <li>lexikographisch 78, 148.</li>
+            <li>Limes (oberer, unterer) einer Folge 26, 233, einer Menge 87, 232, einer Mengenfolge 21, 234, 295, abgeschlossener <mdash/> 236, 264, <mdash/>gebiet 236, <mdash/>zahl 106, 132.</li>
+            <li>Lücke 90.</li>
+        </ul>
+    </p>
+    <!-- M -->
+    <p>
+        <ul marker="">
+            <li>Mächtigkeit 46, 122, erste 55, 59, zweite 65, 138, des Kontinuums 47, 62, abgeschlossener Mengen 318.</li>
+            <li>Maß, äußeres 408, inneres 410.</li>
+            <li>Maximalpotenz 154, <mdash/>produkt 153.</li>
+            <li>Mengenkomplex 36.</li>
+            <li>meßbare Funktion 426, <mdash/> Menge 405, 408.</li>
+            <li>monoton 114, 443.</li>
+        </ul>
+    </p>
+    <!-- N -->
+    <p>
+        <ul marker="">
+            <li>nichtarchimedisch 195.</li>
+            <li>nirgendsdicht 251.</li>
+            <li>Normalfunktion 114, <mdash/>typus 179.</li>
+            <li>Nullmenge 3.</li>
+        </ul>
+    </p>
+    <!-- O -->
+    <p>
+        <ul marker="">
+            <li>offen 83.</li>
+            <li>Ordnung 70, nach ersten Differenzen 80, 148, <mdash/>stypus 73, <mdash/>szahl 102.</li>
+        </ul>
+    </p>
+    <!-- P -->
+    <p>
+        <ul marker="">
+            <li>Paar, geordnetes 32, <mdash/>menge 71, 139.</li>
+            <li>Partialprodukt 157.</li>
+            <li>Peanosche Kurve 369.</li>
+            <li>perfekt 221.</li>
+            <li>Polygon 336, 403, 406.</li>
+            <li>Potenz 37, 53, 118, 172, <mdash/>regeln 40, 53, 118.</li>
+            <li>Produkt 37, 53, 78, 119, 151, 153, 156, 171.</li>
+            <li>Punkt, <m>\alpha</m>-, <m>\beta</m>-, <m>\gamma</m>-Punkt 219, 233.</li>
+            <li>punkthaft 322.</li>
+        </ul>
+    </p>
+    <!-- Q -->
+    <p>
+        <ul marker="">
+            <li>Quasikomponente 248.</li>
+            <li>Querschnitt 348.</li>
+        </ul>
+    </p>
+    <!-- R -->
+    <p>
+        <ul marker="">
+            <li>Rand 214, <mdash/>element 83, <mdash/>menge 215, <mdash/>punkt 214.</li>
+            <li>rationale Ordnungszahl 185, <mdash/>r Punkt 212.</li>
+            <li>Raum, euklidischer 212, Hilbertscher 287, metrischer 211, topologischer 213, vollständiger 315.</li>
+            <li>reduzibel 281.</li>
+            <li>reelle Funktion 27, <mdash/> Zahl 92.</li>
+            <li>relativ abgeschlossen 240, <mdash/> meßbar 415.</li>
+            <li>Relativgebiet 240, <mdash/>theorie 241.</li>
+            <li>Residuum 281.</li>
+            <li>Rest 103, <mdash/>folge 17.</li>
+            <li>Ring 14.</li>
+        </ul>
+    </p>
+    <!-- S -->
+    <p>
+        <ul marker="">
+            <li>schließlich 18.</li>
+            <li>Schnitt 90.</li>
+            <li>Schranke (obere, untere) 26, 258.</li>
+            <li>separiert 226.</li>
+            <li>Spezies 144.</li>
+            <li>Sprung 90.</li>
+            <li>stetig, <mdash/>es Bild 360, <mdash/>e Funktion 68, 359, <mdash/>e Kurve 369, <mdash/>e Menge 26, 90, beiderseits <mdash/> 364, gleichmäßig <mdash/> 367, halb <mdash/>, oberhalb <mdash/>, unterhalb <mdash/> 393.</li>
+            <!-- "Mittel-" ends a line with a hyphen and the next line begins "— 83";
+                 read as "Mittel—", like "Anfangs—, End—" before it. -->
+            <li>Strecke 329, Anfangs<mdash/>, End<mdash/>, Mittel<mdash/> 83, <mdash/>nzug 332, 336.</li>
+            <li>Stück 87, Anfangs<mdash/>, End<mdash/> 88.</li>
+            <!-- page 476 (PDF 490) -->
+            <li>Summe 5, 19, 36, 52, 75.</li>
+            <li>Symmetrieaxiom 211.</li>
+            <li>symmetrische Grundmenge 10, 20, <mdash/>r Limes 142, <mdash/> Lücke 142.</li>
+            <li>System 3, 14, <m>\delta</m>-, <m>\sigma</m>-System 23.</li>
+        </ul>
+    </p>
+    <!-- T -->
+    <p>
+        <ul marker="">
+            <li>Teilfolge 17, <mdash/>funktion 358, <mdash/>komplex 162, <mdash/>menge 3, echte 4, größte geordnete 140.</li>
+            <li>transitives Gesetz 4.</li>
+            <li>trennen 334.</li>
+            <li>Typenklasse 97.</li>
+            <li>Typus 73.</li>
+        </ul>
+    </p>
+    <!-- U -->
+    <p>
+        <ul marker="">
+            <li>Umgebung, sphärische, <mdash/>saxiome 213.</li>
+            <li>unabzählbar 56.</li>
+            <li>unstetig, punktweise <mdash/> 382.</li>
+            <li>unvergleichbar 51, 139.</li>
+            <li>Urbild, <mdash/>menge 43, 358.</li>
+        </ul>
+    </p>
+    <!-- V -->
+    <p>
+        <ul marker="">
+            <li>Variation, beschränkte 443.</li>
+            <li>verbinden 334.</li>
+            <li>Verdichtungspunkt 219.</li>
+            <li>vergleichbar 51, 105, 122.</li>
+            <li>verschwinden 3.</li>
+            <li>Vollpotenz, <mdash/>produkt 151.</li>
+        </ul>
+    </p>
+    <!-- W -->
+    <p>
+        <ul marker="">
+            <li>Wahrscheinlichkeit 417.</li>
+            <li>Weg 336.</li>
+            <li>wohlgeordnet 102, 133.</li>
+        </ul>
+    </p>
+    <!-- Z -->
+    <p>
+        <ul marker="">
+            <li>Zahlenfolge 26, 191, <mdash/>klasse 123, <mdash/>komplex 35, 194.</li>
+            <li>zerstreut 95.</li>
+            <li>zusammenhängend 244, 298, 351, 380.</li>
+            <li>zwischen 4, 83, Zwischengebiet 352.</li>
+        </ul>
     </p>
 </preface>
