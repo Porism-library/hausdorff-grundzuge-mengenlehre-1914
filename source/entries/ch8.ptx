@@ -493,7 +493,7 @@
             <mrow>h(t) = \lim g_n(t).</mrow>
         </md>
         Die Funktionen <m>g(t)</m> können nun zwar unstetig sein, indessen, wie wir später
-        (Kap. IX, § 4<!-- XREF: ch9, § 4 -->) sehen werden, haben sie immer auch Stetigkeitspunkte.
+        (Kap. IX, <xref ref="ch9-sec-konvergente-folgen" text="custom">§ 4</xref>) sehen werden, haben sie immer auch Stetigkeitspunkte.
         Dagegen können die Funktionen <m>h(t)</m> bereits überall unstetig sein, und daher ist
         <m>H \supset G</m>, also <m>G = F_\alpha</m> nicht abgeschlossen.
         Z. B. ist die Funktion
@@ -548,7 +548,7 @@
         Ist jetzt <m>F</m> die Menge der stetigen Funktionen <m>f(t)</m>, so ist <m>F_\alpha</m> die
         Menge der durch gleichmäßig konvergente Folgen stetiger Funktionen definierten
         Limesfunktionen, und diese sind bekanntlich wieder stetig (vgl. auch Kap. IX,
-        § 4<!-- XREF: ch9, § 4 -->); es ist also <m>F_\alpha = F</m>, demgemäß <m>F_\alpha</m>
+        <xref ref="ch9-sec-konvergente-folgen" text="custom">§ 4</xref>); es ist also <m>F_\alpha = F</m>, demgemäß <m>F_\alpha</m>
         abgeschlossen, wie es ja in der Umgebungstheorie sein muß.
     </p>
 </section>
