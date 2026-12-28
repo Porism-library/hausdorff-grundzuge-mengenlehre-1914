@@ -50,7 +50,7 @@
     <p>
         Die genannte Forderung, mit den Umgebungsaxiomen für die <m>V_x</m> vereinigt, führt
         unmittelbar zu der folgenden notwendigen und hinreichenden Gleichwertigkeitsbedingung:
-        <em>die <m>V_x</m> müssen (nach der alten Definition auf Grund der <m>U_x</m>) Gebiete sein,
+        <em>die <m>V_x</m> müssen (nach der alten Definition auf Grund der <m>U_x</m>) Gebiete sein,<!-- the comma shows as a dot in the scan (PDF 275), a broken comma; read as the comma -->
         die den Punkt <m>x</m> enthalten, und jedes <m>U_x</m> muß ein <m>V_x</m> als Teilmenge
         enthalten.</em>
     </p>
@@ -1222,7 +1222,7 @@
         </md>
         die <m>A_\xi</m> und <m>\varphi(A_\xi)</m> bilden also eine absteigend wohlgeordnete Reihe von
         (nicht notwendig verschiedenen) Mengen.
-        Daraus folgt, daß
+        Daraus folgt,<!-- the comma shows as a dot in the scan (PDF 291), a broken comma; read as the comma --> daß
         <md>
             <!-- Original: (2) -->
             <mrow xml:id="ch8-eq-4-2" number="yes">A_{\xi+1} = \varphi(A_\xi),</mrow>
@@ -5949,7 +5949,7 @@
     <p>
         Ein Punkt <m>h</m> der Grenze <m>H</m> des zusammenhängenden Gebietes <m>G</m> heiße von
         <m>G</m> aus <em>geradlinig erreichbar</em>, wenn man ihn mit einem Punkte <m>g</m> von
-        <m>G</m> durch einen Weg <m>(g, \ldots, h)</m> verbinden kann, der bis auf den Punkt <m>h</m> in
+        <m>G</m> durch einen Weg <m>(g, \ldots, h)</m> verbinden kann,<!-- the comma shows as a dot in the scan (PDF 361), a broken comma; read as the comma --> der bis auf den Punkt <m>h</m> in
         <m>G</m> liegt.
         Offenbar kann man ihn dann mit jedem Punkt <m>g'</m> von <m>G</m> so verbinden, indem man
         <m>g'</m> mit <m>g</m> durch einen Weg verbindet und den Streckenzug
@@ -6225,14 +6225,12 @@
         zusammenhängend zu sein.
     </p>
 
-    <!-- small type begins -->
     <p>
         Beispiel: Das nicht schraffierte Gebiet (<xref ref="ch8-fig-34" text="custom">Fig. 34</xref>)
         im Innern des großen Quadrats hat eine Grenze mit 4 Komponenten, ist 4-fach zusammenhängend;
         die punktierten Linien geben drei Querschnitte, die es in ein einfach zusammenhängendes
         verwandeln.
     </p>
-    <!-- small type ends -->
 
     <!-- Original: Figs. 34 and 35, side by side on PDF 366; no captions beyond the labels -->
     <figure xml:id="ch8-fig-34">
@@ -6319,7 +6317,7 @@
         paarweise fremden <m>V_i</m> verlaufen also im Zwischengebiet von <m>A</m> und <m>B</m>, das wir
         jetzt <m>G</m> nennen wollen.
         Wir denken uns diese Wege in bestimmter Reihenfolge betrachtet.
-        <m>W_1</m> ist Querschnitt von <m>G</m>, der zwei verschiedene Komponenten der Grenze
+        <m>W_1</m> ist Querschnitt von <m>G</m>,<!-- the comma shows as a dot in the scan (PDF 367), a broken comma as elsewhere on the page; read as the comma --> der zwei verschiedene Komponenten der Grenze
         verbindet, also ist <m>G - V_1</m> einfach zusammenhängend; <m>W_2</m> ist Querschnitt dieses
         Gebiets, also zerfällt <m>G - (V_1 + V_2)</m> in zwei einfach zusammenhängende Gebiete; in einem
         davon liegt <m>V_3</m>, und <m>W_3</m> zerstückelt es wieder in zwei zusammenhängende Gebiete,
