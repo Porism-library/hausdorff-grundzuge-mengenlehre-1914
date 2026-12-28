@@ -72,4 +72,14 @@ decisions:
     verdict: fixed
     cause: dropped
     note: "The transcription dropped the mark after 'kann'. At 300 dpi it is the same small point as the comma after 'c' on that line and opens the pair of commas around 'bei gegebenem a ≠ 0 und c', so it is read as a broken comma, with a comment."
+  - pdf_page: 220
+    where: 'p. 206'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'zu zeigen, das jede'
+    corrected: 'zu zeigen, daß jede'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed five things: a full stop moved outside a parenthesis (PDF 197), two printed points kept as printed under the punctuation convention (PDF 197, 201), a dropped comma restored (PDF 221) and a comment added at a worn ≡ (PDF 183). The ⋚/⋛ flags and the PDF 203 bars needed no change. Two questions, with reader notes, remain: the supplied ℵ subscripts (PDF 194) and the supplied prime (PDF 219), which the page leaves blank."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

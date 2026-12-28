@@ -907,7 +907,7 @@
                 <md>
                     <mrow>p = (b_1, b_2, \ldots, b_i, \ldots),</mrow>
                 </md>
-                wo <m>\mathfrak{b}_i</m><!-- As printed (PDF 72, 600 dpi): a Fraktur b, although the element b_i of the display above is meant. -->
+                wo <m>b_i</m><fn xml:id="ch3-corrected-1">The original prints <m>\mathfrak{b}_i</m>, an apparent misprint. It is the element of the display before it.</fn>
                 die Menge <m>B_i</m> zu durchlaufen hat.
             </p>
 

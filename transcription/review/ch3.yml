@@ -7,4 +7,14 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "The page does print (2) a second time beside the bracket form. PreTeXt cannot give one mrow the same number as another: number=\"yes\" would print a new, different number that the page does not have, and PreTeXt does not allow arbitrary \\tag labels. The series display above carries the PreTeXt number for (2), and the comment before the bracket display already records the repeated printed label, as the skill's rule on original numbers asks."
+  - pdf_page: 72
+    where: 'p. 58'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'wo <m>\mathfrak{b}_i</m>'
+    corrected: 'wo <m>b_i</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both reviewers found nothing but the repeated label (2) beside the bracket notation on PDF 78. It is rejected as a PreTeXt limit: the printed label is recorded in a comment, and the file is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

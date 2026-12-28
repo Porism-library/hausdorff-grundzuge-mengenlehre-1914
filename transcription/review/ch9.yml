@@ -1,3 +1,22 @@
 entry: ch9
-decisions: []
+decisions:
+  - pdf_page: 376
+    where: 'p. 362'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'M_{\lambda u \nu}'
+    corrected: 'M_{\lambda \mu \nu}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 379
+    where: 'p. 365'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>b_n</m> in <m>b</m>)'
+    corrected: '<m>b_n</m> in <m>V_b</m>)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked all 42 pages (PDF 372-413) and reported no findings, and there is no findings-checks.yml, so there was nothing to settle; the transcription is left unchanged. The reviewer could not check whether the cross-chapter xref ids (to ch2, ch7, ch8) resolve; that is for the book build to confirm."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

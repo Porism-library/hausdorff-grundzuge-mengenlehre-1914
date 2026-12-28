@@ -51,4 +51,14 @@ decisions:
     cause: glyph
     glyphs: ["\\gtreqless", "\\mathrel{\\substack{\\supset\\\\=\\\\\\subset}}"]
     note: "These are stacked set-inclusion signs (⊃ over = over ⊂; ⊂ over = over ⊃ in VIII), as the transcriber's own comments said and the context needs (sets of the chain 𝔎). They had been written with order-sign macros, which conventions.md forbids (set signs kept apart from < >) and which in the definition after VIII turned 'reverse inclusion' into 'reverse order'. Now stacked from \\supset, =, \\subset with \\mathrel{\\substack{...}}; the first sign of 'A ⋚ B für ...' is an order sign and stays \\lesseqgtr. A person settling the open ⋚ rule in conventions.md may want to fix this set form book-wide (or add a macro for it)."
+  - pdf_page: 129
+    where: 'p. 115'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'den trivalen Fall'
+    corrected: 'den trivialen Fall'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two real errors fixed: an added emphasis on 'ausgezeichnetes' (PDF 144) and five stacked set-inclusion signs in Zermelo's proof (PDF 150–151) that had been written with order-sign macros. They are now stacked from \\supset, =, \\subset. The other ⋚/⋛ flags are order signs that already match the page. The book-wide ⋚ rule (and how to write its set form) is still open in conventions.md for a person to settle."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -1026,7 +1026,7 @@
 
     <p>
         Ist <m>\mu \gt 0</m>, so ist auch <m>f(\alpha) = \mu\alpha</m> eine Normalfunktion.
-        Lassen wir den trivalen Fall <m>\mu = 1</m> beiseite, wo alle Zahlen kritisch sind, und
+        Lassen wir den trivialen Fall<fn xml:id="ch5-corrected-1">The original prints <q>trivalen</q>, an apparent typo.</fn> <m>\mu = 1</m> beiseite, wo alle Zahlen kritisch sind, und
         nehmen <m>\mu \gt 1</m> an, so ist die Zahl <m>0</m> kritisch, weil <m>f(0) = 0</m>; die
         <!-- page 116 (PDF 130) -->Zahl <m>1</m> ist gewöhnlich, weil <m>f(1) = \mu \gt 1</m>, und die
         erste kritische Zahl <m>\gt 1</m> erhält man also als
