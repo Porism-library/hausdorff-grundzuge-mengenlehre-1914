@@ -3306,9 +3306,9 @@
         </md>
         konvergiere.
         Denn sind <m>\alpha, \beta</m> zwei positive Zahlen und <m>\alpha + \beta = 1</m>, so ist
-        elementar einzusehen, daß <m>\alpha u + \beta v \geqq u^\alpha v^\beta</m><fn xml:id="ch8-corrected-1">The original prints <m>u^a</m>, an apparent misprint. The exponents are <m>\alpha</m> and <m>\beta</m>.</fn> ist für positive
+        elementar einzusehen, daß <m>\alpha u + \beta v \geqq u^\alpha v^\beta</m><fn xml:id="ch8-corrected-1">The original prints <m>u^a</m>, an apparent misprint for <m>u^\alpha</m>. The exponents are <m>\alpha</m> and <m>\beta</m>.</fn> ist für positive
         <m>u, v</m>; aus der Konvergenz der Reihen <m>\sum u_p</m>, <m>\sum v_p</m> mit positiven
-        Gliedern folgt also die der Reihe <m>\sum u_p^\alpha v_p^\beta</m><fn xml:id="ch8-corrected-2">The original prints <m>u_p^a</m>, an apparent misprint. The exponents are <m>\alpha</m> and <m>\beta</m>.</fn>.
+        Gliedern folgt also die der Reihe <m>\sum u_p^\alpha v_p^\beta</m><fn xml:id="ch8-corrected-2">The original prints <m>u_p^a</m>, an apparent misprint for <m>u_p^\alpha</m>. The exponents are <m>\alpha</m> and <m>\beta</m>.</fn>.
         Sonach folgt aus der Konvergenz von <m>\sum \frac{\gamma_p}{\rho_p}</m> und
         <m>\sum {\rho_p}^2</m> die von
         <m>\sum \left(\frac{\gamma_p}{\rho_p}\right)^{\frac{2}{3}} ({\rho_p}^2)^{\frac{1}{3}} = \sum {\gamma_p}^{\frac{2}{3}}</m>.
@@ -6292,7 +6292,7 @@
 
     <p>
         <em>Das Zwischengebiet <m>G_0</m> ist zweifach zusammenhängend.</em>
-        Denn sind <m>G_1, G_3, \ldots</m> diejenigen<fn xml:id="ch8-corrected-3">The original prints <m>G_1, G_2, \ldots</m>, an apparent misprint. The sum <m>A + G_1 + G_3 + \ldots</m> follows, and <m>G_2, G_4, \ldots</m> are the others.</fn> <m>G_n</m>, deren Grenzen in <m>A</m> liegen, und
+        Denn sind <m>G_1, G_3, \ldots</m> diejenigen<fn xml:id="ch8-corrected-3">The original prints <m>G_1, G_2, \ldots</m>, an apparent misprint for <m>G_1, G_3, \ldots</m>. The sum <m>A + G_1 + G_3 + \ldots</m> follows, and <m>G_2, G_4, \ldots</m> are the others.</fn> <m>G_n</m>, deren Grenzen in <m>A</m> liegen, und
         <m>G_2, G_4, \ldots</m> diejenigen, deren Grenzen in <m>B</m> liegen, so ist
         <md>
             <mrow>A + G_1 = \mathfrak{S}(A, G_{1\alpha})</mrow>
