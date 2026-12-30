@@ -2518,7 +2518,7 @@
             <mrow>\mathfrak{y}_{\xi + 1} \geqq 2^{\aleph_\xi}.</mrow>
         </md>
         Andererseits ist, für jedes <m>h \lt \omega_{\xi + 1}</m>,
-        <m>\mathfrak{h} \lt \aleph_{\xi + 1}</m>, also <m>\mathfrak{h} \leqq \aleph_\xi</m>, demnach<fn xml:id="ch6-reading-1">In the two displays that follow, the last exponent is printed as a bare <m>\aleph</m> with an empty space where its subscript belongs. We read <m>2^{\aleph_\xi}</m>, which the preceding terms and formula (10) require. <url href="https://github.com/Porism-library/hausdorff-grundzuge-mengenlehre-1914/issues/11" visual="the question on GitHub">See the question on GitHub</url></fn>
+        <m>\mathfrak{h} \lt \aleph_{\xi + 1}</m>, also <m>\mathfrak{h} \leqq \aleph_\xi</m>, demnach<fn xml:id="ch6-reading-1">In the two displays that follow, the last exponent is printed as a bare <m>\aleph</m> with an empty space where its subscript belongs. We read <m>2^{\aleph_\xi}</m>, which the preceding terms and formula (10) require.</fn>
         <md>
             <mrow>\mathfrak{y}_{\xi + 1} \leqq \sum_h 2^{\aleph_\xi} = \aleph_{\xi + 1} \cdot 2^{\aleph_\xi}.</mrow>
         </md>
@@ -4041,7 +4041,7 @@
         <m>f(\alpha - \beta) = h</m>; dann gibt es sicher auch eine Größe <m>\beta'</m> mit
         <m>f(\alpha - \beta') \gt h</m>.
         Hiernach ist <m>\alpha - \beta'</m> unendlich klein gegen <m>\alpha - \beta</m>, und die
-        Differenz<fn xml:id="ch6-reading-2">In the next display the scan shows an empty space where the prime on the second <m>\beta</m> belongs. We read <m>(\alpha - \beta) - (\alpha - \beta') = \beta' - \beta</m>, which the right-hand side requires. <url href="https://github.com/Porism-library/hausdorff-grundzuge-mengenlehre-1914/issues/11" visual="the question on GitHub">See the question on GitHub</url></fn>
+        Differenz<fn xml:id="ch6-reading-2">In the next display the scan shows an empty space where the prime on the second <m>\beta</m> belongs. We read <m>(\alpha - \beta) - (\alpha - \beta') = \beta' - \beta</m>, which the right-hand side requires.</fn>
         <md>
             <mrow>(\alpha - \beta) - (\alpha - \beta') = \beta' - \beta</mrow>
         </md>
