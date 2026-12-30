@@ -18,7 +18,9 @@ decisions:
     where: "§ 7, the displays 𝔶_{ξ+1} ≦ Σ 2^{ℵ_ξ} = ℵ_{ξ+1}·2^{ℵ_ξ} and 𝔶_{ξ+1} ≦ 2^{ℵ_ξ}·2^{ℵ_ξ} = 2^{ℵ_ξ}"
     reviewers: [claude, codex]
     severity: meaning
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as supplied: the terms before it and the formula that follows give the lost subscript. The reader's note says that the scan does not show it."
     note: "The 400-dpi photograph (zooms p194-first-sub-close, p194-second-sub-close2, p194-second-sub-max) does not settle it. In both displays the last exponent is a bare ℵ, and where the subscript should be there are only two or three tiny specks. They have nothing of the three-stroke ξ printed clearly in the same displays (p194-sum-exp-example, p194-second-display-examples, p194-second-xi-max). In the second display the lower curl is the broken comma. So the photograph shows no ξ and cannot tell a sort that failed to ink from a misprint. The supplied ξ rests on the mathematics alone (the sum before it, the product 2^ℵ_ξ·2^ℵ_ξ and formula (10)), not on anything printed. Decide whether supplying it is acceptable or the bare ℵ should be kept as printed (it would read as the power of the continuum)."
     reading: 1
     reader_note: 'In the two displays that follow, the last exponent is printed as a bare $\aleph$ with an empty space where its subscript belongs. We read $2^{\aleph_\xi}$, which the preceding terms and formula (10) require.'
@@ -61,7 +63,9 @@ decisions:
     where: "§ 11, case II, display (α − β) − (α − β') = β' − β"
     reviewers: [claude, codex]
     severity: meaning
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as supplied: the right side of the equation gives the lost prime. The reader's note says that the scan does not show it."
     note: "The 400-dpi photograph (zooms p219-display-photo, p219-blank-close, p219-display-left) shows the second β with clean paper and no ink at all where the prime belongs. There is still a gap before the closing parenthesis, which sits tight against the unprimed β on the left. Elsewhere on the page the prime is a clear short stroke at the upper right of β: β' − β on the right of this display, and f(α − β') in 'In der Tat seien' (p219-prime-ex-line4). So the photograph confirms the prime did not print, and the spacing points to a sort that failed to ink rather than a dropped one, though it cannot prove that. The supplied prime rests on the mathematics (the right side β' − β requires it), not on anything printed. Decide whether supplying it is acceptable or the unprimed β should be kept as printed."
     reading: 2
     reader_note: 'In the next display the scan shows an empty space where the prime on the second $\beta$ belongs. We read $(\alpha - \beta) - (\alpha - \beta'') = \beta'' - \beta$, which the right-hand side requires.'
