@@ -282,7 +282,7 @@
             <mrow>L_1 = \mathfrak{D}(M, L_\beta), \quad M_1 = \mathfrak{D}(M, M_\beta), \quad N_1 = \mathfrak{D}(M, N_\beta),</mrow>
             <mrow>\begin{array}{rcccl} M \amp = L_1 + L_2 \amp = M_1 + M_2 \amp = N_1 + N_2 \amp \\ \amp = L_0 \amp = M_0 \amp = N_0 \amp \end{array}</mrow>
         </md>
-        und<fn xml:id="ch9-corrected-1">The original prints <m>M_{\lambda u \nu}</m>, an apparent misprint. The suffixes are those of <m>L_\lambda</m>, <m>M_\mu</m>, <m>N_\nu</m>.</fn>
+        und<fn xml:id="ch9-corrected-1">The original prints <m>M_{\lambda u \nu}</m>, an apparent misprint for <m>M_{\lambda \mu \nu}</m>. The suffixes are those of <m>L_\lambda</m>, <m>M_\mu</m>, <m>N_\nu</m>.</fn>
         <md>
             <mrow>M_{\lambda \mu \nu} = \mathfrak{D}(L_\lambda, M_\mu, N_\nu) \qquad (\lambda, \mu, \nu = 0, 1, 2).</mrow>
         </md>
@@ -464,7 +464,7 @@
         ebenfalls <m>\alpha</m>-Punkt der Folge <m>b_n</m> und jeder Teilfolge, d. h.
         <m>b = \lim b_n</m> (oder: ist <m>V_b</m> eine <!-- page 365 (PDF 379) -->beliebige Umgebung
         und <m>F(U_a) \subseteq V_b</m>, so liegen fast alle <m>a_n</m> in <m>U_a</m>, also fast alle
-        <m>b_n</m> in <m>V_b</m>)<fn xml:id="ch9-corrected-2">The original prints <m>b</m>, an apparent misprint. <m>F(U_a)</m> is a part of <m>V_b</m>.</fn>.
+        <m>b_n</m> in <m>V_b</m>)<fn xml:id="ch9-corrected-2">The original prints <m>b</m>, an apparent misprint for <m>V_b</m>. <m>F(U_a)</m> is a part of <m>V_b</m>.</fn>.
     </p>
 
     <!-- Original: VII. (spaced type) -->

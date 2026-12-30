@@ -3426,7 +3426,7 @@
         Eine Menge <m>A</m> reeller Zahlen heißt <em>nach unten beschränkt</em>, wenn es eine Zahl
         <m>u</m> gibt, die kleiner ist als alle Zahlen von <m>A</m> (<m>u \lt a</m>); <em>nach oben
         beschränkt</em>, wenn es eine Zahl <m>v</m> gibt, die größer ist als alle Zahlen von
-        <m>A</m><fn xml:id="ch7-corrected-1">The original prints <m>a</m>, an apparent misprint. The set is <m>A</m>, as in the clause before it.</fn>
+        <m>A</m><fn xml:id="ch7-corrected-1">The original prints <m>a</m>, an apparent misprint for <m>A</m>. The set is <m>A</m>, as in the clause before it.</fn>
         (<m>v \gt a</m>); <em>beschränkt</em> schlechthin, wenn beides der Fall ist, also alle Zahlen
         von <m>A</m> zwischen zwei festen Zahlen liegen (<m>u \lt a \lt v</m>).
         Die endlichen Mengen sind beschränkt; auch die Nullmenge rechnen wir dazu.

@@ -4096,7 +4096,7 @@
     </p>
 
     <p>
-        Um die Zulässigkeit dieser Definition zu erweisen, haben wir zunächst zu zeigen, daß jede<fn xml:id="ch6-corrected-1">The original prints <q>das</q>, an apparent typo.</fn> dieser
+        Um die Zulässigkeit dieser Definition zu erweisen, haben wir zunächst zu zeigen, daß jede<fn xml:id="ch6-corrected-1">The original prints <q>das</q>, an apparent typo for <q>daß</q>.</fn> dieser
         Summen in Wahrheit nur endlich viele nichtverschwindende Glieder hat.
         Zunächst braucht <m>i</m> nur die wohlgeordnete Menge der Indices zu durchlaufen, wo
         <m>a_i \neq 0</m>, ebenso <m>k</m> nur die wohlgeordnete Menge der Indices, wo
